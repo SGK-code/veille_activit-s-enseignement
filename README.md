@@ -104,6 +104,8 @@ Tests automatiques (sans réseau) : `pip install pytest && python -m pytest`
 4. **Actions** > *Veille Code du travail* > **Run workflow** (tu peux remplir *since* pour le rattrapage).
 5. **Settings > Pages** > *Deploy from a branch* > `main` / dossier `/docs`. Ton site sera sur `https://TON-PSEUDO.github.io/veille-code-travail/` (mets cette adresse dans la variable `SITE_URL`).
 
+> **Dépôt privé :** GitHub Pages n'est pas disponible sur un dépôt privé avec un compte gratuit. Consulte alors le site en local avec `.\voir-site.ps1 -Maj` (récupère les derniers rapports puis ouvre `http://localhost:8000`). Pour régénérer l'accueil et le calendrier sans relancer de veille : `python -m veille.rebuild_site`.
+
 Ensuite, ça tourne tout seul **chaque lundi vers 7 h 30** (8 h 30 en été). La base `data/veille.db` est enregistrée dans le dépôt après chaque passage. Le bouton *Run workflow* reste disponible pour lancer une veille à la main entre deux lundis.
 
 Pour changer le rythme, modifie la ligne `cron` dans `.github/workflows/veille.yml` : `"23 6 * * 1"` = lundi, `"23 6 * * 5"` = vendredi, `"23 6 * * *"` = tous les jours, `"23 6 1 * *"` = le 1er du mois (dans ce dernier cas, mets `REMINDER_DAYS` à 31).

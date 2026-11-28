@@ -275,8 +275,9 @@ def run(cfg: Config, piste, llm: LLM, since: str | None = None, send: bool = Tru
         db.log_run(today, len(changes), len(jorf_items), llm.calls, report_name)
         db.commit()
 
-        write_calendar(cfg.docs_dir, db.pending_upcoming(today), today, cfg.future_horizon_days)
-        write_site(cfg.docs_dir, cfg.site_url)
+        pending = db.pending_upcoming(today)
+        write_calendar(cfg.docs_dir, pending, today, cfg.future_horizon_days)
+        write_site(cfg.docs_dir, cfg.site_url, pending, today)
         (cfg.data_dir / "last_run.txt").write_text(
             f"{datetime.now(PARIS).isoformat(timespec='seconds')} jo={len(jorf_items)} articles={len(changes)} "
             f"a_venir_nouveaux={len(upcoming)} rappels={len(reminders)} llm_calls={llm.calls}"
@@ -297,7 +298,9 @@ def write_report(cfg: Config, today: str, digest, jorf_items, changes, upcoming,
     cfg.reports_dir.mkdir(parents=True, exist_ok=True)
     (cfg.docs_dir / "rapports").mkdir(parents=True, exist_ok=True)
     (cfg.reports_dir / f"{today}.md").write_text(md_text, encoding="utf-8")
-    (cfg.docs_dir / "rapports" / f"{today}.html").write_text(html_text, encoding="utf-8")
+    site_html = build_html(today, digest, jorf_items, changes, cfg.site_url, upcoming, reminders, jorf_out,
+                           changes_out, for_site=True)
+    (cfg.docs_dir / "rapports" / f"{today}.html").write_text(site_html, encoding="utf-8")
     log(f"Rapport écrit : reports/{today}.md et docs/rapports/{today}.html")
     if send:
         bits = [f"{len(jorf_items)} texte(s) JO", f"{len(changes)} article(s)"]
@@ -371,9 +374,10 @@ def resume_llm(cfg: Config, piste, llm: LLM, day: str | None = None, send: bool 
         if jorf_items or changes or upcoming or reminders:
             report = write_report(cfg, day, digest, jorf_items, changes, upcoming, reminders, send,
                                   jorf_out, changes_out)
-        write_calendar(cfg.docs_dir, db.pending_upcoming(datetime.now(PARIS).date().isoformat()),
-                       datetime.now(PARIS).date().isoformat(), cfg.future_horizon_days)
-        write_site(cfg.docs_dir, cfg.site_url)
+        now = datetime.now(PARIS).date().isoformat()
+        pending = db.pending_upcoming(now)
+        write_calendar(cfg.docs_dir, pending, now, cfg.future_horizon_days)
+        write_site(cfg.docs_dir, cfg.site_url, pending, now)
         done = sum(1 for x in jorf_items + changes + upcoming if x.get("summary"))
         return {"jour": day, "resumes": done, "sur": len(jorf_items) + len(changes) + len(upcoming),
                 "llm_calls": llm.calls, "report": report}
