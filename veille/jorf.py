@@ -1,6 +1,8 @@
 """Repérage des nouveaux textes publiés au Journal officiel qui citent le Code du travail."""
 from __future__ import annotations
 
+import re
+
 from .textutil import lf_date, strip_html, truncate
 
 # clés dont on récupère le contenu, dans cet ordre (la "notice" résume souvent le texte)
@@ -83,4 +85,17 @@ def text_content(resp: dict, limit: int = 20000) -> tuple[str, dict]:
         if c not in seen:
             uniq.append(c)
             seen.add(c)
-    return truncate("\n\n".join(uniq), limit), meta
+    # Les annexes arrivent souvent avant les articles dans la réponse de l'API : on remet les articles
+    # en premier pour qu'ils ne soient pas coupés par la limite de taille envoyée à l'IA.
+    head, arts, annexes, in_annex = [], [], [], False
+    for c in uniq:
+        if re.match(r"Article \S+ : ", c):
+            arts.append(c)
+            in_annex = False
+        elif re.match(r"ANNEXES?\b", c) or in_annex:
+            annexes.append(c)
+            in_annex = True
+        else:
+            (arts if arts else head).append(c)
+    ordered = head + arts + (["--- ANNEXES ---"] + annexes if annexes else [])
+    return truncate("\n\n".join(ordered), limit), meta

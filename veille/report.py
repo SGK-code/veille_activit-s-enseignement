@@ -177,6 +177,11 @@ def split_article_summaries(text: str | None) -> dict[str, str]:
     return out
 
 
+def _clean_digest(text: str) -> str:
+    """Retire le titre « À retenir » que l'IA ajoute parfois (il est déjà affiché)."""
+    return re.sub(r"^\s*(#+\s*|\*\*)?À retenir\W*\n", "", text, flags=re.I)
+
+
 ACTION = {"modifié": "modification", "créé": "création", "abrogé": "abrogation"}
 KIND_CLS = {"modifié": "k-mod", "créé": "k-cre", "abrogé": "k-abr"}
 
@@ -186,7 +191,7 @@ def build_markdown(run_date: str, digest: str | None, jorf_items: list[dict], ch
                    upcoming: list[dict] = (), reminders: list[dict] = (), jorf_out=(), changes_out=()) -> str:
     lines = [f"# Veille Code du travail — {run_date}", ""]
     if digest:
-        lines += ["## À retenir", "", digest, ""]
+        lines += ["## À retenir", "", _clean_digest(digest), ""]
     if reminders:
         lines += [f"## Rappels : s'applique bientôt ({len(reminders)})", ""]
         for r in reminders:
@@ -387,7 +392,7 @@ def build_html(run_date: str, digest: str | None, jorf_items: list[dict], change
         stats.append((len(reminders), "rappel(s) : s'applique bientôt", "hot"))
     body.append(_stats(stats) + "</div>")
     if digest:
-        digest = re.sub(r"^\s*(#+\s*|\*\*)?À retenir\W*\n", "", digest, flags=re.I)  # titre déjà affiché
+        digest = _clean_digest(digest)
         body.append(_section("À retenir") + f"<div class='card digest'>{_md(digest)}</div>")
     if reminders:
         body.append(_section("Rappels : s'applique bientôt", len(reminders)))
