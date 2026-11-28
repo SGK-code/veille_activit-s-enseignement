@@ -141,6 +141,8 @@ Si une échéance est reportée ou annulée sur Légifrance, elle disparaît du 
 | `MAX_LLM_CALLS` | Plafond d'appels IA par passage (40 par défaut ; baisse-le si tu es sur OpenRouter gratuit). |
 | `MAX_ARTICLE_CHANGES` | Nombre max d'articles détaillés (300 par défaut). Utile les jours de grosse réforme. |
 | `FUTURE_HORIZON_DAYS` | Jusqu'où chercher les changements à venir (1095 jours = 3 ans ; 0 pour désactiver). |
+| `RATTRAPAGE_A_VENIR` | Nombre d'échéances du calendrier encore sans résumé à résumer en plus à chaque passage (10 par défaut, les plus proches d'abord ; 0 pour désactiver). |
+| `LLM_FALLBACK_MODEL` | Un ou plusieurs modèles séparés par des virgules (ex. `gemini-3.8-flash,gemini-3.5-flash,gemini-3.5-flash-lite`) : si l'un est saturé ou trop lent, le suivant prend le relais. |
 | `REMINDER_DAYS` | Fenêtre des rappels en jours (14 par défaut ; 0 pour désactiver). Garde-la au moins égale à l'intervalle entre deux passages (7 pour une veille hebdomadaire), sinon des rappels tombent entre deux. |
 
 Changer de modèle = changer `LLM_BASE_URL` / `LLM_MODEL`. N'importe quelle API compatible OpenAI fonctionne (Groq, Ollama local via `http://localhost:11434/v1`, etc.).

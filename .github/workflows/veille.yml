@@ -52,6 +52,8 @@ jobs:
           SITE_URL: ${{ vars.SITE_URL }}
           FUTURE_HORIZON_DAYS: ${{ vars.FUTURE_HORIZON_DAYS }}
           REMINDER_DAYS: ${{ vars.REMINDER_DAYS }}
+          RATTRAPAGE_A_VENIR: ${{ vars.RATTRAPAGE_A_VENIR }}
+          MAX_LLM_CALLS: ${{ vars.MAX_LLM_CALLS }}
           SMTP_HOST: ${{ vars.SMTP_HOST }}
           SMTP_PORT: ${{ vars.SMTP_PORT }}
           SMTP_USER: ${{ secrets.SMTP_USER }}

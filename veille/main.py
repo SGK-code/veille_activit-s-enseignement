@@ -105,6 +105,39 @@ def summarize_changes(llm: LLM, cfg: Config, changes: list[dict]) -> None:
             ch["summary"] = by_num.get(ch["num"])
 
 
+def backfill_upcoming(llm: LLM, cfg: Config, piste, db: DB, today: str, skip: set | None = None) -> int:
+    """Résume, en plus du travail de la semaine, quelques échéances déjà connues mais encore sans résumé
+    (les plus proches d'abord). Au fil des passages, tout le calendrier finit par être résumé."""
+    n = cfg.upcoming_backfill
+    if n <= 0 or not llm.providers:
+        return 0
+    perim = perimetre_of(cfg)
+    skip = skip or set()
+    todo = [r for r in db.pending_upcoming(today)
+            if not r.get("summary") and (r["num"], r["future_key"]) not in skip and perim.article_in_scope(r["num"])]
+    todo = todo[:n]
+    if not todo:
+        return 0
+    if llm.calls + 2 > llm.max_calls:
+        log("Rattrapage des échéances : budget IA atteint, on reprendra au prochain passage.")
+        return 0
+    rest = sum(1 for r in db.pending_upcoming(today) if not r.get("summary")) - len(todo)
+    log(f"Rattrapage : résumé de {len(todo)} échéance(s) du calendrier encore sans résumé "
+        f"(il en restera {max(rest, 0)}).")
+    items = []
+    for r in todo:
+        e = {**r, "old_id": r.get("current_id"), "new_id": r.get("future_id"), "upcoming": True}
+        e["old_text"] = (fetch_article(piste, db, e["old_id"]) or {}).get("texte")
+        e["new_text"] = (fetch_article(piste, db, e["new_id"]) or {}).get("texte")
+        items.append(e)
+    summarize_changes(llm, cfg, items)
+    db.update_summaries([], [], items)
+    db.commit()
+    done = sum(1 for e in items if e.get("summary"))
+    log(f"Rattrapage : {done}/{len(items)} échéance(s) résumée(s).")
+    return done
+
+
 NATURE_PRIORITE = {"LOI": 0, "ORDONNANCE": 1, "DECRET": 2, "ARRETE": 3}
 
 
@@ -275,6 +308,7 @@ def run(cfg: Config, piste, llm: LLM, since: str | None = None, send: bool = Tru
         db.log_run(today, len(changes), len(jorf_items), llm.calls, report_name)
         db.commit()
 
+        backfill_upcoming(llm, cfg, piste, db, today)
         pending = db.pending_upcoming(today)
         write_calendar(cfg.docs_dir, pending, today, cfg.future_horizon_days)
         write_site(cfg.docs_dir, cfg.site_url, pending, today)
@@ -370,6 +404,7 @@ def resume_llm(cfg: Config, piste, llm: LLM, day: str | None = None, send: bool 
 
         db.update_summaries(jorf_items + jorf_out, changes, upcoming)
         db.commit()
+        backfill_upcoming(llm, cfg, piste, db, datetime.now(PARIS).date().isoformat())
         report = None
         if jorf_items or changes or upcoming or reminders:
             report = write_report(cfg, day, digest, jorf_items, changes, upcoming, reminders, send,
@@ -489,9 +524,10 @@ def main(argv: list[str] | None = None) -> int:
         return 0
     if args.resume is not None:
         result = resume_llm(cfg, piste, llm, day=args.resume or None, send=not args.no_email)
-        log(f"Terminé : {result}")
-        return 0
-    result = run(cfg, piste, llm, since=args.since, send=not args.no_email)
+    else:
+        result = run(cfg, piste, llm, since=args.since, send=not args.no_email)
+    if llm.used:
+        log("Modèles utilisés : " + ", ".join(f"{m} ×{n}" for m, n in llm.used.items()))
     log(f"Terminé : {result}")
     return 0
 

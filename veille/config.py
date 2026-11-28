@@ -59,6 +59,7 @@ class Config:
     site_url: str | None
     future_horizon_days: int = 1095
     reminder_days: int = 14
+    upcoming_backfill: int = 10  # échéances déjà connues mais sans résumé, résumées en plus à chaque passage
     perimetre: Perimetre | None = None
     data_dir: Path = field(default_factory=lambda: ROOT / "data")
     reports_dir: Path = field(default_factory=lambda: ROOT / "reports")
@@ -69,13 +70,15 @@ class Config:
         return self.data_dir / "veille.db"
 
 
-def _provider(prefix: str, name: str) -> LLMProvider | None:
+def _providers(prefix: str, name: str) -> list[LLMProvider]:
+    """Un fournisseur par modèle : *_MODEL peut lister plusieurs modèles séparés par des virgules,
+    essayés dans l'ordre (ex. « gemini-3.8-flash,gemini-3.5-flash » : le 2e prend le relais si le 1er sature)."""
     base = _env(f"{prefix}_BASE_URL")
     key = _env(f"{prefix}_API_KEY")
-    model = _env(f"{prefix}_MODEL")
-    if base and key and model:
-        return LLMProvider(name=name, base_url=base.rstrip("/"), api_key=key, model=model)
-    return None
+    models = [m.strip() for m in (_env(f"{prefix}_MODEL") or "").split(",") if m.strip()]
+    if not (base and key):
+        return []
+    return [LLMProvider(name=f"{name} ({m})", base_url=base.rstrip("/"), api_key=key, model=m) for m in models]
 
 
 def load_config() -> Config:
@@ -84,7 +87,7 @@ def load_config() -> Config:
         perim_path = ROOT / perim_path
     # JORF_EXCLURE (s'il est défini) s'ajoute aux exclusions du fichier de périmètre
     perimetre = Perimetre.load(perim_path, _env_list("JORF_EXCLURE", []))
-    providers = [p for p in (_provider("LLM", "principal"), _provider("LLM_FALLBACK", "secours")) if p]
+    providers = _providers("LLM", "principal") + _providers("LLM_FALLBACK", "secours")
     return Config(
         piste_client_id=_env("PISTE_CLIENT_ID"),
         piste_client_secret=_env("PISTE_CLIENT_SECRET"),
@@ -126,5 +129,6 @@ def load_config() -> Config:
         site_url=(_env("SITE_URL") or "").rstrip("/") or None,
         future_horizon_days=int(_env("FUTURE_HORIZON_DAYS", "1095")),
         reminder_days=int(_env("REMINDER_DAYS", "14")),
+        upcoming_backfill=int(_env("RATTRAPAGE_A_VENIR", "10")),
         perimetre=perimetre if perimetre.actif else None,
     )
