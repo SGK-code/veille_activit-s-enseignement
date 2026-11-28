@@ -387,6 +387,7 @@ def build_html(run_date: str, digest: str | None, jorf_items: list[dict], change
         stats.append((len(reminders), "rappel(s) : s'applique bientôt", "hot"))
     body.append(_stats(stats) + "</div>")
     if digest:
+        digest = re.sub(r"^\s*(#+\s*|\*\*)?À retenir\W*\n", "", digest, flags=re.I)  # titre déjà affiché
         body.append(_section("À retenir") + f"<div class='card digest'>{_md(digest)}</div>")
     if reminders:
         body.append(_section("Rappels : s'applique bientôt", len(reminders)))

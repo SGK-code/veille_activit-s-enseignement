@@ -13,8 +13,8 @@ from .config import LLMProvider
 
 
 class LLM:
-    def __init__(self, providers: list[LLMProvider], max_calls: int = 40, timeout: int = 180):
-        self.providers = providers
+    def __init__(self, providers: list[LLMProvider], max_calls: int = 40, timeout: int = 90):
+        self.providers = list(providers)
         self.max_calls = max_calls
         self.timeout = timeout
         self.calls = 0
@@ -27,7 +27,7 @@ class LLM:
     def chat(self, system: str, user: str, max_tokens: int = 1500) -> str | None:
         if not self.enabled:
             return None
-        for p in self.providers:
+        for p in list(self.providers):
             for attempt in range(3):
                 try:
                     r = requests.post(
@@ -58,6 +58,8 @@ class LLM:
                     continue
                 if r.status_code >= 400:
                     self.errors.append(f"{p.name}: HTTP {r.status_code} {r.text[:200]}")
+                    if r.status_code in (401, 402, 403) and len(self.providers) > 1:
+                        self.providers.remove(p)  # clé refusée ou pas d'abonnement : inutile de réessayer ce passage-ci
                     break  # erreur de config : on passe au fournisseur suivant
                 try:
                     content = r.json()["choices"][0]["message"]["content"]
