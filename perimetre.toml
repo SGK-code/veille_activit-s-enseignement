@@ -1,0 +1,170 @@
+# Périmètre de la veille : ce qui t'intéresse et ce qui est du bruit.
+# Tu peux modifier ce fichier librement (pas besoin de toucher au code).
+# Les mots-clés ne tiennent compte ni des majuscules ni des accents.
+# Un * à la fin d'un mot-clé accepte toutes les fins de mot : "gardien*" trouve gardien, gardiens, gardienne…
+
+[profil]
+description = """la RIVP (Régie Immobilière de la Ville de Paris), bailleur social parisien, société d'économie mixte \
+d'environ 1 300 salariés de droit privé, qui applique la convention collective des gardiens, concierges et employés \
+d'immeubles (IDCC 1043) et celle de l'immobilier (IDCC 1527). Ses salariés sont des gardiens d'immeubles, \
+des personnels administratifs (siège, agences, gestion locative) et des ouvriers de maintenance (régie d'entretien : \
+plomberie, électricité, menuiserie, serrurerie). Le lecteur est chargé de formation au service RH"""
+
+# ---------------------------------------------------------------------------
+# 1) Articles du Code du travail, par numéro.
+#    Le numéro encode la structure : L7211-1 = partie 7, livre 2, titre 1, chapitre 1.
+#    On compare le début du numéro (sans la lettre) : "4" = toute la partie 4, "721" = partie 7, livre 2, titre 1.
+#    Le préfixe le plus long gagne : "4" gardé mais "445" exclu => les rayonnements ionisants sont exclus.
+# ---------------------------------------------------------------------------
+[code_du_travail]
+garder = [
+  "1",    # relations individuelles : contrat, égalité, harcèlement, télétravail
+  "2",    # relations collectives : CSE, négociation, syndicats
+  "3",    # durée du travail, salaire, intéressement
+  "4",    # santé et sécurité au travail (ouvriers de la régie, gardiens). Retire cette ligne si ça ne t'intéresse pas
+  "52",   # travailleurs handicapés (OETH)
+  "6",    # formation professionnelle et apprentissage
+  "721",  # concierges et employés d'immeubles (gardiens)
+  "8",    # contrôle, inspection du travail, sanctions
+]
+exclure = [
+  "15", "26", "34", "48", "55", "65",   # dispositions propres à l'outre-mer
+  "445",  # rayonnements ionisants et champs électromagnétiques
+  "446",  # milieu hyperbare (plongée, tunnels)
+  # "45", # travailleurs jeunes et femmes enceintes : enlève le # au début pour l'exclure
+]
+
+[code_du_travail.etiquettes]
+"1" = "Contrat et égalité"
+"1222" = "Administratifs (télétravail)"
+"114" = "Égalité professionnelle"
+"2" = "Dialogue social"
+"3" = "Temps de travail et rémunération"
+"4" = "Ouvriers (santé-sécurité)"
+"52" = "Handicap"
+"6" = "Formation"
+"721" = "Gardiens"
+"8" = "Contrôle et sanctions"
+
+# ---------------------------------------------------------------------------
+# 2) Textes de branche au Journal officiel (extensions d'avenants, accords…).
+#    Seules tes conventions passent ; toutes les autres branches sont écartées.
+# ---------------------------------------------------------------------------
+[branches]
+idcc = ["1043", "1527"]
+intitules = [
+  "gardiens, concierges et employes d'immeubles",
+  "convention collective nationale de l'immobilier",
+]
+
+# ---------------------------------------------------------------------------
+# 3) Mots-clés par population. Un texte du JO qui en contient dans son titre est gardé
+#    (même s'il contient aussi un mot exclu) et reçoit l'étiquette de la population.
+#    Sans mot-clé dans le titre, il faut au moins `min_mots_contenu` mots-clés différents
+#    dans le contenu du texte pour qu'il soit résumé.
+# ---------------------------------------------------------------------------
+[jorf]
+min_mots_contenu = 2
+
+[populations.gardiens]
+etiquette = "Gardiens"
+mots_cles = [
+  "gardien*", "concierge*", "employes d'immeuble*", "employe d'immeuble*", "personnels d'immeubles",
+  "logement de fonction", "logement de service", "unites de valeur", "gardiennage", "surveillance des immeubles",
+  "immeubles collectifs", "parties communes", "charges recuperables", "logement social", "logements sociaux",
+  "habitations a loyer modere", "bailleur* sociau*", "L. 7211*", "L. 7212*", "L. 7213*", "L. 7214*", "L. 7215*",
+]
+
+[populations.administratifs]
+etiquette = "Administratifs"
+mots_cles = [
+  "teletravail", "forfait en jours", "forfait annuel en jours", "droit a la deconnexion", "duree du travail",
+  "temps de travail", "conges payes", "index de l'egalite", "egalite professionnelle", "transparence des remunerations",
+  "ecarts de remuneration", "travailleurs handicapes", "obligation d'emploi", "harcelement", "agissements sexistes",
+  "titres-restaurant", "titre-restaurant", "forfait mobilites durables", "interessement", "participation aux resultats",
+  "partage de la valeur", "epargne salariale", "rupture conventionnelle", "licenciement", "contrat de travail",
+  "periode d'essai", "salaire minimum de croissance", "salaires minima",
+]
+
+[populations.ouvriers]
+etiquette = "Ouvriers"
+mots_cles = [
+  "habilitation electrique", "installations electriques", "amiante", "plomb", "agents chimiques",
+  "cancerogene*", "valeurs limites d'exposition", "travaux en hauteur", "equipements de protection individuelle",
+  "equipements de travail", "autorisation de conduite", "document unique", "evaluation des risques",
+  "compte professionnel de prevention", "penibilite", "facteurs de risques professionnels", "travailleur isole",
+  "entreprises exterieures", "plan de prevention", "coordination en matiere de securite", "chantier*", "operations de batiment",
+  "accident* du travail", "maladie* professionnelle*", "sante au travail", "medecin du travail", "medecine du travail",
+  "sante et securite au travail", "prevention des risques", "visite medicale", "inaptitude",
+]
+
+[populations.formation]
+etiquette = "Formation"
+mots_cles = [
+  "formation professionnelle", "formation continue", "plan de developpement des competences",
+  "compte personnel de formation", "entretien professionnel", "apprentissage", "apprenti*",
+  "contrat de professionnalisation", "reconversion ou promotion par alternance", "alternance",
+  "operateur* de competences", "France competences", "certification* professionnelle*", "RNCP",
+  "repertoire specifique", "Qualiopi", "validation des acquis", "bilan de competences",
+  "conseil en evolution professionnelle", "transitions professionnelles", "projet de transition professionnelle",
+  "contribution* conventionnelle*", "contribution unique a la formation",
+]
+
+[populations.dialogue_social]
+etiquette = "Dialogue social"
+mots_cles = [
+  "comite social et economique", "representants du personnel", "representants de proximite",
+  "negociation obligatoire", "negociation collective", "accord d'entreprise", "elections professionnelles",
+  "representativite", "vote electronique", "delegue* syndica*", "accord national interprofessionnel",
+]
+
+[populations.protection_sociale]
+etiquette = "Protection sociale"
+mots_cles = [
+  "prevoyance", "complementaire sante", "frais de sante", "portabilite", "retraite progressive",
+  "arret de travail", "arrets de travail", "indemnites journalieres", "conge maternite", "conge de paternite",
+  "conge parental", "proche aidant", "salaries aidants",
+]
+
+# ---------------------------------------------------------------------------
+# 4) Mots qui écartent un texte du JO quand ils sont dans son titre
+#    (sauf si le titre contient aussi un mot-clé de population ci-dessus).
+# ---------------------------------------------------------------------------
+[exclusions]
+mots_cles = [
+  # secteur de la santé et du médico-social
+  "etablissements de sante", "professionnels de sante", "professions de sante", "medecin*", "infirmier*",
+  "aides-soignant*", "sages-femmes", "pharmac*", "officine*", "hospitali*", "hopita*", "medico-sociau*",
+  "medico-social", "biologie medicale", "dispositifs medicaux", "kinesitherapeute*", "chirurgien*",
+  "ordre des", "agence regionale de sante", "soins infirmiers", "etablissements sociaux",
+  # maritime et transports
+  "marins", "gens de mer", "navire*", "peche maritime", "navigation interieure", "batellerie", "dockers",
+  "manutention portuaire", "aviation civile", "personnel navigant", "transport routier", "conducteurs routiers",
+  "transport de voyageurs", "taxi*", "VTC", "ferroviaire*", "SNCF", "RATP",
+  # agriculture et industries
+  "exploitations agricoles", "salaries agricoles", "agricole*", "viticulture", "sylviculture", "forestier*",
+  "industries alimentaires", "boulangerie", "boucherie", "mines", "carrieres", "metallurgie", "petrole",
+  "industries electriques et gazieres",
+  # professions à statut particulier
+  "voyageurs representants placiers", "VRP", "journalistes", "artistes du spectacle", "intermittents",
+  "mannequins", "artistes-auteurs", "sportifs", "employes de maison", "particulier employeur",
+  "assistants maternels", "assistantes maternelles", "services a la personne", "travailleurs a domicile",
+  "gerants de succursales", "plateformes",
+  # autres secteurs
+  "hotels, cafes, restaurants", "enseignement prive", "banque*", "assurance*", "notariat", "notaires",
+  "avocats", "experts-comptables", "securite privee", "activites privees de securite",
+  # fonction publique et outre-mer
+  "fonctionnaires", "fonction publique", "militaires", "magistrats", "agents contractuels de l'Etat",
+  "Mayotte", "Saint-Pierre-et-Miquelon", "Polynesie", "Nouvelle-Caledonie", "Wallis", "Guyane",
+  "Guadeloupe", "Martinique", "La Reunion", "outre-mer",
+  # bruit habituel du JO
+  "portant nomination", "cessation de fonctions", "delegation de signature", "Legion d'honneur",
+  "ordre national", "concours", "jury", "tableau d'avancement", "liste d'aptitude", "admission a la retraite",
+  "portant affectation", "inscription au tableau",
+]
+
+# Mots qui écartent TOUJOURS un texte, même si son titre contient un mot-clé de population.
+toujours = [
+  "portant nomination", "cessation de fonctions", "delegation de signature", "Legion d'honneur",
+  "caisse de conges payes", "intemperies",   # BTP (les textes santé-sécurité chantier restent gardés)
+]
