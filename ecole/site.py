@@ -32,7 +32,8 @@ STATUTS = {
     "a-venir": "À venir",
     "abroge": "Abrogé / remplacé",
 }
-SOURCES = ("Programmes et circulaires résumés à partir des textes publiés au Bulletin officiel et par la DSDEN. "
+SOURCES = ("Programmes et circulaires résumés à partir des textes publiés au Bulletin officiel et par la DSDEN du "
+           "Haut-Rhin. "
            "Les résumés ne remplacent pas les textes : vérifie toujours la version en vigueur (liens fournis).")
 # pages produites par d'anciennes versions du site, supprimées à la génération
 OBSOLETES = ["sur-le-web.html", "veille.html", "a-venir.html", "feed.xml", "activites", "rapports"]
@@ -476,14 +477,14 @@ def page_circulaires(textes: list[dict], today: str) -> str:
     themes = sorted({t["theme"] for t in textes})
     body = [
         "<div class='hero'><p class='eyebrow'>Textes officiels</p><h1>Circulaires et textes de référence</h1>"
-        f"<p class='lead'>Les textes utiles à un enseignant remplaçant du premier degré dans l'académie de Strasbourg : "
+        f"<p class='lead'>Les textes utiles à un enseignant remplaçant du premier degré dans le Haut-Rhin : "
         f"ceux qui s'appliquent, ceux qui vont bientôt être remplacés et ceux qui sont annoncés. Classement recalculé "
         f"automatiquement au {fr_date(today)}.</p>",
         stats([(len(by["en-vigueur"]), "en vigueur"), (len(by["bientot"]), "bientôt obsolètes", "hot" if by["bientot"] else ""),
                (len(by["a-venir"]), "à venir"), (len(by["abroge"]), "abrogés (archives)")]) + "</div>",
         "<div class='tools'>" + "<button data-t='all' class=on>Tous les thèmes</button>"
         + "".join(f"<button data-t='{esc(th, quote=True)}'>{esc(th)}</button>" for th in themes)
-        + "<input id='q' type='search' placeholder='Rechercher : natation, sortie, Bas-Rhin…' aria-label='Rechercher'></div>",
+        + "<input id='q' type='search' placeholder='Rechercher : natation, sortie, brigade…' aria-label='Rechercher'></div>",
     ]
     intro = {
         "en-vigueur": "Textes applicables aujourd'hui.",
@@ -537,7 +538,7 @@ def page_accueil(progs, textes, kit: dict, today: str, web: dict) -> str:
     nb_prog = sum(1 for p in progs if statut_programme(p, today) in ("en-vigueur", "bientot"))
     nb_new = sum(1 for it in items if _is_new(it, today))
     body = [
-        "<div class='hero'><p class='eyebrow'>Enseignant remplaçant · premier degré · académie de Strasbourg</p>"
+        "<div class='hero'><p class='eyebrow'>Enseignant remplaçant · premier degré · Haut-Rhin</p>"
         "<h1>Classe clé en main</h1>"
         "<p class='lead'>Des activités créées par des enseignants, trouvées automatiquement sur leurs sites et classées par "
         f"cycle, les programmes en vigueur résumés et les circulaires à connaître. Mis à jour le {fr_date(today)}.</p>",

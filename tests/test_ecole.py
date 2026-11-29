@@ -63,7 +63,8 @@ def test_contenus_valides():
     progs, textes = load_programmes(), load_textes()
     assert check(progs, textes) == []
     ids = {t["id"] for t in textes}
-    assert {"remplacement-bas-rhin-2026", "remplacement-haut-rhin-2026"} <= ids
+    assert {"remplacement-haut-rhin-2026", "titulaires-secteur-haut-rhin-2026"} <= ids
+    assert statut_texte(next(t for t in textes if t["id"] == "remplacement-haut-rhin-2026"), TODAY) == "en-vigueur"
 
 
 def test_check_detecte_les_erreurs():
@@ -218,4 +219,4 @@ def test_build_site(tmp_path):
     act = (docs / "activites.html").read_text(encoding="utf-8")
     assert "découvert le" in act and "Répartition par matière" in act
     circ = (docs / "circulaires.html").read_text(encoding="utf-8")
-    assert "Bientôt obsolète" in circ and "Bas-Rhin" in circ and "Haut-Rhin" in circ
+    assert "Bientôt obsolète" in circ and "brigade départementale" in circ and "Bas-Rhin" not in circ

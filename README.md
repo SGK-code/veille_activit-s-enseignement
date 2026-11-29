@@ -1,4 +1,4 @@
-# Classe clé en main — enseignant remplaçant (premier degré, académie de Strasbourg)
+# Classe clé en main — enseignant remplaçant (premier degré, Haut-Rhin)
 
 Un site local, mis à jour automatiquement chaque lundi, pour préparer une journée de remplacement :
 
@@ -6,7 +6,7 @@ Un site local, mis à jour automatiquement chaque lundi, pour préparer une jour
 |---|---|---|
 | **Activités** (`docs/activites.html`) | Uniquement des activités **créées par des enseignants** et publiées sur leurs sites, trouvées automatiquement, classées par cycle, niveau et matière, avec un lien vers l'auteur | rien à faire (sites de départ : `contenus/sources.toml`) |
 | **Programmes** (`docs/programmes.html`) | Chaque programme résumé, son calendrier d'application niveau par niveau (2024 → 2027) et un tableau « Ma classe aujourd'hui » | `contenus/programmes.toml` |
-| **Circulaires** (`docs/circulaires.html`) | Textes nationaux et départementaux (Bas-Rhin, Haut-Rhin), classés *en vigueur*, *bientôt obsolètes*, *à venir* et *abrogés* | `contenus/circulaires.toml` |
+| **Circulaires** (`docs/circulaires.html`) | Textes nationaux et du Haut-Rhin (brigade départementale, titulaires de secteur), classés *en vigueur*, *bientôt obsolètes*, *à venir* et *abrogés* | `contenus/circulaires.toml` |
 | **Accueil** (`docs/index.html`) | Choix du cycle, nouvelles activités de la semaine, prochains changements, liste « en arrivant dans une classe » | `contenus/kit.toml` |
 
 ## Voir le site
@@ -51,9 +51,8 @@ Pour **écarter un site** trouvé automatiquement, ajoute son adresse dans `excl
   Quand un nouveau texte paraît (par exemple la circulaire de rentrée 2027), ajoute-le dans
   `contenus/circulaires.toml`.
 - Sources des programmes et circulaires : Bulletin officiel de l'Éducation nationale (BO n° 41 de 2024, n° 6 et 16
-  de 2025, n° 12, 19, 22 et 24 de 2026), calendrier officiel des nouveaux programmes (juillet 2026), circulaire du
-  mouvement 2026 de la DSDEN du Bas-Rhin. Pour le Haut-Rhin, aucun texte officiel n'a été trouvé en ligne :
-  l'information vient de sources syndicales, signalées comme telles.
+  de 2025, n° 12, 19, 22 et 24 de 2026), calendrier officiel des nouveaux programmes (juillet 2026), annexe 3
+  (« Les postes ») de la circulaire du mouvement 2026 de la DSDEN du Haut-Rhin.
 
 ## Installation sur un autre ordinateur
 
