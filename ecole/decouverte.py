@@ -112,6 +112,15 @@ EXCLURE_TITRE = re.compile(
     r"\ba petit prix\b|\bcollaboration\b|\bpartenariat\b|^(bilan du |inscription au )?concours\b|\b(bilan du|inscription au) concours\b|\bpiratee?\b|\bnouvelle deco\b|"
     r"\bnouveau look\b|\benquete aupres\b|\bvotre avis\b|\bsondage\b|\bcoffret\b|\bboutique\b|\bpromotion\b|"
     r"\ben vente\b|\bprecommande\b|\bnos livres\b|\bvotre commande\b|\bcommande de classe\b")
+# Activité courte, utile pour un remplacement court : rituel, jeu, énigme, défi, calcul mental, dictée flash…
+# (cherché dans le titre et les catégories, texte sans accents)
+COURTE = re.compile(
+    r"\b(rituels?|flash|jeux?|petits? jeux|enigmes?|defis?|devinettes?|charades?|rebus|calcul mental|"
+    r"calcul (rapide|labyrinthe)|labyrinthes?|problemes? du jour|mot du jour|phrase du jour|jogging d.ecriture|"
+    r"dictees?( flash)?|copie cachee|quart d.heure|(5|10|15) minutes|remplacements? courts?|remplacant|"
+    r"sans preparation|coloriages? magiques?|mots (croises|meles)|bataille navale|loto|memory|domino|"
+    r"brain ?breaks?|chaque jour compte|ceintures?|cartes? a taches|ateliers? (autonomes?|de lecture)|"
+    r"fond de classe|activites? (rapides?|courtes?)|comptines?|jeux de doigts)\b")
 # Vieil article republié : sa date de publication ne reflète pas sa nouveauté
 REPUBLIE = re.compile(r"\b(fais|fait|je fais) remonter|\bremonte (un|cet) (tres )?(vieil|ancien) article|"
                       r"\barticle (initialement|deja) publie|\brepublication\b|\bvieil article\b")
@@ -208,11 +217,14 @@ def _child_text(el, *names) -> str | None:
     return None
 
 
+_XML_INTERDIT = re.compile(rb"[\x00-\x08\x0b\x0c\x0e-\x1f]")
+
+
 def parse_feed(data: bytes | str) -> list[dict]:
     """Lit un flux RSS 2.0 ou Atom et renvoie [{titre, lien, date, resume, categories}]."""
     if isinstance(data, str):
         data = data.encode("utf-8")
-    root = ET.fromstring(data.lstrip())
+    root = ET.fromstring(_XML_INTERDIT.sub(b"", data.lstrip()))
     entries = [el for el in root.iter() if _local(el.tag) in ("item", "entry")]
     out = []
     for e in entries:
@@ -242,7 +254,7 @@ def feed_title(data: bytes | str) -> str | None:
     """Titre du site d'après son flux (balise title du channel RSS ou du feed Atom)."""
     if isinstance(data, str):
         data = data.encode("utf-8")
-    root = ET.fromstring(data.lstrip())
+    root = ET.fromstring(_XML_INTERDIT.sub(b"", data.lstrip()))
     chan = next((el for el in root.iter() if _local(el.tag) == "channel"), root)
     return clean_html(_child_text(chan, "title")) or None
 
@@ -296,6 +308,10 @@ def classer(item: dict, source: dict) -> dict | None:
             and {"Sciences", "Histoire-géographie"} & set(matieres)):
         matieres = matieres + [DDM]
     out = {**item, "niveaux": niveaux, "cycles": cycles, "cycle_estime": not niveaux, "matieres": matieres}
+    if COURTE.search(norm(head)):
+        out["courte"] = True
+    else:
+        out.pop("courte", None)
     if REPUBLIE.search(t):
         out["republie"] = True
     else:
@@ -358,11 +374,13 @@ def lire_source(s: dict, pages: int, fetcher=fetch, sleep=time.sleep) -> list[di
     for n in range(1, pages + 1):
         try:
             data = fetcher(_page_url(s["flux"], n))
+            page = parse_feed(data)
         except Exception:
-            if n == 1:
-                raise
-            break
-        new = [i for i in parse_feed(data) if i["lien"] not in seen]
+            if n > 1:
+                break
+            sleep(PAUSE)
+            page = parse_feed(fetcher(_page_url(s["flux"], n)))  # second essai, sinon l'erreur remonte
+        new = [i for i in page if i["lien"] not in seen]
         if not new:
             break
         items += new

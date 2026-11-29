@@ -18,6 +18,10 @@ RESTES_WP = re.compile(r"est apparu en premier sur|appeared first on|\[(\.\.\.|�
                        r"pas d['’]extrait|\s,|^Protégé\s*:", re.I)
 
 
+# dans un titre, « plus » final est normal (« … et plus ») : on ne cherche que les vrais restes
+RESTES_TITRE = re.compile(r"est apparu en premier sur|appeared first on|\[(\.\.\.|…)\]|\s,|^Protégé\s*:", re.I)
+
+
 def _stat(page: str, libelle: str) -> int | None:
     """Valeur d'une case de statistiques (« <b>903</b><span>activités</span> »)."""
     m = re.search(r"<b[^>]*>(\d+)</b><span>" + re.escape(html.escape(libelle)), page)
@@ -47,7 +51,7 @@ def controler(docs: Path = DOCS, contenus: Path = CONTENUS) -> list[str]:
     if _stat(act, "sites suivis") != sites_filtre:
         pb.append(f"page Activités : {_stat(act, 'sites suivis')} sites suivis annoncés, {sites_filtre} dans le filtre")
     for x in cartes:
-        if RESTES_WP.search(x["x"]) or RESTES_WP.search(x["t"]):
+        if RESTES_WP.search(x["x"]) or RESTES_TITRE.search(x["t"]):
             pb.append(f"extrait à nettoyer ({x['s']}) : « {x['t'][:60]} »")
 
     # programmes : le compteur = programmes distincts du tableau « Ma classe aujourd'hui »

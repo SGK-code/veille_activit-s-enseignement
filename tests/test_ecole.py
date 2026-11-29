@@ -349,3 +349,22 @@ def test_titre_sans_espace_avant_virgule():
     it = {"id": "a", "titre": "« Bois » , une chanson", "lien": "https://ex.fr/a", "source": "B", "site": "https://ex.fr",
           "date": TODAY, "trouve_le": TODAY, "niveaux": [], "cycles": [1], "matieres": ["Musique"], "extrait": ""}
     assert cartes([it], TODAY)[0]["t"] == "« Bois », une chanson"
+
+
+def test_activites_courtes():
+    from ecole.site import cartes, carte_html
+
+    src = {"nom": "Blog", "site": "https://ex.fr", "cycles": [2]}
+
+    def c(titre, cats=()):
+        return dec.classer({"titre": titre, "lien": "https://ex.fr/" + titre, "categories": list(cats)}, src)
+
+    for titre in ("Calcul Labyrinthe « Sur les traces de l'elfe »", "Le mot mystère : un jeu de lecture",
+                  "Calcul mental – Mon fonctionnement en ceintures", "La copie cachée : écrire vite et bien",
+                  "31 dictées sur le thème des mythologies", "Rituel de grammaire CE1"):
+        assert c(titre).get("courte"), titre
+    assert not c("Séquence complète sur la Préhistoire CE2").get("courte")
+    it = {**c("Énigmes de Noël CE1"), "id": "e", "source": "Blog", "site": "https://ex.fr", "date": TODAY,
+          "trouve_le": TODAY, "extrait": ""}
+    carte = cartes([it], TODAY)[0]
+    assert carte["k"] == 1 and "Activité courte" in carte_html(carte)

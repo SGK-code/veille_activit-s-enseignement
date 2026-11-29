@@ -105,3 +105,59 @@ nom = "Dessine-moi une histoire"
 site = "https://dessinemoiunehistoire.net/"
 flux = "https://dessinemoiunehistoire.net/feed/"
 cycles = [1]
+
+# --------------------------------------------------------------------------- activités courtes (remplacements courts)
+# Sites riches en rituels, jeux, dictées, calcul mental et ateliers rapides, ajoutés le 29 novembre 2026
+# (flux vérifiés ce jour-là).
+
+[[source]]
+nom = "Maîtresse de la forêt"
+site = "https://maitressedelaforet.fr/"
+flux = "https://maitressedelaforet.fr/feed/"
+cycles = [3]
+
+[[source]]
+nom = "Fiches de prep"
+site = "https://www.fichesdeprep.fr/"
+flux = "https://www.fichesdeprep.fr/rss/blog"
+cycles = [2]
+
+[[source]]
+nom = "Le blog de Mysticlolly"
+site = "https://www.mysticlolly.fr/"
+flux = "https://www.mysticlolly.fr/feed/"
+cycles = [2, 3]
+
+[[source]]
+nom = "Lala aime sa classe"
+site = "https://lalaaimesaclasse.fr/"
+flux = "https://lalaaimesaclasse.fr/feed"
+cycles = [2, 3]
+exclure = ["mypetshub", "jouets interactifs"]
+
+[[source]]
+nom = "Mais que fait la maîtresse ?"
+site = "https://maisquefaitlamaitresse.com/"
+flux = "https://maisquefaitlamaitresse.com/feed/"
+cycles = [2]
+exclure = ["conference", "mes methodes"]
+
+[[source]]
+nom = "Monsieur Mathieu"
+site = "https://monsieurmathieu.fr/"
+flux = "https://monsieurmathieu.fr/feed/"
+cycles = [2]
+exclure = ["bon plan", "decouvrez les nouvelles ressources", "decouvrez les ressources", "editions splash"]
+
+[[source]]
+nom = "Melimelune"
+site = "https://melimelune.com/"
+flux = "https://melimelune.com/feed/"
+cycles = [2, 3]
+exclure = ["blog a nouveau en ligne"]
+
+[[source]]
+nom = "Un prof d'z'écoles"
+site = "https://unprofdzecoles.com/"
+flux = "https://unprofdzecoles.com/feed/"
+cycles = [3]

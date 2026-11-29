@@ -312,7 +312,8 @@ def cartes(items: list[dict], today: str) -> list[dict]:
                  "s": first["source"], "w": first.get("site") or first["lien"], "d": d,
                  "dl": (f"publié le {fr_date(d)}" if any(it.get("date") for it in g) else f"trouvé le {fr_date(d)}"),
                  "n": niv, "c": cyc, "m": mats, "x": x, "e": 1 if all(it.get("cycle_estime") for it in g) and cyc else 0,
-                 "nw": 1 if any(is_new(it, today) for it in g) else 0, "r": 1 if any(it.get("republie") for it in g) else 0}
+                 "nw": 1 if any(is_new(it, today) for it in g) else 0, "r": 1 if any(it.get("republie") for it in g) else 0,
+                 "k": 1 if any(it.get("courte") for it in g) else 0}
         if len(g) > 1:
             carte["v"] = [[" · ".join(_base(it["titre"])[1]) or "Version", it["lien"]] for it in g]
         out.append(carte)
@@ -323,6 +324,7 @@ def cartes(items: list[dict], today: str) -> list[dict]:
 def carte_html(c: dict) -> str:
     """Carte d'une activité. Le même gabarit est reproduit en JavaScript (ACT_JS) pour les cartes chargées ensuite."""
     tags = tag("Nouveau", "urgent") if c["nw"] else ""
+    tags += tag("Activité courte", "pop") if c.get("k") else ""
     tags += "".join(_cycle_tag(x) for x in c["c"] if x in CYCLES)
     tags += tag(" · ".join(c["n"]), "date") if c["n"] else ""
     tags += "".join(tag(m) for m in c["m"] if m != "Autre")
@@ -344,6 +346,7 @@ ACT_JS = """
 (function(){
   var PAGE=%d, data=null, shown=PAGE;
   var cyc=(location.hash.match(/^#c([0123])$/)||[])[1]||'all', niv='', mat='', src='', nouv=false, q='';
+  var court=location.hash==='#courtes'; var kb=document.getElementById('court'); if(kb) kb.checked=court;
   var liste=document.getElementById('liste'), plus=document.getElementById('plus'), count=document.getElementById('count');
   var nivSel=document.getElementById('niv');
   var CYC={1:'Cycle 1',2:'Cycle 2',3:'Cycle 3'};
@@ -351,7 +354,7 @@ ACT_JS = """
   function tg(t,c){ return "<span class='tag "+(c||'')+"'>"+e(t)+"</span>"; }
   function ln(u,t){ return "<a href='"+e(u)+"' rel='noopener' target='_blank'>"+e(t)+" <span aria-hidden='true'>\\u2197</span><span class='sr-only'> (nouvel onglet)</span></a>"; }
   function card(c){
-    var t=c.nw?tg('Nouveau','urgent'):'';
+    var t=(c.nw?tg('Nouveau','urgent'):'')+(c.k?tg('Activit\\u00e9 courte','pop'):'');
     c.c.forEach(function(x){ t+=tg(CYC[x],'cy'+x); });
     if(c.n.length) t+=tg(c.n.join(' \\u00b7 '),'date');
     c.m.forEach(function(m){ if(m!=='Autre') t+=tg(m); });
@@ -365,7 +368,7 @@ ACT_JS = """
     var nc=nivSel&&nivSel.value?nivSel.selectedOptions[0].dataset.c:'';
     return (cyc==='all'||(cyc==='0'?!c.c.length:c.c.indexOf(+cyc)>=0))
       &&(!niv||c.n.indexOf(niv)>=0||(!c.n.length&&c.c.indexOf(+nc)>=0))
-      &&(!mat||c.m.indexOf(mat)>=0)&&(!src||c.s===src)&&(!nouv||c.nw)
+      &&(!mat||c.m.indexOf(mat)>=0)&&(!src||c.s===src)&&(!nouv||c.nw)&&(!court||c.k)
       &&(!q||(c.t+' '+c.x+' '+c.s+' '+c.m.join(' ')).toLowerCase().indexOf(q)>=0);
   }
   function apply(reset){
@@ -391,6 +394,7 @@ ACT_JS = """
   sel('mat', function(el){ mat=el.value; });
   sel('src', function(el){ src=el.value; });
   var n=document.getElementById('nouv'); if(n) n.addEventListener('change',function(){ nouv=n.checked; apply(true); });
+  if(kb) kb.addEventListener('change',function(){ court=kb.checked; apply(true); });
   var s=document.getElementById('q'); if(s) s.addEventListener('input',function(){ q=s.value.trim().toLowerCase(); apply(true); });
   plus.addEventListener('click',function(){ shown+=PAGE; apply(false); });
   fetch('activites.json').then(function(r){ return r.json(); }).then(function(d){ data=d; apply(true); })
@@ -430,6 +434,7 @@ def page_activites(store: dict, cs: list[dict], today: str) -> str:
     auto = store.get("sites_auto", [])
     sites = sites_suivis(store)
     nouveaux = sum(c["nw"] for c in cs)
+    courtes = sum(c.get("k", 0) for c in cs)
     mats = sorted({m for c in cs for m in c["m"]}, key=lambda m: (m == "Autre", m))
     pc = par_cycle(cs)
     maj = f"Dernière recherche le {fr_date(store['maj'])}." if store.get("maj") else "Aucune recherche effectuée pour l'instant."
@@ -439,7 +444,8 @@ def page_activites(store: dict, cs: list[dict], today: str) -> str:
         "classe chaque activité par cycle, niveau et matière, et te la montre ici. Clique pour ouvrir l'activité sur le "
         f"site de son auteur. {esc(maj)}</p>",
         stats([(len(cs), "activités"), (nouveaux, "publiées ces 7 derniers jours", "hot" if nouveaux else ""),
-               (len(sites), "sites suivis"), (len(auto), "sites découverts automatiquement")]) + "</div>",
+               (courtes, "activités courtes (remplacement court)"), (len(sites), "sites suivis"),
+               (len(auto), "sites découverts automatiquement")]) + "</div>",
     ]
     if cs:
         body.append(
@@ -453,6 +459,7 @@ def page_activites(store: dict, cs: list[dict], today: str) -> str:
             + "".join(f"<option value='{esc(m, quote=True)}'>{esc(m)}</option>" for m in mats) + "</select>"
             + f"<select id='src' aria-label='Site'><option value=''>Tous les sites ({len(sites)})</option>"
             + "".join(f"<option value='{esc(s, quote=True)}'>{esc(s)}</option>" for s in sites) + "</select>"
+            + "<label class='muted'><input id='court' type='checkbox'> Activités courtes seulement</label>"
             + "<label class='muted'><input id='nouv' type='checkbox'> Publiées ces 7 derniers jours</label>"
             + "<input id='q' type='search' placeholder='Rechercher : fluence, Noël, fractions…' aria-label='Rechercher'>"
             + f"<span id='count' class='muted' role='status' aria-live='polite'>{len(cs)} activités</span></div>")
@@ -482,7 +489,9 @@ def page_activites(store: dict, cs: list[dict], today: str) -> str:
                 + "<p class='muted'>Le site part d'une liste de sites d'enseignants, puis en découvre de nouveaux tout seul "
                   "en suivant les liens qu'ils publient : un site n'est ajouté que s'il publie régulièrement des "
                   "activités pour l'école primaire. Le niveau et la matière sont devinés à partir du titre et des "
-                  "catégories : en cas de doute, vérifie sur la page de l'auteur. Les articles protégés par mot de "
+                  "catégories : en cas de doute, vérifie sur la page de l'auteur. « Activité courte » signale un rituel, "
+                  "un jeu, une énigme, un défi, du calcul mental ou une dictée, utiles pour un remplacement court. "
+                  "Les articles protégés par mot de "
                   "passe, les actualités des blogs et les pages commerciales sont écartés.</p>"
                 + f"<ul class='list plain'>{rows}</ul>")
     body.append("<p class='warn'>Ces activités appartiennent à leurs auteurs : le site n'en affiche qu'un court extrait et "
@@ -786,6 +795,8 @@ def page_accueil(progs, textes, kit: dict, today: str, web: dict, cs: list[dict]
                (st_t.count("bientot"), "bientôt obsolètes"), (st_t.count("a-venir"), "textes à venir")]) + "</div>",
         section("Choisis ton cycle", None, "<a class='more' href='activites.html'>Toutes les activités →</a>"),
         "<div class='grid3'>" + "".join(tiles) + "</div>",
+        f"<p><a class='btn' href='activites.html#courtes'>Remplacement court : {sum(c.get('k', 0) for c in cs)} activités "
+        "courtes (rituels, jeux, énigmes, calcul mental, dictées)</a></p>",
         "<p class='muted'>Une activité peut viser plusieurs cycles : elle compte alors dans chacun d'eux. Les activités "
         "« non classées » sont celles dont le site n'indique aucun niveau.</p>",
     ]
