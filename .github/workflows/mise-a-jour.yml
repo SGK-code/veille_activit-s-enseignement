@@ -1,0 +1,45 @@
+name: Mise à jour du site
+
+on:
+  schedule:
+    # chaque lundi à 7 h, heure de Paris en hiver (8 h en été) ; GitHub peut décaler de quelques minutes
+    - cron: "0 6 * * 1"
+  # bouton « Run workflow » dans l'onglet Actions pour lancer la mise à jour tout de suite
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: mise-a-jour
+  cancel-in-progress: false
+
+jobs:
+  mise-a-jour:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - run: pip install -r requirements.txt
+
+      - name: Chercher les nouvelles activités et régénérer le site
+        env:
+          PYTHONIOENCODING: utf-8
+        run: python -m ecole.decouverte
+
+      # le site (docs/) et les activités trouvées (data/) sont enregistrés dans le dépôt :
+      # GitHub Pages republie alors le site tout seul
+      - name: Enregistrer et publier
+        run: |
+          git config user.name "mise-a-jour-bot"
+          git config user.email "mise-a-jour-bot@users.noreply.github.com"
+          git add data/activites_web.json docs
+          if git diff --cached --quiet; then echo "Rien de nouveau"; exit 0; fi
+          git commit -m "Mise à jour du site du $(TZ=Europe/Paris date +%d/%m/%Y)"
+          git push

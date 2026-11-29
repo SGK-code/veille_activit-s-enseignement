@@ -1,6 +1,6 @@
 # Classe clé en main — enseignant remplaçant (premier degré, Haut-Rhin)
 
-Un site local, mis à jour automatiquement chaque lundi, pour préparer une journée de remplacement :
+Un site, mis à jour automatiquement chaque lundi, pour préparer une journée de remplacement :
 
 | Page | Contenu | Où le modifier |
 |---|---|---|
@@ -16,10 +16,21 @@ Un site local, mis à jour automatiquement chaque lundi, pour préparer une jour
 ```
 Le site s'ouvre dans le navigateur (Ctrl+C dans la fenêtre pour l'arrêter).
 
-## Mise à jour automatique du lundi (sans GitHub)
+Le site est aussi en ligne : https://sgk-code.github.io/veille_activit-s-enseignement/
 
-`installer-tache.ps1` a installé une tâche dans le **Planificateur de tâches Windows** : chaque lundi à 8 h (ou au
-prochain démarrage si l'ordinateur était éteint), elle lance `mettre-a-jour.ps1`, qui :
+## Mise à jour automatique du lundi (GitHub Actions)
+
+Chaque lundi vers 7 h (heure de Paris), GitHub lance `.github/workflows/mise-a-jour.yml`, même si l'ordinateur est
+éteint. Il fait la mise à jour décrite ci-dessous, puis enregistre `data/activites_web.json` et `docs/` dans le
+dépôt : GitHub Pages republie alors le site en ligne. Pour la lancer tout de suite : onglet **Actions** du dépôt →
+« Mise à jour du site » → **Run workflow**. Avant de modifier le projet sur l'ordinateur, faire `git pull` pour
+récupérer ces mises à jour.
+
+## Mise à jour sur l'ordinateur (facultatif)
+
+`installer-tache.ps1` peut aussi installer une tâche dans le **Planificateur de tâches Windows** : chaque lundi à 8 h (ou au
+prochain démarrage si l'ordinateur était éteint), elle lance `mettre-a-jour.ps1`. Cette mise à jour ne touche que le
+site local ; la mise à jour en ligne est faite par GitHub. Dans les deux cas, la mise à jour :
 
 1. lit les nouvelles publications des sites d'enseignants suivis ;
 2. **découvre de nouveaux sites d'enseignants** en suivant les liens que publient les sites déjà suivis (articles,
