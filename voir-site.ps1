@@ -1,10 +1,10 @@
-# Ouvre le site en local : espace enseignant (activités, programmes, circulaires) et veille Code du travail.
+﻿# Ouvre le site Classe clé en main en local (activités, programmes, circulaires).
 # Usage : .\voir-site.ps1          (Ctrl+C pour arrêter)
-# Option : .\voir-site.ps1 -Maj    récupère d'abord les derniers rapports depuis GitHub (git pull)
+# Option : .\voir-site.ps1 -Maj    lance d'abord la mise à jour (nouvelles activités, statuts des textes)
 param([switch]$Maj, [int]$Port = 8000)
 
 Set-Location $PSScriptRoot
-if ($Maj) { git pull --quiet }
+if ($Maj) { & (Join-Path $PSScriptRoot "mettre-a-jour.ps1") }
 
 $py = if (Test-Path ".venv\Scripts\python.exe") { ".venv\Scripts\python.exe" } else { "py" }
 Start-Process "http://localhost:$Port/"

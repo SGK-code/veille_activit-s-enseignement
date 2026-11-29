@@ -1,4 +1,4 @@
-# Kit du remplaçant : liste d'arrivée et activités flash affichées sur la page d'accueil.
+# Liste « En arrivant dans une classe » affichée sur la page d'accueil.
 # Tu peux modifier, ajouter ou retirer des lignes librement (Markdown simple autorisé : **gras**, *italique*).
 
 [[arrivee]]
@@ -29,52 +29,4 @@ texte = "Vérifier les élèves autorisés à partir seuls, ceux qui vont à l'�
 texte = "Laisser en fin de journée un **mot au titulaire** : ce qui a été fait, ce qui reste, les incidents éventuels et le comportement de la classe."
 
 [[arrivee]]
-texte = "Garder dans son sac une trousse de secours pédagogique : albums, jeu de cartes, dés, ardoises, craies, chronomètre, minuteur et ces fiches imprimées."
-
-# ---------------------------------------------------------------------------
-# Activités flash : 5 à 10 minutes, sans préparation. cycles = [1], [2, 3]…
-# ---------------------------------------------------------------------------
-[[flash]]
-titre = "Jacques a dit"
-cycles = [1, 2]
-texte = "Consignes motrices (« Jacques a dit : touche ton genou gauche ») pour travailler l'écoute, le schéma corporel et la latéralité. En anglais en cycle 2 : *Simon says*."
-
-[[flash]]
-titre = "Le furet des nombres"
-cycles = [1, 2, 3]
-texte = "Chaque élève dit le nombre suivant : de 1 en 1 en maternelle, de 2 en 2, de 10 en 10, à rebours, de 0,1 en 0,1 en cycle 3. Celui qui se trompe relance la série."
-
-[[flash]]
-titre = "Le mot interdit"
-cycles = [2, 3]
-texte = "Décrire un mot écrit au tableau caché (un élève dos au tableau) sans prononcer les deux mots interdits notés dessous. Enrichit le vocabulaire et la précision de l'oral."
-
-[[flash]]
-titre = "Dans mon sac, il y a…"
-cycles = [1, 2]
-texte = "Jeu de mémoire en chaîne : chacun répète la liste et ajoute un objet. Variante sonore : chaque objet doit commencer par le même son ([m] : moto, mouton…)."
-
-[[flash]]
-titre = "Le compte est bon"
-cycles = [3]
-texte = "Tirer 5 nombres et un nombre cible au hasard : en 3 minutes, l'atteindre avec les quatre opérations. Mise en commun des calculs au tableau."
-
-[[flash]]
-titre = "La phrase qui s'allonge"
-cycles = [2, 3]
-texte = "Partir de « Le chat dort. » et ajouter à tour de rôle un mot ou un groupe (adjectif, complément) en gardant une phrase correcte. Écrire la phrase finale au tableau."
-
-[[flash]]
-titre = "La comptine des doigts"
-cycles = [1]
-texte = "Comptines à jeux de doigts (*Une poule sur un mur*, *Pomme de reinette*, *Petit pouce*) pour se calmer, compter jusqu'à 5 et articuler."
-
-[[flash]]
-titre = "Qui est-ce ? (portrait)"
-cycles = [2, 3]
-texte = "Un élève pense à un camarade (ou à un personnage historique en cycle 3) ; la classe pose des questions fermées, réponse oui ou non. Dix questions maximum."
-
-[[flash]]
-titre = "Calcul flash à l'ardoise"
-cycles = [2, 3]
-texte = "Dix calculs dictés, 5 secondes chacun, réponse sur l'ardoise levée : compléments à 10 ou à 100, doubles, tables, multiplier par 10. Corriger immédiatement."
+texte = "Garder dans son sac une trousse de secours pédagogique : albums, jeu de cartes, dés, ardoises, craies, chronomètre, minuteur et quelques activités imprimées."

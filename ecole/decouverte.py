@@ -1,12 +1,18 @@
 """Découverte automatique des activités publiées par des enseignants sur leurs sites.
 
-Chaque semaine, on lit le flux RSS public de chaque site listé dans contenus/sources.toml, on garde les
-articles récents, on devine leur niveau (PS… CM2), leur cycle et leur matière à partir du titre, des
-catégories et du résumé, puis on les enregistre dans data/activites_web.json. La page « Sur le web » du
-site les affiche avec un lien vers l'article de l'auteur (on ne copie qu'un court extrait).
+Chaque semaine :
+1. on lit le flux RSS public des sites de contenus/sources.toml et des sites découverts automatiquement
+   (la première fois, on remonte l'historique du site sur plusieurs pages de flux) ;
+2. on devine le niveau (PS… CM2), le cycle et la matière de chaque article, et on écarte ce qui n'est pas
+   une activité pour l'école primaire ;
+3. on découvre de nouveaux sites d'enseignants en suivant les liens publiés par les sites déjà suivis, et on
+   ajoute ceux qui publient régulièrement des activités pour le primaire.
+Le tout est enregistré dans data/activites_web.json ; la page « Activités » du site l'affiche avec un lien vers
+l'article de l'auteur (on ne copie qu'un court extrait).
 
-Usage : python -m ecole.decouverte            (lit les flux, met à jour le fichier et régénère le site)
-        python -m ecole.decouverte --test      (affiche ce qui serait trouvé, sans rien enregistrer)
+Usage : python -m ecole.decouverte                       (met à jour et régénère le site)
+        python -m ecole.decouverte --test                (affiche ce qui serait trouvé, sans rien enregistrer)
+        python -m ecole.decouverte --sans-nouveaux-sites (ne cherche pas de nouveaux sites)
 """
 from __future__ import annotations
 
@@ -16,20 +22,27 @@ import html
 import json
 import re
 import sys
+import time
 import tomllib
 import unicodedata
 import xml.etree.ElementTree as ET
 from datetime import date, datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
 from pathlib import Path
+from urllib.parse import urljoin, urlsplit
 
 ROOT = Path(__file__).resolve().parent.parent
 SOURCES = ROOT / "contenus" / "sources.toml"
 STORE = ROOT / "data" / "activites_web.json"
 USER_AGENT = "ClasseCleEnMain/1.0 (veille pedagogique ; lecture des flux RSS publics)"
-MAX_AGE_DAYS = 365      # on ignore les articles plus anciens
-MAX_ITEMS = 1000        # taille maximale du fichier
-EXTRAIT = 280           # longueur maximale de l'extrait affiché
+MAX_AGE_DAYS = 5 * 365  # on ignore les articles de plus de 5 ans (programmes trop anciens)
+MAX_ITEMS = 6000         # taille maximale du fichier
+EXTRAIT = 280            # longueur maximale de l'extrait affiché
+PAGES_HISTORIQUE = 15    # pages de flux lues la première fois qu'on suit un site (≈ 150 articles)
+PAGES_SEMAINE = 2        # pages relues chaque semaine
+MAX_CANDIDATS = 25       # nouveaux sites testés par passage
+REVERIFIER_APRES = 120   # jours avant de retester un site refusé
+PAUSE = 0.5              # secondes entre deux requêtes vers un même site (politesse)
 
 NIVEAUX = ["PS", "MS", "GS", "CP", "CE1", "CE2", "CM1", "CM2"]
 CYCLE_DE = {"PS": 1, "MS": 1, "GS": 1, "CP": 2, "CE1": 2, "CE2": 2, "CM1": 3, "CM2": 3}
@@ -50,13 +63,14 @@ _NIV_RX = [
     (re.compile(r"\bcycle ?2\b"), ["CP", "CE1", "CE2"]),
     (re.compile(r"\bcycle ?3\b"), ["CM1", "CM2"]),
 ]
-_SECONDAIRE = re.compile(r"\b(college|lycee|brevet|cycle ?4|terminale)\b|- ?[3-6]e(me)? ?-")
+_SECONDAIRE = re.compile(r"\b(college|lycee|brevet|cycle ?4|terminale|segpa|erea|cfg|certificat de formation|"
+                         r"[3-6]eme|sixieme|cinquieme|quatrieme|troisieme|seconde pro|cap)\b|- ?[3-6]e ?-")
 
 MATIERES: dict[str, list[str]] = {
     "Français": ["lecture", "lire", "fluence", "grammaire", "conjugaison", "orthographe", "vocabulaire", "dictee",
                  "litterature", "album", "production d'ecrit", "ecriture", "ecrire", "phonologie", "syllabe",
                  "poesie", "copie", "homophone", "phrase", "lexique", "comprehension", "langage", "francais",
-                 "etude de la langue", "rallye"],
+                 "etude de la langue", "rallye", "roman", "conte", "fable", "theatre"],
     "Mathématiques": ["math", "numeration", "calcul", "probleme", "geometrie", "mesure", "fraction", "decima",
                       "nombre", "addition", "soustraction", "multiplication", "division", "tables", "monnaie",
                       "aire", "perimetre", "proportionnalite", "automatisme", "denombr"],
@@ -81,7 +95,7 @@ MATIERES: dict[str, list[str]] = {
     "Fêtes et projets": ["noel", "avent", "halloween", "paques", "carnaval", "galette", "fete des meres",
                          "fete des peres", "projet", "escape game", "defi"],
 }
-EXCLURE = ["recrut", "partenaire financier", "nouveaux partenaires", "immobilier", "black friday", "soldes",
+EXCLURE = ["recrut", "partenaire financier", "nouveaux partenaires", "s'abonner", "abonnement", "immobilier", "black friday", "soldes",
            "code promo", "offre speciale"]
 
 
@@ -157,13 +171,31 @@ def parse_feed(data: bytes | str) -> list[dict]:
                     lien = c.text.strip()
                     break
         lien = lien or _child_text(e, "guid")
-        resume = _child_text(e, "description", "summary") or _child_text(e, "encoded", "content") or ""
+        desc = _child_text(e, "description", "summary") or ""
+        content = _child_text(e, "encoded", "content") or ""
         cats = [clean_html(c.text or c.get("term") or "") for c in e if _local(c.tag) == "category"]
         if titre and lien:
             out.append({"titre": titre, "lien": lien.strip(), "date": _date(_child_text(e, "pubdate", "published",
                                                                                          "updated", "date")),
-                        "resume": resume, "categories": [c for c in cats if c]})
+                        "resume": desc or content, "categories": [c for c in cats if c],
+                        "liens": liens_de(desc + " " + content)})
     return out
+
+
+def feed_title(data: bytes | str) -> str | None:
+    """Titre du site d'après son flux (balise title du channel RSS ou du feed Atom)."""
+    if isinstance(data, str):
+        data = data.encode("utf-8")
+    root = ET.fromstring(data.lstrip())
+    chan = next((el for el in root.iter() if _local(el.tag) == "channel"), root)
+    return clean_html(_child_text(chan, "title")) or None
+
+
+_HREF = re.compile(r"""href\s*=\s*["']([^"'#]+)["']""", re.I)
+
+
+def liens_de(html_text: str) -> list[str]:
+    return [u for u in _HREF.findall(html.unescape(html_text or "")) if u.startswith("http")]
 
 
 # --------------------------------------------------------------------------- classement
@@ -196,7 +228,9 @@ def classer(item: dict, source: dict) -> dict | None:
     niveaux = niveaux_de(head) or niveaux_de(full)
     if not niveaux and _SECONDAIRE.search(norm(head)):
         return None  # article qui ne vise que le collège ou le lycée
-    cycles = sorted({CYCLE_DE[n] for n in niveaux}) or list(source.get("cycles") or [1, 2, 3])
+    # sans niveau dans l'article : on ne devine le cycle que si le site ne s'adresse qu'à un seul cycle
+    src_cycles = list(source.get("cycles") or [])
+    cycles = sorted({CYCLE_DE[n] for n in niveaux}) or (src_cycles if len(src_cycles) == 1 else [])
     matieres = matieres_de(head) or matieres_de(full) or ["Autre"]
     return {**item, "niveaux": niveaux, "cycles": cycles, "cycle_estime": not niveaux, "matieres": matieres}
 
@@ -238,71 +272,263 @@ def fetch(url: str, timeout: int = 20) -> bytes:
     import requests
 
     r = requests.get(url, headers={"User-Agent": USER_AGENT, "Accept": "application/rss+xml, application/atom+xml, "
-                                   "application/xml;q=0.9, */*;q=0.5"}, timeout=timeout)
+                                   "application/xml;q=0.9, text/html;q=0.8, */*;q=0.5"}, timeout=timeout)
     r.raise_for_status()
     return r.content
 
 
-def collect(sources: list[dict], today: str, fetcher=fetch, log=print) -> tuple[list[dict], dict]:
-    """Lit tous les flux. Un site en panne n'empêche pas de lire les autres."""
-    limit = (date.fromisoformat(today) - timedelta(days=MAX_AGE_DAYS)).isoformat()
-    found, status = [], {}
-    for s in sources:
+def _page_url(flux: str, n: int) -> str:
+    """Page n d'un flux (WordPress : ?paged=n ; les autres moteurs ignorent le paramètre)."""
+    if n == 1:
+        return flux
+    return f"{flux}{'&' if '?' in flux else '?'}paged={n}"
+
+
+def lire_source(s: dict, pages: int, fetcher=fetch, sleep=time.sleep) -> list[dict]:
+    """Lit jusqu'à `pages` pages du flux d'un site ; s'arrête dès qu'une page n'apporte rien de nouveau."""
+    items, seen = [], set()
+    for n in range(1, pages + 1):
         try:
-            items = parse_feed(fetcher(s["flux"]))
+            data = fetcher(_page_url(s["flux"], n))
+        except Exception:
+            if n == 1:
+                raise
+            break
+        new = [i for i in parse_feed(data) if i["lien"] not in seen]
+        if not new:
+            break
+        items += new
+        seen.update(i["lien"] for i in new)
+        if n < pages:
+            sleep(PAUSE)
+    return items
+
+
+def collect(sources: list[dict], today: str, fetcher=fetch, log=print, historique: dict | None = None,
+            sleep=time.sleep) -> tuple[list[dict], dict, list[str]]:
+    """Lit tous les flux. Un site en panne n'empêche pas de lire les autres.
+    Renvoie (activités classées, état de chaque site, liens trouvés dans les articles)."""
+    historique = historique if historique is not None else {}
+    limit = (date.fromisoformat(today) - timedelta(days=MAX_AGE_DAYS)).isoformat()
+    found, status, links = [], {}, []
+    for s in sources:
+        first = s["nom"] not in historique
+        try:
+            items = lire_source(s, PAGES_HISTORIQUE if first else PAGES_SEMAINE, fetcher, sleep)
         except Exception as exc:  # noqa: BLE001 — on note l'erreur et on passe au site suivant
             status[s["nom"]] = {"ok": False, "erreur": f"{type(exc).__name__}: {str(exc)[:160]}", "verifie": today}
-            log(f"  ✗ {s['nom']} : {status[s['nom']]['erreur']}")
+            log(f"  x {s['nom']} : {status[s['nom']]['erreur']}")
             continue
+        historique.setdefault(s["nom"], today)
         kept = 0
         for it in items:
+            links += it.get("liens", [])
             if (it.get("date") or today) < limit:
                 continue
             c = classer(it, s)
             if c is None:
                 continue
             c.update(source=s["nom"], site=s["site"], extrait=extrait(it.get("resume", "")))
-            c.pop("resume", None)
+            for k in ("resume", "liens"):
+                c.pop(k, None)
             found.append(c)
             kept += 1
         status[s["nom"]] = {"ok": True, "articles": kept, "verifie": today}
-        log(f"  ✓ {s['nom']} : {kept} article(s) retenu(s) sur {len(items)}")
-    return found, status
+        log(f"  ok {s['nom']} : {kept} activité(s) retenue(s) sur {len(items)} article(s)"
+            f"{' (historique)' if first else ''}")
+    return found, status, links
+
+
+# --------------------------------------------------------------------------- découverte de nouveaux sites
+BLOQUES = ("facebook.", "fb.me", "instagram.", "pinterest.", "youtube.", "youtu.be", "twitter.", "x.com", "tiktok.",
+           "linkedin.", "google.", "goo.gl", "amazon.", "amzn.", "fnac.", "cultura.", "decitre.", "leslibraires.",
+           "wikipedia.", "wikimedia.", "wordpress.com", "wordpress.org", "gravatar.", "wp.me", "canva.", "dropbox.",
+           "padlet.", "genial.ly", "learningapps.", "apple.", "microsoft.", "gouv.fr", "legifrance.", "etsy.",
+           "teacherspayteachers.", "paypal.", "tipeee.", "ko-fi.", "buymeacoffee.", "bit.ly", "t.co", "feedburner.",
+           "w3.org", "schema.org", "creativecommons.", "jetpack.", "akismet.", "mailchimp.", "brevo.", "sendinblue.",
+           "calameo.", "issuu.", "archive.org", "spotify.", "deezer.", "whatsapp.", "telegram.", "snapchat.",
+           "vimeo.", "dailymotion.", "twitch.", "cloudflare.", "gstatic.", "doubleclick.", "bing.", "yahoo.",
+           "qwant.", "lemonde.", "lefigaro.", "francetvinfo.", "ouest-france.", "20minutes.", "leparisien.",
+           # boutiques en ligne : pas des activités partagées par des enseignants
+           "boutique.", "shop.", "store.", "magasin.", "-shop.", "-boutique.")
+TEACHER_WORDS = ("classe", "eleve", "maternelle", "cycle", "sequence", "seance", "fiche", "lecon", "maitresse",
+                 "maitre", "ecole", "rituel", "exercice", "evaluation", "atelier", "album", "lecture", "calcul",
+                 "grammaire", "conjugaison", "orthographe", "numeration", "geometrie", "rentree", "programmation",
+                 "eps", "emc", "histoire", "geographie", "sciences", "poesie", "dictee", "jeu", "projet", "cahier")
+_FR = re.compile(r"\b(le|la|les|des|du|de|et|en|un|une|pour|au|aux|sur)\b")
+_ALTERNATE = re.compile(r"<link\b[^>]*>", re.I)
+
+
+def domaine(url: str) -> str:
+    host = urlsplit(url).netloc.lower().split("@")[-1].split(":")[0]
+    return host[4:] if host.startswith("www.") else host
+
+
+def _bloque(host: str) -> bool:
+    return not host or "." not in host or any(b in host for b in BLOQUES)
+
+
+def flux_annonces(page_html: str, base: str) -> list[str]:
+    """Flux RSS/Atom déclarés dans l'en-tête d'une page (<link rel="alternate" type="application/rss+xml">)."""
+    out = []
+    for tag_ in _ALTERNATE.findall(page_html):
+        low = tag_.lower()
+        if "alternate" in low and ("rss+xml" in low or "atom+xml" in low):
+            m = re.search(r"""href\s*=\s*["']([^"']+)["']""", tag_, re.I)
+            if m and "comment" not in m.group(1).lower():
+                out.append(urljoin(base, html.unescape(m.group(1))))
+    return out
+
+
+def evaluer(items: list[dict], today: str) -> tuple[bool, str, list[int]]:
+    """Le flux est-il celui d'un site d'enseignant du premier degré, en français et actif ?"""
+    if len(items) < 3:
+        return False, "moins de 3 articles", []
+    dates = sorted(i["date"] for i in items if i.get("date"))
+    if not dates or dates[-1] < (date.fromisoformat(today) - timedelta(days=365)).isoformat():
+        return False, "pas d'article depuis un an", []
+    heads = [norm(i["titre"] + " " + " ".join(i.get("categories", []))) for i in items]
+    nivs = [niveaux_de(h) for h in heads]
+    prof = sum(1 for h, n in zip(heads, nivs) if n or any(re.search(r"\b" + w, h) for w in TEACHER_WORDS))
+    fr = sum(1 for i in items if _FR.search(norm(i["titre"])))
+    sec = sum(1 for h, n in zip(heads, nivs) if not n and _SECONDAIRE.search(h))
+    if fr < len(items) / 2:
+        return False, "site non francophone", []
+    if sec > len(items) * 0.3:
+        return False, "site surtout pour le secondaire", []
+    if prof < len(items) / 2:
+        return False, "peu d'articles pédagogiques pour l'école", []
+    cycles = sorted({CYCLE_DE[n] for ns in nivs for n in ns}) or [1, 2, 3]
+    return True, "site d'enseignant du primaire", cycles
+
+
+def tester_site(site: str, fetcher=fetch) -> tuple[dict | None, str]:
+    """Cherche le flux d'un site (annoncé dans la page d'accueil, sinon adresses habituelles) et le lit."""
+    candidates = []
+    try:
+        candidates += flux_annonces(fetcher(site).decode("utf-8", "ignore"), site)
+    except Exception:  # noqa: BLE001
+        pass
+    root = site.rstrip("/")
+    candidates += [root + "/feed/", root + "/feeds/posts/default", root + "/rss"]
+    for flux in dict.fromkeys(candidates):
+        try:
+            data = fetcher(flux)
+            items = parse_feed(data)
+        except Exception:  # noqa: BLE001
+            continue
+        if items:
+            return {"flux": flux, "data": data, "items": items}, ""
+    return None, "aucun flux RSS trouvé"
+
+
+def decouvrir(store: dict, sources: list[dict], links: list[str], today: str, exclus: set[str], fetcher=fetch,
+              log=print, sleep=time.sleep) -> list[dict]:
+    """Teste les sites cités par les sites suivis et ajoute ceux qui publient des activités pour le primaire."""
+    connus = {domaine(s["site"]) for s in sources} | {domaine(s["flux"]) for s in sources}
+    rejetes = store.setdefault("rejetes", {})
+    limit = (date.fromisoformat(today) - timedelta(days=REVERIFIER_APRES)).isoformat()
+    links = list(links)
+    # les pages d'accueil des sites suivis contiennent souvent une liste de blogs amis
+    for s in sources:
+        try:
+            links += liens_de(fetcher(s["site"]).decode("utf-8", "ignore"))
+        except Exception:  # noqa: BLE001
+            pass
+    counts: dict[str, int] = {}
+    for u in links:
+        h = domaine(u)
+        if _bloque(h) or h in connus or h in exclus or (h in rejetes and rejetes[h]["le"] >= limit):
+            continue
+        counts[h] = counts.get(h, 0) + 1
+    ajoutes = []
+    for h, _n in sorted(counts.items(), key=lambda kv: (-kv[1], kv[0]))[:MAX_CANDIDATS]:
+        site = f"https://{h}/"
+        found, raison = tester_site(site, fetcher)
+        sleep(PAUSE)
+        if found:
+            ok, raison, cycles = evaluer(found["items"], today)
+            if ok:
+                try:
+                    nom = feed_title(found["data"]) or h
+                except ET.ParseError:
+                    nom = h
+                if any(nom == s["nom"] for s in sources + ajoutes):
+                    nom = f"{nom} ({h})"
+                ajoutes.append({"nom": nom, "site": site, "flux": found["flux"], "cycles": cycles, "ajoute_le": today})
+                connus.add(h)
+                rejetes.pop(h, None)
+                log(f"  + nouveau site trouvé : {nom} ({site})")
+                continue
+        rejetes[h] = {"le": today, "raison": raison}
+    store.setdefault("sites_auto", []).extend(ajoutes)
+    return ajoutes
+
+
+# --------------------------------------------------------------------------- passage complet
+def load_exclusions(path: Path = SOURCES) -> set[str]:
+    with path.open("rb") as f:
+        return {domaine(u) if "/" in u else u.lower().removeprefix("www.")
+                for u in tomllib.load(f).get("exclure_sites", [])}
 
 
 def run(today: str | None = None, save: bool = True, store_path: Path = STORE, sources_path: Path = SOURCES,
-        fetcher=fetch, log=print) -> dict:
+        fetcher=fetch, log=print, sleep=time.sleep, chercher_sites: bool = True) -> dict:
     today = today or date.today().isoformat()
-    sources = load_sources(sources_path)
-    log(f"Recherche de nouvelles activités sur {len(sources)} site(s)…")
-    found, status = collect(sources, today, fetcher, log)
     store = load_store(store_path)
+    exclus = load_exclusions(sources_path)
+    seeds = load_sources(sources_path)
+    seed_hosts = {domaine(s["site"]) for s in seeds}
+    auto = [s for s in store.get("sites_auto", []) if domaine(s["site"]) not in exclus
+            and domaine(s["site"]) not in seed_hosts and not _bloque(domaine(s["site"]))]
+    store["sites_auto"] = auto
+    sources = seeds + auto
+    historique = store.setdefault("historique", {})
+    log(f"Recherche de nouvelles activités sur {len(sources)} site(s)…")
+    found, status, links = collect(sources, today, fetcher, log, historique, sleep)
+    if chercher_sites:
+        log("Recherche de nouveaux sites d'enseignants…")
+        ajoutes = decouvrir(store, sources, links, today, exclus, fetcher, log, sleep)
+        if ajoutes:
+            more, st2, _ = collect(ajoutes, today, fetcher, log, historique, sleep)
+            found += more
+            status.update(st2)
+    # on retire les activités des sites exclus entre-temps, et on reclasse les anciennes activités avec les
+    # règles actuelles (titre, catégories, extrait), pour que tout le site suive le même classement
+    by_name = {s["nom"]: s for s in seeds + store.get("sites_auto", [])}
+    kept = []
+    for it in store.get("items", []):
+        src = by_name.get(it.get("source"))
+        if src is None:
+            continue
+        c = classer({**it, "resume": it.get("extrait", "")}, src)
+        if c is not None:
+            c.pop("resume", None)
+            kept.append(c)
+    store["items"] = kept
     new = merge(store, found, today)
     store["sources"] = status
     if save:
         store_path.parent.mkdir(parents=True, exist_ok=True)
         store_path.write_text(json.dumps(store, ensure_ascii=False, indent=1), encoding="utf-8")
-    log(f"{new} nouvel(le)s activité(s) ; {len(store['items'])} au total.")
-    return {"nouvelles": new, "total": len(store["items"]), "sources": status}
+    log(f"{new} nouvelle(s) activité(s) ; {len(store['items'])} au total ; "
+        f"{len(store.get('sites_auto', []))} site(s) découvert(s) automatiquement.")
+    return {"nouvelles": new, "total": len(store["items"]), "sources": status,
+            "sites_auto": len(store.get("sites_auto", []))}
 
 
 def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(description="Cherche les nouvelles activités publiées par des enseignants.")
     ap.add_argument("--test", action="store_true", help="n'enregistre rien et ne régénère pas le site")
+    ap.add_argument("--sans-nouveaux-sites", action="store_true", help="ne cherche pas de nouveaux sites")
     args = ap.parse_args(argv)
-    try:
-        from veille.main import PARIS
+    from .site import build, paris_today
 
-        today = datetime.now(PARIS).date().isoformat()
-    except Exception:  # pragma: no cover
-        today = date.today().isoformat()
-    res = run(today, save=not args.test)
+    today = paris_today()
+    print(f"=== Mise à jour du {today} ===")
+    res = run(today, save=not args.test, chercher_sites=not args.sans_nouveaux_sites)
     if not args.test:
-        from veille.config import load_config
-
-        from .site import build
-
-        build(load_config().docs_dir, today)
+        build(today=today)
         print("Site régénéré.")
     return 0 if any(s.get("ok") for s in res["sources"].values()) or not res["sources"] else 1
 

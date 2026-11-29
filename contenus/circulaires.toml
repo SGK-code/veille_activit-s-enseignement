@@ -200,21 +200,54 @@ remplacement. Elle n'est pas due pour un remplacement dans l'école de rattachem
 pour_toi = "Garde la trace de chaque remplacement (dates, école) : c'est la base du calcul de l'ISSR versée par la DSDEN."
 
 [[texte]]
-id = "remplacement-departemental"
-titre = "Organisation du remplacement dans ton département"
+id = "remplacement-bas-rhin-2026"
+titre = "Bas-Rhin : postes de remplaçants TR ZRI et TR ZRD"
 nature = "Circulaire départementale"
-reference = "Circulaire annuelle de la DSDEN (brigade, zone de remplacement, rattachement)"
+reference = "DSDEN du Bas-Rhin, circulaire du mouvement intra-départemental 2026-2027 du 13 février 2026 (division du 1er degré)"
+lien = "https://se-unsa67.net/wp-content/uploads/2026/03/1-Circulaire-mvt-intradepartemental-2026.pdf"
 theme = "Statut et service"
 effet = 2026-09-01
 fin = 2027-08-31
-fin_motif = "Les DSDEN publient en général une circulaire par année scolaire."
+fin_motif = "Circulaire du mouvement valable pour l'année 2026-2027 ; la suivante fixera les postes de 2027-2028."
+remplace = "les anciens postes de TR ZIL de circonscription et de TR brigade départementale"
 resume = """
-Il n'existe pas de circulaire nationale unique sur l'organisation quotidienne du remplacement dans le premier
-degré : chaque **DSDEN** la fixe (brigade départementale, zone de remplacement, école de rattachement, procédure
-d'appel, frais de déplacement). Plusieurs départements ont regroupé leurs remplaçants dans une **brigade
-départementale unique** à partir de 2025-2026.
+Depuis la rentrée 2026, les remplaçants du Bas-Rhin occupent deux types de postes :
+
+- **TR ZRI** (zone de remplacement infradépartementale) : remplacements dans le **bassin** où le poste est implanté,
+  et exceptionnellement en périphérie ;
+- **TR ZRD** (zone de remplacement départementale) : remplacements dans **tout le département**.
+
+Les deux sont **rattachés administrativement à une école** et **gérés conjointement** par le responsable
+départemental du remplacement et l'inspecteur de circonscription. Ils remplacent **toute nature d'absence** (congés
+de maladie ou autres, formation, décharges de direction des écoles de 1 à 3 classes) sur **tous types de postes** :
+maternelle, élémentaire et enseignement spécialisé (SEGPA, ITEP, ULIS, IME, ERPD, EREA). Une école peut être éloignée
+et mal desservie par les transports en commun. Les postes ouvrent droit à l'**ISSR** pour tout remplacement hors de
+l'école de rattachement après la rentrée des élèves, sauf affectation sur une même école pour toute l'année.
 """
-pour_toi = "Récupère la circulaire de ta DSDEN sur son site ou auprès de ta circonscription : elle fixe tes droits (rattachement, ISSR) et la procédure à suivre le matin."
+pour_toi = "Ton école de rattachement sert de base au calcul de l'ISSR : note chaque remplacement (dates, école). Les appels du matin passent en pratique par le secrétariat de ta circonscription."
+verif = "Texte officiel de la DSDEN 67, consulté via la copie publiée par un syndicat (SE-Unsa 67). Le texte est aussi envoyé sur les messageries professionnelles."
+
+[[texte]]
+id = "remplacement-haut-rhin-2026"
+titre = "Haut-Rhin : brigade départementale unique de remplacement"
+nature = "Organisation départementale"
+reference = "DSDEN du Haut-Rhin : courrier du DASEN aux remplaçants (février 2026), CSA départemental du 31 mars 2026, circulaire du mouvement 2026"
+lien = "https://alsace.sgen-cfdt.fr/actu/departementalisation-remplacement-1d68/"
+theme = "Statut et service"
+effet = 2026-09-01
+fin = 2027-08-31
+fin_motif = "Organisation annoncée pour 2026-2027 ; elle sera revue au mouvement 2027."
+remplace = "les postes de ZIL, brigades REP+, brigades stages et titulaires départementaux"
+resume = """
+Dans le Haut-Rhin, la réforme nationale du remplacement s'applique depuis la rentrée 2026 : les différents types de
+remplaçants (ZIL, brigades REP+, brigades stages, titulaires départementaux) disparaissent au profit d'une **brigade
+départementale unique**. Selon les informations relayées après les instances de février-mars 2026, les remplaçants
+**gardent un rattachement administratif à une école**, l'échelle de la **circonscription** reste privilégiée pour
+les remplacements (pas de zones infradépartementales comme dans le Bas-Rhin), et l'organisation des appels devrait
+rester confiée aux **secrétariats de circonscription**.
+"""
+pour_toi = "Demande à ta circonscription la fiche d'information remise aux titulaires de brigade départementale : elle précise ton rattachement et la procédure d'appel."
+verif = "Pas de texte officiel en ligne trouvé : ces informations viennent de publications syndicales (Sgen-CFDT Alsace, février 2026). Vérifie auprès de la DSDEN 68."
 
 # =========================================================================== INCLUSION ET SANTÉ
 [[texte]]

@@ -1,14 +1,18 @@
-# Sites d'enseignants suivis automatiquement chaque semaine (page « Sur le web » du site).
+# Sites d'enseignants de départ (page « Activités » du site).
 #
-# Le site lit le flux RSS public de chaque site : il récupère le titre, la date, un court extrait et le lien
-# vers l'article. Il ne copie pas les fiches : pour les télécharger, on va toujours sur le site de l'auteur.
+# Chaque lundi, le site lit le flux RSS public de ces sites, puis il DÉCOUVRE TOUT SEUL de nouveaux sites
+# d'enseignants en suivant les liens qu'ils publient (articles, listes de blogs amis). Un site trouvé n'est ajouté
+# que s'il est en français, actif depuis moins d'un an et consacré surtout à l'école primaire. Les sites ajoutés
+# automatiquement sont enregistrés dans data/activites_web.json (rubrique sites_auto) : rien à faire ici.
 #
-# Pour ajouter un site : copie un bloc [[source]] et remplace les valeurs.
-#   - flux : adresse du flux RSS. Sur un blog WordPress, c'est presque toujours l'adresse du site suivie de /feed/
-#   - cycles : cycles habituels du site, utilisés seulement quand l'article ne précise pas le niveau
-#   - exclure : mots qui écartent un article (publicité, actualité sans activité…)
-#   - actif = false pour mettre un site en pause sans le supprimer
+# Le site récupère seulement le titre, la date, un court extrait et le lien vers l'article : les fiches
+# restent sur le site de leur auteur.
+#
+# Pour écarter un site (ajouté automatiquement ou non), ajoute son adresse dans exclure_sites, par exemple :
+#   exclure_sites = ["https://www.exemple.fr/"]
 # Tous les flux ci-dessous ont été vérifiés le 29 novembre 2026.
+
+exclure_sites = []
 
 [[source]]
 nom = "Lutin Bazar"

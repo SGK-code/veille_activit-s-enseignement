@@ -1,4 +1,29 @@
-<!DOCTYPE html><html lang='fr'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'><title>Le grand voyage en train — fiche d&#x27;activité</title><style>:root{--fg:#1a1f2b;--muted:#5d6576;--bg:#f4f5f8;--surface:#ffffff;--surface2:#f7f8fb;--line:#e2e5ec;--accent:#2348c9;--accent-soft:#e9eefc;--chip:#eef0f4;--mod:#2b67d6;--cre:#1d8a50;--abr:#c4372c;--jo:#7a4fd0;--del:#fde4e1;--ins:#dcf3e3;--soon:#fff5dd;--soon-line:#e0a100;--soon-fg:#7a5300;color-scheme:light dark}@media (prefers-color-scheme:dark){:root{--fg:#e7e9ee;--muted:#9aa1ae;--bg:#101217;--surface:#191c23;--surface2:#1f232b;--line:#2a2e38;--accent:#86a6ff;--accent-soft:#1f2944;--chip:#262a33;--mod:#76a2f2;--cre:#55c48a;--abr:#f0756a;--jo:#b393f5;--del:#4a2523;--ins:#1c3d29;--soon:#3a2f15;--soon-line:#d9a52a;--soon-fg:#f0cc7a}}
+"""Mise en page commune du site : couleurs (mode clair et sombre), styles et petites briques HTML."""
+from __future__ import annotations
+
+import html
+from datetime import date
+
+import markdown as md
+
+MOIS = ["janvier", "février", "mars", "avril", "mai", "juin", "juillet", "août", "septembre", "octobre",
+        "novembre", "décembre"]
+JOURS = ["lundi", "mardi", "mercredi", "jeudi", "vendredi", "samedi", "dimanche"]
+
+LIGHT = {
+    "fg": "#1a1f2b", "muted": "#5d6576", "bg": "#f4f5f8", "surface": "#ffffff", "surface2": "#f7f8fb",
+    "line": "#e2e5ec", "accent": "#2348c9", "accent-soft": "#e9eefc", "chip": "#eef0f4",
+    "mod": "#2b67d6", "cre": "#1d8a50", "abr": "#c4372c", "jo": "#7a4fd0",
+    "del": "#fde4e1", "ins": "#dcf3e3", "soon": "#fff5dd", "soon-line": "#e0a100", "soon-fg": "#7a5300",
+}
+DARK = {
+    "fg": "#e7e9ee", "muted": "#9aa1ae", "bg": "#101217", "surface": "#191c23", "surface2": "#1f232b",
+    "line": "#2a2e38", "accent": "#86a6ff", "accent-soft": "#1f2944", "chip": "#262a33",
+    "mod": "#76a2f2", "cre": "#55c48a", "abr": "#f0756a", "jo": "#b393f5",
+    "del": "#4a2523", "ins": "#1c3d29", "soon": "#3a2f15", "soon-line": "#d9a52a", "soon-fg": "#f0cc7a",
+}
+
+CSS = """
 *{box-sizing:border-box}
 body{margin:0;font:16px/1.6 "Segoe UI",system-ui,-apple-system,Roboto,"Helvetica Neue",sans-serif;color:var(--fg);
 background:var(--bg);-webkit-font-smoothing:antialiased}
@@ -46,26 +71,12 @@ color:var(--muted);margin:0 6px 6px 0;white-space:nowrap}
 .soon .tag:not(.date){background:var(--surface)}.soon .tag.urgent{background:var(--soon-line);color:#fff}
 details{margin-top:10px}
 summary{cursor:pointer;color:var(--accent);font-size:.9rem;font-weight:600}
-.diff{font-size:.9rem;line-height:1.65;background:var(--surface2);border:1px solid var(--line);padding:12px 14px;
-border-radius:10px;margin-top:8px}
-del{background:var(--del);text-decoration:line-through;border-radius:3px}
-ins{background:var(--ins);text-decoration:none;border-radius:3px}
-ul.ecartes{font-size:.88rem;color:var(--muted);padding-left:18px}ul.ecartes li{margin:3px 0}
 .warn{font-size:.84rem;color:var(--muted);border-top:1px solid var(--line);padding-top:16px;margin-top:3rem}
-.nav a{margin-right:14px}
 .list{list-style:none;padding:0;margin:0}
 .list li a{display:flex;gap:14px;align-items:center;background:var(--surface);border:1px solid var(--line);
 border-radius:12px;padding:12px 16px;margin:8px 0;text-decoration:none;color:var(--fg)}
 .list li a:hover{border-color:var(--accent)}
 .list .t{font-weight:600}.list .s{color:var(--muted);font-size:.86rem;margin-left:auto;text-align:right}
-.ev{display:grid;grid-template-columns:64px 1fr;gap:16px;background:var(--surface);border:1px solid var(--line);
-border-left:4px solid var(--line);border-radius:12px;padding:14px 16px;margin:10px 0}
-.ev.k-mod{border-left-color:var(--mod)}.ev.k-cre{border-left-color:var(--cre)}.ev.k-abr{border-left-color:var(--abr)}
-.ev.soon{background:var(--soon);border-left-color:var(--soon-line)}
-.ev .d{text-align:center;border-radius:10px;background:var(--accent-soft);color:var(--accent);padding:8px 0;align-self:start}
-.ev .d b{display:block;font-size:1.45rem;line-height:1.1}
-.ev .d small{display:block;font-size:.7rem;font-weight:700;text-transform:uppercase;letter-spacing:.04em}
-.ev h3{margin-bottom:.25rem}.ev .muted{margin:.2rem 0 0}
 .tools{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:20px 0 4px}
 .tools button{font:inherit;font-size:.88rem;border:1px solid var(--line);background:var(--surface);color:var(--fg);
 padding:6px 13px;border-radius:99px;cursor:pointer}
@@ -113,9 +124,76 @@ table.mc{width:100%;border-collapse:collapse;font-size:.93rem;background:var(--s
 border-radius:12px;overflow:hidden;margin-top:10px}
 table.mc th,table.mc td{border-bottom:1px solid var(--line);padding:9px 12px;text-align:left;vertical-align:top}
 table.mc th{width:30%;font-weight:600}table.mc tr:last-child th,table.mc tr:last-child td{border-bottom:0}
-@media (max-width:560px){h1{font-size:1.5rem}.hero{padding-top:24px}.ev{grid-template-columns:52px 1fr;gap:12px}
-.list .s{display:none}.topbar nav{margin-left:0}table.mc th{width:40%}}
+@media (max-width:560px){h1{font-size:1.5rem}.hero{padding-top:24px}.list .s{display:none}.topbar nav{margin-left:0}table.mc th{width:40%}}
 @media print{.noprint,.tools,.topbar{display:none!important}body{background:#fff;color:#000;font-size:12pt}
 .card{border:1px solid #bbb;break-inside:avoid}.wrap{max-width:none;padding:0}.warn{margin-top:1.5rem}
 details{display:block}details>summary{display:none}a{color:#000;text-decoration:none}}
-</style></head><body><header class='topbar noprint'><div class='in'><a class='brand' href='../index.html'><span class='mk'>CM</span>Classe clé en main</a><nav><a href='../index.html'>Accueil</a><a href='../activites.html' class=on>Activités</a><a href='../sur-le-web.html'>Sur le web</a><a href='../programmes.html'>Programmes</a><a href='../circulaires.html'>Circulaires</a><a href='../veille.html'>Veille travail</a></nav></div></header><main class='wrap'><p class='noprint back'><a href='../activites.html#c3'>← Toutes les activités du cycle 3</a></p><div class='hero'><p class='eyebrow'>Fiche d'activité · Mathématiques</p><h1>Le grand voyage en train</h1><div class='tags'><span class='tag cy3'>Cycle 3</span><span class='tag date'>CM1 · CM2</span><span class='tag '>Mathématiques</span><span class='tag '>⏱ 40 min</span><span class='tag '>Par deux</span></div><p class='lead'>Durées · Compétence visée : Calculer des durées ; lire des horaires ; convertir heures et minutes.</p><p class='muted'>Programme de référence : <a href='../programmes.html#c3-maths-2025'>Mathématiques cycle 3 (2025)</a></p><p class='noprint'><button class='btn' onclick='window.print()'>Imprimer la fiche</button></p></div><div class='card cy3'><div class='fiche'><h4>Objectif</h4><p>Calculer des durées de trajet et des horaires d'arrivée en utilisant une ligne du temps.</p><h4>Matériel</h4><ul><li>une fiche horaire de train ou de bus (réelle ou inventée)</li><li>une ligne du temps graduée de 15 en 15 minutes</li></ul><h4>Déroulement</h4><ol><li>Lire la fiche horaire : à quelle heure part le train de 8 h 47 ? Où s'arrête-t-il ?</li><li>Calculer une durée en passant par l'heure ronde sur la ligne du temps : 8 h 47 → 9 h 00 → 10 h 15.</li><li>Par deux, répondre à des questions (durée totale, train à prendre pour arriver avant midi).</li><li>Mise en commun des méthodes.</li><li>Problème final : organiser un voyage avec une correspondance.</li></ol><h4>Différenciation</h4><ul><li><strong>Pour aider :</strong> Durées en heures et demi-heures seulement.</li><li><strong>Pour aller plus loin :</strong> Convertir les durées en minutes et comparer deux itinéraires.</li></ul><h4>Trace et évaluation</h4><p>Calculs et ligne du temps dans le cahier.</p></div></div><p class='warn'>Contenus rédigés à partir des textes publiés au Bulletin officiel de l&#x27;Éducation nationale. Les résumés ne remplacent pas les textes : vérifie toujours la version en vigueur (liens fournis) et les circulaires de ton département (DSDEN), qui précisent l&#x27;application locale.</p></main></body></html>
+"""
+
+
+def _vars(tokens: dict) -> str:
+    return ";".join(f"--{k}:{v}" for k, v in tokens.items())
+
+
+def css() -> str:
+    return (f":root{{{_vars(LIGHT)};color-scheme:light dark}}"
+            f"@media (prefers-color-scheme:dark){{:root{{{_vars(DARK)}}}}}" + CSS)
+
+
+esc = html.escape
+
+
+def md_html(text: str | None) -> str:
+    return md.markdown(text or "", extensions=["extra", "sane_lists"])
+
+
+def fr_date(iso: str | None) -> str:
+    if not iso:
+        return "date non précisée"
+    try:
+        d = date.fromisoformat(str(iso)[:10])
+    except ValueError:
+        return str(iso)
+    return f"{d.day}{'er' if d.day == 1 else ''} {MOIS[d.month - 1]} {d.year}"
+
+
+def days_until(iso: str | None, today: str) -> int | None:
+    try:
+        return (date.fromisoformat(str(iso)[:10]) - date.fromisoformat(today)).days
+    except (TypeError, ValueError):
+        return None
+
+
+def tag(text: str | None, cls: str = "") -> str:
+    return f"<span class='tag {cls}'>{esc(text)}</span>" if text else ""
+
+
+def section(title: str, n: int | None = None, more: str = "") -> str:
+    count = f"<span class='count'>{n}</span>" if n is not None else ""
+    return f"<h2>{esc(title)}{count}{more}</h2>"
+
+
+def stats(items: list[tuple]) -> str:
+    """items : (valeur, libellé[, classe])"""
+    cells = []
+    for v, label, *cls in items:
+        small = " class='sm'" if isinstance(v, str) and len(v) > 6 else ""
+        cells.append(f"<div class='stat {cls[0] if cls else ''}'><b{small}>{esc(str(v))}</b>"
+                     f"<span>{esc(label)}</span></div>")
+    return f"<div class='stats'>{''.join(cells)}</div>"
+
+
+NAV = [("index.html", "Accueil", "home"), ("activites.html", "Activités", "act"),
+       ("programmes.html", "Programmes", "prog"), ("circulaires.html", "Circulaires", "circ")]
+
+
+def topbar(prefix: str, active: str) -> str:
+    nav = "".join(f"<a href='{prefix}{h}'{' class=on' if k == active else ''}>{t}</a>" for h, t, k in NAV)
+    return (f"<header class='topbar noprint'><div class='in'><a class='brand' href='{prefix}index.html'>"
+            f"<span class='mk'>CM</span>Classe clé en main</a><nav>{nav}</nav></div></header>")
+
+
+def page(title: str, body: str, top: str = "") -> str:
+    return (f"<!DOCTYPE html><html lang='fr'><head><meta charset='utf-8'>"
+            f"<meta name='viewport' content='width=device-width,initial-scale=1'><title>{esc(title)}</title>"
+            f"<style>{css()}</style></head><body>{top}<main class='wrap'>{body}</main></body></html>")

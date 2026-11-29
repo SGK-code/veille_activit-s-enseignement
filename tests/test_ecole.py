@@ -1,18 +1,29 @@
-"""Tests de l'espace enseignant : contenus, statuts calculés par date, découverte d'activités sur le web."""
+"""Tests du site « Classe clé en main » : statuts calculés par date, découverte d'activités et de sites."""
 from __future__ import annotations
 
 import json
 
 from ecole import decouverte as dec
-from ecole.site import (build, check, etat_niveau, load_activites, load_programmes, load_textes, statut_programme,
-                        statut_texte)
+from ecole.site import build, check, etat_niveau, load_programmes, load_textes, statut_programme, statut_texte
+
+TODAY = "2026-11-29"
+
+
+def rss(items: list[tuple[str, str, str]], title: str = "Blog", extra: str = "") -> str:
+    """items : (titre, lien, date RFC 822)"""
+    body = "".join(f"<item><title>{t}</title><link>{l}</link><pubDate>{d}</pubDate>"
+                   f"<description><![CDATA[<p>Une séquence pour la classe. {extra}</p>]]></description></item>"
+                   for t, l, d in items)
+    return f"<?xml version='1.0' encoding='UTF-8'?><rss version='2.0'><channel><title>{title}</title>{body}</channel></rss>"
+
 
 RSS = """<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>Blog</title>
 <item><title>Les fractions au CE1 &#8211; séquence</title><link>https://ex.fr/fractions</link>
 <pubDate>Wed, 25 Nov 2026 18:55:43 +0000</pubDate><category><![CDATA[Maths]]></category>
 <description><![CDATA[<p>Une séquence complète pour découvrir les fractions avec des bandes de papier.</p>
-<p>L'article Les fractions est apparu en premier sur Blog.</p>]]></description></item>
+<p>L'article Les fractions est apparu en premier sur Blog.</p>]]></description>
+<content:encoded><![CDATA[<p>Voir aussi <a href="https://www.amie.fr/maths">le blog d'Amie</a>.</p>]]></content:encoded></item>
 <item><title>Tables de multiplication &#8211; 4ème &#8211; Parcours 1</title><link>https://ex.fr/4e</link>
 <pubDate>Wed, 25 Nov 2026 10:00:00 +0000</pubDate><description>Automatismes</description></item>
 <item><title>Nous recrutons un volontaire</title><link>https://ex.fr/job</link>
@@ -24,70 +35,85 @@ ATOM = """<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2
 <entry><title>Comptines et motricité en petite section</title><link rel="alternate" href="https://at.fr/a"/>
 <updated>2026-11-20T08:00:00Z</updated><summary>Des idées pour la salle de motricité.</summary></entry></feed>"""
 
+AMIE = rss([("Lecture CP : les sons", "https://amie.fr/1", "Mon, 23 Nov 2026 10:00:00 +0000"),
+            ("Rituel de calcul CE1", "https://amie.fr/2", "Mon, 16 Nov 2026 10:00:00 +0000"),
+            ("Album en maternelle", "https://amie.fr/3", "Mon, 09 Nov 2026 10:00:00 +0000")], title="Le blog d'Amie")
+PUB = rss([("Meilleur aspirateur 2026", "https://pub.fr/1", "Mon, 23 Nov 2026 10:00:00 +0000"),
+           ("Comparatif des robots cuiseurs", "https://pub.fr/2", "Mon, 16 Nov 2026 10:00:00 +0000"),
+           ("Bons plans voyage", "https://pub.fr/3", "Mon, 09 Nov 2026 10:00:00 +0000")], title="Pub")
+
+
+def fake_web(pages: dict[str, str]):
+    def fetcher(url: str) -> bytes:
+        if url not in pages:
+            raise ConnectionError(f"404 {url}")
+        return pages[url].encode()
+    return fetcher
+
+
+def sources_file(tmp_path, extra: str = "") -> object:
+    p = tmp_path / "sources.toml"
+    p.write_text(f"{extra}\n[[source]]\nnom = \"Blog\"\nsite = \"https://ex.fr/\"\nflux = \"https://ex.fr/feed/\"\n"
+                 "cycles = [2]\n", encoding="utf-8")
+    return p
+
 
 # --------------------------------------------------------------------------- contenus
 def test_contenus_valides():
-    acts, progs, textes = load_activites(), load_programmes(), load_textes()
-    assert check(acts, progs, textes) == []
-    assert len(acts) >= 100
-    # chaque cycle a au moins une activité dans chaque grand domaine de son programme
-    for cycle, mini in ((1, 7), (2, 10), (3, 10)):
-        assert len({a["domaine"] for a in acts if a["cycle"] == cycle}) >= mini
-    progs_ids = {p["id"] for p in progs}
-    assert all(a.get("programme") in progs_ids for a in acts if a.get("programme"))
+    progs, textes = load_programmes(), load_textes()
+    assert check(progs, textes) == []
+    ids = {t["id"] for t in textes}
+    assert {"remplacement-bas-rhin-2026", "remplacement-haut-rhin-2026"} <= ids
 
 
 def test_check_detecte_les_erreurs():
-    bad = [{"id": "x", "titre": "t", "cycle": 2, "niveaux": ["GS"], "domaine": "d", "competence": "c",
-            "duree": "1", "objectif": "o", "deroulement": ["a"]}]
-    errors = check(bad + bad, [], [])
-    assert any("hors du cycle" in e for e in errors)
-    assert any("double" in e for e in errors)
+    bad = [{"id": "p", "titre": "t", "cycle": 2, "discipline": "d", "reference": "r", "resume": "x",
+            "application": [{"niveaux": [], "date": "2026-09-01"}]}]
+    errors = check(bad + bad, [])
+    assert any("double" in e for e in errors) and any("phase" in e for e in errors)
 
 
 # --------------------------------------------------------------------------- statuts
 def test_statut_texte_selon_la_date():
     t = {"effet": "2026-09-01", "fin": "2027-09-01"}
     assert statut_texte(t, "2026-06-01") == "a-venir"
-    assert statut_texte(t, "2026-08-31") == "a-venir"
-    assert statut_texte(t, "2026-11-29") == "bientot"       # fin dans moins d'un an
+    assert statut_texte(t, TODAY) == "bientot"
     assert statut_texte(t, "2027-09-01") == "abroge"
-    assert statut_texte({"effet": "2013-02-21"}, "2026-11-29") == "en-vigueur"
-    assert statut_texte({"effet": "2020-01-01", "fin": "2030-01-01"}, "2026-11-29") == "en-vigueur"
+    assert statut_texte({"effet": "2013-02-21"}, TODAY) == "en-vigueur"
+    assert statut_texte({"effet": "2020-01-01", "fin": "2030-01-01"}, TODAY) == "en-vigueur"
 
 
 def test_programme_par_niveau():
     hg = {"application": [{"niveaux": ["CP"], "date": "2026-09-01"}, {"niveaux": ["CE1", "CE2"], "date": "2027-09-01"}]}
     old = {"application": [{"niveaux": ["CP", "CE1", "CE2"], "date": "2016-09-01"}],
            "fin": [{"niveaux": ["CP"], "date": "2026-09-01"}, {"niveaux": ["CE1", "CE2"], "date": "2027-09-01"}]}
-    today = "2026-11-29"
-    assert etat_niveau(hg, "CP", today) == "en-vigueur"
-    assert etat_niveau(hg, "CE1", today) == "a-venir"
-    assert etat_niveau(hg, "CM1", today) is None
-    assert etat_niveau(old, "CP", today) == "abroge"
-    assert etat_niveau(old, "CE2", today) == "bientot"
-    assert statut_programme(old, today) == "bientot"
+    assert etat_niveau(hg, "CP", TODAY) == "en-vigueur"
+    assert etat_niveau(hg, "CE1", TODAY) == "a-venir"
+    assert etat_niveau(hg, "CM1", TODAY) is None
+    assert etat_niveau(old, "CP", TODAY) == "abroge"
+    assert etat_niveau(old, "CE2", TODAY) == "bientot"
+    assert statut_programme(old, TODAY) == "bientot"
     assert statut_programme(old, "2027-09-02") == "abroge"
     assert statut_programme(hg, "2026-06-01") == "a-venir"
 
 
 def test_vrais_textes_au_29_novembre_2026():
     textes = {t["id"]: t for t in load_textes()}
-    today = "2026-11-29"
-    assert statut_texte(textes["circulaire-rentree-2026"], today) == "bientot"
-    assert statut_texte(textes["circulaire-rentree-2027"], today) == "a-venir"
-    assert statut_texte(textes["ppms-2023"], today) == "en-vigueur"
-    assert statut_texte(textes["sorties-1999"], today) == "abroge"
+    assert statut_texte(textes["circulaire-rentree-2026"], TODAY) == "bientot"
+    assert statut_texte(textes["circulaire-rentree-2027"], TODAY) == "a-venir"
+    assert statut_texte(textes["ppms-2023"], TODAY) == "en-vigueur"
+    assert statut_texte(textes["sorties-1999"], TODAY) == "abroge"
 
 
-# --------------------------------------------------------------------------- découverte sur le web
+# --------------------------------------------------------------------------- lecture et classement
 def test_parse_rss_et_atom():
     items = dec.parse_feed(RSS)
     assert [i["lien"] for i in items] == ["https://ex.fr/fractions", "https://ex.fr/4e", "https://ex.fr/job",
                                           "https://ex.fr/old"]
     assert items[0]["titre"] == "Les fractions au CE1 – séquence"
-    assert items[0]["date"] == "2026-11-25"
-    assert items[0]["categories"] == ["Maths"]
+    assert items[0]["date"] == "2026-11-25" and items[0]["categories"] == ["Maths"]
+    assert items[0]["liens"] == ["https://www.amie.fr/maths"]
+    assert dec.feed_title(RSS) == "Blog"
     atom = dec.parse_feed(ATOM)
     assert atom[0]["lien"] == "https://at.fr/a" and atom[0]["date"] == "2026-11-20"
 
@@ -108,45 +134,88 @@ def test_classement():
     assert dec.extrait("<p>Une séquence.</p><p>L'article X est apparu en premier sur Blog.</p>") == "Une séquence."
 
 
-def test_run_fusionne_sans_doublon(tmp_path):
-    sources = tmp_path / "sources.toml"
-    sources.write_text('[[source]]\nnom = "Blog"\nsite = "https://ex.fr"\nflux = "https://ex.fr/feed"\ncycles = [2]\n'
-                       '[[source]]\nnom = "En panne"\nsite = "https://ko.fr"\nflux = "https://ko.fr/feed"\n',
-                       encoding="utf-8")
-    store = tmp_path / "web.json"
+# --------------------------------------------------------------------------- historique et nouveaux sites
+def test_historique_pagine_puis_deux_pages_par_semaine():
+    calls = []
+    page1 = rss([("CP lecture 1", "https://ex.fr/a", "Mon, 23 Nov 2026 10:00:00 +0000")])
+    page2 = rss([("CP lecture 2", "https://ex.fr/b", "Mon, 16 Nov 2025 10:00:00 +0000")])
 
     def fetcher(url):
-        if "ko.fr" in url:
-            raise ConnectionError("hors ligne")
-        return RSS.encode()
+        calls.append(url)
+        return {"https://ex.fr/feed/": page1, "https://ex.fr/feed/?paged=2": page2,
+                "https://ex.fr/feed/?paged=3": page2}.get(url, page1).encode()  # la page 3 répète la 2 : on s'arrête
 
-    r1 = dec.run("2026-11-29", store_path=store, sources_path=sources, fetcher=fetcher, log=lambda *_: None)
-    assert r1["nouvelles"] == 1 and r1["sources"]["En panne"]["ok"] is False
-    r2 = dec.run("2026-12-06", store_path=store, sources_path=sources, fetcher=fetcher, log=lambda *_: None)
-    assert r2["nouvelles"] == 0
+    src = {"nom": "Blog", "site": "https://ex.fr/", "flux": "https://ex.fr/feed/"}
+    assert len(dec.lire_source(src, 15, fetcher, sleep=lambda *_: None)) == 2
+    assert calls == ["https://ex.fr/feed/", "https://ex.fr/feed/?paged=2", "https://ex.fr/feed/?paged=3"]
+
+
+def test_evaluer_un_site():
+    ok, _, cycles = dec.evaluer(dec.parse_feed(AMIE), TODAY)
+    assert ok and cycles == [1, 2]
+    assert not dec.evaluer(dec.parse_feed(PUB), TODAY)[0]
+    vieux = AMIE.replace("2026", "2024")
+    assert dec.evaluer(dec.parse_feed(vieux), TODAY)[1] == "pas d'article depuis un an"
+
+
+def test_run_decouvre_un_nouveau_site_et_respecte_les_exclusions(tmp_path):
+    web = {
+        "https://ex.fr/feed/": RSS,
+        "https://ex.fr/": "<a href='https://pub.fr/promo'>pub</a><a href='https://www.facebook.com/x'>fb</a>",
+        "https://amie.fr/": "<link rel='alternate' type='application/rss+xml' href='https://amie.fr/feed/'>",
+        "https://amie.fr/feed/": AMIE,
+        "https://pub.fr/feed/": PUB,
+    }
+    store = tmp_path / "web.json"
+    quiet = {"log": lambda *_: None, "sleep": lambda *_: None}
+    r = dec.run(TODAY, store_path=store, sources_path=sources_file(tmp_path), fetcher=fake_web(web), **quiet)
     data = json.loads(store.read_text(encoding="utf-8"))
-    assert len(data["items"]) == 1 and data["items"][0]["trouve_le"] == "2026-11-29"
-    assert data["items"][0]["extrait"].startswith("Une séquence complète")
+    assert [s["nom"] for s in data["sites_auto"]] == ["Le blog d'Amie"]
+    assert data["sites_auto"][0]["flux"] == "https://amie.fr/feed/"
+    assert "pub.fr" in data["rejetes"] and "facebook.com" not in data["rejetes"]
+    assert r["sources"]["Le blog d'Amie"]["ok"] and {it["source"] for it in data["items"]} == {"Blog", "Le blog d'Amie"}
+    assert all("liens" not in it for it in data["items"])
+
+    # deuxième passage : rien de neuf, le site refusé n'est pas retesté
+    r2 = dec.run("2026-12-07", store_path=store, sources_path=sources_file(tmp_path), fetcher=fake_web(web), **quiet)
+    assert r2["nouvelles"] == 0 and r2["sites_auto"] == 1
+
+    # l'utilisateur exclut le site découvert : il disparaît avec ses activités
+    excl = sources_file(tmp_path, 'exclure_sites = ["https://amie.fr/"]')
+    dec.run("2026-12-14", store_path=store, sources_path=excl, fetcher=fake_web(web), **quiet)
+    data = json.loads(store.read_text(encoding="utf-8"))
+    assert data["sites_auto"] == [] and {it["source"] for it in data["items"]} == {"Blog"}
+
+
+def test_site_en_panne_n_arrete_pas_le_reste(tmp_path):
+    p = sources_file(tmp_path)
+    p.write_text(p.read_text(encoding="utf-8")
+                 + '[[source]]\nnom = "En panne"\nsite = "https://ko.fr/"\nflux = "https://ko.fr/feed/"\n',
+                 encoding="utf-8")
+    r = dec.run(TODAY, store_path=tmp_path / "w.json", sources_path=p, fetcher=fake_web({"https://ex.fr/feed/": RSS}),
+                log=lambda *_: None, sleep=lambda *_: None, chercher_sites=False)
+    assert r["sources"]["En panne"]["ok"] is False and r["sources"]["Blog"]["ok"] and r["nouvelles"] == 1
 
 
 # --------------------------------------------------------------------------- génération
 def test_build_site(tmp_path):
     web = tmp_path / "web.json"
-    web.write_text(json.dumps({"maj": "2026-11-29", "sources": {"Blog": {"ok": True, "articles": 1}}, "items": [
+    web.write_text(json.dumps({"maj": TODAY, "sources": {"Blog": {"ok": True, "articles": 1}},
+                               "sites_auto": [{"nom": "Blog", "site": "https://ex.fr", "ajoute_le": TODAY}], "items": [
         {"id": "a", "titre": "Les fractions au CE1", "lien": "https://ex.fr/f", "source": "Blog",
-         "site": "https://ex.fr", "date": "2026-11-25", "trouve_le": "2026-11-29", "niveaux": ["CE1"],
+         "site": "https://ex.fr", "date": "2026-11-25", "trouve_le": TODAY, "niveaux": ["CE1"],
          "cycles": [2], "matieres": ["Mathématiques"], "extrait": "Une séquence."}]}), encoding="utf-8")
     docs = tmp_path / "docs"
-    res = build(docs, "2026-11-29", web_path=web)
-    assert res["activites"] >= 100 and res["web"] == 1
-    for page in ("index.html", "activites.html", "programmes.html", "circulaires.html", "sur-le-web.html"):
-        assert (docs / page).stat().st_size > 1000
-    assert len(list((docs / "activites").glob("*.html"))) == res["activites"]
+    (docs / "activites").mkdir(parents=True)
+    (docs / "veille.html").write_text("ancienne page", encoding="utf-8")
+    res = build(docs, TODAY, web_path=web)
+    assert res["activites"] == 1
+    for name in ("index.html", "activites.html", "programmes.html", "circulaires.html"):
+        assert (docs / name).stat().st_size > 1000
+    assert not (docs / "veille.html").exists() and not (docs / "activites").exists()
     home = (docs / "index.html").read_text(encoding="utf-8")
-    assert "Les fractions au CE1" in home and "Nouveau" in home
+    assert "Les fractions au CE1" in home and "Nouveau" in home and "Veille" not in home
+    act = (docs / "activites.html").read_text(encoding="utf-8")
+    assert "découvert le" in act and "Répartition par matière" in act
     circ = (docs / "circulaires.html").read_text(encoding="utf-8")
-    assert "Bientôt obsolète" in circ and "Circulaire de rentrée 2027" in circ
-    # une fiche retirée des contenus disparaît du site
-    (docs / "activites" / "fiche-supprimee.html").write_text("x", encoding="utf-8")
-    build(docs, "2026-11-29", web_path=web)
-    assert not (docs / "activites" / "fiche-supprimee.html").exists()
+    assert "Bientôt obsolète" in circ and "Bas-Rhin" in circ and "Haut-Rhin" in circ
