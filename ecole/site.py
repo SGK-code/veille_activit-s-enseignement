@@ -17,7 +17,7 @@ import tomllib
 from datetime import date, datetime
 from pathlib import Path
 
-from .decouverte import nettoyer_extrait, norm
+from .decouverte import nettoyer_extrait, nettoyer_titre, norm
 from .rendu import (FAVICON, SITE_URL, days_until, esc, fr_date, lexique, lien_ext, md_html, page, section, sigles,
                     stats, tag, topbar)
 
@@ -308,7 +308,7 @@ def cartes(items: list[dict], today: str) -> list[dict]:
             mats.remove("Autre")
         dates = [it.get("date") or it.get("trouve_le") or "" for it in g]
         d = max(dates)
-        carte = {"t": first["titre"] if len(g) == 1 else _base(first["titre"])[0], "u": first["lien"],
+        carte = {"t": nettoyer_titre(first["titre"] if len(g) == 1 else _base(first["titre"])[0]), "u": first["lien"],
                  "s": first["source"], "w": first.get("site") or first["lien"], "d": d,
                  "dl": (f"publié le {fr_date(d)}" if any(it.get("date") for it in g) else f"trouvé le {fr_date(d)}"),
                  "n": niv, "c": cyc, "m": mats, "x": x, "e": 1 if all(it.get("cycle_estime") for it in g) and cyc else 0,

@@ -143,6 +143,11 @@ _PIED_WP = re.compile(r"\s*(?:\bPlus\s+)?\b(L['’]article|Cet article|The post)
 _FIN_PARASITE = re.compile(r"\s*(\bPlus\s+(L['’]article|Cet article)\b|\bVoir les fiches).*$", re.S)
 
 
+def nettoyer_titre(titre: str) -> str:
+    """Espaces en trop et espace avant une virgule ou un point (« … bois » , une chanson » → « … bois », une chanson »)."""
+    return re.sub(r"\s+([,.)])", r"\1", re.sub(r"\s+", " ", titre or "")).strip()
+
+
 def nettoyer_extrait(text: str, titre: str | None = None) -> str:
     """Retire les mentions automatiques des blogs (« L'article … est apparu en premier sur … », « [...] »,
     « Lire la suite », « Plus ») et corrige la ponctuation. Avec le titre de l'article, retire aussi cette mention

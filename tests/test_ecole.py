@@ -339,3 +339,13 @@ def test_controle_du_site(tmp_path):
     data[0]["x"] = "Texte. L’article X est apparu en premier sur Blog."
     (docs / "activites.json").write_text(json.dumps(data), encoding="utf-8")
     assert any("extrait à nettoyer" in p for p in controler(docs))
+
+
+def test_titre_sans_espace_avant_virgule():
+    from ecole.site import cartes
+
+    assert dec.nettoyer_titre("« En me promenant dans les bois » , une chanson") == \
+        "« En me promenant dans les bois », une chanson"
+    it = {"id": "a", "titre": "« Bois » , une chanson", "lien": "https://ex.fr/a", "source": "B", "site": "https://ex.fr",
+          "date": TODAY, "trouve_le": TODAY, "niveaux": [], "cycles": [1], "matieres": ["Musique"], "extrait": ""}
+    assert cartes([it], TODAY)[0]["t"] == "« Bois », une chanson"
