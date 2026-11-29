@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import html
+import re
 from datetime import date
 
 import markdown as md
@@ -32,8 +33,27 @@ a{color:var(--accent)}
 .topbar{background:var(--surface);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}
 .topbar .in{max-width:920px;margin:0 auto;padding:10px 18px;display:flex;gap:14px;align-items:center;flex-wrap:wrap}
 .brand{font-weight:700;color:var(--fg);text-decoration:none;display:flex;align-items:center;gap:10px}
-.brand .mk{width:28px;height:28px;border-radius:8px;background:var(--accent);color:var(--surface);display:inline-block;
-text-align:center;line-height:28px;font-size:.78rem;font-weight:800;letter-spacing:.02em}
+.brand .mk{min-width:28px;height:28px;padding:0 6px;border-radius:8px;background:var(--accent);color:var(--surface);
+display:inline-block;text-align:center;line-height:28px;font-size:.72rem;font-weight:800;letter-spacing:.03em}
+.skip{position:absolute;left:-9999px;top:8px;z-index:10;background:var(--accent);color:var(--surface);padding:8px 14px;
+border-radius:8px;font-weight:600}
+.skip:focus{left:8px}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;
+border:0}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+main:focus{outline:none}
+abbr[title]{text-decoration:underline dotted;text-underline-offset:2px;cursor:help}
+.lexique{margin-top:2rem;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px 16px}
+.lexique dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:6px 18px;margin:12px 0 0}
+.lexique dl div{display:flex;gap:10px}.lexique dt{font-weight:700;min-width:58px}.lexique dd{margin:0;color:var(--muted);
+font-size:.92rem}
+.variants{margin:.4rem 0 0;font-size:.9rem}.variants a{margin-right:4px}
+.plus{display:block;margin:18px auto 0}
+.etapes{list-style:none;padding:0;margin:.6rem 0}.etapes li{margin:.25rem 0}
+.niv-etat{margin:.2rem 0 .4rem}
+.mc-pane h3{font-size:.95rem;margin:14px 0 0}
+.tile.cy0{border-top-color:var(--line)}
+.autres{font-size:.9rem;margin:.3rem 0 0}
 .topbar nav{display:flex;gap:2px;margin-left:auto;flex-wrap:wrap}
 .topbar nav a{color:var(--muted);text-decoration:none;padding:6px 11px;border-radius:8px;font-size:.92rem}
 .topbar nav a:hover,.topbar nav a.on{background:var(--accent-soft);color:var(--accent)}
@@ -185,15 +205,122 @@ def stats(items: list[tuple]) -> str:
 
 NAV = [("index.html", "Accueil", "home"), ("activites.html", "Activités", "act"),
        ("programmes.html", "Programmes", "prog"), ("circulaires.html", "Circulaires", "circ")]
+SITE_URL = "https://sgk-code.github.io/veille_activit-s-enseignement/"
+SITE_NOM = "Classe clé en main"
+DESCRIPTION = ("Pour les enseignants remplaçants du premier degré (Haut-Rhin) : activités publiées par des enseignants, "
+               "classées par cycle, programmes en vigueur et circulaires à connaître, mis à jour chaque semaine.")
 
 
 def topbar(prefix: str, active: str) -> str:
-    nav = "".join(f"<a href='{prefix}{h}'{' class=on' if k == active else ''}>{t}</a>" for h, t, k in NAV)
+    nav = "".join(f"<a href='{prefix}{h}'{' class=on aria-current=page' if k == active else ''}>{t}</a>"
+                  for h, t, k in NAV)
     return (f"<header class='topbar noprint'><div class='in'><a class='brand' href='{prefix}index.html'>"
-            f"<span class='mk'>CM</span>Classe clé en main</a><nav>{nav}</nav></div></header>")
+            f"<span class='mk' aria-hidden='true'>CCM</span>{SITE_NOM}</a>"
+            f"<nav aria-label='Navigation principale'>{nav}</nav></div></header>")
 
 
-def page(title: str, body: str, top: str = "") -> str:
-    return (f"<!DOCTYPE html><html lang='fr'><head><meta charset='utf-8'>"
-            f"<meta name='viewport' content='width=device-width,initial-scale=1'><title>{esc(title)}</title>"
-            f"<style>{css()}</style></head><body>{top}<main class='wrap'>{body}</main></body></html>")
+def lien_ext(url: str, label: str, cls: str = "") -> str:
+    """Lien vers un autre site, ouvert dans un nouvel onglet (annoncé aux lecteurs d'écran)."""
+    c = f" class='{cls}'" if cls else ""
+    return (f"<a{c} href='{esc(url, quote=True)}' rel='noopener' target='_blank'>{esc(label)} "
+            f"<span aria-hidden='true'>↗</span><span class='sr-only'> (nouvel onglet)</span></a>")
+
+
+# --------------------------------------------------------------------------- sigles
+SIGLES = {
+    "AESH": "accompagnant ou accompagnante des élèves en situation de handicap",
+    "APC": "activités pédagogiques complémentaires",
+    "APS": "activités physiques et sportives",
+    "ASH": "adaptation scolaire et scolarisation des élèves handicapés",
+    "ASSN": "attestation du savoir nager en sécurité",
+    "BO": "Bulletin officiel de l'Éducation nationale",
+    "Dasen": "directeur ou directrice académique des services de l'Éducation nationale",
+    "DSDEN": "direction des services départementaux de l'Éducation nationale",
+    "EMC": "enseignement moral et civique",
+    "EPS": "éducation physique et sportive",
+    "EVAR": "éducation à la vie affective et relationnelle (école)",
+    "EVARS": "éducation à la vie affective et relationnelle, et à la sexualité (collège et lycée)",
+    "IEN": "inspecteur ou inspectrice de l'Éducation nationale (circonscription)",
+    "ISSR": "indemnité de sujétions spéciales de remplacement",
+    "JO": "Journal officiel de la République française",
+    "NOR": "numéro d'identification unique d'un texte officiel",
+    "PAI": "projet d'accueil individualisé (santé)",
+    "PAP": "plan d'accompagnement personnalisé",
+    "PIAL": "pôle inclusif d'accompagnement localisé",
+    "PPMS": "plan particulier de mise en sûreté",
+    "PPRE": "programme personnalisé de réussite éducative",
+    "PPS": "projet personnalisé de scolarisation",
+    "REP": "réseau d'éducation prioritaire",
+    "TRS": "titulaire remplaçant de secteur",
+    "ZIL": "zone d'intervention localisée (ancien poste de remplaçant)",
+}
+_SIGLE_RX = re.compile(r"(?<![\w-])(" + "|".join(sorted(map(re.escape, SIGLES), key=len, reverse=True)) + r")(?![\w-])")
+_SANS_SIGLE = "script|style|title|abbr|a|h1|h2|h3|button|option|select|summary|dt"
+
+
+def sigles(html_text: str) -> str:
+    """Explique chaque sigle à sa première apparition dans le texte de la page (balise abbr avec infobulle)."""
+    vus: set[str] = set()
+    parts = re.split(r"(<[^>]+>)", html_text)
+    skip = 0
+    for i, part in enumerate(parts):
+        if part.startswith("<"):
+            low = part.lower()
+            if re.match(rf"<({_SANS_SIGLE})\b", low) and not low.endswith("/>"):
+                skip += 1
+            elif re.match(rf"</({_SANS_SIGLE})>", low):
+                skip = max(0, skip - 1)
+            continue
+        if skip or not part.strip():
+            continue
+
+        def repl(m: re.Match) -> str:
+            s = m.group(1)
+            if s in vus:
+                return s
+            vus.add(s)
+            return f"<abbr title=\"{esc(SIGLES[s], quote=True)}\">{s}</abbr>"
+
+        parts[i] = _SIGLE_RX.sub(repl, part)
+    return "".join(parts)
+
+
+def lexique(texte: str | None = None) -> str:
+    """Lexique des sigles : seulement ceux présents dans le texte fourni (tous si aucun texte)."""
+    keys = [k for k in sorted(SIGLES, key=str.lower)
+            if texte is None or re.search(rf"(?<![\w-]){re.escape(k)}(?![\w-])", texte)]
+    if not keys:
+        return ""
+    rows = "".join(f"<div><dt>{k}</dt><dd>{esc(SIGLES[k])}</dd></div>" for k in keys)
+    return f"<details class='lexique'><summary>Lexique des sigles</summary><dl>{rows}</dl></details>"
+
+
+# --------------------------------------------------------------------------- page complète
+FAVICON = ("<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' "
+           "fill='#2348c9'/><text x='32' y='40' font-family='Segoe UI,Arial,sans-serif' font-size='21' "
+           "font-weight='800' fill='#ffffff' text-anchor='middle'>CCM</text></svg>")
+
+
+def page(title: str, body: str, top: str = "", description: str = DESCRIPTION, chemin: str = "") -> str:
+    """Page HTML complète. chemin = adresse de la page à partir de la racine du site (pour l'URL canonique)."""
+    url = SITE_URL + chemin
+    d = esc(description, quote=True)
+    t = esc(title, quote=True)
+    head = (f"<meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'>"
+            f"<title>{esc(title)}</title><meta name='description' content=\"{d}\">"
+            f"<link rel='canonical' href='{url}'>"
+            f"<link rel='icon' href='favicon.svg' type='image/svg+xml'>"
+            f"<meta name='theme-color' content='#2348c9'>"
+            f"<meta property='og:type' content='website'><meta property='og:locale' content='fr_FR'>"
+            f"<meta property='og:site_name' content='{SITE_NOM}'><meta property='og:title' content=\"{t}\">"
+            f"<meta property='og:description' content=\"{d}\"><meta property='og:url' content='{url}'>"
+            f"<meta property='og:image' content='{SITE_URL}partage.png'>"
+            f"<meta property='og:image:width' content='1200'><meta property='og:image:height' content='630'>"
+            f"<meta property='og:image:alt' content='Classe clé en main : activités, programmes et circulaires'>"
+            f"<meta name='twitter:card' content='summary_large_image'>"
+            f"<meta name='twitter:title' content=\"{t}\"><meta name='twitter:description' content=\"{d}\">"
+            f"<meta name='twitter:image' content='{SITE_URL}partage.png'>"
+            f"<style>{css()}</style>")
+    return (f"<!DOCTYPE html><html lang='fr'><head>{head}</head><body>"
+            f"<a class='skip' href='#contenu'>Aller au contenu</a>{top}"
+            f"<main class='wrap' id='contenu' tabindex='-1'>{body}</main></body></html>")

@@ -46,9 +46,9 @@ id = "c1-langage-2024"
 titre = "Maternelle : langage oral et écrit (2024)"
 cycle = 1
 discipline = "Maternelle : langage"
-reference = "Programme pour le développement et la structuration du langage oral et écrit (cycle 1)"
+reference = "Arrêté du 22 octobre 2024 (JO du 25 octobre 2024), NOR MENE2415135A : programme pour le développement et la structuration du langage oral et écrit (cycle 1)"
 bo = "BO n° 41 du 31 octobre 2024"
-lien = "https://www.education.gouv.fr/bo/2024/Hebdo41"
+lien = "https://www.education.gouv.fr/bo/2024/Hebdo41/MENE2415135A"
 remplace = "la partie « Mobiliser le langage dans toutes ses dimensions » du programme de 2015"
 application = [{ niveaux = ["PS", "MS", "GS"], date = 2025-09-01 }]
 resume = """
@@ -70,9 +70,9 @@ id = "c1-maths-2024"
 titre = "Maternelle : premiers outils mathématiques (2024)"
 cycle = 1
 discipline = "Maternelle : mathématiques"
-reference = "Programme pour l'acquisition des premiers outils mathématiques (cycle 1)"
+reference = "Arrêté du 22 octobre 2024 (JO du 25 octobre 2024), NOR MENE2415135A : programme pour l'acquisition des premiers outils mathématiques (cycle 1)"
 bo = "BO n° 41 du 31 octobre 2024"
-lien = "https://www.education.gouv.fr/bo/2024/Hebdo41"
+lien = "https://www.education.gouv.fr/bo/2024/Hebdo41/MENE2415135A"
 remplace = "la partie « Construire les premiers outils pour structurer sa pensée » du programme de 2015"
 application = [{ niveaux = ["PS", "MS", "GS"], date = 2025-09-01 }]
 resume = """
@@ -93,9 +93,9 @@ id = "c1-maternelle-2015"
 titre = "Programme de l'école maternelle (2015, modifié en 2021)"
 cycle = 1
 discipline = "Maternelle : programme d'ensemble"
-reference = "Arrêté du 18 février 2015 modifié"
+reference = "Arrêté du 18 février 2015 (JO du 12 mars 2015) modifié, NOR MENE1504759A"
 bo = "BO spécial n° 2 du 26 mars 2015 ; version modifiée BO n° 25 du 24 juin 2021"
-lien = "https://www.education.gouv.fr/programmes-et-horaires-l-ecole-maternelle-4193"
+lien = "https://www.education.gouv.fr/bo/15/Special2/MENE1504759A.htm"
 application = [{ niveaux = ["PS", "MS", "GS"], date = 2015-09-01 }]
 fin = [{ niveaux = ["PS", "MS", "GS"], date = 2026-09-01 }]
 resume = """
@@ -110,9 +110,9 @@ id = "evar-2025"
 titre = "Éducation à la vie affective et relationnelle (EVAR)"
 cycle = [1, 2, 3]
 discipline = "EVAR"
-reference = "Programme d'éducation à la vie affective et relationnelle, et à la sexualité (EVARS)"
+reference = "Arrêté du 3 février 2025 (JO du 5 février 2025), NOR MENE2503064A : programme d'éducation à la vie affective et relationnelle, et à la sexualité (EVARS)"
 bo = "BO n° 6 du 6 février 2025"
-lien = "https://www.education.gouv.fr/bo/2025/Hebdo6"
+lien = "https://www.education.gouv.fr/bo/2025/Hebdo6/MENE2503064A"
 application = [{ niveaux = ["PS", "MS", "GS", "CP", "CE1", "CE2", "CM1", "CM2"], date = 2025-09-01 }]
 resume = """
 À l'école maternelle et élémentaire, il s'agit d'éducation à la vie **affective et relationnelle** (EVAR) :
@@ -132,7 +132,7 @@ id = "emc-2024"
 titre = "Enseignement moral et civique (2024)"
 cycle = [2, 3]
 discipline = "EMC"
-reference = "Arrêté du 29 mai 2024"
+reference = "Arrêté du 29 mai 2024 (JO du 12 juin 2024), NOR MENE2413934A"
 bo = "BO n° 24 du 13 juin 2024"
 lien = "https://www.education.gouv.fr/bo/2024/Hebdo24/MENE2413934A"
 remplace = "le programme d'EMC de 2015 (ajusté en 2018 et 2020)"
@@ -159,9 +159,9 @@ id = "c2-francais-2024"
 titre = "Français cycle 2 (2024)"
 cycle = 2
 discipline = "Français"
-reference = "Programme de français du cycle des apprentissages fondamentaux"
+reference = "Arrêté du 22 octobre 2024 (JO du 25 octobre 2024), NOR MENE2415135A : programme de français du cycle 2"
 bo = "BO n° 41 du 31 octobre 2024"
-lien = "https://www.education.gouv.fr/bo/2024/Hebdo41"
+lien = "https://www.education.gouv.fr/bo/2024/Hebdo41/MENE2415135A"
 remplace = "la partie français du programme de 2015 ajusté en 2020"
 application = [{ niveaux = ["CP", "CE1", "CE2"], date = 2025-09-01 }]
 resume = """
@@ -172,7 +172,7 @@ et de textes) et l'**étude de la langue** (vocabulaire, grammaire, orthographe)
 explicite et progressif, avec un entraînement quotidien à la lecture à voix haute.
 """
 points = [
-  "Lecture : correspondances graphèmes-phonèmes au CP, automatisation du décodage et fluence (repères de l'ordre de 50 mots lus par minute en fin de CP, 70 en fin de CE1, 90 en fin de CE2).",
+  "Lecture : correspondances graphèmes-phonèmes au CP, automatisation du décodage et fluence. Repères nationaux de fluence utilisés par les évaluations Repères : environ 50 mots lus correctement par minute en fin de CP, 70 en fin de CE1 et 90 en fin de CE2 (source : [fiche « Lire à voix haute un texte » des évaluations Repères CE2, ministère de l'Éducation nationale](https://www.education.gouv.fr/sites/default/files/document/fiche-evaluation-reperes-ce2-lire-voix-haute-un-texte-519492.pdf) ; ce sont des repères, pas des attendus du programme).",
   "Écriture : geste soigné, copie sans erreur, phrases complètes rédigées par l'élève (la circulaire de rentrée 2026 déconseille les textes à trous).",
   "Vocabulaire : apprentissage régulier et structuré de mots nouveaux, réutilisés à l'oral et à l'écrit.",
 ]
@@ -183,20 +183,20 @@ id = "c2-maths-2024"
 titre = "Mathématiques cycle 2 (2024)"
 cycle = 2
 discipline = "Mathématiques"
-reference = "Programme de mathématiques du cycle des apprentissages fondamentaux"
+reference = "Arrêté du 22 octobre 2024 (JO du 25 octobre 2024), NOR MENE2415135A : programme de mathématiques du cycle 2"
 bo = "BO n° 41 du 31 octobre 2024"
-lien = "https://www.education.gouv.fr/bo/2024/Hebdo41"
+lien = "https://www.education.gouv.fr/bo/2024/Hebdo41/MENE2415135A"
 remplace = "la partie mathématiques du programme de 2015 ajusté en 2020"
 application = [{ niveaux = ["CP", "CE1", "CE2"], date = 2025-09-01 }]
 resume = """
 Programme écrit année par année, avec des repères de progression par période. Domaines : **nombres et calcul**,
 **résolution de problèmes**, **grandeurs et mesures**, **espace et géométrie**, **organisation et gestion de
-données**. Il insiste sur les **automatismes** (faits numériques mémorisés, calcul mental quotidien) avec des
-objectifs de fluence chiffrés, sur la résolution de problèmes travaillée chaque semaine, et introduit les
+données**. Il insiste sur les **automatismes** (faits numériques mémorisés, calcul mental quotidien),
+sur la résolution de problèmes travaillée chaque semaine, et introduit les
 **fractions dès le CE1** (fractions d'un tout, puis égalités simples comme 5/10 = 1/2 au CE2).
 """
 points = [
-  "Tables de multiplication connues dans les deux sens, avec des objectifs de vitesse (par exemple 8 égalités en une minute en fin de CE1).",
+  "Tables de multiplication mémorisées et utilisées dans les deux sens (« combien de fois 4 dans 28 ? ») ; faits numériques entraînés chaque jour en calcul mental.",
   "Problèmes en une puis deux étapes, modélisés par des schémas (barres, boîtes).",
   "Manipulation systématique : cubes, bandes, monnaie, règle graduée.",
 ]
@@ -305,9 +305,9 @@ id = "c2-qlm-2020"
 titre = "Questionner le monde (2015, ajusté en 2020)"
 cycle = 2
 discipline = "Sciences / Questionner le monde"
-reference = "Programme du cycle 2, arrêté du 9 novembre 2015 modifié"
+reference = "Programme du cycle 2, arrêté du 9 novembre 2015 modifié par l'arrêté du 17 juillet 2020, NOR MENE2018714A"
 bo = "BO n° 31 du 30 juillet 2020 (version ajustée)"
-lien = "https://www.education.gouv.fr/programmes-et-horaires-l-ecole-elementaire-9011"
+lien = "https://www.education.gouv.fr/bo/20/Hebdo31/MENE2018714A.htm"
 application = [{ niveaux = ["CP", "CE1", "CE2"], date = 2016-09-01 }]
 fin = [
   { niveaux = ["CP"], date = 2026-09-01 },
@@ -326,9 +326,9 @@ id = "c2-eps-2020"
 titre = "EPS cycle 2 (2015, ajusté en 2020)"
 cycle = 2
 discipline = "EPS"
-reference = "Programme du cycle 2, arrêté du 9 novembre 2015 modifié"
+reference = "Programme du cycle 2, arrêté du 9 novembre 2015 modifié par l'arrêté du 17 juillet 2020, NOR MENE2018714A"
 bo = "BO n° 31 du 30 juillet 2020 (version ajustée)"
-lien = "https://www.education.gouv.fr/programmes-et-horaires-l-ecole-elementaire-9011"
+lien = "https://www.education.gouv.fr/bo/20/Hebdo31/MENE2018714A.htm"
 application = [{ niveaux = ["CP", "CE1", "CE2"], date = 2016-09-01 }]
 fin = [
   { niveaux = ["CP"], date = 2026-09-01 },
@@ -346,9 +346,9 @@ id = "c2-lver-2020"
 titre = "Langues vivantes cycle 2 (2015, ajusté en 2020)"
 cycle = 2
 discipline = "Langues vivantes"
-reference = "Programme du cycle 2, arrêté du 9 novembre 2015 modifié"
+reference = "Programme du cycle 2, arrêté du 9 novembre 2015 modifié par l'arrêté du 17 juillet 2020, NOR MENE2018714A"
 bo = "BO n° 31 du 30 juillet 2020 (version ajustée)"
-lien = "https://www.education.gouv.fr/programmes-et-horaires-l-ecole-elementaire-9011"
+lien = "https://www.education.gouv.fr/bo/20/Hebdo31/MENE2018714A.htm"
 application = [{ niveaux = ["CP", "CE1", "CE2"], date = 2016-09-01 }]
 fin = [
   { niveaux = ["CP"], date = 2026-09-01 },
@@ -365,9 +365,9 @@ id = "c2-francais-maths-2020"
 titre = "Français et mathématiques cycle 2 (2015, ajusté en 2020)"
 cycle = 2
 discipline = "Français et mathématiques (ancien)"
-reference = "Programme du cycle 2, arrêté du 9 novembre 2015 modifié"
+reference = "Programme du cycle 2, arrêté du 9 novembre 2015 modifié par l'arrêté du 17 juillet 2020, NOR MENE2018714A"
 bo = "BO n° 31 du 30 juillet 2020 (version ajustée)"
-lien = "https://www.education.gouv.fr/programmes-et-horaires-l-ecole-elementaire-9011"
+lien = "https://www.education.gouv.fr/bo/20/Hebdo31/MENE2018714A.htm"
 application = [{ niveaux = ["CP", "CE1", "CE2"], date = 2016-09-01 }]
 fin = [{ niveaux = ["CP", "CE1", "CE2"], date = 2025-09-01 }]
 resume = """
@@ -381,9 +381,9 @@ id = "arts-plastiques-2020"
 titre = "Arts plastiques (2015, ajusté en 2020)"
 cycle = [2, 3]
 discipline = "Arts plastiques"
-reference = "Programmes des cycles 2 et 3, arrêté du 9 novembre 2015 modifié"
+reference = "Programmes des cycles 2 et 3, arrêté du 9 novembre 2015 modifié par l'arrêté du 17 juillet 2020, NOR MENE2018714A"
 bo = "BO n° 31 du 30 juillet 2020 (version ajustée)"
-lien = "https://www.education.gouv.fr/programmes-et-horaires-l-ecole-elementaire-9011"
+lien = "https://www.education.gouv.fr/bo/20/Hebdo31/MENE2018714A.htm"
 application = [{ niveaux = ["CP", "CE1", "CE2", "CM1", "CM2"], date = 2016-09-01 }]
 resume = """
 Aucun nouveau programme annoncé dans le calendrier officiel des nouveaux programmes. Les élèves **expérimentent,
@@ -397,9 +397,9 @@ id = "education-musicale-2020"
 titre = "Éducation musicale (2015, ajusté en 2020)"
 cycle = [2, 3]
 discipline = "Éducation musicale"
-reference = "Programmes des cycles 2 et 3, arrêté du 9 novembre 2015 modifié"
+reference = "Programmes des cycles 2 et 3, arrêté du 9 novembre 2015 modifié par l'arrêté du 17 juillet 2020, NOR MENE2018714A"
 bo = "BO n° 31 du 30 juillet 2020 (version ajustée)"
-lien = "https://www.education.gouv.fr/programmes-et-horaires-l-ecole-elementaire-9011"
+lien = "https://www.education.gouv.fr/bo/20/Hebdo31/MENE2018714A.htm"
 application = [{ niveaux = ["CP", "CE1", "CE2", "CM1", "CM2"], date = 2016-09-01 }]
 resume = """
 Aucun nouveau programme annoncé. Deux pratiques complémentaires : **chanter** (répertoire varié, justesse, chant à
@@ -413,9 +413,9 @@ id = "c3-francais-2025"
 titre = "Français cycle 3 (2025)"
 cycle = 3
 discipline = "Français"
-reference = "Programme de français du cycle de consolidation"
+reference = "Arrêté du 10 avril 2025 (JO du 16 avril 2025), NOR MENE2504620A : programme de français du cycle 3"
 bo = "BO n° 16 du 17 avril 2025"
-lien = "https://www.education.gouv.fr/bo/2025/Hebdo16"
+lien = "https://www.education.gouv.fr/bo/2025/Hebdo16/MENE2504620A"
 remplace = "la partie français du programme de cycle 3 de 2015 ajusté en 2020"
 application = [
   { niveaux = ["CM1", "6e"], date = 2025-09-01 },
@@ -435,9 +435,9 @@ id = "c3-maths-2025"
 titre = "Mathématiques cycle 3 (2025)"
 cycle = 3
 discipline = "Mathématiques"
-reference = "Programme de mathématiques du cycle de consolidation"
+reference = "Arrêté du 10 avril 2025 (JO du 16 avril 2025), NOR MENE2504620A : programme de mathématiques du cycle 3"
 bo = "BO n° 16 du 17 avril 2025"
-lien = "https://www.education.gouv.fr/bo/2025/Hebdo16"
+lien = "https://www.education.gouv.fr/bo/2025/Hebdo16/MENE2504620A"
 remplace = "la partie mathématiques du programme de cycle 3 de 2015 ajusté en 2020"
 application = [
   { niveaux = ["CM1", "6e"], date = 2025-09-01 },
@@ -552,9 +552,9 @@ id = "c3-hg-2020"
 titre = "Histoire-géographie cycle 3 (2015, ajusté en 2020)"
 cycle = 3
 discipline = "Histoire-géographie"
-reference = "Programme du cycle 3, arrêté du 9 novembre 2015 modifié"
+reference = "Programme du cycle 3, arrêté du 9 novembre 2015 modifié par l'arrêté du 17 juillet 2020, NOR MENE2018714A"
 bo = "BO n° 31 du 30 juillet 2020 (version ajustée)"
-lien = "https://www.education.gouv.fr/programmes-et-horaires-l-ecole-elementaire-9011"
+lien = "https://www.education.gouv.fr/bo/20/Hebdo31/MENE2018714A.htm"
 application = [{ niveaux = ["CM1", "CM2"], date = 2016-09-01 }]
 fin = [
   { niveaux = ["CM1"], date = 2026-09-01 },
@@ -571,9 +571,9 @@ id = "c3-sciences-2023"
 titre = "Sciences et technologie cycle 3 (version 2023)"
 cycle = 3
 discipline = "Sciences et technologie"
-reference = "Programme du cycle 3 modifié"
+reference = "Arrêté du 15 juin 2023 (JO du 21 juin 2023) modifiant l'arrêté du 9 novembre 2015, NOR MENE2314101A"
 bo = "BO n° 25 du 22 juin 2023"
-lien = "https://www.education.gouv.fr/bo/2023/Hebdo25"
+lien = "https://www.education.gouv.fr/bo/2023/Hebdo25/MENE2314101A"
 application = [{ niveaux = ["CM1", "CM2"], date = 2023-09-01 }]
 fin = [
   { niveaux = ["CM1"], date = 2026-09-01 },
@@ -590,9 +590,9 @@ id = "c3-eps-2020"
 titre = "EPS cycle 3 (2015, ajusté en 2020)"
 cycle = 3
 discipline = "EPS"
-reference = "Programme du cycle 3, arrêté du 9 novembre 2015 modifié"
+reference = "Programme du cycle 3, arrêté du 9 novembre 2015 modifié par l'arrêté du 17 juillet 2020, NOR MENE2018714A"
 bo = "BO n° 31 du 30 juillet 2020 (version ajustée)"
-lien = "https://www.education.gouv.fr/programmes-et-horaires-l-ecole-elementaire-9011"
+lien = "https://www.education.gouv.fr/bo/20/Hebdo31/MENE2018714A.htm"
 application = [{ niveaux = ["CM1", "CM2"], date = 2016-09-01 }]
 fin = [
   { niveaux = ["CM1"], date = 2026-09-01 },
@@ -608,9 +608,9 @@ id = "c3-lver-2020"
 titre = "Langues vivantes cycle 3 (2015, ajusté en 2020)"
 cycle = 3
 discipline = "Langues vivantes"
-reference = "Programme du cycle 3, arrêté du 9 novembre 2015 modifié"
+reference = "Programme du cycle 3, arrêté du 9 novembre 2015 modifié par l'arrêté du 17 juillet 2020, NOR MENE2018714A"
 bo = "BO n° 31 du 30 juillet 2020 (version ajustée)"
-lien = "https://www.education.gouv.fr/programmes-et-horaires-l-ecole-elementaire-9011"
+lien = "https://www.education.gouv.fr/bo/20/Hebdo31/MENE2018714A.htm"
 application = [{ niveaux = ["CM1", "CM2"], date = 2016-09-01 }]
 fin = [
   { niveaux = ["CM1"], date = 2026-09-01 },
@@ -626,9 +626,9 @@ id = "c3-francais-maths-2020"
 titre = "Français et mathématiques cycle 3 (2015, ajusté en 2020)"
 cycle = 3
 discipline = "Français et mathématiques (ancien)"
-reference = "Programme du cycle 3, arrêté du 9 novembre 2015 modifié"
+reference = "Programme du cycle 3, arrêté du 9 novembre 2015 modifié par l'arrêté du 17 juillet 2020, NOR MENE2018714A"
 bo = "BO n° 31 du 30 juillet 2020 (version ajustée)"
-lien = "https://www.education.gouv.fr/programmes-et-horaires-l-ecole-elementaire-9011"
+lien = "https://www.education.gouv.fr/bo/20/Hebdo31/MENE2018714A.htm"
 application = [{ niveaux = ["CM1", "CM2"], date = 2016-09-01 }]
 fin = [
   { niveaux = ["CM1"], date = 2025-09-01 },

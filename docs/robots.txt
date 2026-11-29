@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://sgk-code.github.io/veille_activit-s-enseignement/sitemap.xml

@@ -105,6 +105,16 @@ MATIERES: dict[str, list[str]] = {
 DDM = "Découvrir le monde"
 EXCLURE = ["recrut", "partenaire financier", "nouveaux partenaires", "s'abonner", "abonnement", "immobilier", "black friday", "soldes",
            "code promo", "offre speciale"]
+# Exclusions communes à toutes les sources, cherchées dans le TITRE seulement (texte sans accents) : articles
+# protégés par mot de passe, actualités du blog, pages commerciales, concours.
+EXCLURE_TITRE = re.compile(
+    r"^protege\b|\bmises? a jour\b|\bjoyeux noel\b|\bbonnes? fetes\b|\bmeilleurs voeux\b|\bbonne annee\b|"
+    r"\ba petit prix\b|\bcollaboration\b|\bpartenariat\b|^(bilan du |inscription au )?concours\b|\b(bilan du|inscription au) concours\b|\bpiratee?\b|\bnouvelle deco\b|"
+    r"\bnouveau look\b|\benquete aupres\b|\bvotre avis\b|\bsondage\b|\bcoffret\b|\bboutique\b|\bpromotion\b|"
+    r"\ben vente\b|\bprecommande\b|\bnos livres\b|\bvotre commande\b|\bcommande de classe\b")
+# Vieil article republié : sa date de publication ne reflète pas sa nouveauté
+REPUBLIE = re.compile(r"\b(fais|fait|je fais) remonter|\bremonte (un|cet) (tres )?(vieil|ancien) article|"
+                      r"\barticle (initialement|deja) publie|\brepublication\b|\bvieil article\b")
 
 
 # --------------------------------------------------------------------------- outils texte
@@ -119,17 +129,50 @@ def clean_html(text: str | None) -> str:
     text = re.sub(r"<(script|style)\b.*?</\1>", " ", text or "", flags=re.S | re.I)
     text = re.sub(r"<[^>]+>", " ", text)
     text = html.unescape(html.unescape(text))
-    text = re.sub(r"(L'article|The post) .{0,200}? (est apparu en premier sur|appeared first on) .*$", "", text,
+    text = re.sub(r"(L['’]article|The post) .{0,200}? (est apparu en premier sur|appeared first on) .*$", "", text,
                   flags=re.S)
     return re.sub(r"\s+", " ", text).strip()
 
 
-def extrait(text: str, n: int = EXTRAIT) -> str:
+# Restes de WordPress et textes de boutons collés aux extraits
+_BOUTONS = re.compile(r"\s*\b(Télécharger les documents|Télécharger le document|Lire la suite|Lire plus|"
+                      r"En savoir plus|Continuer la lecture|Continue reading|Read more)\b\s*", re.I)
+_PIED_WP = re.compile(r"\s*(?:\bPlus\s+)?\b(L['’]article|Cet article|The post)\b.{0,240}?(est apparu|appeared first).*$",
+                      re.S)
+# « Plus » (bouton « lire la suite ») suivi du pied de page WordPress coupé, ou boutons de téléchargement Pass Education
+_FIN_PARASITE = re.compile(r"\s*(\bPlus\s+(L['’]article|Cet article)\b|\bVoir les fiches).*$", re.S)
+
+
+def nettoyer_extrait(text: str, titre: str | None = None) -> str:
+    """Retire les mentions automatiques des blogs (« L'article … est apparu en premier sur … », « [...] »,
+    « Lire la suite », « Plus ») et corrige la ponctuation. Avec le titre de l'article, retire aussi cette mention
+    quand elle a été coupée par la longueur maximale de l'extrait."""
+    text = re.sub(r"\s+", " ", text or "").strip()
+    tronque = text.endswith("…")
+    text = _PIED_WP.sub("", text).strip()
+    text = _FIN_PARASITE.sub("", text).strip()
+    if tronque:  # pied de page coupé par la longueur maximale : « … Cet article Exercices en… »
+        text = re.sub(r"(?<=\S)\s+(L['’]article|Cet article)(\s+\S+){0,5}…$", "", text).strip()
+    if titre:
+        debut = re.escape(re.sub(r"\s+", " ", titre).strip()[:25])
+        text = re.sub(r"\s*(?:\bPlus\s+)?\b(L['’]article|Cet article|The post) " + debut + r".*$", "", text, flags=re.S).strip()
+    text = _BOUTONS.sub(" ", text)
+    text = re.sub(r"\s*\[(\.\.\.|…)\]\s*", "… ", text)
+    text = re.sub(r"\s+([,.;:!?)])", lambda m: m.group(1) if m.group(1) in ",.)" else " " + m.group(1), text)
+    text = re.sub(r"\s*\bPlus$", "", text).strip()
+    text = re.sub(r"(…\s*)+$", "…", text).strip()
+    if tronque and text and not text.endswith(("…", ".", "!", "?", "»")):
+        text = text.rstrip(",;:.-–") + "…"
+    if re.search(r"pas d['’]extrait,? car cette publication est prot[ée]g[ée]e", text, re.I):
+        return ""
+    return text
+
+
+def extrait(text: str, n: int = EXTRAIT, titre: str | None = None) -> str:
     text = clean_html(text)
-    if len(text) <= n:
-        return text
-    cut = text[:n].rsplit(" ", 1)[0].rstrip(",;:.-–")
-    return cut + "…"
+    if len(text) > n:
+        text = text[:n].rsplit(" ", 1)[0].rstrip(",;:.-–") + "…"
+    return nettoyer_extrait(text, titre)
 
 
 def _date(value: str | None) -> str | None:
@@ -233,7 +276,10 @@ def classer(item: dict, source: dict) -> dict | None:
     t = norm(full)
     if any(norm(w) in t for w in EXCLURE + list(source.get("exclure", []))):
         return None
-    niveaux = niveaux_de(head) or niveaux_de(full)
+    if EXCLURE_TITRE.search(norm(item["titre"])):
+        return None
+    # le niveau écrit dans le titre prime sur les catégories du blog (« Cycle 3 » rangé à côté de « CE2 »)
+    niveaux = niveaux_de(item["titre"]) or niveaux_de(head) or niveaux_de(full)
     if not niveaux and _SECONDAIRE.search(norm(head)):
         return None  # article qui ne vise que le collège ou le lycée
     # sans niveau dans l'article : on ne devine le cycle que si le site ne s'adresse qu'à un seul cycle
@@ -244,7 +290,12 @@ def classer(item: dict, source: dict) -> dict | None:
     if (cycles and set(cycles) <= {1, 2} and DDM not in matieres
             and {"Sciences", "Histoire-géographie"} & set(matieres)):
         matieres = matieres + [DDM]
-    return {**item, "niveaux": niveaux, "cycles": cycles, "cycle_estime": not niveaux, "matieres": matieres}
+    out = {**item, "niveaux": niveaux, "cycles": cycles, "cycle_estime": not niveaux, "matieres": matieres}
+    if REPUBLIE.search(t):
+        out["republie"] = True
+    else:
+        out.pop("republie", None)
+    return out
 
 
 # --------------------------------------------------------------------------- stockage
@@ -340,7 +391,7 @@ def collect(sources: list[dict], today: str, fetcher=fetch, log=print, historiqu
             c = classer(it, s)
             if c is None:
                 continue
-            c.update(source=s["nom"], site=s["site"], extrait=extrait(it.get("resume", "")))
+            c.update(source=s["nom"], site=s["site"], extrait=extrait(it.get("resume", ""), titre=it["titre"]))
             for k in ("resume", "liens"):
                 c.pop(k, None)
             found.append(c)
@@ -516,6 +567,7 @@ def run(today: str | None = None, save: bool = True, store_path: Path = STORE, s
         c = classer({**it, "resume": it.get("extrait", "")}, src)
         if c is not None:
             c.pop("resume", None)
+            c["extrait"] = nettoyer_extrait(c.get("extrait", ""), c["titre"])
             kept.append(c)
     store["items"] = kept
     new = merge(store, found, today)

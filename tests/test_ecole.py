@@ -238,3 +238,104 @@ def test_decouvrir_le_monde():
     assert "Sciences" not in mats("Ma programmation annuelle CE1")                # programmation = progression
 
 
+
+
+# --------------------------------------------------------------------------- fiabilité et qualité (revue de novembre 2026)
+def test_nettoyage_des_extraits():
+    n = dec.nettoyer_extrait
+    assert n("Une fiche. L’article Fiche CE1 est apparu en premier sur Blog.") == "Une fiche."
+    assert n("Une fiche à imprimer… Plus L’article Fiche…") == "Une fiche à imprimer…"
+    assert n("On mesure. Voir les fichesTélécharger les documents Leçon Les…") == "On mesure."
+    assert n("Fin du texte. Cet article Exercices en…", "Exercices en numération CM1") == "Fin du texte."
+    assert n("cycle 2 , cycle 3 [...] la suite") == "cycle 2, cycle 3… la suite"
+    assert n("Il n’y a pas d’extrait, car cette publication est protégée.") == ""
+    assert n("Cet article regroupe les différentes étapes pour travailler sur son histoire et celle…") \
+        == "Cet article regroupe les différentes étapes pour travailler sur son histoire et celle…"
+
+
+def test_exclusions_communes_et_niveau_du_titre():
+    src = {"nom": "Blog", "site": "https://ex.fr", "cycles": [2, 3]}
+
+    def c(titre, cats=()):
+        return dec.classer({"titre": titre, "lien": "https://ex.fr/x", "categories": list(cats)}, src)
+
+    for titre in ("Protégé : Ressources ceintures NATHAN", "Mises à jour • Janvier 2026", "Joyeux Noël 2024",
+                  "Mon organiseur 2025/2026 à petit prix", "Inscription au concours Kili+ 2025",
+                  "Page Facebook piratée", "Nos livres et jeux dans votre commande de classe"):
+        assert c(titre) is None, titre
+    assert c("Le concours de cuisine – CE2 – Lecture/Compréhension") is not None   # titre d'un texte à lire
+    assert c("Une nuit en camping – CE2", ["Cycle 3", "CE2"])["niveaux"] == ["CE2"]
+    vieux = dec.classer({"titre": "Remplacements courts", "lien": "https://ex.fr/r", "categories": [],
+                         "resume": "Je fais remonter un très vieil article."}, src)
+    assert vieux["republie"] is True
+
+
+def test_cartes_regroupees_et_nouveautes():
+    from ecole.site import cartes, is_new
+
+    def it(titre, date, **kw):
+        return {"id": titre, "titre": titre, "lien": "https://ex.fr/" + titre, "source": "Pass", "site": "https://ex.fr",
+                "date": date, "trouve_le": TODAY, "niveaux": ["CM1"], "cycles": [3], "matieres": ["Mathématiques"],
+                "extrait": kw.pop("extrait", ""), **kw}
+
+    items = [it("Compléter une égalité – CM1 – Leçon", "2026-11-28"), it("Compléter une égalité – CM1 – Exercices", "2026-11-27"),
+             it("Les fractions", "2026-11-15"), it("Vieux", "2026-11-28", republie=True)]
+    cs = cartes(items, TODAY)
+    groupe = next(c for c in cs if c.get("v"))
+    assert groupe["t"] == "Compléter une égalité" and [v[0] for v in groupe["v"]] == ["CM1 · Leçon", "CM1 · Exercices"]
+    assert len(cs) == 3
+    assert not is_new(items[2], TODAY)            # publié il y a 14 jours
+    assert not is_new(items[3], TODAY)            # vieil article republié
+    assert is_new(items[0], TODAY)
+
+
+def test_statuts_niveau_par_niveau_et_sources():
+    from ecole.site import etat_tags, matrice, statut_texte as st
+
+    t = {"application": [{"niveaux": ["CP", "CM1"], "date": "2026-09-01"},
+                         {"niveaux": ["CE1", "CE2"], "date": "2027-09-01"}]}
+    assert st(t, TODAY) == "en-vigueur"
+    tags = etat_tags(t, TODAY)
+    assert "CP, CM1 : en vigueur" in tags and "CE1, CE2 : à venir" in tags
+    qlm = next(p for p in load_programmes() if p["id"] == "c2-qlm-2020")
+    assert "CE1, CE2 : bientôt remplacé" in etat_tags(qlm, TODAY) and "CP : remplacé" in etat_tags(qlm, TODAY)
+    groupes = [g for g, _ in matrice(load_programmes(), TODAY)]
+    assert ["CE1", "CE2"] in groupes and ["CP"] in groupes
+    assert any("ni lien" in e for e in check([], [{"id": "x", "titre": "t", "nature": "n", "reference": "r",
+                                                    "theme": "t", "resume": "r", "effet": "2020-01-01"}]))
+    textes = {t["id"]: t for t in load_textes()}
+    assert statut_texte(textes["sorties-voyages-2023"], TODAY) == "abroge"
+    assert statut_texte(textes["sorties-voyages-2024"], TODAY) == "en-vigueur"
+    assert "censurée" in textes["loi-reseaux-sociaux-2026"]["resume"]
+
+
+def test_sigles_et_page():
+    from ecole.rendu import page, sigles
+
+    h = sigles("<p>Le PAI et le PAI.</p><a href='x'>PAI</a><h2>PPMS</h2><p>PPMS</p>")
+    assert h.count("<abbr") == 2 and "<a href='x'>PAI</a>" in h and "<h2>PPMS</h2>" in h
+    p = page("T", "<p>x</p>", chemin="activites.html")
+    for attendu in ("og:image", "twitter:card", "rel='canonical'", "favicon.svg", "class='skip'", "name='description'"):
+        assert attendu in p
+
+
+def test_controle_du_site(tmp_path):
+    from ecole.controle import controler
+
+    web = tmp_path / "web.json"
+    web.write_text(json.dumps({"maj": TODAY, "sources": {"Blog": {"ok": True}}, "items": [
+        {"id": "a", "titre": "Les fractions au CE1", "lien": "https://ex.fr/f", "source": "Blog", "site": "https://ex.fr",
+         "date": "2026-11-25", "trouve_le": TODAY, "niveaux": ["CE1"], "cycles": [2], "matieres": ["Mathématiques"],
+         "extrait": "Une séquence."},
+        {"id": "b", "titre": "Un rituel", "lien": "https://ex.fr/r", "source": "Autre", "site": "https://ex2.fr",
+         "date": "2026-11-20", "trouve_le": TODAY, "niveaux": [], "cycles": [], "matieres": ["Autre"], "extrait": ""}]}),
+        encoding="utf-8")
+    docs = tmp_path / "docs"
+    build(docs, TODAY, web_path=web)
+    assert controler(docs) == []
+    for f in ("activites.json", "sitemap.xml", "robots.txt", "favicon.svg"):
+        assert (docs / f).exists()
+    data = json.loads((docs / "activites.json").read_text(encoding="utf-8"))
+    data[0]["x"] = "Texte. L’article X est apparu en premier sur Blog."
+    (docs / "activites.json").write_text(json.dumps(data), encoding="utf-8")
+    assert any("extrait à nettoyer" in p for p in controler(docs))
