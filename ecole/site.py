@@ -16,7 +16,6 @@ from datetime import date, datetime
 from pathlib import Path
 
 from .rendu import days_until, esc, fr_date, md_html, page, section, stats, tag, topbar
-from .seances import COMPETENCES, DOMAINES, check_seances, load_seances, page_fiche, page_seances
 
 ROOT = Path(__file__).resolve().parent.parent
 CONTENUS = ROOT / "contenus"
@@ -37,7 +36,8 @@ SOURCES = ("Programmes et circulaires résumés à partir des textes publiés au
            "Haut-Rhin. "
            "Les résumés ne remplacent pas les textes : vérifie toujours la version en vigueur (liens fournis).")
 # pages produites par d'anciennes versions du site, supprimées à la génération
-OBSOLETES = ["sur-le-web.html", "veille.html", "a-venir.html", "feed.xml", "activites", "rapports"]
+OBSOLETES = ["sur-le-web.html", "veille.html", "a-venir.html", "feed.xml", "activites", "rapports", "seances.html",
+             "seances"]
 
 
 def paris_today() -> str:
@@ -533,25 +533,7 @@ def prochaines_echeances(progs: list[dict], textes: list[dict], today: str, limi
     return out[:limit]
 
 
-def _seances_accueil(seances: list[dict]) -> str:
-    """Tuiles « Séances clé en main » de l'accueil : une par domaine, avec ses compétences travaillées."""
-    import re
-
-    from .decouverte import norm
-
-    tiles = []
-    for d in DOMAINES:
-        group = [s for s in seances if s["domaine"] == d]
-        if not group:
-            continue
-        comps = list(dict.fromkeys(c for c in COMPETENCES if any(s["competence_travaillee"] == c for s in group)))
-        anchor = "d-" + re.sub(r"[^a-z0-9]+", "-", norm(d)).strip("-")
-        tiles.append(f"<a class='tile' href='seances.html#{anchor}'><b>{esc(d)}</b>"
-                     f"<span>{len(group)} séances · {esc(', '.join(comps))}</span></a>")
-    return "<div class='grid3'>" + "".join(tiles) + "</div>"
-
-
-def page_accueil(progs, textes, kit: dict, today: str, web: dict, seances: list[dict] | None = None) -> str:
+def page_accueil(progs, textes, kit: dict, today: str, web: dict) -> str:
     st_t = [statut_texte(t, today) for t in textes]
     items = web.get("items", [])
     nb_prog = sum(1 for p in progs if statut_programme(p, today) in ("en-vigueur", "bientot"))
@@ -559,9 +541,8 @@ def page_accueil(progs, textes, kit: dict, today: str, web: dict, seances: list[
     body = [
         "<div class='hero'><p class='eyebrow'>Enseignant remplaçant · premier degré · Haut-Rhin</p>"
         "<h1>Classe clé en main</h1>"
-        "<p class='lead'>Des séances clé en main rangées par compétence travaillée, des activités créées par des "
-        "enseignants, trouvées automatiquement sur leurs sites et classées par cycle, les programmes en vigueur résumés "
-        f"et les circulaires à connaître. Mis à jour le {fr_date(today)}.</p>",
+        "<p class='lead'>Des activités créées par des enseignants, trouvées automatiquement sur leurs sites et classées par "
+        f"cycle, les programmes en vigueur résumés et les circulaires à connaître. Mis à jour le {fr_date(today)}.</p>",
         stats([(len(items), "activités d'enseignants"), (nb_new, "nouvelles cette semaine", "hot" if nb_new else ""),
                (nb_prog, "programmes appliqués"), (st_t.count("en-vigueur"), "textes en vigueur"),
                (st_t.count("bientot"), "bientôt obsolètes"), (st_t.count("a-venir"), "textes à venir")]) + "</div>",
@@ -570,9 +551,6 @@ def page_accueil(progs, textes, kit: dict, today: str, web: dict, seances: list[
             f"<a class='tile cy{c}' href='activites.html#c{c}'><b>{CYCLES[c][0]}</b><span>{CYCLES[c][1]} · "
             f"{sum(1 for it in items if c in it.get('cycles', []))} activités</span></a>" for c in CYCLES) + "</div>",
     ]
-    if seances:
-        body.append(section("Séances clé en main, par compétence travaillée", len(seances),
-                            "<a class='more' href='seances.html'>Toutes les séances →</a>") + _seances_accueil(seances))
     if items:
         body.append(section("Nouveau sur les sites d'enseignants", nb_new or None,
                             "<a class='more' href='activites.html'>Toutes les activités →</a>")
@@ -594,8 +572,7 @@ def page_accueil(progs, textes, kit: dict, today: str, web: dict, seances: list[
 def build(docs_dir: Path = DOCS, today: str | None = None, base: Path = CONTENUS, web_path: Path | None = None) -> dict:
     today = today or paris_today()
     progs, textes, kit = load_programmes(base), load_textes(base), load_kit(base)
-    seances = load_seances(base)
-    errors = check(progs, textes) + check_seances(seances, {p["id"] for p in progs})
+    errors = check(progs, textes)
     if errors:
         raise ValueError("Contenus invalides :\n- " + "\n- ".join(errors))
     web = load_web(web_path)
@@ -605,19 +582,11 @@ def build(docs_dir: Path = DOCS, today: str | None = None, base: Path = CONTENUS
             shutil.rmtree(p)
         elif p.exists():
             p.unlink()
-    items = web.get("items", [])
-    _write(docs_dir / "index.html", page_accueil(progs, textes, kit, today, web, seances))
-    _write(docs_dir / "seances.html", page_seances(seances, items, _footer()))
-    fiches = docs_dir / "seances"
-    if fiches.is_dir():
-        shutil.rmtree(fiches)  # fiches des séances supprimées ou renommées
-    titres = {p["id"]: p["titre"] for p in progs}
-    for s in seances:
-        _write(fiches / f"{s['id']}.html", page_fiche(s, items, titres, _footer()))
+    _write(docs_dir / "index.html", page_accueil(progs, textes, kit, today, web))
     _write(docs_dir / "activites.html", page_activites(web, today))
     _write(docs_dir / "programmes.html", page_programmes(progs, today))
     _write(docs_dir / "circulaires.html", page_circulaires(textes, today))
-    return {"activites": len(items), "seances": len(seances), "programmes": len(progs), "textes": len(textes),
+    return {"activites": len(web.get("items", [])), "programmes": len(progs), "textes": len(textes),
             "statuts": {s: sum(1 for t in textes if statut_texte(t, today) == s) for s in STATUTS}}
 
 
