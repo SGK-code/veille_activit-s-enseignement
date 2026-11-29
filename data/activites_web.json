@@ -85,6 +85,16 @@
    "ok": true,
    "articles": 20,
    "verifie": "2026-11-29"
+  },
+  "Mon école (montablo.fr)": {
+   "ok": true,
+   "articles": 37,
+   "verifie": "2026-11-29"
+  },
+  "Corneille": {
+   "ok": true,
+   "articles": 6,
+   "verifie": "2026-11-29"
   }
  },
  "items": [
@@ -501,8 +511,8 @@
     "Arts",
     "Rituels et gestion de classe"
    ],
-   "source": "Mon école",
-   "site": "https://www.monecole.fr/",
+   "source": "Mon école (montablo.fr)",
+   "site": "https://montablo.fr/",
    "extrait": "Le rituel Oeuvre d’art du jour propose de faire découvrir des œuvres d’art aux élèves en les projetant au tableau, à partir d’une sélection de plus de 200 œuvres. On choisit une œuvre, on l’observe, on la décrit, et on s’appuie sur la fiche artiste associée pour contextualiser…",
    "id": "27f15295fda96e79",
    "trouve_le": "2026-11-29"
@@ -4894,6 +4904,27 @@
    "trouve_le": "2026-11-29"
   },
   {
+   "titre": "Apprendre à lire avec Papy",
+   "lien": "https://corneille.io/apprendre-a-lire-avec-papy/",
+   "date": "2026-09-16",
+   "categories": [
+    "Edito",
+    "Non classé",
+    "Témoignage"
+   ],
+   "niveaux": [],
+   "cycles": [],
+   "cycle_estime": true,
+   "matieres": [
+    "Français"
+   ],
+   "source": "Corneille",
+   "site": "https://corneille.io/",
+   "extrait": "Apprendre à lire avec Papy Le témoignage de Bernard, ingénieur et grand-père connecté On a souvent l’image des grands-parents qui […] L’article Apprendre à lire avec Papy est apparu en premier sur Corneille .",
+   "id": "c91cb561a4e30160",
+   "trouve_le": "2026-11-29"
+  },
+  {
    "titre": "[Album] Le carré sauvage",
    "lien": "https://rallye-lecture.fr/album-le-carre-sauvage/",
    "date": "2026-09-15",
@@ -5481,6 +5512,32 @@
    "site": "https://rallye-lecture.fr/",
    "extrait": "",
    "id": "c0216ab2a77ddd30",
+   "trouve_le": "2026-11-29"
+  },
+  {
+   "titre": "Montablo.fr – Toutes les nouveautés de la rentrée 2026",
+   "lien": "https://monecole.fr/actualites/montablo-fr-toutes-les-nouveautes-de-la-rentree-2026",
+   "date": "2026-09-02",
+   "categories": [
+    "Actualités",
+    "activité interactive",
+    "classe",
+    "montablo",
+    "nouveauté",
+    "TBI",
+    "vidéoprojecteur",
+    "vpi"
+   ],
+   "niveaux": [],
+   "cycles": [],
+   "cycle_estime": true,
+   "matieres": [
+    "Rituels et gestion de classe"
+   ],
+   "source": "Mon école (montablo.fr)",
+   "site": "https://montablo.fr/",
+   "extrait": "La rentrée est là, et MonTablo.fr aussi. Pendant l’été, nous avons continué à travailler sur la plateforme pour l’enrichir, l’améliorer et surtout répondre aux nombreux retours reçus depuis le lancement de la bêta. Cette nouvelle mise à jour apporte de nouveaux outils, de…",
+   "id": "b1af20481821b99a",
    "trouve_le": "2026-11-29"
   },
   {
@@ -8200,6 +8257,33 @@
    "trouve_le": "2026-11-29"
   },
   {
+   "titre": "MonTablo.fr fait le plein de nouveautés",
+   "lien": "https://monecole.fr/actualites/montablo-fr-fait-le-plein-de-nouveautes",
+   "date": "2026-06-10",
+   "categories": [
+    "Actualités",
+    "activité interactive",
+    "montablo",
+    "outil interactif",
+    "projeter",
+    "tableau",
+    "tableau blanc",
+    "TBI",
+    "vidéoprojecteur"
+   ],
+   "niveaux": [],
+   "cycles": [],
+   "cycle_estime": true,
+   "matieres": [
+    "Fêtes et projets"
+   ],
+   "source": "Mon école (montablo.fr)",
+   "site": "https://montablo.fr/",
+   "extrait": "Depuis l’ouverture de la bêta de MonTablo, nous avons reçu énormément de retours, de besoins et d’idées nouvelles. Aujourd’hui, nous sommes donc très contents de vous présenter une nouvelle mise à jour importante de MonTablo.fr, avec 10 nouvelles activités, mais aussi plusieurs…",
+   "id": "1e72b1fc618e348c",
+   "trouve_le": "2026-11-29"
+  },
+  {
    "titre": "[Album] Je n’ai pas de frontière",
    "lien": "https://rallye-lecture.fr/album-je-nai-pas-de-frontiere/",
    "date": "2026-06-07",
@@ -8243,6 +8327,30 @@
    "site": "https://www.charivarialecole.fr/",
    "extrait": "J’utilise souvent le formidable générateur de grilles de loto de MicetF (hein ? Tu ne connais pas ? Clique ici : clic) Je vous propose donc un loto que j’utilise en fin d’année pour réviser en classe entière. Comment on joue ? Cliquez sur l’image, ou ici (clic) pour télécharger…",
    "id": "799d76763f84f35c",
+   "trouve_le": "2026-11-29"
+  },
+  {
+   "titre": "Bilan du concours kili+ 2026 – Les Petits Mythos",
+   "lien": "https://monecole.fr/actualites/bilan-du-concours-kili-2026-les-petits-mythos",
+   "date": "2026-06-05",
+   "categories": [
+    "Actualités",
+    "bilan",
+    "concours",
+    "kili",
+    "lecture",
+    "petits mythos"
+   ],
+   "niveaux": [],
+   "cycles": [],
+   "cycle_estime": true,
+   "matieres": [
+    "Français"
+   ],
+   "source": "Mon école (montablo.fr)",
+   "site": "https://montablo.fr/",
+   "extrait": "Le concours KILI+ Les petits Mythos est désormais terminé. Cet évènement, qui a embarqué près de 35 000 élèves, répartis sur de nombreux pays, a une nouvelle fois été très bien accueilli. Retrouvez ci-dessous le détail des chiffres sur le KILI. Les questionnaires restent comme…",
+   "id": "d2070d7616bd1942",
    "trouve_le": "2026-11-29"
   },
   {
@@ -8873,8 +8981,8 @@
    "matieres": [
     "Français"
    ],
-   "source": "Mon école",
-   "site": "https://www.monecole.fr/",
+   "source": "Mon école (montablo.fr)",
+   "site": "https://montablo.fr/",
    "extrait": "Du 5 mai au 4 juin 2026, le concours Kili+ propose aux élèves du CE2 à la 6ème de partir à la découverte de la mythologie en s’amusant avec la collection des Petits Mythos de Bamboo Edition.Les élèves découvriront des dizaines de planches de BD, des documentaires, des podcasts…",
    "id": "0ada861c439cb2fd",
    "trouve_le": "2026-11-29"
@@ -9269,6 +9377,26 @@
    "trouve_le": "2026-11-29"
   },
   {
+   "titre": "La charte d’utilisation : Le bon moment, le bon geste",
+   "lien": "https://corneille.io/charte-utilisation-ecrans-enfants-lecture/",
+   "date": "2026-03-17",
+   "categories": [
+    "Non classé",
+    "Pédagogique"
+   ],
+   "niveaux": [],
+   "cycles": [],
+   "cycle_estime": true,
+   "matieres": [
+    "Français"
+   ],
+   "source": "Corneille",
+   "site": "https://corneille.io/",
+   "extrait": "« Lire, Partager, Grandir ensemble » Les écrans occupent aujourd’hui une place importante dans la vie des enfants. La question n’est plus […] L’article La charte d’utilisation : Le bon moment, le bon geste est apparu en premier sur Corneille .",
+   "id": "d294aa40e7cc79b8",
+   "trouve_le": "2026-11-29"
+  },
+  {
    "titre": "CE1 • Littérature • Projet fantastique – Les monstres",
    "lien": "https://cenicienta.fr/ce1-litterature-projet-fantastique-les-monstres/",
    "date": "2026-03-14",
@@ -9525,8 +9653,8 @@
    "matieres": [
     "Rituels et gestion de classe"
    ],
-   "source": "Mon école",
-   "site": "https://www.monecole.fr/",
+   "source": "Mon école (montablo.fr)",
+   "site": "https://montablo.fr/",
    "extrait": "Après plus d’un an de conception, de tests, d’ajustements et de réflexions, nous sommes très heureux de vous annoncer le lancement officiel de MonTablo.fr. Il s’adresse à tous collègues qui ont un vidéoprojecteur en classe (ou un TBI, un TNI, un VPI, un ENI… les dénominations ne…",
    "id": "d12e90cc3d86715d",
    "trouve_le": "2026-11-29"
@@ -12597,8 +12725,8 @@
     "Français",
     "Histoire-géographie"
    ],
-   "source": "Mon école",
-   "site": "https://www.monecole.fr/",
+   "source": "Mon école (montablo.fr)",
+   "site": "https://montablo.fr/",
    "extrait": "Avec notre nouveau coffret de lecture, les élèves partent à la découverte des inventions qui ont changé notre quotidien. Le coffret contient les fiches A4 cartonnées et illustrées en couleur qui présentent 200 inventions, regroupées par thématiques afin de raconter l’histoire de…",
    "id": "fada6321dbb06ee8",
    "trouve_le": "2026-11-29"
@@ -13045,6 +13173,36 @@
    "site": "https://www.lecartabledeseverine.fr/",
    "extrait": "Si vous avez acheté mes deux ouvrages voici une programmation qui pourrait vous intéresser ! « Les apprentis lecteurs : je lis, j’écris, j’entends » Fichier photocopiable GS Lien ici« Les p’tits champions de mathématiques » Fichier photocopiable GS… Plus L’article Programmation…",
    "id": "9e85d8ae3d4db787",
+   "trouve_le": "2026-11-29"
+  },
+  {
+   "titre": "Bilan du concours kili+ 2025 – 200 inventions",
+   "lien": "https://monecole.fr/disciplines/litterature/bilan-du-concours-kili-2025-200-inventions",
+   "date": "2025-06-27",
+   "categories": [
+    "Actualités",
+    "Littérature",
+    "Rallye lecture",
+    "200 inventions",
+    "2025",
+    "concours",
+    "invention",
+    "kili",
+    "kili+",
+    "lecture",
+    "rallye",
+    "rallye-lecture"
+   ],
+   "niveaux": [],
+   "cycles": [],
+   "cycle_estime": true,
+   "matieres": [
+    "Français"
+   ],
+   "source": "Mon école (montablo.fr)",
+   "site": "https://montablo.fr/",
+   "extrait": "Le concours KILI+ 200 inventions est désormais terminé. Cet évènement, qui a embarqué près de 40 000 élèves, répartis sur de nombreux pays, a une nouvelle fois été très bien accueilli. Retrouvez ci-dessous le détail des chiffres sur le KILI. Les 70 questionnaires restent comme…",
+   "id": "4d9b7df64b34ed64",
    "trouve_le": "2026-11-29"
   },
   {
@@ -13904,8 +14062,8 @@
    "matieres": [
     "Français"
    ],
-   "source": "Mon école",
-   "site": "https://www.monecole.fr/",
+   "source": "Mon école (montablo.fr)",
+   "site": "https://montablo.fr/",
    "extrait": "Il y a quelques semaines, on vous a demandé de répondre à une enquête sur nos différents outils. Les réponses que vous y avez apportées nous ont permis d’orienter nos prochaines évolutions. Rallye-lecture.fr est le premier outil à accueillir de nombreuses nouveautés que je vais…",
    "id": "a10dd931113fc1d5",
    "trouve_le": "2026-11-29"
@@ -14195,8 +14353,8 @@
    "matieres": [
     "Français"
    ],
-   "source": "Mon école",
-   "site": "https://www.monecole.fr/",
+   "source": "Mon école (montablo.fr)",
+   "site": "https://montablo.fr/",
    "extrait": "Du lundi 26 mai au jeudi 26 juin 2025, le concours Kili+ propose aux élèves du CE1 à la 6ème de partir à la découverte des inventions qui ont changé notre quotidien.Les élèves découvriront plus de 200 inventions, regroupées par thématiques afin de raconter l’histoire de leur…",
    "id": "9a1b3216ceadb2b7",
    "trouve_le": "2026-11-29"
@@ -14796,8 +14954,8 @@
    "matieres": [
     "Mathématiques"
    ],
-   "source": "Mon école",
-   "site": "https://www.monecole.fr/",
+   "source": "Mon école (montablo.fr)",
+   "site": "https://montablo.fr/",
    "extrait": "Grande nouvelle pour les fans de Numericards et pour tous ceux qui souhaitent rendre l’apprentissage des nombres amusant et efficace : Un nouveau jeu Numericards Jusqu’à 10 000 est disponible (dans une nouvelle boite comprenant 2 jeux au lieu d’un seul. Qu’est-ce qui change dans…",
    "id": "d3591ad0854b2955",
    "trouve_le": "2026-11-29"
@@ -14898,8 +15056,8 @@
     "Français",
     "Mathématiques"
    ],
-   "source": "Mon école",
-   "site": "https://www.monecole.fr/",
+   "source": "Mon école (montablo.fr)",
+   "site": "https://montablo.fr/",
    "extrait": "Vous le savez, on aime concevoir des ressources qui répondent à vos besoins réels, et on essaie de le faire au mieux. Mais pour continuer à améliorer ces outils et les rendre encore plus pratiques et efficaces, on aimerait sonder l’usage actuel de nos outils ! Votre avis est…",
    "id": "dbb58351e85ecc4d",
    "trouve_le": "2026-11-29"
@@ -15858,8 +16016,8 @@
     "Vivre ensemble et EVAR",
     "Fêtes et projets"
    ],
-   "source": "Mon école",
-   "site": "https://www.monecole.fr/",
+   "source": "Mon école (montablo.fr)",
+   "site": "https://montablo.fr/",
    "extrait": "Nous sommes très heureux de vous annoncer ce nouveau roman qui rejoint la collection des livres dont les élèves sont les héros. Il s’agit du roman « Conte sur moi » écrit par Antoine Bombrun, professeur des écoles. Habitué à travailler avec sa classe sur nos livres dont les…",
    "id": "f1675a39b7f90593",
    "trouve_le": "2026-11-29"
@@ -16896,10 +17054,29 @@
    "matieres": [
     "Mathématiques"
    ],
-   "source": "Mon école",
-   "site": "https://www.monecole.fr/",
+   "source": "Mon école (montablo.fr)",
+   "site": "https://montablo.fr/",
    "extrait": "Vous le savez peut-être déjà, Matheros.fr permet de progresser en calcul mental en suivant le principe des ceintures de compétence. Aujourd’hui, nous vous proposons ce principe autour de la résolution de problèmes. Une nouvelle progression de 13 ceintures de compétence est…",
    "id": "4cf94a67cb5e1a6e",
+   "trouve_le": "2026-11-29"
+  },
+  {
+   "titre": "Comment développer le vocabulaire de mon enfant ?",
+   "lien": "https://corneille.io/comment-developper-le-vocabulaire-de-mon-enfant/",
+   "date": "2024-08-20",
+   "categories": [
+    "Pédagogique"
+   ],
+   "niveaux": [],
+   "cycles": [],
+   "cycle_estime": true,
+   "matieres": [
+    "Français"
+   ],
+   "source": "Corneille",
+   "site": "https://corneille.io/",
+   "extrait": "L’apprentissage du vocabulaire est indispensable pour le développement global de l’enfant. Il lui permet à la fois de communiquer aisément […] L’article Comment développer le vocabulaire de mon enfant ? est apparu en premier sur Corneille .",
+   "id": "3de1903347cb2a52",
    "trouve_le": "2026-11-29"
   },
   {
@@ -17802,6 +17979,30 @@
    "trouve_le": "2026-11-29"
   },
   {
+   "titre": "Bilan du concours kili 2024 – Tour du monde",
+   "lien": "https://monecole.fr/actualites/bilan-du-concours-kili-2024-tour-du-monde",
+   "date": "2024-06-12",
+   "categories": [
+    "Actualités",
+    "2024",
+    "bilan",
+    "kili",
+    "tour du monde"
+   ],
+   "niveaux": [],
+   "cycles": [],
+   "cycle_estime": true,
+   "matieres": [
+    "Français",
+    "Mathématiques"
+   ],
+   "source": "Mon école (montablo.fr)",
+   "site": "https://montablo.fr/",
+   "extrait": "Le concours KILI Tour du monde est désormais terminé. Cet évènement, qui a embarqué près de 50 000 élèves, répartis sur de nombreux pays, a une nouvelle fois été très bien accueilli. Retrouvez ci-dessous le détail des chiffres sur le KILI. Les 100 questionnaires autour du monde…",
+   "id": "ecf0bdc6a0dd3718",
+   "trouve_le": "2026-11-29"
+  },
+  {
    "titre": "CE1 • QLM / EMC • Leçons à manipuler “Dangers et Secours”",
    "lien": "https://cenicienta.fr/ce1-qlm-emc-lecons-a-manipuler-dangers-et-secours/",
    "date": "2024-06-02",
@@ -17869,6 +18070,31 @@
    "site": "https://www.charivarialecole.fr/",
    "extrait": "Voici aujourd'hui (août 2021) une nouvelle version des tests pour ces ceintures d'orthographe grammaticale. J'ai choisi d'évaluer l'orthographe grammaticale avec des transpositions. Donc dans chaque test, l'élève aura des phrases puis des petits textes à transposer vers le…",
    "id": "2850b7445f5f61e0",
+   "trouve_le": "2026-11-29"
+  },
+  {
+   "titre": "5 stratégies pour encourager l’apprentissage de la lecture à la maternelle",
+   "lien": "https://corneille.io/apprentissage-lecture-maternelle/",
+   "date": "2024-05-31",
+   "categories": [
+    "Non classé"
+   ],
+   "niveaux": [
+    "PS",
+    "MS",
+    "GS"
+   ],
+   "cycles": [
+    1
+   ],
+   "cycle_estime": false,
+   "matieres": [
+    "Français"
+   ],
+   "source": "Corneille",
+   "site": "https://corneille.io/",
+   "extrait": "La maternelle est un âge de découverte. L’enfant se fait des amis, s’exprime avec davantage de mots, éveille sa personnalité […] L’article 5 stratégies pour encourager l’apprentissage de la lecture à la maternelle est apparu en premier sur Corneille .",
+   "id": "6d83ef321c98a773",
    "trouve_le": "2026-11-29"
   },
   {
@@ -18403,8 +18629,8 @@
    "matieres": [
     "Français"
    ],
-   "source": "Mon école",
-   "site": "https://www.monecole.fr/",
+   "source": "Mon école (montablo.fr)",
+   "site": "https://montablo.fr/",
    "extrait": "Le site rallye-lecture.fr est très vivant, et c’est le cas depuis sa création en 2014. Vous êtes de plus en plus nombreux à organiser des rallyes en classe en l’utilisant (plus de 16 000 classes actuellement), et des centaines de questionnaires sont partagées chaque mois (plus…",
    "id": "2e0278ce35d489cd",
    "trouve_le": "2026-11-29"
@@ -18427,8 +18653,8 @@
    "matieres": [
     "Français"
    ],
-   "source": "Mon école",
-   "site": "https://www.monecole.fr/",
+   "source": "Mon école (montablo.fr)",
+   "site": "https://montablo.fr/",
    "extrait": "Du jeudi 16 mai au mardi 11 juin 2024, le concours Kili+ propose aux élèves du CE1 à la 6ème de découvrir le monde à travers la lecture de documentaires sur 50 pays, afin de découvrir leur géographie, leurs spécialités et richesses. Les documents pourront être lus (texte seul)…",
    "id": "7c995fdfdf56f23b",
    "trouve_le": "2026-11-29"
@@ -18481,6 +18707,25 @@
    "site": "https://www.laclassedesophie.fr/",
    "extrait": "Pour retravailler les notions de cycle 3 de mathématiques mais aussi de français, de sciences et d’art, nous avons décidé d’élaborer une tâche complexe sur les Jeux olympiques ! Ce vendredi, nos élèves ont eu la joie de découvrir un objectif simple : Répondre à un appel à…",
    "id": "3ac237ba6138e8f3",
+   "trouve_le": "2026-11-29"
+  },
+  {
+   "titre": "Comment tu as appris à parler",
+   "lien": "https://corneille.io/conseils-developpement-enfant/",
+   "date": "2024-03-20",
+   "categories": [
+    "Non classé"
+   ],
+   "niveaux": [],
+   "cycles": [],
+   "cycle_estime": true,
+   "matieres": [
+    "Autre"
+   ],
+   "source": "Corneille",
+   "site": "https://corneille.io/",
+   "extrait": "Bien que les enfants ne produisent généralement leur premier mot qu’à l’âge d’un an, leurs compétences langagières commencent à se […] L’article Comment tu as appris à parler est apparu en premier sur Corneille .",
+   "id": "c85b5d95813c5d3d",
    "trouve_le": "2026-11-29"
   },
   {
@@ -18929,8 +19174,8 @@
     "Langues vivantes",
     "Vivre ensemble et EVAR"
    ],
-   "source": "Mon école",
-   "site": "https://www.monecole.fr/",
+   "source": "Mon école (montablo.fr)",
+   "site": "https://montablo.fr/",
    "extrait": "EDIT DU 14/02/24 : de nouvelles leçons et de nouveaux exercices en anglais à retrouver ci-dessous Des capsules vidéos Nous avons eu beaucoup de demandes pour du contenu en anglais, et je m’y atèle puisque vous retrouverez dès à présent des leçons en vidéo à associer à vos…",
    "id": "ef5c80ef5b483b93",
    "trouve_le": "2026-11-29"
@@ -19252,8 +19497,8 @@
    "matieres": [
     "Français"
    ],
-   "source": "Mon école",
-   "site": "https://www.monecole.fr/",
+   "source": "Mon école (montablo.fr)",
+   "site": "https://montablo.fr/",
    "extrait": "L’histoire qui mène à ce rallye lecture spécial Jeux Olympiques est l’essence même de notre métier. L’été dernier, Anne-Sophie (enseignante dans le 93 depuis 15 ans) a découvert un groupe facebook sur les Jeux Olympiques à l’école. Elle y a découvert de beaux projets, mais elle…",
    "id": "c0c59f2876550ba7",
    "trouve_le": "2026-11-29"
@@ -19366,8 +19611,8 @@
    "matieres": [
     "Français"
    ],
-   "source": "Mon école",
-   "site": "https://www.monecole.fr/",
+   "source": "Mon école (montablo.fr)",
+   "site": "https://montablo.fr/",
    "extrait": "Pour la première fois, nous éditons les documentaires créés pour organiser des rallyes lecture en classe. Dans ce coffret, vous retrouverez 50 fiches cartonnées illustrées en couleur qui présentent 50 pays du monde. Les 50 fiches permettent d’organiser un rallye-lecture en…",
    "id": "66eb97683e1e276c",
    "trouve_le": "2026-11-29"
@@ -19477,8 +19722,8 @@
    "matieres": [
     "Histoire-géographie"
    ],
-   "source": "Mon école",
-   "site": "https://www.monecole.fr/",
+   "source": "Mon école (montablo.fr)",
+   "site": "https://montablo.fr/",
    "extrait": "PANORAMA est notre nouveau jeu destiné aux enfants de 7 à 12 ans qui a été entièrement fabriqué en France. Une partie dure environ 30 minutes et le jeu est jouable de 2 à 5 joueurs. But du jeu Faire le plus beau voyage et découvrir la diversité des pays du monde. Pour cela, les…",
    "id": "952014493d7bc9d1",
    "trouve_le": "2026-11-29"
@@ -20037,8 +20282,8 @@
    "matieres": [
     "Français"
    ],
-   "source": "Mon école",
-   "site": "https://www.monecole.fr/",
+   "source": "Mon école (montablo.fr)",
+   "site": "https://montablo.fr/",
    "extrait": "Voici une nouveauté qui devrait vous plaire sur Motoufo.fr ! Un module supplémentaire vient s’ajouter aux ceintures de compétences en étude de la langue : il s’agit de l’apprentissage des mots. Les mots que les élèves ne savent pas écrire sont mémorisés avec des activités sur le…",
    "id": "b60998416aa97620",
    "trouve_le": "2026-11-29"
@@ -20346,8 +20591,8 @@
    "matieres": [
     "Mathématiques"
    ],
-   "source": "Mon école",
-   "site": "https://www.monecole.fr/",
+   "source": "Mon école (montablo.fr)",
+   "site": "https://montablo.fr/",
    "extrait": "L’ADDITION CHEF ! est notre nouveau jeu de cartes destiné aux enfants de 6 à 12 ans (avec trois niveaux de jeu disponibles) qui a été entièrement pensé, conçu et fabriqué en France. Les parties sont courtes (15 minutes) et le jeu est jouable de 2 à 5 joueurs. But du jeu Inventez…",
    "id": "a0a8582c7dbd02c1",
    "trouve_le": "2026-11-29"
@@ -20476,8 +20721,8 @@
     "Mathématiques",
     "Rituels et gestion de classe"
    ],
-   "source": "Mon école",
-   "site": "https://www.monecole.fr/",
+   "source": "Mon école (montablo.fr)",
+   "site": "https://montablo.fr/",
    "extrait": "Les évaluations diagnostique existent désormais en ligne sur classe-numerique.fr. Vous pouvez ici consulter les évaluations, les copier dans vos plans de travail, supprimer un exercice, le remplacer, en ajouter = Ce que vous voulez. Découvrez-les ici :➜ CE2 – Maths – Evaluation…",
    "id": "30195d38659fd5b6",
    "trouve_le": "2026-11-29"
@@ -21788,8 +22033,8 @@
    "matieres": [
     "Français"
    ],
-   "source": "Mon école",
-   "site": "https://www.monecole.fr/",
+   "source": "Mon école (montablo.fr)",
+   "site": "https://montablo.fr/",
    "extrait": "On est en plein dans les commandes de fournitures de classe en ce début du mois de juin, et certains d’entre-vous m’ont demandé s’il était possible de commander nos livres et jeux pédagogiques dans leur commande de classe. La réponse est bien sûr oui, mais je profite de ces…",
    "id": "9db72d99cfa6b58e",
    "trouve_le": "2026-11-29"
@@ -22094,8 +22339,8 @@
     "Français",
     "Fêtes et projets"
    ],
-   "source": "Mon école",
-   "site": "https://www.monecole.fr/",
+   "source": "Mon école (montablo.fr)",
+   "site": "https://montablo.fr/",
    "extrait": "Nous sommes très fiers de vous annoncer ce nouveau projet qui rejoint la collection des livres dont les élèves sont les héros. Il s’agit du roman « L’Odyssée d’Izia » écrit et illustré par Charlène Schneider, Aka Ayleen, la maman de la Tanière de Kyban. Quel plaisir d’avoir…",
    "id": "975f1cb8b55cbf83",
    "trouve_le": "2026-11-29"
@@ -22980,8 +23225,8 @@
    "matieres": [
     "Mathématiques"
    ],
-   "source": "Mon école",
-   "site": "https://www.monecole.fr/",
+   "source": "Mon école (montablo.fr)",
+   "site": "https://montablo.fr/",
    "extrait": "La mise à jour de mars 2023 apporte quelques nouveautés sur Matheros.fr, j’espère que celles-ci vous seront utiles. Journal d’activité Notre nouvel outil Motoufo.fr a apporté son lot de nouveautés au modèle de Matheros sur lequel il repose. Petit à petit, Matheros.fr bénéficie…",
    "id": "d8066fa1533346bc",
    "trouve_le": "2026-11-29"
@@ -23873,6 +24118,31 @@
    "trouve_le": "2026-11-29"
   },
   {
+   "titre": "Bilan du concours kili 2023 – Questions pour un scientifique",
+   "lien": "https://monecole.fr/actualites/bilan-du-concours-kili-2023-questions-pour-un-scientifique",
+   "date": "2022-12-09",
+   "categories": [
+    "Actualités",
+    "2023",
+    "bilan",
+    "concours",
+    "kili",
+    "questions pour un scientifique"
+   ],
+   "niveaux": [],
+   "cycles": [],
+   "cycle_estime": true,
+   "matieres": [
+    "Français",
+    "Mathématiques"
+   ],
+   "source": "Mon école (montablo.fr)",
+   "site": "https://montablo.fr/",
+   "extrait": "Le concours KILI Questions pour un scientifique est désormais terminé. Cet évènement, qui a embarqué 1820 classes réparties sur de nombreux pays, a une nouvelle fois été très bien accueilli par les élèves. Les 100 questionnaires autour des questions scientifiques restent comme…",
+   "id": "1a3cc0ed3d86b6de",
+   "trouve_le": "2026-11-29"
+  },
+  {
    "titre": "Ajouter ou enlever un petit nombre : passer la dizaine",
    "lien": "https://lutinbazar.fr/ajouter-ou-enlever-un-petit-nombre-passer-la-dizaine/",
    "date": "2022-12-07",
@@ -24369,6 +24639,29 @@
    "trouve_le": "2026-11-29"
   },
   {
+   "titre": "Mon enfant ne lit pas encore en CP ?",
+   "lien": "https://corneille.io/il-elle-ne-lit-pas-en-cp-pas-de-panique/",
+   "date": "2022-10-13",
+   "categories": [
+    "Edito"
+   ],
+   "niveaux": [
+    "CP"
+   ],
+   "cycles": [
+    2
+   ],
+   "cycle_estime": false,
+   "matieres": [
+    "Français"
+   ],
+   "source": "Corneille",
+   "site": "https://corneille.io/",
+   "extrait": "Camille Trou, orthophoniste et ingénieure pédagogique animera le mercredi 19 octobre 2022 à 21h une petite conférence pour aider votre enfant dans l'apprentissage de la lecture et de l'écriture. L’article Mon enfant ne lit pas encore en CP ? est apparu en premier sur Corneille .",
+   "id": "02d1257762434b61",
+   "trouve_le": "2026-11-29"
+  },
+  {
    "titre": "Autour de la perte et de la mort",
    "lien": "https://www.ecoledecrevette.fr/autour-de-la-perte-et-de-la-mort/",
    "date": "2022-10-12",
@@ -24412,8 +24705,8 @@
    "matieres": [
     "Français"
    ],
-   "source": "Mon école",
-   "site": "https://www.monecole.fr/",
+   "source": "Mon école (montablo.fr)",
+   "site": "https://montablo.fr/",
    "extrait": "Du jeudi 10 novembre au jeudi 8 décembre 2022, le concours Kili propose aux élèves du CM1 à la 6ème de découvrir les réponses des spécialistes à des questions d’enfants : chercheurs, docteurs, universitaires… dans tous les domaines. Après chaque lecture, les élèves répondront à…",
    "id": "c79f0ce352d42cba",
    "trouve_le": "2026-11-29"
@@ -24563,8 +24856,8 @@
    "matieres": [
     "Français"
    ],
-   "source": "Mon école",
-   "site": "https://www.monecole.fr/",
+   "source": "Mon école (montablo.fr)",
+   "site": "https://montablo.fr/",
    "extrait": "Quel plaisir de vous annoncer la sortie, ce mercredi 5 octobre, de Motoufo.fr notre nouvel outil. Son objectif : aider les élèves à écrire sans erreur. Comme son prédécesseur en calcul mental (matheros.fr), il est construit selon le principe des ceintures de compétences en…",
    "id": "d1c4323f707da411",
    "trouve_le": "2026-11-29"
@@ -24885,8 +25178,8 @@
     "Français",
     "Mathématiques"
    ],
-   "source": "Mon école",
-   "site": "https://www.monecole.fr/",
+   "source": "Mon école (montablo.fr)",
+   "site": "https://montablo.fr/",
    "extrait": "Demandé par certains, un document pour présenter aux parents Le Petit Bureau de monecole, Rallye-lecture.fr, classe-numerique.fr ou bien Matheros.fr Cela présente le site en 2 phrases et donne surtout la méthode de connexion pour que les parents puissent aider leurs enfants pour…",
    "id": "0931a47012a06c50",
    "trouve_le": "2026-11-29"
@@ -26312,8 +26605,8 @@
    "matieres": [
     "Rituels et gestion de classe"
    ],
-   "source": "Mon école",
-   "site": "https://www.monecole.fr/",
+   "source": "Mon école (montablo.fr)",
+   "site": "https://montablo.fr/",
    "extrait": "Dès que je mets les pieds chez un(e) collègue, je tombe sur un petit truc, même pas grand chose, qu’il met en place dans sa classe et qui fonctionne bien avec les élèves. Un fonctionnement particulier, un petit rituel, une manière de faire, de présenter… Si seulement certains…",
    "id": "3107b462d08fbc30",
    "trouve_le": "2026-11-29"
@@ -26349,6 +26642,30 @@
    "site": "https://taniere-de-kyban.fr/",
    "extrait": "\"Réussir en conjugaison CM1-CM2\" est une méthode assez simple à mettre en œuvre, modulable et adaptable, associant conjugaison horizontale et traditionnelle, cartes mentales et leçons à manipuler et proposant de très nombreux entrainements (différenciés), de sorte que tous les…",
    "id": "b0b7446afe9aa624",
+   "trouve_le": "2026-11-29"
+  },
+  {
+   "titre": "Bilan du concours Kili 2022 – Les P’tites Poules",
+   "lien": "https://monecole.fr/disciplines/litterature/bilan-du-concours-kili-2022-les-ptites-poules",
+   "date": "2022-06-17",
+   "categories": [
+    "Actualités",
+    "Littérature",
+    "Rallye lecture",
+    "bilan",
+    "concours kili",
+    "P'tites Poules"
+   ],
+   "niveaux": [],
+   "cycles": [],
+   "cycle_estime": true,
+   "matieres": [
+    "Français"
+   ],
+   "source": "Mon école (montablo.fr)",
+   "site": "https://montablo.fr/",
+   "extrait": "Le concours KILI spécial P’tites Poules est désormais terminé. Cet évènement, qui a embarqué 1918 classes réparties sur de nombreux pays, a une nouvelle fois été très bien accueilli par les élèves. De magnifiques albums de la collection des P’tites Poules étaient mis à…",
+   "id": "69a5767bc5ab1871",
    "trouve_le": "2026-11-29"
   },
   {
@@ -26437,8 +26754,8 @@
    "matieres": [
     "Français"
    ],
-   "source": "Mon école",
-   "site": "https://www.monecole.fr/",
+   "source": "Mon école (montablo.fr)",
+   "site": "https://montablo.fr/",
    "extrait": "Quel plaisir de vous annoncer notre nouvel album C’est pas moi ! Cet album a été écrit par Gaëtan Serra, professeur des écoles, et illustré par Mélie Lychee. Il s’adresse aux enfants à partir de 4 ans, pourtant mes enfants le lisent et le relisent en boucle à 8 et 10 ans. “Non…",
    "id": "6865fa52ff10f2c8",
    "trouve_le": "2026-11-29"
@@ -26862,8 +27179,8 @@
     "Mathématiques",
     "Fêtes et projets"
    ],
-   "source": "Mon école",
-   "site": "https://www.monecole.fr/",
+   "source": "Mon école (montablo.fr)",
+   "site": "https://montablo.fr/",
    "extrait": "Escape game numérique en classe : une aventure collective clé en main. Nous n’avons pas résisté à la tentation de créer nos propres escape game pour l’école. Depuis plusieurs années, nous réfléchissions à la meilleure façon de proposer une activité en classe entière qui soit…",
    "id": "e0037dad9bfd3e7b",
    "trouve_le": "2026-11-29"
@@ -27084,8 +27401,8 @@
    "matieres": [
     "Français"
    ],
-   "source": "Mon école",
-   "site": "https://www.monecole.fr/",
+   "source": "Mon école (montablo.fr)",
+   "site": "https://montablo.fr/",
    "extrait": "Du lundi 23 mai au jeudi 16 juin 2022, le concours Kili propose aux élèves du CP au CE2 de partir à la découverte des P’tites Poules à travers 9 albums à lire en ligne (un autre concours pour les CM sera organisé à l’occasion de la fête de la science en octobre 2022). Ces albums…",
    "id": "10652f1a97dd83ca",
    "trouve_le": "2026-11-29"
@@ -27208,8 +27525,8 @@
    "matieres": [
     "Français"
    ],
-   "source": "Mon école",
-   "site": "https://www.monecole.fr/",
+   "source": "Mon école (montablo.fr)",
+   "site": "https://montablo.fr/",
    "extrait": "Voici SOS FUTUR, le nouveau roman de la collection « dont les élèves sont les héros » s’adressant aux élèves de cycle 3. Nous avons eu le plaisir de travailler avec Mélanie Pouëssel, Melimelune pour les connaisseurs, qui a écrit une merveilleuse histoire et une séquence clé en…",
    "id": "87f0a94a5ead97d3",
    "trouve_le": "2026-11-29"
@@ -28471,6 +28788,27 @@
     3
    ],
    "ajoute_le": "2026-11-29"
+  },
+  {
+   "nom": "Mon école (montablo.fr)",
+   "site": "https://montablo.fr/",
+   "flux": "https://monecole.fr/feed",
+   "cycles": [
+    1,
+    2,
+    3
+   ],
+   "ajoute_le": "2026-11-29"
+  },
+  {
+   "nom": "Corneille",
+   "site": "https://corneille.io/",
+   "flux": "https://corneille.io/feed/",
+   "cycles": [
+    1,
+    2
+   ],
+   "ajoute_le": "2026-11-29"
   }
  ],
  "historique": {
@@ -28491,7 +28829,9 @@
   "Rallye lecture en ligne": "2026-11-29",
   "Nouveautés": "2026-11-29",
   "Clic ! Ma Classe": "2026-11-29",
-  "La tanière de Kyban": "2026-11-29"
+  "La tanière de Kyban": "2026-11-29",
+  "Mon école (montablo.fr)": "2026-11-29",
+  "Corneille": "2026-11-29"
  },
  "rejetes": {
   "ekladata.com": {
@@ -28575,6 +28915,98 @@
    "raison": "aucun flux RSS trouvé"
   },
   "chtite-fee.com": {
+   "le": "2026-11-29",
+   "raison": "aucun flux RSS trouvé"
+  },
+  "fonts.googleapis.com": {
+   "le": "2026-11-29",
+   "raison": "aucun flux RSS trouvé"
+  },
+  "gmpg.org": {
+   "le": "2026-11-29",
+   "raison": "aucun flux RSS trouvé"
+  },
+  "monassiette-maplanete.fr": {
+   "le": "2026-11-29",
+   "raison": "pas d'article depuis un an"
+  },
+  "gmf.fr": {
+   "le": "2026-11-29",
+   "raison": "aucun flux RSS trouvé"
+  },
+  "page-educ.fr": {
+   "le": "2026-11-29",
+   "raison": "aucun flux RSS trouvé"
+  },
+  "citoyens.citeo.com": {
+   "le": "2026-11-29",
+   "raison": "peu d'articles pédagogiques pour l'école"
+  },
+  "etwinning.fr": {
+   "le": "2026-11-29",
+   "raison": "aucun flux RSS trouvé"
+  },
+  "cdn.pass-education.fr": {
+   "le": "2026-11-29",
+   "raison": "aucun flux RSS trouvé"
+  },
+  "clubciteo.com": {
+   "le": "2026-11-29",
+   "raison": "aucun flux RSS trouvé"
+  },
+  "mieuxenseigner.fr": {
+   "le": "2026-11-29",
+   "raison": "aucun flux RSS trouvé"
+  },
+  "rs-education.fr": {
+   "le": "2026-11-29",
+   "raison": "aucun flux RSS trouvé"
+  },
+  "framaforms.org": {
+   "le": "2026-11-29",
+   "raison": "aucun flux RSS trouvé"
+  },
+  "nathan.fr": {
+   "le": "2026-11-29",
+   "raison": "aucun flux RSS trouvé"
+  },
+  "creadop.com": {
+   "le": "2026-11-29",
+   "raison": "aucun flux RSS trouvé"
+  },
+  "digipad.app": {
+   "le": "2026-11-29",
+   "raison": "aucun flux RSS trouvé"
+  },
+  "jeanboyault.fr": {
+   "le": "2026-11-29",
+   "raison": "pas d'article depuis un an"
+  },
+  "podeduc.apps.education.fr": {
+   "le": "2026-11-29",
+   "raison": "aucun flux RSS trouvé"
+  },
+  "sejours-educatifs.org": {
+   "le": "2026-11-29",
+   "raison": "aucun flux RSS trouvé"
+  },
+  "v2.citeo.com": {
+   "le": "2026-11-29",
+   "raison": "peu d'articles pédagogiques pour l'école"
+  },
+  "biblioboost.net": {
+   "le": "2026-11-29",
+   "raison": "aucun flux RSS trouvé"
+  },
+  "caz.sortilab.fr": {
+   "le": "2026-11-29",
+   "raison": "aucun flux RSS trouvé"
+  },
+  "i0.wp.com": {
+   "le": "2026-11-29",
+   "raison": "aucun flux RSS trouvé"
+  },
+  "mathkang.org": {
    "le": "2026-11-29",
    "raison": "aucun flux RSS trouvé"
   }
