@@ -75,8 +75,15 @@ MATIERES: dict[str, list[str]] = {
                       "nombre", "addition", "soustraction", "multiplication", "division", "tables", "monnaie",
                       "aire", "perimetre", "proportionnalite", "automatisme", "denombr"],
     "Sciences": ["science", "vivant", "matiere", "electricite", "energie", "corps humain", "animaux", "plante",
-                 "experience", "technologie", "meteo", "astronomie", "ecosysteme", "questionner le monde", "qlm",
-                 "ddm", "decouverte du monde", "explorer le monde", "programmation", "scratch", "robot"],
+                 "experience", "technologie", "meteo", "astronomie", "ecosysteme", "codage", "scratch", "robot"],
+    # « Découvrir le monde » : Explorer le monde (maternelle) et Questionner le monde (CP-CE2). Toute activité de
+    # sciences ou d'histoire-géographie des cycles 1 et 2 y est aussi rangée (voir classer).
+    "Découvrir le monde": ["decouvrir le monde", "decouverte du monde", "ddm", "questionner le monde", "qlm",
+                           "explorer le monde", "se reperer dans le temps", "se reperer dans l'espace",
+                           "espace et temps", "temps qui passe", "jours de la semaine", "saisons", "cinq sens",
+                           "5 sens", "tour du monde", "pays du monde", "enfants du monde", "continent",
+                           "monde du vivant", "monde des objets", "elevage", "plantation", "aimant",
+                           "flotte ou coule", "etats de l'eau"],
     "Histoire-géographie": ["histoire", "geographie", "prehistoire", "moyen age", "moyen-age", "revolution",
                             "guerre", "frise", "paysage", "peuplement", "antiquite", "romain", "gaule", "roi",
                             "carte de france", "planisphere", "se reperer dans le temps", "foyers de peuplement"],
@@ -95,6 +102,7 @@ MATIERES: dict[str, list[str]] = {
     "Fêtes et projets": ["noel", "avent", "halloween", "paques", "carnaval", "galette", "fete des meres",
                          "fete des peres", "projet", "escape game", "defi"],
 }
+DDM = "Découvrir le monde"
 EXCLURE = ["recrut", "partenaire financier", "nouveaux partenaires", "s'abonner", "abonnement", "immobilier", "black friday", "soldes",
            "code promo", "offre speciale"]
 
@@ -232,6 +240,10 @@ def classer(item: dict, source: dict) -> dict | None:
     src_cycles = list(source.get("cycles") or [])
     cycles = sorted({CYCLE_DE[n] for n in niveaux}) or (src_cycles if len(src_cycles) == 1 else [])
     matieres = matieres_de(head) or matieres_de(full) or ["Autre"]
+    # en cycles 1 et 2, les sciences et l'histoire-géographie relèvent de « Découvrir le monde »
+    if (cycles and set(cycles) <= {1, 2} and DDM not in matieres
+            and {"Sciences", "Histoire-géographie"} & set(matieres)):
+        matieres = matieres + [DDM]
     return {**item, "niveaux": niveaux, "cycles": cycles, "cycle_estime": not niveaux, "matieres": matieres}
 
 

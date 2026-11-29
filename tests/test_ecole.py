@@ -4,7 +4,9 @@ from __future__ import annotations
 import json
 
 from ecole import decouverte as dec
-from ecole.site import build, check, etat_niveau, load_programmes, load_textes, statut_programme, statut_texte
+from ecole.seances import COMPETENCES, DOMAINES, check_seances, liees, load_seances
+from ecole.site import (CONTENUS, build, check, etat_niveau, load_programmes, load_textes, statut_programme,
+                        statut_texte)
 
 TODAY = "2026-11-29"
 
@@ -220,3 +222,67 @@ def test_build_site(tmp_path):
     assert "découvert le" in act and "Répartition par matière" in act
     circ = (docs / "circulaires.html").read_text(encoding="utf-8")
     assert "Bientôt obsolète" in circ and "brigade départementale" in circ and "Bas-Rhin" not in circ
+
+
+# --------------------------------------------------------------------------- découvrir le monde et séances
+def test_decouvrir_le_monde():
+    src = {"nom": "Blog", "site": "https://ex.fr", "cycles": [1, 2, 3]}
+
+    def mats(titre: str) -> list[str]:
+        return dec.classer({"titre": titre, "lien": "https://ex.fr/x", "categories": []}, src)["matieres"]
+
+    assert "Découvrir le monde" in mats("QLM CE1 : le cycle de vie de la grenouille")
+    assert "Découvrir le monde" in mats("Les saisons en moyenne section")
+    assert "Découvrir le monde" in mats("Les animaux de la ferme GS")              # sciences en cycle 1
+    assert "Découvrir le monde" in mats("Rituel tour du monde au CM2")             # mot-clé explicite
+    assert "Découvrir le monde" not in mats("Le corps humain au CM1")             # sciences de cycle 3
+    assert "Sciences" not in mats("Ma programmation annuelle CE1")                # programmation = progression
+
+
+def test_seances_valides_et_classees_par_competence():
+    seances = load_seances(CONTENUS)
+    progs = {p["id"] for p in load_programmes()}
+    assert check_seances(seances, progs) == []
+    assert len(seances) >= 130
+    assert {s["domaine"] for s in seances} <= set(DOMAINES)
+    ddm = [s for s in seances if s["domaine"] == "Découvrir le monde"]
+    assert {s["cycle"] for s in ddm} == {1, 2} and len(ddm) >= 20
+    assert {s["competence_travaillee"] for s in ddm} == {
+        c for c, (d, _) in COMPETENCES.items() if d == "Découvrir le monde"}
+    bad = [{**seances[0], "competence_travaillee": "Calculer"}, {**seances[0], "niveaux": ["CM2"]}]
+    errors = check_seances(bad, progs)
+    assert any("relève du domaine" in e for e in errors) and any("hors du cycle" in e for e in errors)
+
+
+def test_activites_liees_a_une_seance():
+    seance = {"id": "s", "titre": "Le glaçon qui disparaît", "cycle": 2, "niveaux": ["CE1"],
+              "domaine": "Découvrir le monde", "competence_travaillee": "Explorer la matière et les objets"}
+
+    def item(titre, cycles, matieres, date="2026-01-01"):
+        return {"titre": titre, "cycles": cycles, "matieres": matieres, "niveaux": [], "date": date}
+
+    items = [item("Les états de l'eau", [2], ["Sciences"]),
+             item("Fabriquer des glaçons colorés", [2], ["Découvrir le monde"], "2020-01-01"),
+             item("Décos à l'eau", [2], ["Arts"]),                  # pas le bon domaine
+             item("L'eau en maternelle", [1], ["Sciences"])]        # pas le bon cycle
+    assert [i["titre"] for i in liees(seance, items)] == ["Fabriquer des glaçons colorés", "Les états de l'eau"]
+
+
+def test_build_seances(tmp_path):
+    web = tmp_path / "web.json"
+    web.write_text(json.dumps({"maj": TODAY, "sources": {}, "items": [
+        {"id": "a", "titre": "QLM : de quoi la graine a besoin", "lien": "https://ex.fr/g", "source": "Blog",
+         "site": "https://ex.fr", "date": "2026-11-25", "trouve_le": TODAY, "niveaux": ["CE1"], "cycles": [2],
+         "matieres": ["Sciences", "Découvrir le monde"], "extrait": ""}]}), encoding="utf-8")
+    docs = tmp_path / "docs"
+    (docs / "seances").mkdir(parents=True)
+    (docs / "seances" / "ancienne-fiche.html").write_text("x", encoding="utf-8")
+    res = build(docs, TODAY, web_path=web)
+    assert res["seances"] >= 130
+    assert not (docs / "seances" / "ancienne-fiche.html").exists()
+    page = (docs / "seances.html").read_text(encoding="utf-8")
+    assert "Découvrir le monde" in page and "Se repérer dans le temps" in page and "Calculer" in page
+    fiche = (docs / "seances" / "c2-germination.html").read_text(encoding="utf-8")
+    assert "Compétence travaillée" in fiche and "QLM : de quoi la graine a besoin" in fiche
+    home = (docs / "index.html").read_text(encoding="utf-8")
+    assert "seances.html#d-decouvrir-le-monde" in home

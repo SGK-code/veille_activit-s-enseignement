@@ -98,6 +98,9 @@ border-radius:12px;padding:16px 18px;text-decoration:none;color:var(--fg)}
 .card.st-en-vigueur{border-left-color:var(--cre)}.card.st-bientot{border-left-color:var(--soon-line)}
 .card.st-a-venir{border-left-color:var(--accent)}.card.st-abroge{border-left-color:var(--line)}
 h3.dom{font-size:.8rem;text-transform:uppercase;letter-spacing:.07em;color:var(--muted);margin:1.6rem 0 .2rem}
+h3.dom .count{font-size:.72rem;font-weight:700;background:var(--chip);color:var(--muted);border-radius:99px;padding:1px 8px;
+margin-left:6px;letter-spacing:0}
+.card.seance h3 a{color:var(--fg)}.card.seance h3 a:hover{color:var(--accent)}
 .comp{margin:.1rem 0 0}
 .fiche h4,.prog h4{font-size:.76rem;text-transform:uppercase;letter-spacing:.07em;color:var(--muted);margin:1.1rem 0 .3rem}
 .fiche ol,.fiche ul,.prog ul{padding-left:22px;margin:.2rem 0}.fiche li,.prog li{margin:.3rem 0}
@@ -183,7 +186,7 @@ def stats(items: list[tuple]) -> str:
     return f"<div class='stats'>{''.join(cells)}</div>"
 
 
-NAV = [("index.html", "Accueil", "home"), ("activites.html", "Activités", "act"),
+NAV = [("index.html", "Accueil", "home"), ("seances.html", "Séances", "seances"), ("activites.html", "Activités", "act"),
        ("programmes.html", "Programmes", "prog"), ("circulaires.html", "Circulaires", "circ")]
 
 

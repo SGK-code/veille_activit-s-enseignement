@@ -417,7 +417,8 @@
    "matieres": [
     "Français",
     "Sciences",
-    "Rituels et gestion de classe"
+    "Rituels et gestion de classe",
+    "Découvrir le monde"
    ],
    "source": "Prim à bord (Éduscol, numérique au primaire)",
    "site": "https://primabord.eduscol.education.fr/",
@@ -935,7 +936,7 @@
    ],
    "cycle_estime": false,
    "matieres": [
-    "Français"
+    "Autre"
    ],
    "source": "Cenicienta",
    "site": "https://cenicienta.fr/",
@@ -1261,7 +1262,8 @@
    ],
    "cycle_estime": false,
    "matieres": [
-    "Histoire-géographie"
+    "Histoire-géographie",
+    "Découvrir le monde"
    ],
    "source": "L'école de Crevette",
    "site": "https://ecoledecrevette.fr/",
@@ -1884,7 +1886,8 @@
    ],
    "cycle_estime": false,
    "matieres": [
-    "Histoire-géographie"
+    "Histoire-géographie",
+    "Découvrir le monde"
    ],
    "source": "L'école de Crevette",
    "site": "https://ecoledecrevette.fr/",
@@ -2674,7 +2677,7 @@
    ],
    "cycle_estime": false,
    "matieres": [
-    "Sciences",
+    "Découvrir le monde",
     "Histoire-géographie"
    ],
    "source": "L'école de Crevette",
@@ -3289,7 +3292,8 @@
    ],
    "cycle_estime": false,
    "matieres": [
-    "Sciences"
+    "Sciences",
+    "Découvrir le monde"
    ],
    "source": "Lutin Bazar",
    "site": "https://lutinbazar.fr/",
@@ -3320,6 +3324,7 @@
    "cycle_estime": false,
    "matieres": [
     "Sciences",
+    "Découvrir le monde",
     "Histoire-géographie"
    ],
    "source": "Charivari à l'école",
@@ -3848,7 +3853,7 @@
    "cycle_estime": true,
    "matieres": [
     "Mathématiques",
-    "Sciences"
+    "Découvrir le monde"
    ],
    "source": "Lutin Bazar",
    "site": "https://lutinbazar.fr/",
@@ -4265,7 +4270,7 @@
    ],
    "cycle_estime": false,
    "matieres": [
-    "Sciences",
+    "Découvrir le monde",
     "Histoire-géographie"
    ],
    "source": "L'école de Crevette",
@@ -4984,7 +4989,7 @@
    ],
    "cycle_estime": false,
    "matieres": [
-    "Sciences",
+    "Découvrir le monde",
     "Histoire-géographie"
    ],
    "source": "L'école de Crevette",
@@ -5616,6 +5621,7 @@
    ],
    "cycle_estime": false,
    "matieres": [
+    "Découvrir le monde",
     "Fêtes et projets"
    ],
    "source": "Le cartable de Séverine",
@@ -5958,7 +5964,7 @@
    "cycles": [],
    "cycle_estime": true,
    "matieres": [
-    "Français"
+    "Autre"
    ],
    "source": "La classe de Sophie",
    "site": "https://www.laclassedesophie.fr/",
@@ -6135,7 +6141,7 @@
    ],
    "cycle_estime": true,
    "matieres": [
-    "Sciences",
+    "Découvrir le monde",
     "Rituels et gestion de classe"
    ],
    "source": "Lutin Bazar",
@@ -6264,7 +6270,6 @@
    ],
    "cycle_estime": true,
    "matieres": [
-    "Français",
     "Mathématiques"
    ],
    "source": "Cenicienta",
@@ -6416,6 +6421,7 @@
    "cycles": [],
    "cycle_estime": true,
    "matieres": [
+    "Découvrir le monde",
     "Rituels et gestion de classe"
    ],
    "source": "Charivari à l'école",
@@ -6485,6 +6491,7 @@
    "cycle_estime": false,
    "matieres": [
     "Français",
+    "Découvrir le monde",
     "Histoire-géographie",
     "Fêtes et projets"
    ],
@@ -7411,7 +7418,7 @@
    ],
    "cycle_estime": false,
    "matieres": [
-    "Sciences",
+    "Découvrir le monde",
     "Histoire-géographie",
     "Rituels et gestion de classe"
    ],
@@ -7682,7 +7689,6 @@
    ],
    "cycle_estime": true,
    "matieres": [
-    "Sciences",
     "Rituels et gestion de classe"
    ],
    "source": "La classe de Mallory",
@@ -7707,6 +7713,7 @@
    ],
    "cycle_estime": true,
    "matieres": [
+    "Découvrir le monde",
     "Histoire-géographie",
     "Rituels et gestion de classe"
    ],
@@ -9349,7 +9356,8 @@
    ],
    "cycle_estime": true,
    "matieres": [
-    "Sciences"
+    "Sciences",
+    "Découvrir le monde"
    ],
    "source": "L'école de Crevette",
    "site": "https://ecoledecrevette.fr/",
@@ -9702,7 +9710,7 @@
    "cycle_estime": false,
    "matieres": [
     "Mathématiques",
-    "Sciences",
+    "Découvrir le monde",
     "Rituels et gestion de classe"
    ],
    "source": "L'école maternelle en Moselle (DSDEN 57)",
@@ -10116,7 +10124,8 @@
    "cycle_estime": true,
    "matieres": [
     "Français",
-    "Sciences"
+    "Sciences",
+    "Découvrir le monde"
    ],
    "source": "Cenicienta",
    "site": "https://cenicienta.fr/",
@@ -10156,7 +10165,8 @@
    ],
    "cycle_estime": false,
    "matieres": [
-    "Sciences"
+    "Sciences",
+    "Découvrir le monde"
    ],
    "source": "Cenicienta",
    "site": "https://cenicienta.fr/",
@@ -10237,7 +10247,6 @@
    ],
    "cycle_estime": false,
    "matieres": [
-    "Sciences",
     "Rituels et gestion de classe"
    ],
    "source": "L'école maternelle en Moselle (DSDEN 57)",
@@ -10861,7 +10870,6 @@
    ],
    "cycle_estime": true,
    "matieres": [
-    "Français",
     "Rituels et gestion de classe"
    ],
    "source": "La classe de Mallory",
@@ -10952,7 +10960,8 @@
    ],
    "cycle_estime": false,
    "matieres": [
-    "Sciences"
+    "Sciences",
+    "Découvrir le monde"
    ],
    "source": "Le cartable de Séverine",
    "site": "https://www.lecartabledeseverine.fr/",
@@ -11583,6 +11592,7 @@
    ],
    "cycle_estime": true,
    "matieres": [
+    "Découvrir le monde",
     "Rituels et gestion de classe"
    ],
    "source": "L'école de Crevette",
@@ -11668,7 +11678,8 @@
    ],
    "cycle_estime": true,
    "matieres": [
-    "Sciences"
+    "Sciences",
+    "Découvrir le monde"
    ],
    "source": "Cenicienta",
    "site": "https://cenicienta.fr/",
@@ -11706,7 +11717,8 @@
    ],
    "cycle_estime": false,
    "matieres": [
-    "Sciences"
+    "Sciences",
+    "Découvrir le monde"
    ],
    "source": "Cenicienta",
    "site": "https://cenicienta.fr/",
@@ -12409,39 +12421,6 @@
    "trouve_le": "2026-11-29"
   },
   {
-   "titre": "Les régularités orthographiques au secours des élèves",
-   "lien": "https://maitresseuh.fr/les-regularites-orthographiques-au-secours-des-eleves/?utm_source=rss&utm_medium=rss&utm_campaign=les-regularites-orthographiques-au-secours-des-eleves",
-   "date": "2025-08-07",
-   "categories": [
-    "Astuces pour l'ECRITURE",
-    "Orthographe",
-    "Chenelière",
-    "Dysorthographie",
-    "Jeux",
-    "Mémoire",
-    "RASED",
-    "Régularités Orthographiques",
-    "SEGPA"
-   ],
-   "niveaux": [
-    "CP",
-    "CM2"
-   ],
-   "cycles": [
-    2,
-    3
-   ],
-   "cycle_estime": false,
-   "matieres": [
-    "Français"
-   ],
-   "source": "Maitresseuh",
-   "site": "https://maitresseuh.fr/",
-   "extrait": "Certains élèves ne parviennent pas à mémoriser l’orthographe des mots… et il faut bien admettre que mémoriser l’orthographe de l’intégralité des mots de la langue française ça a de quoi en décourager plus d’un. Mais avec les régularités orthographiques , tout devient plus simple…",
-   "id": "feaaff2d4c84332c",
-   "trouve_le": "2026-11-29"
-  },
-  {
    "titre": "Une année de petits rituels en vocabulaire",
    "lien": "https://laclassedemallory.net/2025/08/01/une-annee-de-petits-rituels-en-vocabulaire/",
    "date": "2025-08-01",
@@ -12536,7 +12515,6 @@
    ],
    "cycle_estime": false,
    "matieres": [
-    "Sciences",
     "Rituels et gestion de classe"
    ],
    "source": "La classe de Mallory",
@@ -13053,7 +13031,8 @@
    "cycle_estime": true,
    "matieres": [
     "Sciences",
-    "Rituels et gestion de classe"
+    "Rituels et gestion de classe",
+    "Découvrir le monde"
    ],
    "source": "Cenicienta",
    "site": "https://cenicienta.fr/",
@@ -13140,7 +13119,7 @@
    "cycle_estime": false,
    "matieres": [
     "Français",
-    "Sciences",
+    "Découvrir le monde",
     "Rituels et gestion de classe"
    ],
    "source": "Le cartable de Séverine",
@@ -13166,7 +13145,6 @@
    "matieres": [
     "Français",
     "Mathématiques",
-    "Sciences",
     "Rituels et gestion de classe"
    ],
    "source": "Le cartable de Séverine",
@@ -14245,7 +14223,8 @@
    ],
    "cycle_estime": true,
    "matieres": [
-    "Histoire-géographie"
+    "Histoire-géographie",
+    "Découvrir le monde"
    ],
    "source": "Cenicienta",
    "site": "https://cenicienta.fr/",
@@ -14577,7 +14556,8 @@
    "cycle_estime": false,
    "matieres": [
     "Mathématiques",
-    "Histoire-géographie"
+    "Histoire-géographie",
+    "Découvrir le monde"
    ],
    "source": "Le cartable de Séverine",
    "site": "https://www.lecartabledeseverine.fr/",
@@ -14827,7 +14807,7 @@
    "cycle_estime": false,
    "matieres": [
     "Français",
-    "Sciences"
+    "Découvrir le monde"
    ],
    "source": "Lutin Bazar",
    "site": "https://lutinbazar.fr/",
@@ -15145,7 +15125,8 @@
     "Français",
     "Histoire-géographie",
     "Musique",
-    "Fêtes et projets"
+    "Fêtes et projets",
+    "Découvrir le monde"
    ],
    "source": "Cenicienta",
    "site": "https://cenicienta.fr/",
@@ -15185,7 +15166,8 @@
     "Français",
     "Histoire-géographie",
     "Musique",
-    "Fêtes et projets"
+    "Fêtes et projets",
+    "Découvrir le monde"
    ],
    "source": "Cenicienta",
    "site": "https://cenicienta.fr/",
@@ -15215,7 +15197,7 @@
    ],
    "cycle_estime": false,
    "matieres": [
-    "Sciences",
+    "Découvrir le monde",
     "Histoire-géographie"
    ],
    "source": "Le cartable de Séverine",
@@ -15706,7 +15688,7 @@
    ],
    "cycle_estime": false,
    "matieres": [
-    "Sciences",
+    "Découvrir le monde",
     "Fêtes et projets"
    ],
    "source": "Le cartable de Séverine",
@@ -15880,19 +15862,9 @@
     "Organisation",
     "RASED"
    ],
-   "niveaux": [
-    "PS",
-    "MS",
-    "GS",
-    "CP",
-    "CE1",
-    "CE2"
-   ],
-   "cycles": [
-    1,
-    2
-   ],
-   "cycle_estime": false,
+   "niveaux": [],
+   "cycles": [],
+   "cycle_estime": true,
    "matieres": [
     "Rituels et gestion de classe"
    ],
@@ -16137,6 +16109,7 @@
    "cycle_estime": false,
    "matieres": [
     "Sciences",
+    "Découvrir le monde",
     "Fêtes et projets"
    ],
    "source": "Le cartable de Séverine",
@@ -16288,7 +16261,8 @@
     "Français",
     "Histoire-géographie",
     "Musique",
-    "Fêtes et projets"
+    "Fêtes et projets",
+    "Découvrir le monde"
    ],
    "source": "Cenicienta",
    "site": "https://cenicienta.fr/",
@@ -16450,7 +16424,7 @@
    ],
    "cycle_estime": false,
    "matieres": [
-    "Sciences",
+    "Découvrir le monde",
     "Histoire-géographie"
    ],
    "source": "Cenicienta",
@@ -16554,7 +16528,7 @@
    ],
    "cycle_estime": false,
    "matieres": [
-    "Sciences"
+    "Découvrir le monde"
    ],
    "source": "Le cartable de Séverine",
    "site": "https://www.lecartabledeseverine.fr/",
@@ -16595,7 +16569,8 @@
    "cycle_estime": false,
    "matieres": [
     "Français",
-    "Sciences"
+    "Sciences",
+    "Découvrir le monde"
    ],
    "source": "Lutin Bazar",
    "site": "https://lutinbazar.fr/",
@@ -16620,7 +16595,8 @@
    ],
    "cycle_estime": true,
    "matieres": [
-    "Sciences"
+    "Sciences",
+    "Découvrir le monde"
    ],
    "source": "L'école de Crevette",
    "site": "https://ecoledecrevette.fr/",
@@ -16795,7 +16771,7 @@
    ],
    "cycle_estime": false,
    "matieres": [
-    "Sciences",
+    "Découvrir le monde",
     "Histoire-géographie"
    ],
    "source": "Le cartable de Séverine",
@@ -16867,7 +16843,7 @@
    ],
    "cycle_estime": true,
    "matieres": [
-    "Sciences",
+    "Découvrir le monde",
     "Rituels et gestion de classe"
    ],
    "source": "Cenicienta",
@@ -17380,7 +17356,7 @@
    ],
    "cycle_estime": true,
    "matieres": [
-    "Sciences",
+    "Découvrir le monde",
     "Histoire-géographie",
     "Rituels et gestion de classe"
    ],
@@ -17415,7 +17391,7 @@
    "cycle_estime": true,
    "matieres": [
     "Français",
-    "Sciences"
+    "Découvrir le monde"
    ],
    "source": "Lutin Bazar",
    "site": "https://lutinbazar.fr/",
@@ -17553,7 +17529,6 @@
    ],
    "cycle_estime": false,
    "matieres": [
-    "Sciences",
     "Rituels et gestion de classe"
    ],
    "source": "La classe de Mallory",
@@ -17702,7 +17677,7 @@
    "cycle_estime": false,
    "matieres": [
     "Mathématiques",
-    "Sciences",
+    "Découvrir le monde",
     "Rituels et gestion de classe"
    ],
    "source": "La tanière de Kyban",
@@ -17993,8 +17968,7 @@
    "cycles": [],
    "cycle_estime": true,
    "matieres": [
-    "Français",
-    "Mathématiques"
+    "Découvrir le monde"
    ],
    "source": "Mon école (montablo.fr)",
    "site": "https://montablo.fr/",
@@ -18030,6 +18004,7 @@
    "cycle_estime": false,
    "matieres": [
     "Sciences",
+    "Découvrir le monde",
     "EMC"
    ],
    "source": "Cenicienta",
@@ -18327,7 +18302,7 @@
    ],
    "cycle_estime": false,
    "matieres": [
-    "Sciences",
+    "Découvrir le monde",
     "Histoire-géographie"
    ],
    "source": "Lutin Bazar",
@@ -18555,7 +18530,8 @@
    ],
    "cycle_estime": false,
    "matieres": [
-    "Français"
+    "Français",
+    "Découvrir le monde"
    ],
    "source": "Cenicienta",
    "site": "https://cenicienta.fr/",
@@ -18603,7 +18579,8 @@
    ],
    "cycle_estime": false,
    "matieres": [
-    "Français"
+    "Français",
+    "Découvrir le monde"
    ],
    "source": "Cenicienta",
    "site": "https://cenicienta.fr/",
@@ -18651,7 +18628,8 @@
    ],
    "cycle_estime": false,
    "matieres": [
-    "Français"
+    "Français",
+    "Découvrir le monde"
    ],
    "source": "Mon école (montablo.fr)",
    "site": "https://montablo.fr/",
@@ -19033,6 +19011,7 @@
    "cycle_estime": false,
    "matieres": [
     "Français",
+    "Découvrir le monde",
     "Musique",
     "Fêtes et projets"
    ],
@@ -19549,7 +19528,8 @@
    "cycles": [],
    "cycle_estime": true,
    "matieres": [
-    "Français"
+    "Français",
+    "Découvrir le monde"
    ],
    "source": "La classe de Sophie",
    "site": "https://www.laclassedesophie.fr/",
@@ -19609,7 +19589,8 @@
    ],
    "cycle_estime": false,
    "matieres": [
-    "Français"
+    "Français",
+    "Découvrir le monde"
    ],
    "source": "Mon école (montablo.fr)",
    "site": "https://montablo.fr/",
@@ -19720,6 +19701,7 @@
    ],
    "cycle_estime": false,
    "matieres": [
+    "Découvrir le monde",
     "Histoire-géographie"
    ],
    "source": "Mon école (montablo.fr)",
@@ -19863,7 +19845,8 @@
    ],
    "cycle_estime": true,
    "matieres": [
-    "Sciences"
+    "Sciences",
+    "Découvrir le monde"
    ],
    "source": "Lutin Bazar",
    "site": "https://lutinbazar.fr/",
@@ -19918,7 +19901,8 @@
    "cycle_estime": true,
    "matieres": [
     "Sciences",
-    "Histoire-géographie"
+    "Histoire-géographie",
+    "Découvrir le monde"
    ],
    "source": "Lutin Bazar",
    "site": "https://lutinbazar.fr/",
@@ -20019,7 +20003,7 @@
    ],
    "cycle_estime": false,
    "matieres": [
-    "Sciences",
+    "Découvrir le monde",
     "Histoire-géographie"
    ],
    "source": "Cenicienta",
@@ -20816,7 +20800,8 @@
    ],
    "cycle_estime": false,
    "matieres": [
-    "Mathématiques"
+    "Mathématiques",
+    "Sciences"
    ],
    "source": "Clic ! Ma Classe",
    "site": "https://clicmaclasse.fr/",
@@ -20875,7 +20860,7 @@
    ],
    "cycle_estime": true,
    "matieres": [
-    "Rituels et gestion de classe"
+    "Découvrir le monde"
    ],
    "source": "La classe de Mallory",
    "site": "https://laclassedemallory.net/",
@@ -20920,7 +20905,7 @@
    "cycles": [],
    "cycle_estime": true,
    "matieres": [
-    "Autre"
+    "Découvrir le monde"
    ],
    "source": "La classe de Sophie",
    "site": "https://www.laclassedesophie.fr/",
@@ -21153,6 +21138,7 @@
    ],
    "cycle_estime": true,
    "matieres": [
+    "Découvrir le monde",
     "Histoire-géographie",
     "Rituels et gestion de classe"
    ],
@@ -21279,7 +21265,8 @@
    "cycle_estime": false,
    "matieres": [
     "Français",
-    "Histoire-géographie"
+    "Histoire-géographie",
+    "Découvrir le monde"
    ],
    "source": "Lutin Bazar",
    "site": "https://lutinbazar.fr/",
@@ -21607,7 +21594,7 @@
    "cycle_estime": false,
    "matieres": [
     "Mathématiques",
-    "Sciences",
+    "Découvrir le monde",
     "Rituels et gestion de classe"
    ],
    "source": "La tanière de Kyban",
@@ -21654,7 +21641,7 @@
    ],
    "cycle_estime": false,
    "matieres": [
-    "Sciences",
+    "Découvrir le monde",
     "Rituels et gestion de classe"
    ],
    "source": "La tanière de Kyban",
@@ -21702,7 +21689,7 @@
    ],
    "cycle_estime": false,
    "matieres": [
-    "Sciences",
+    "Découvrir le monde",
     "Rituels et gestion de classe"
    ],
    "source": "La tanière de Kyban",
@@ -21815,7 +21802,8 @@
    "cycle_estime": true,
    "matieres": [
     "Français",
-    "Sciences"
+    "Sciences",
+    "Découvrir le monde"
    ],
    "source": "Lutin Bazar",
    "site": "https://lutinbazar.fr/",
@@ -22436,7 +22424,8 @@
    "cycle_estime": true,
    "matieres": [
     "Français",
-    "Histoire-géographie"
+    "Histoire-géographie",
+    "Découvrir le monde"
    ],
    "source": "Lutin Bazar",
    "site": "https://lutinbazar.fr/",
@@ -22745,7 +22734,8 @@
    "cycle_estime": false,
    "matieres": [
     "Français",
-    "Histoire-géographie"
+    "Histoire-géographie",
+    "Découvrir le monde"
    ],
    "source": "Lutin Bazar",
    "site": "https://lutinbazar.fr/",
@@ -22783,9 +22773,7 @@
    "cycles": [],
    "cycle_estime": true,
    "matieres": [
-    "Mathématiques",
-    "EPS",
-    "Rituels et gestion de classe"
+    "Découvrir le monde"
    ],
    "source": "La classe de Sophie",
    "site": "https://www.laclassedesophie.fr/",
@@ -22977,6 +22965,7 @@
    "cycle_estime": false,
    "matieres": [
     "Français",
+    "Découvrir le monde",
     "Musique",
     "Fêtes et projets"
    ],
@@ -23017,6 +23006,7 @@
    "cycle_estime": false,
    "matieres": [
     "Français",
+    "Découvrir le monde",
     "Fêtes et projets"
    ],
    "source": "Cenicienta",
@@ -23883,7 +23873,8 @@
     "Français",
     "Histoire-géographie",
     "EMC",
-    "Vivre ensemble et EVAR"
+    "Vivre ensemble et EVAR",
+    "Découvrir le monde"
    ],
    "source": "Lutin Bazar",
    "site": "https://lutinbazar.fr/",
@@ -24088,7 +24079,7 @@
    ],
    "cycle_estime": false,
    "matieres": [
-    "Sciences",
+    "Découvrir le monde",
     "Arts"
    ],
    "source": "Lutin Bazar",
@@ -24133,7 +24124,6 @@
    "cycles": [],
    "cycle_estime": true,
    "matieres": [
-    "Français",
     "Mathématiques"
    ],
    "source": "Mon école (montablo.fr)",
@@ -24222,7 +24212,8 @@
    "cycle_estime": true,
    "matieres": [
     "Français",
-    "Histoire-géographie"
+    "Histoire-géographie",
+    "Découvrir le monde"
    ],
    "source": "L'école de Crevette",
    "site": "https://ecoledecrevette.fr/",
@@ -24494,7 +24485,8 @@
    ],
    "cycle_estime": false,
    "matieres": [
-    "Sciences"
+    "Sciences",
+    "Découvrir le monde"
    ],
    "source": "L'école de Crevette",
    "site": "https://ecoledecrevette.fr/",
@@ -24726,7 +24718,8 @@
    "matieres": [
     "Français",
     "Sciences",
-    "Histoire-géographie"
+    "Histoire-géographie",
+    "Découvrir le monde"
    ],
    "source": "L'école de Crevette",
    "site": "https://ecoledecrevette.fr/",
@@ -25215,6 +25208,7 @@
    "cycle_estime": false,
    "matieres": [
     "Français",
+    "Découvrir le monde",
     "Musique",
     "Fêtes et projets"
    ],
@@ -25872,7 +25866,6 @@
    ],
    "cycle_estime": false,
    "matieres": [
-    "Sciences",
     "Rituels et gestion de classe"
    ],
    "source": "La tanière de Kyban",
@@ -26004,7 +25997,6 @@
    ],
    "cycle_estime": false,
    "matieres": [
-    "Sciences",
     "Rituels et gestion de classe"
    ],
    "source": "La classe de Mallory",
@@ -26285,7 +26277,7 @@
    ],
    "cycle_estime": false,
    "matieres": [
-    "Sciences",
+    "Découvrir le monde",
     "Rituels et gestion de classe"
    ],
    "source": "La tanière de Kyban",
@@ -26326,7 +26318,7 @@
    ],
    "cycle_estime": false,
    "matieres": [
-    "Sciences",
+    "Découvrir le monde",
     "Rituels et gestion de classe"
    ],
    "source": "La tanière de Kyban",
@@ -26372,7 +26364,7 @@
    ],
    "cycle_estime": false,
    "matieres": [
-    "Sciences",
+    "Découvrir le monde",
     "Rituels et gestion de classe"
    ],
    "source": "La tanière de Kyban",
@@ -26541,6 +26533,7 @@
    "cycle_estime": false,
    "matieres": [
     "Sciences",
+    "Découvrir le monde",
     "Histoire-géographie",
     "Langues vivantes",
     "Rituels et gestion de classe"
@@ -26876,7 +26869,7 @@
    ],
    "cycle_estime": true,
    "matieres": [
-    "Sciences",
+    "Découvrir le monde",
     "Histoire-géographie"
    ],
    "source": "Lutin Bazar",
@@ -27281,7 +27274,8 @@
    "matieres": [
     "Histoire-géographie",
     "EMC",
-    "Vivre ensemble et EVAR"
+    "Vivre ensemble et EVAR",
+    "Découvrir le monde"
    ],
    "source": "Lutin Bazar",
    "site": "https://lutinbazar.fr/",
@@ -27776,7 +27770,8 @@
    ],
    "cycle_estime": true,
    "matieres": [
-    "Sciences"
+    "Sciences",
+    "Découvrir le monde"
    ],
    "source": "Lutin Bazar",
    "site": "https://lutinbazar.fr/",
@@ -28160,7 +28155,8 @@
    "cycle_estime": true,
    "matieres": [
     "Sciences",
-    "Fêtes et projets"
+    "Fêtes et projets",
+    "Découvrir le monde"
    ],
    "source": "Lutin Bazar",
    "site": "https://lutinbazar.fr/",
@@ -28223,7 +28219,7 @@
    ],
    "cycle_estime": false,
    "matieres": [
-    "Sciences",
+    "Découvrir le monde",
     "Fêtes et projets"
    ],
    "source": "L'école maternelle en Moselle (DSDEN 57)",
@@ -28670,7 +28666,9 @@
    ],
    "cycle_estime": false,
    "matieres": [
-    "Français"
+    "Français",
+    "Sciences",
+    "Découvrir le monde"
    ],
    "source": "Lutin Bazar",
    "site": "https://lutinbazar.fr/",

@@ -4,7 +4,8 @@ Un site, mis à jour automatiquement chaque lundi, pour préparer une journée d
 
 | Page | Contenu | Où le modifier |
 |---|---|---|
-| **Activités** (`docs/activites.html`) | Uniquement des activités **créées par des enseignants** et publiées sur leurs sites, trouvées automatiquement, classées par cycle, niveau et matière, avec un lien vers l'auteur | rien à faire (sites de départ : `contenus/sources.toml`) |
+| **Séances** (`docs/seances.html`, fiches imprimables dans `docs/seances/`) | 132 séances clé en main, rangées par domaine puis par **compétence travaillée** (ex. « Lire : code et fluence », « Se repérer dans le temps »), avec objectif, matériel, déroulé, différenciation, trace écrite et les **activités d'enseignants liées** | `contenus/seances/cycle1.toml`, `cycle2.toml`, `cycle3.toml` ; liste des compétences et de leurs mots-clés : `ecole/seances.py` |
+| **Activités** (`docs/activites.html`) | Uniquement des activités **créées par des enseignants** et publiées sur leurs sites, trouvées automatiquement, classées par cycle, niveau et matière (dont **Découvrir le monde** : explorer et questionner le monde, cycles 1 et 2), avec un lien vers l'auteur | rien à faire (sites de départ : `contenus/sources.toml`) |
 | **Programmes** (`docs/programmes.html`) | Chaque programme résumé, son calendrier d'application niveau par niveau (2024 → 2027) et un tableau « Ma classe aujourd'hui » | `contenus/programmes.toml` |
 | **Circulaires** (`docs/circulaires.html`) | Textes nationaux et du Haut-Rhin (brigade départementale, titulaires de secteur), classés *en vigueur*, *bientôt obsolètes*, *à venir* et *abrogés* | `contenus/circulaires.toml` |
 | **Accueil** (`docs/index.html`) | Choix du cycle, nouvelles activités de la semaine, prochains changements, liste « en arrivant dans une classe » | `contenus/kit.toml` |

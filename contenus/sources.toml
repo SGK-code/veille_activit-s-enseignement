@@ -99,3 +99,9 @@ nom = "Pass Education"
 site = "https://www.pass-education.fr/"
 flux = "https://www.pass-education.fr/feed/"
 cycles = [1, 2, 3]
+
+[[source]]
+nom = "Dessine-moi une histoire"
+site = "https://dessinemoiunehistoire.net/"
+flux = "https://dessinemoiunehistoire.net/feed/"
+cycles = [1]
