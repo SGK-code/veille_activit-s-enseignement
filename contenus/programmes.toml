@@ -1,0 +1,640 @@
+# Programmes scolaires du premier degré, avec leur calendrier d'application niveau par niveau.
+#
+# application = phases d'entrée en vigueur : [{ niveaux = ["CP", "CM1"], date = 2026-09-01 }, …]
+# fin         = phases où le programme cesse de s'appliquer (remplacé) : même format, facultatif.
+# Le statut (en vigueur, bientôt remplacé, à venir, abrogé) est calculé automatiquement à partir de ces dates.
+# Les rentrées sont notées au 1er septembre. Sources : Bulletin officiel (liens dans chaque fiche).
+# discipline : garder le même libellé pour l'ancien et le nouveau programme d'une même discipline.
+
+# =========================================================================== CYCLE 1
+[[programme]]
+id = "c1-maternelle-2026"
+titre = "Programme de l'école maternelle (2026)"
+cycle = 1
+discipline = "Maternelle : programme d'ensemble"
+reference = "Arrêté du 16 avril 2026 (JO du 6 mai 2026), NOR MENE2608627A"
+bo = "BO n° 19 du 7 mai 2026"
+lien = "https://www.education.gouv.fr/bo/2026/Hebdo19/MENE2608627A"
+remplace = "le programme de l'école maternelle de 2015 (arrêté du 18 février 2015 modifié), abrogé"
+application = [{ niveaux = ["PS", "MS", "GS"], date = 2026-09-01 }]
+resume = """
+Nouveau programme complet de la maternelle, applicable depuis la rentrée 2026. Il est organisé en **six domaines
+d'apprentissage**, auxquels s'ajoute le programme d'EVAR :
+
+1. le développement et la structuration du langage oral et écrit (texte de 2024, voir fiche dédiée) ;
+2. agir, s'exprimer, comprendre à travers les activités physiques ;
+3. agir, s'exprimer, comprendre à travers les activités artistiques (arts visuels, univers sonores, spectacle vivant) ;
+4. l'acquisition des premiers outils mathématiques (texte de 2024, voir fiche dédiée) ;
+5. se repérer dans le temps et l'espace ;
+6. découvrir le monde du vivant, de la matière et des objets.
+
+Chaque domaine donne des **objectifs d'apprentissage** et des **exemples de réussite** par repère d'âge :
+« à aborder avant 4 ans », « à partir de 4 ans », « à partir de 5 ans », toujours « ou dès que les apprentissages
+précédents ont pu être observés ». Le préambule fixe quatre modalités d'apprentissage : **apprendre en jouant, en
+réfléchissant et en résolvant des problèmes concrets, en s'exerçant, en mémorisant**, avec une évaluation positive.
+"""
+points = [
+  "Activités physiques : se déplacer, construire des équilibres (jusqu'à la découverte du milieu aquatique à 5 ans), s'exprimer avec son corps, coopérer et s'opposer.",
+  "Arts : dessiner, graphisme artistique, compositions planes ou en volume, observer des images ; répertoire de comptines (au moins cinq avant 4 ans), écoute d'œuvres patrimoniales ; spectacle vivant.",
+  "Temps : moments de la journée, jours, mois et saisons, chronologie, durée (sablier, minuteur). Espace : construire, se situer, représenter un parcours, coder un déplacement avec des flèches.",
+  "Vivant, matière et objets : animaux et végétaux, cycles de vie, corps humain, sens et hygiène, respect de la vie sous toutes ses formes.",
+]
+pour_toi = "Les objectifs sont donnés par âge et non par section : en classe multiniveau, choisis la colonne qui correspond à ce que les élèves savent déjà faire."
+
+[[programme]]
+id = "c1-langage-2024"
+titre = "Maternelle : langage oral et écrit (2024)"
+cycle = 1
+discipline = "Maternelle : langage"
+reference = "Programme pour le développement et la structuration du langage oral et écrit (cycle 1)"
+bo = "BO n° 41 du 31 octobre 2024"
+lien = "https://www.education.gouv.fr/bo/2024/Hebdo41"
+remplace = "la partie « Mobiliser le langage dans toutes ses dimensions » du programme de 2015"
+application = [{ niveaux = ["PS", "MS", "GS"], date = 2025-09-01 }]
+resume = """
+Le domaine langage de la maternelle, repris tel quel dans le programme de 2026. Priorité à l'**oral** : comprendre,
+s'exprimer en phrases de plus en plus complexes et **enrichir le vocabulaire** de façon systématique (mots appris
+par thèmes, réutilisés et mémorisés). Il prépare l'apprentissage de la lecture et de l'écriture par la **conscience
+phonologique** (syllabes, rimes puis sons), la **connaissance des lettres** et du principe alphabétique, la
+**compréhension de textes lus par l'adulte** et la préparation progressive au **geste d'écriture**.
+"""
+points = [
+  "Lecture d'albums quotidienne, avec reformulation et rappel du récit par les élèves.",
+  "Jeux sur les sons : frapper les syllabes, trouver des rimes, repérer un son en début de mot (GS).",
+  "Lettres : reconnaître et nommer les lettres, à partir du prénom, puis associer lettre et son.",
+]
+pour_toi = "Une lecture d'album par jour et un temps de comptines suffisent à faire vivre ce programme, même lors d'un remplacement court."
+
+[[programme]]
+id = "c1-maths-2024"
+titre = "Maternelle : premiers outils mathématiques (2024)"
+cycle = 1
+discipline = "Maternelle : mathématiques"
+reference = "Programme pour l'acquisition des premiers outils mathématiques (cycle 1)"
+bo = "BO n° 41 du 31 octobre 2024"
+lien = "https://www.education.gouv.fr/bo/2024/Hebdo41"
+remplace = "la partie « Construire les premiers outils pour structurer sa pensée » du programme de 2015"
+application = [{ niveaux = ["PS", "MS", "GS"], date = 2025-09-01 }]
+resume = """
+Le domaine mathématique de la maternelle, repris dans le programme de 2026. Il vise la **construction du nombre**
+(quantités, dénombrement, comparaison, composition et décomposition des petits nombres), la **résolution de
+problèmes** issus de situations concrètes et de jeux, et la découverte des **formes, des grandeurs et des suites
+organisées** (algorithmes). Le jeu (jeux de société, jeux de cartes) et la manipulation sont les supports
+privilégiés, avec un vocabulaire mathématique précis.
+"""
+points = [
+  "Dénombrer une collection, réaliser une collection d'une quantité donnée, comparer.",
+  "Décomposer les petits nombres (« 5, c'est 3 et encore 2 »).",
+  "Trier, classer, ranger selon la taille, la masse, la contenance ; reproduire et inventer des suites.",
+]
+
+[[programme]]
+id = "c1-maternelle-2015"
+titre = "Programme de l'école maternelle (2015, modifié en 2021)"
+cycle = 1
+discipline = "Maternelle : programme d'ensemble"
+reference = "Arrêté du 18 février 2015 modifié"
+bo = "BO spécial n° 2 du 26 mars 2015 ; version modifiée BO n° 25 du 24 juin 2021"
+lien = "https://www.education.gouv.fr/programmes-et-horaires-l-ecole-maternelle-4193"
+application = [{ niveaux = ["PS", "MS", "GS"], date = 2015-09-01 }]
+fin = [{ niveaux = ["PS", "MS", "GS"], date = 2026-09-01 }]
+resume = """
+Ancien programme organisé en cinq domaines. Ses parties langage et mathématiques ont été remplacées à la rentrée
+2025, puis l'ensemble a été **abrogé à la rentrée 2026** par le programme de 2026. Les affichages ou progressions qui
+citent les « cinq domaines » datent de ce texte.
+"""
+
+# =========================================================================== CYCLES 1, 2, 3
+[[programme]]
+id = "evar-2025"
+titre = "Éducation à la vie affective et relationnelle (EVAR)"
+cycle = [1, 2, 3]
+discipline = "EVAR"
+reference = "Programme d'éducation à la vie affective et relationnelle, et à la sexualité (EVARS)"
+bo = "BO n° 6 du 6 février 2025"
+lien = "https://www.education.gouv.fr/bo/2025/Hebdo6"
+application = [{ niveaux = ["PS", "MS", "GS", "CP", "CE1", "CE2", "CM1", "CM2"], date = 2025-09-01 }]
+resume = """
+À l'école maternelle et élémentaire, il s'agit d'éducation à la vie **affective et relationnelle** (EVAR) :
+l'éducation à la sexualité ne commence qu'au collège. Le programme progresse année par année autour de trois axes :
+**se connaître, vivre et grandir avec son corps** ; **rencontrer les autres et construire des relations, s'y
+épanouir** ; **trouver sa place dans la société, y être libre et responsable**. On y travaille les émotions,
+l'intimité et le respect du corps, l'amitié, l'égalité filles-garçons et la capacité à demander de l'aide.
+"""
+points = [
+  "Au moins trois séances par an, intégrées aux autres enseignements ou dédiées.",
+  "Les parents sont informés des objectifs ; les contenus sont adaptés à l'âge des élèves.",
+]
+pour_toi = "Sujet sensible : en remplacement court, privilégie les séances sur les émotions et le respect, et renseigne-toi auprès de l'école sur ce qui a déjà été fait."
+
+[[programme]]
+id = "emc-2024"
+titre = "Enseignement moral et civique (2024)"
+cycle = [2, 3]
+discipline = "EMC"
+reference = "Arrêté du 29 mai 2024"
+bo = "BO n° 24 du 13 juin 2024"
+lien = "https://www.education.gouv.fr/bo/2024/Hebdo24/MENE2413934A"
+remplace = "le programme d'EMC de 2015 (ajusté en 2018 et 2020)"
+application = [
+  { niveaux = ["CP", "CM1"], date = 2024-09-01 },
+  { niveaux = ["CE1", "CM2"], date = 2025-09-01 },
+  { niveaux = ["CE2"], date = 2026-09-01 },
+]
+resume = """
+Programme d'EMC de l'école au lycée, entré en vigueur en trois ans : il s'applique à **tous les niveaux depuis la
+rentrée 2026**. Il est écrit **année par année**, avec des notions à étudier, des connaissances et des compétences :
+respect d'autrui, règles et droit, valeurs, principes et symboles de la République (dont la laïcité), engagement et
+vie démocratique. Il s'appuie sur des situations concrètes, la **discussion à visée philosophique** et le **débat
+réglé**, et développe l'esprit critique et la capacité à argumenter.
+"""
+points = [
+  "Connaître les symboles de la République : drapeau, hymne, devise, Marianne, 14 juillet.",
+  "Pratiquer des règles de débat : demander la parole, écouter, justifier son point de vue.",
+]
+
+# =========================================================================== CYCLE 2
+[[programme]]
+id = "c2-francais-2024"
+titre = "Français cycle 2 (2024)"
+cycle = 2
+discipline = "Français"
+reference = "Programme de français du cycle des apprentissages fondamentaux"
+bo = "BO n° 41 du 31 octobre 2024"
+lien = "https://www.education.gouv.fr/bo/2024/Hebdo41"
+remplace = "la partie français du programme de 2015 ajusté en 2020"
+application = [{ niveaux = ["CP", "CE1", "CE2"], date = 2025-09-01 }]
+resume = """
+Programme écrit **année par année** (CP, CE1, CE2), avec des attendus de fin d'année et des repères de progression
+par période. Il couvre le **langage oral**, la **lecture** (code alphabétique et décodage au CP, fluence, puis
+compréhension de textes de plus en plus longs), l'**écriture** (geste graphique et copie, puis production de phrases
+et de textes) et l'**étude de la langue** (vocabulaire, grammaire, orthographe). L'enseignement du code est
+explicite et progressif, avec un entraînement quotidien à la lecture à voix haute.
+"""
+points = [
+  "Lecture : correspondances graphèmes-phonèmes au CP, automatisation du décodage et fluence (repères de l'ordre de 50 mots lus par minute en fin de CP, 70 en fin de CE1, 90 en fin de CE2).",
+  "Écriture : geste soigné, copie sans erreur, phrases complètes rédigées par l'élève (la circulaire de rentrée 2026 déconseille les textes à trous).",
+  "Vocabulaire : apprentissage régulier et structuré de mots nouveaux, réutilisés à l'oral et à l'écrit.",
+]
+pour_toi = "Demande où en est la progression du code au CP (sons déjà vus) : ne fais lire que des mots déchiffrables avec ces sons."
+
+[[programme]]
+id = "c2-maths-2024"
+titre = "Mathématiques cycle 2 (2024)"
+cycle = 2
+discipline = "Mathématiques"
+reference = "Programme de mathématiques du cycle des apprentissages fondamentaux"
+bo = "BO n° 41 du 31 octobre 2024"
+lien = "https://www.education.gouv.fr/bo/2024/Hebdo41"
+remplace = "la partie mathématiques du programme de 2015 ajusté en 2020"
+application = [{ niveaux = ["CP", "CE1", "CE2"], date = 2025-09-01 }]
+resume = """
+Programme écrit année par année, avec des repères de progression par période. Domaines : **nombres et calcul**,
+**résolution de problèmes**, **grandeurs et mesures**, **espace et géométrie**, **organisation et gestion de
+données**. Il insiste sur les **automatismes** (faits numériques mémorisés, calcul mental quotidien) avec des
+objectifs de fluence chiffrés, sur la résolution de problèmes travaillée chaque semaine, et introduit les
+**fractions dès le CE1** (fractions d'un tout, puis égalités simples comme 5/10 = 1/2 au CE2).
+"""
+points = [
+  "Tables de multiplication connues dans les deux sens, avec des objectifs de vitesse (par exemple 8 égalités en une minute en fin de CE1).",
+  "Problèmes en une puis deux étapes, modélisés par des schémas (barres, boîtes).",
+  "Manipulation systématique : cubes, bandes, monnaie, règle graduée.",
+]
+pour_toi = "La circulaire de rentrée 2026 fait des automatismes et de la résolution de problèmes la priorité absolue : un calcul mental de 10 minutes et un problème du jour chaque matin sont toujours bienvenus."
+
+[[programme]]
+id = "c2-hg-2026"
+titre = "Histoire-géographie cycle 2 (2026)"
+cycle = 2
+discipline = "Histoire-géographie / Espace et temps"
+reference = "Arrêté du 22 avril 2026 (JO du 8 mai 2026), NOR MENE2608631A"
+bo = "BO n° 22 du 28 mai 2026"
+lien = "https://www.education.gouv.fr/bo/2026/Hebdo22/MENE2608631A"
+remplace = "« Questionner le monde : questionner l'espace et le temps » (programme de 2015 ajusté en 2020)"
+application = [
+  { niveaux = ["CP"], date = 2026-09-01 },
+  { niveaux = ["CE1", "CE2"], date = 2027-09-01 },
+]
+resume = """
+L'histoire et la géographie deviennent des enseignements nommés dès le CP. Chaque thème est guidé par une question
+et fixe des attendus et des repères.
+
+- **CP** : histoire, les manifestations naturelles du temps, les représentations humaines du temps, situer des
+  évènements dans le temps ; géographie, « autour de l'école » puis des représentations du monde (globe, planisphère).
+- **CE1** : du passé proche au passé lointain, les grandes périodes de l'histoire, les traces du passé ;
+  géographie, où vivent les êtres humains (la Terre est peuplée, les lieux de vie).
+- **CE2** : la Préhistoire (Paléolithique et Néolithique), vivre à Rome et en Gaule romaine, la construction du
+  royaume de France (Xe-XVe siècles) ; géographie, vivre en France (répartition de la population, se loger).
+"""
+pour_toi = "En 2026-2027, seul le CP suit ce programme. En CE1 et CE2, c'est encore « Questionner le monde » jusqu'à la rentrée 2027."
+
+[[programme]]
+id = "c2-sciences-2026"
+titre = "Sciences et technologie cycle 2 (2026)"
+cycle = 2
+discipline = "Sciences / Questionner le monde"
+reference = "Arrêté du 5 juin 2026 (JO du 9 juin 2026), NOR MENE2611650A"
+bo = "BO n° 24 du 11 juin 2026"
+lien = "https://www.education.gouv.fr/bo/2026/Hebdo24/MENE2611650A"
+remplace = "« Questionner le monde » (vivant, matière, objets) du programme de 2015 ajusté en 2020"
+application = [
+  { niveaux = ["CP"], date = 2026-09-01 },
+  { niveaux = ["CE1", "CE2"], date = 2027-09-01 },
+]
+resume = """
+« Sciences et technologie » remplace « Questionner le monde » au cycle 2. Trois grandes parties, avec des objectifs
+et des propositions d'activités pour chaque année :
+
+- **La matière, les mesures, l'électricité** : masses, volumes et températures (CP), électricité (CE1), mesure du
+  temps (CE2) ;
+- **Unité et diversité du vivant** : observer son environnement proche, nutrition des êtres vivants, sens et
+  perception, agir pour protéger l'environnement, reproduction et croissance, locomotion des animaux ;
+- **Le corps humain et la santé** : alimentation, croissance et mouvement, santé et hygiène de vie.
+
+Le programme contribue aussi au développement de la **pensée informatique** (algorithmes, codage de déplacements).
+"""
+pour_toi = "Démarche d'investigation simple : question, hypothèses, expérience, observation, conclusion écrite. Ne fais pas manipuler de prises de courant : piles plates et ampoules uniquement."
+
+[[programme]]
+id = "c2-eps-2026"
+titre = "EPS cycle 2 (2026)"
+cycle = 2
+discipline = "EPS"
+reference = "Arrêté du 22 avril 2026 (JO du 8 mai 2026), NOR MENE2608631A"
+bo = "BO n° 22 du 28 mai 2026"
+lien = "https://www.education.gouv.fr/bo/2026/Hebdo22/MENE2608631A"
+remplace = "la partie EPS du programme de cycle 2 de 2015 ajusté en 2020"
+application = [
+  { niveaux = ["CP"], date = 2026-09-01 },
+  { niveaux = ["CE1", "CE2"], date = 2027-09-01 },
+]
+resume = """
+Programme d'EPS écrit par année, avec objectifs d'apprentissage et exemples de réussite. Il s'organise autour de :
+**se déplacer pour agir dans l'espace et sur une durée** (courir vite ou longtemps, sauter, lancer, s'orienter,
+recueillir et apprécier des résultats) ; **construire des équilibres** dans des environnements terrestres, avec un
+moyen de locomotion et en **milieu aquatique** (agir en toute sécurité) ; **s'exprimer avec son corps** (motricité
+à visée artistique, enchaînements simples et mémorisés) ; et les **jeux collectifs** (respecter les règles, les
+partenaires et les adversaires, faire des choix pour marquer).
+"""
+pour_toi = "Avant toute séance en dehors de la classe, vérifie les règles d'encadrement (circulaire APS 2017) et le PAI des élèves concernés."
+
+[[programme]]
+id = "c2-lver-2026"
+titre = "Langues vivantes cycle 2 (2026)"
+cycle = 2
+discipline = "Langues vivantes"
+reference = "Arrêté du 26 février 2026 (JO du 7 mars 2026), NOR MENE2602911A"
+bo = "BO n° 12 du 19 mars 2026"
+lien = "https://www.education.gouv.fr/bo/2026/Hebdo12/MENE2602911A"
+remplace = "la partie langues vivantes du programme de cycle 2 de 2015 ajusté en 2020"
+application = [
+  { niveaux = ["CP"], date = 2026-09-01 },
+  { niveaux = ["CE1", "CE2"], date = 2027-09-01 },
+]
+resume = """
+Programme de langues vivantes étrangères et régionales construit dans une **perspective actionnelle** : l'élève
+comprend et agit dans la langue. Au CP, l'accent est mis sur la **compréhension de l'oral** (« comprendre quelques
+mots familiers et expressions très courantes », « comprendre et agir ») ; l'expression orale puis l'écrit viennent
+progressivement. Un **niveau de maîtrise attendu est fixé pour chaque fin d'année**. Le texte demande de prendre en
+compte le plurilinguisme des élèves et de donner un **ancrage culturel** authentique et progressif.
+"""
+pour_toi = "Routines courtes et quotidiennes (salutations, date, météo, consignes) plutôt qu'une longue séance hebdomadaire."
+
+[[programme]]
+id = "c2-qlm-2020"
+titre = "Questionner le monde (2015, ajusté en 2020)"
+cycle = 2
+discipline = "Sciences / Questionner le monde"
+reference = "Programme du cycle 2, arrêté du 9 novembre 2015 modifié"
+bo = "BO n° 31 du 30 juillet 2020 (version ajustée)"
+lien = "https://www.education.gouv.fr/programmes-et-horaires-l-ecole-elementaire-9011"
+application = [{ niveaux = ["CP", "CE1", "CE2"], date = 2016-09-01 }]
+fin = [
+  { niveaux = ["CP"], date = 2026-09-01 },
+  { niveaux = ["CE1", "CE2"], date = 2027-09-01 },
+]
+resume = """
+Encore appliqué en **CE1 et CE2 jusqu'à la rentrée 2027**. Deux volets : **questionner le monde du vivant, de la
+matière et des objets** (états de l'eau, besoins des êtres vivants, objets techniques, hygiène et santé) et
+**questionner l'espace et le temps** (se repérer dans l'espace et le temps, représenter l'espace, comparer des modes
+de vie). Au CP, il a été remplacé à la rentrée 2026 par les programmes de sciences et d'histoire-géographie.
+"""
+pour_toi = "En CE1-CE2 cette année, les activités de sciences et d'histoire-géographie de ce site restent compatibles : demande le thème en cours au titulaire."
+
+[[programme]]
+id = "c2-eps-2020"
+titre = "EPS cycle 2 (2015, ajusté en 2020)"
+cycle = 2
+discipline = "EPS"
+reference = "Programme du cycle 2, arrêté du 9 novembre 2015 modifié"
+bo = "BO n° 31 du 30 juillet 2020 (version ajustée)"
+lien = "https://www.education.gouv.fr/programmes-et-horaires-l-ecole-elementaire-9011"
+application = [{ niveaux = ["CP", "CE1", "CE2"], date = 2016-09-01 }]
+fin = [
+  { niveaux = ["CP"], date = 2026-09-01 },
+  { niveaux = ["CE1", "CE2"], date = 2027-09-01 },
+]
+resume = """
+Encore appliqué en **CE1 et CE2 jusqu'à la rentrée 2027**. Quatre champs d'apprentissage : produire une performance
+optimale mesurable ; adapter ses déplacements à des environnements variés (dont la natation) ; s'exprimer devant les
+autres par une prestation artistique ou acrobatique ; conduire et maîtriser un affrontement collectif ou
+interindividuel.
+"""
+
+[[programme]]
+id = "c2-lver-2020"
+titre = "Langues vivantes cycle 2 (2015, ajusté en 2020)"
+cycle = 2
+discipline = "Langues vivantes"
+reference = "Programme du cycle 2, arrêté du 9 novembre 2015 modifié"
+bo = "BO n° 31 du 30 juillet 2020 (version ajustée)"
+lien = "https://www.education.gouv.fr/programmes-et-horaires-l-ecole-elementaire-9011"
+application = [{ niveaux = ["CP", "CE1", "CE2"], date = 2016-09-01 }]
+fin = [
+  { niveaux = ["CP"], date = 2026-09-01 },
+  { niveaux = ["CE1", "CE2"], date = 2027-09-01 },
+]
+resume = """
+Encore appliqué en **CE1 et CE2 jusqu'à la rentrée 2027**. Cinq activités langagières (comprendre l'oral,
+s'exprimer oralement en continu, prendre part à une conversation, découvrir quelques aspects culturels, et
+premiers contacts avec l'écrit), avec un objectif de début de niveau A1 du cadre européen en fin de cycle.
+"""
+
+[[programme]]
+id = "c2-francais-maths-2020"
+titre = "Français et mathématiques cycle 2 (2015, ajusté en 2020)"
+cycle = 2
+discipline = "Français et mathématiques (ancien)"
+reference = "Programme du cycle 2, arrêté du 9 novembre 2015 modifié"
+bo = "BO n° 31 du 30 juillet 2020 (version ajustée)"
+lien = "https://www.education.gouv.fr/programmes-et-horaires-l-ecole-elementaire-9011"
+application = [{ niveaux = ["CP", "CE1", "CE2"], date = 2016-09-01 }]
+fin = [{ niveaux = ["CP", "CE1", "CE2"], date = 2025-09-01 }]
+resume = """
+Remplacés à la rentrée 2025 par les programmes de français et de mathématiques de 2024. Des manuels et fichiers
+encore en usage peuvent suivre ces anciennes progressions : vérifie les attendus annuels du programme de 2024.
+"""
+
+# =========================================================================== CYCLES 2 ET 3 (sans changement annoncé)
+[[programme]]
+id = "arts-plastiques-2020"
+titre = "Arts plastiques (2015, ajusté en 2020)"
+cycle = [2, 3]
+discipline = "Arts plastiques"
+reference = "Programmes des cycles 2 et 3, arrêté du 9 novembre 2015 modifié"
+bo = "BO n° 31 du 30 juillet 2020 (version ajustée)"
+lien = "https://www.education.gouv.fr/programmes-et-horaires-l-ecole-elementaire-9011"
+application = [{ niveaux = ["CP", "CE1", "CE2", "CM1", "CM2"], date = 2016-09-01 }]
+resume = """
+Aucun nouveau programme annoncé dans le calendrier officiel des nouveaux programmes. Les élèves **expérimentent,
+produisent et créent** (outils, gestes, matériaux, supports), **mettent en œuvre un projet artistique**,
+**s'expriment et analysent** leur production et celle des autres, et **se repèrent dans les œuvres** pour
+construire une culture artistique (parcours d'éducation artistique et culturelle).
+"""
+
+[[programme]]
+id = "education-musicale-2020"
+titre = "Éducation musicale (2015, ajusté en 2020)"
+cycle = [2, 3]
+discipline = "Éducation musicale"
+reference = "Programmes des cycles 2 et 3, arrêté du 9 novembre 2015 modifié"
+bo = "BO n° 31 du 30 juillet 2020 (version ajustée)"
+lien = "https://www.education.gouv.fr/programmes-et-horaires-l-ecole-elementaire-9011"
+application = [{ niveaux = ["CP", "CE1", "CE2", "CM1", "CM2"], date = 2016-09-01 }]
+resume = """
+Aucun nouveau programme annoncé. Deux pratiques complémentaires : **chanter** (répertoire varié, justesse, chant à
+plusieurs voix au cycle 3) et **écouter** (comparer des œuvres, repérer des éléments musicaux, exprimer un ressenti
+argumenté), complétées par l'exploration et l'invention (rythmes, jeux vocaux, petites créations sonores).
+"""
+
+# =========================================================================== CYCLE 3
+[[programme]]
+id = "c3-francais-2025"
+titre = "Français cycle 3 (2025)"
+cycle = 3
+discipline = "Français"
+reference = "Programme de français du cycle de consolidation"
+bo = "BO n° 16 du 17 avril 2025"
+lien = "https://www.education.gouv.fr/bo/2025/Hebdo16"
+remplace = "la partie français du programme de cycle 3 de 2015 ajusté en 2020"
+application = [
+  { niveaux = ["CM1", "6e"], date = 2025-09-01 },
+  { niveaux = ["CM2"], date = 2026-09-01 },
+]
+resume = """
+Programme écrit par année, appliqué en **CM1 depuis 2025 et en CM2 depuis la rentrée 2026**. Il consolide la
+**lecture** (fluence, compréhension fine, lecture d'œuvres intégrales et culture littéraire), développe une pratique
+régulière de l'**écriture** (rédaction de textes de longueur croissante, réécriture), structure l'**étude de la
+langue** (grammaire de la phrase, accords, conjugaison, orthographe lexicale) et l'**enrichissement du
+vocabulaire**, et travaille l'**oral** (exposer, lire à voix haute, débattre).
+"""
+pour_toi = "La circulaire de rentrée 2026 demande de cultiver l'écriture d'invention sur des énoncés précis : un court atelier d'écriture est un bon choix pour une journée de remplacement."
+
+[[programme]]
+id = "c3-maths-2025"
+titre = "Mathématiques cycle 3 (2025)"
+cycle = 3
+discipline = "Mathématiques"
+reference = "Programme de mathématiques du cycle de consolidation"
+bo = "BO n° 16 du 17 avril 2025"
+lien = "https://www.education.gouv.fr/bo/2025/Hebdo16"
+remplace = "la partie mathématiques du programme de cycle 3 de 2015 ajusté en 2020"
+application = [
+  { niveaux = ["CM1", "6e"], date = 2025-09-01 },
+  { niveaux = ["CM2"], date = 2026-09-01 },
+]
+resume = """
+Programme écrit par année, appliqué en **CM1 depuis 2025 et en CM2 depuis la rentrée 2026**. Domaines : **nombres
+entiers, fractions et nombres décimaux**, **calcul** (automatismes, calcul mental et posé), **résolution de
+problèmes** (dont la proportionnalité), **grandeurs et mesures** (longueurs, aires, durées, angles), **espace et
+géométrie** (constructions, programmes de construction), **organisation et gestion de données** et initiation à la
+pensée informatique.
+"""
+points = [
+  "Fractions et décimaux sont travaillés ensemble (10/100 = 0,1), sur la droite graduée.",
+  "Automatismes entraînés quotidiennement ; problèmes à étapes avec schématisation.",
+]
+
+[[programme]]
+id = "c3-hg-2026"
+titre = "Histoire-géographie cycle 3 (2026)"
+cycle = 3
+discipline = "Histoire-géographie"
+reference = "Arrêté du 22 avril 2026 (JO du 8 mai 2026), NOR MENE2608631A"
+bo = "BO n° 22 du 28 mai 2026"
+lien = "https://www.education.gouv.fr/bo/2026/Hebdo22/MENE2608631A"
+remplace = "la partie histoire et géographie du programme de cycle 3 de 2015 ajusté en 2020"
+application = [
+  { niveaux = ["CM1"], date = 2026-09-01 },
+  { niveaux = ["CM2", "6e"], date = 2027-09-01 },
+]
+resume = """
+Programme organisé par année, chaque thème étant guidé par une question avec des attendus (connaître et comprendre,
+localiser, situer, décrire, expliquer).
+
+- **CM1, histoire** : la vie quotidienne au Moyen Âge (XIe-XIIIe siècles), la monarchie en France (XVIe-XVIIe
+  siècles), explorations et conquêtes par les Européens du XVe au XVIIe siècle. **Géographie** : la diversité des
+  modes de vie dans le monde (se nourrir, les inégalités, se déplacer, communiquer avec Internet).
+- **CM2, histoire** : de la République à l'Empire (1792-1815), vers une France républicaine (IIe et IIIe
+  Républiques), l'âge industriel, la France dans les deux guerres mondiales, la France depuis 1945.
+  **Géographie** : la France et l'Union européenne (organisation du territoire, gérer l'eau douce, l'Union européenne).
+"""
+pour_toi = "En 2026-2027, seul le CM1 suit ce programme ; le CM2 garde celui de 2020 jusqu'à la rentrée 2027."
+
+[[programme]]
+id = "c3-sciences-2026"
+titre = "Sciences et technologie cycle 3 (2026)"
+cycle = 3
+discipline = "Sciences et technologie"
+reference = "Arrêté du 5 juin 2026 (JO du 9 juin 2026), NOR MENE2611650A"
+bo = "BO n° 24 du 11 juin 2026"
+lien = "https://www.education.gouv.fr/bo/2026/Hebdo24/MENE2611650A"
+remplace = "la partie sciences et technologie du programme de cycle 3 (version de 2023)"
+application = [
+  { niveaux = ["CM1"], date = 2026-09-01 },
+  { niveaux = ["CM2", "6e"], date = 2027-09-01 },
+]
+resume = """
+Nouveau programme de sciences et technologie, par année :
+
+- **La matière, les mouvements et les signaux** : masse et volume, mélanges, types de mouvement (CM1), propriétés
+  de la matière, signaux ;
+- **Le vivant et la Terre** : unité et diversité du vivant, écosystèmes, classification du vivant, météorologie,
+  activité terrestre ;
+- **Le corps humain et la santé** : cycle de vie, puberté et reproduction humaine (en fin de cycle), alimentation ;
+- **Technologie** : démarche de conception et de réalisation d'un objet technique, programmation d'objets.
+"""
+
+[[programme]]
+id = "c3-eps-2026"
+titre = "EPS cycle 3 (2026)"
+cycle = 3
+discipline = "EPS"
+reference = "Arrêté du 22 avril 2026 (JO du 8 mai 2026), NOR MENE2608631A"
+bo = "BO n° 22 du 28 mai 2026"
+lien = "https://www.education.gouv.fr/bo/2026/Hebdo22/MENE2608631A"
+remplace = "la partie EPS du programme de cycle 3 de 2015 ajusté en 2020"
+application = [
+  { niveaux = ["CM1"], date = 2026-09-01 },
+  { niveaux = ["CM2", "6e"], date = 2027-09-01 },
+]
+resume = """
+Programme par année qui prolonge celui du cycle 2 : **produire une performance optimale mesurable** et apprendre à
+se préparer, répéter et réguler son effort ; construire des équilibres et se déplacer en sécurité dans des
+environnements variés, dont le **milieu aquatique** (le savoir-nager est un objectif de l'école) ; **s'exprimer avec
+son corps** par des enchaînements créés et mémorisés ; **jeux collectifs et d'opposition** dans le respect des
+règles et des autres. Il ouvre une culture sportive liée aux sciences, à l'écoresponsabilité, aux arts et à la
+citoyenneté.
+"""
+
+[[programme]]
+id = "c3-lver-2026"
+titre = "Langues vivantes CM1-CM2 (2026)"
+cycle = 3
+discipline = "Langues vivantes"
+reference = "Arrêté du 26 février 2026 (JO du 7 mars 2026), NOR MENE2602911A"
+bo = "BO n° 12 du 19 mars 2026"
+lien = "https://www.education.gouv.fr/bo/2026/Hebdo12/MENE2602911A"
+remplace = "la partie langues vivantes du programme de cycle 3 de 2015 ajusté en 2020 (pour le CM1 et le CM2)"
+application = [
+  { niveaux = ["CM1"], date = 2026-09-01 },
+  { niveaux = ["CM2"], date = 2027-09-01 },
+]
+resume = """
+Perspective actionnelle, avec un niveau de maîtrise attendu à la fin de chaque année. Compréhension de l'oral
+(« comprendre et agir », comprendre un message court sur un sujet familier), compréhension de **textes courts et
+simples**, **écrire pour décrire, informer ou exprimer un point de vue**, expression et interaction orales, et
+**médiation** (reformuler, aider un camarade à comprendre). Ancrage culturel dans les pays de la langue étudiée.
+"""
+
+[[programme]]
+id = "c3-hg-2020"
+titre = "Histoire-géographie cycle 3 (2015, ajusté en 2020)"
+cycle = 3
+discipline = "Histoire-géographie"
+reference = "Programme du cycle 3, arrêté du 9 novembre 2015 modifié"
+bo = "BO n° 31 du 30 juillet 2020 (version ajustée)"
+lien = "https://www.education.gouv.fr/programmes-et-horaires-l-ecole-elementaire-9011"
+application = [{ niveaux = ["CM1", "CM2"], date = 2016-09-01 }]
+fin = [
+  { niveaux = ["CM1"], date = 2026-09-01 },
+  { niveaux = ["CM2"], date = 2027-09-01 },
+]
+resume = """
+Encore appliqué en **CM2 jusqu'à la rentrée 2027**. Histoire CM2 : le temps de la République, l'âge industriel en
+France, la France des guerres mondiales à l'Union européenne. Géographie CM2 : se déplacer, communiquer d'un bout à
+l'autre du monde grâce à Internet, mieux habiter. (Au CM1, il a été remplacé à la rentrée 2026.)
+"""
+
+[[programme]]
+id = "c3-sciences-2023"
+titre = "Sciences et technologie cycle 3 (version 2023)"
+cycle = 3
+discipline = "Sciences et technologie"
+reference = "Programme du cycle 3 modifié"
+bo = "BO n° 25 du 22 juin 2023"
+lien = "https://www.education.gouv.fr/bo/2023/Hebdo25"
+application = [{ niveaux = ["CM1", "CM2"], date = 2023-09-01 }]
+fin = [
+  { niveaux = ["CM1"], date = 2026-09-01 },
+  { niveaux = ["CM2"], date = 2027-09-01 },
+]
+resume = """
+Encore appliqué en **CM2 jusqu'à la rentrée 2027**. Quatre thèmes : matière, mouvement, énergie, information ; le
+vivant, sa diversité et les fonctions qui le caractérisent ; matériaux et objets techniques ; la planète Terre et les
+êtres vivants dans leur environnement.
+"""
+
+[[programme]]
+id = "c3-eps-2020"
+titre = "EPS cycle 3 (2015, ajusté en 2020)"
+cycle = 3
+discipline = "EPS"
+reference = "Programme du cycle 3, arrêté du 9 novembre 2015 modifié"
+bo = "BO n° 31 du 30 juillet 2020 (version ajustée)"
+lien = "https://www.education.gouv.fr/programmes-et-horaires-l-ecole-elementaire-9011"
+application = [{ niveaux = ["CM1", "CM2"], date = 2016-09-01 }]
+fin = [
+  { niveaux = ["CM1"], date = 2026-09-01 },
+  { niveaux = ["CM2"], date = 2027-09-01 },
+]
+resume = """
+Encore appliqué en **CM2 jusqu'à la rentrée 2027**. Mêmes quatre champs d'apprentissage qu'au cycle 2, avec
+l'attestation du savoir nager en sécurité (ASSN) visée en fin de cycle.
+"""
+
+[[programme]]
+id = "c3-lver-2020"
+titre = "Langues vivantes cycle 3 (2015, ajusté en 2020)"
+cycle = 3
+discipline = "Langues vivantes"
+reference = "Programme du cycle 3, arrêté du 9 novembre 2015 modifié"
+bo = "BO n° 31 du 30 juillet 2020 (version ajustée)"
+lien = "https://www.education.gouv.fr/programmes-et-horaires-l-ecole-elementaire-9011"
+application = [{ niveaux = ["CM1", "CM2"], date = 2016-09-01 }]
+fin = [
+  { niveaux = ["CM1"], date = 2026-09-01 },
+  { niveaux = ["CM2"], date = 2027-09-01 },
+]
+resume = """
+Encore appliqué en **CM2 jusqu'à la rentrée 2027**. Objectif : niveau A1 du cadre européen dans les cinq activités
+langagières en fin de cycle 3.
+"""
+
+[[programme]]
+id = "c3-francais-maths-2020"
+titre = "Français et mathématiques cycle 3 (2015, ajusté en 2020)"
+cycle = 3
+discipline = "Français et mathématiques (ancien)"
+reference = "Programme du cycle 3, arrêté du 9 novembre 2015 modifié"
+bo = "BO n° 31 du 30 juillet 2020 (version ajustée)"
+lien = "https://www.education.gouv.fr/programmes-et-horaires-l-ecole-elementaire-9011"
+application = [{ niveaux = ["CM1", "CM2"], date = 2016-09-01 }]
+fin = [
+  { niveaux = ["CM1"], date = 2025-09-01 },
+  { niveaux = ["CM2"], date = 2026-09-01 },
+]
+resume = """
+Remplacés par les programmes de 2025 (CM1 en 2025, CM2 en 2026). Utile pour repérer un manuel ou une progression
+qui n'est plus à jour.
+"""

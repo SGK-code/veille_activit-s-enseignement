@@ -108,8 +108,51 @@ padding:6px 13px;border-radius:99px;cursor:pointer}
 .tools input{font:inherit;font-size:.92rem;flex:1;min-width:180px;border:1px solid var(--line);background:var(--surface);
 color:var(--fg);padding:7px 13px;border-radius:99px}
 .empty{color:var(--muted);text-align:center;padding:30px 0}
+.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px}
+.grid3 .card{margin:0}
+.tile{display:block;background:var(--surface);border:1px solid var(--line);border-top:4px solid var(--accent);
+border-radius:12px;padding:16px 18px;text-decoration:none;color:var(--fg)}
+.tile:hover{border-color:var(--accent)}.tile b{display:block;font-size:1.1rem}.tile span{color:var(--muted);font-size:.88rem}
+.tile.cy1{border-top-color:var(--cre)}.tile.cy2{border-top-color:var(--mod)}.tile.cy3{border-top-color:var(--jo)}
+.card.cy1{border-left-color:var(--cre)}.card.cy2{border-left-color:var(--mod)}.card.cy3{border-left-color:var(--jo)}
+.tag.cy1{background:var(--ins);color:var(--cre)}.tag.cy2{background:var(--accent-soft);color:var(--mod)}
+.tag.cy3{color:var(--jo)}
+.tag.st-en-vigueur{background:var(--ins);color:var(--cre)}.tag.st-bientot{background:var(--soon);color:var(--soon-fg)}
+.tag.st-a-venir{background:var(--accent-soft);color:var(--accent)}.tag.st-abroge{background:var(--chip);color:var(--muted)}
+.card.st-en-vigueur{border-left-color:var(--cre)}.card.st-bientot{border-left-color:var(--soon-line)}
+.card.st-a-venir{border-left-color:var(--accent)}.card.st-abroge{border-left-color:var(--line)}
+h3.dom{font-size:.8rem;text-transform:uppercase;letter-spacing:.07em;color:var(--muted);margin:1.6rem 0 .2rem}
+.comp{margin:.1rem 0 0}
+.fiche h4,.prog h4{font-size:.76rem;text-transform:uppercase;letter-spacing:.07em;color:var(--muted);margin:1.1rem 0 .3rem}
+.fiche ol,.fiche ul,.prog ul{padding-left:22px;margin:.2rem 0}.fiche li,.prog li{margin:.3rem 0}
+.fiche p{margin:.2rem 0}
+.tip{background:var(--soon);border-radius:10px;padding:10px 14px;margin-top:14px;font-size:.93rem}
+.tip b{color:var(--soon-fg)}
+.check{list-style:none;padding:0;margin:0}.check li{padding:9px 0 9px 32px;position:relative;border-bottom:1px solid var(--line)}
+.check li:last-child{border-bottom:0}
+.check li:before{content:"";position:absolute;left:4px;top:13px;width:14px;height:14px;border:2px solid var(--accent);
+border-radius:4px}
+.tools select{font:inherit;font-size:.9rem;border:1px solid var(--line);background:var(--surface);color:var(--fg);
+padding:6px 12px;border-radius:99px;max-width:100%}
+.btn{display:inline-block;font:inherit;font-size:.9rem;font-weight:600;border:1px solid var(--accent);background:var(--accent);
+color:var(--surface);padding:7px 16px;border-radius:99px;cursor:pointer;text-decoration:none;margin-top:8px}
+.btn.ghost{background:transparent;color:var(--accent)}
+.phase{font-size:.9rem;margin:.15rem 0}
+.list.plain li{display:flex;gap:14px;align-items:center;background:var(--surface);border:1px solid var(--line);
+border-radius:12px;padding:10px 16px;margin:6px 0}
+.tools label{display:inline-flex;gap:6px;align-items:center;cursor:pointer}
+.tools input[type=checkbox]{flex:none;min-width:0;width:16px;height:16px;padding:0;margin:0;accent-color:var(--accent)}
+.card.web{border-left-color:var(--jo)}.card.web h3 a{overflow-wrap:anywhere}
+.back{margin:18px 0 0;font-size:.92rem}
+table.mc{width:100%;border-collapse:collapse;font-size:.93rem;background:var(--surface);border:1px solid var(--line);
+border-radius:12px;overflow:hidden;margin-top:10px}
+table.mc th,table.mc td{border-bottom:1px solid var(--line);padding:9px 12px;text-align:left;vertical-align:top}
+table.mc th{width:30%;font-weight:600}table.mc tr:last-child th,table.mc tr:last-child td{border-bottom:0}
 @media (max-width:560px){h1{font-size:1.5rem}.hero{padding-top:24px}.ev{grid-template-columns:52px 1fr;gap:12px}
-.list .s{display:none}.topbar nav{margin-left:0}}
+.list .s{display:none}.topbar nav{margin-left:0}table.mc th{width:40%}}
+@media print{.noprint,.tools,.topbar{display:none!important}body{background:#fff;color:#000;font-size:12pt}
+.card{border:1px solid #bbb;break-inside:avoid}.wrap{max-width:none;padding:0}.warn{margin-top:1.5rem}
+details{display:block}details>summary{display:none}a{color:#000;text-decoration:none}}
 """
 
 
@@ -291,11 +334,17 @@ def _stats(items: list[tuple]) -> str:
     return f"<div class='stats'>{''.join(cells)}</div>"
 
 
+NAV = [("index.html", "Accueil", "home"), ("activites.html", "Activités", "act"),
+       ("sur-le-web.html", "Sur le web", "web"), ("programmes.html", "Programmes", "prog"), ("circulaires.html", "Circulaires", "circ"),
+       ("veille.html", "Veille travail", "veille")]
+_TOPBAR_RE = re.compile(r"<header class='topbar[^']*'>.*?</header>", re.S)
+
+
 def _topbar(prefix: str, active: str) -> str:
-    links = [("index.html", "Rapports", "home"), ("a-venir.html", "Échéances", "cal"), ("feed.xml", "RSS", "rss")]
-    nav = "".join(f"<a href='{prefix}{h}'{' class=on' if k == active else ''}>{t}</a>" for h, t, k in links)
-    return (f"<header class='topbar'><div class='in'><a class='brand' href='{prefix}index.html'>"
-            f"<span class='mk'>CT</span>Veille Code du travail</a><nav>{nav}</nav></div></header>")
+    active = "veille" if active in ("report", "cal", "rss") else active
+    nav = "".join(f"<a href='{prefix}{h}'{' class=on' if k == active else ''}>{t}</a>" for h, t, k in NAV)
+    return (f"<header class='topbar noprint'><div class='in'><a class='brand' href='{prefix}index.html'>"
+            f"<span class='mk'>CM</span>Classe clé en main</a><nav>{nav}</nav></div></header>")
 
 
 def _html_ecartes(jorf_out, changes_out) -> str:
@@ -409,7 +458,7 @@ def build_html(run_date: str, digest: str | None, jorf_items: list[dict], change
         body += [_change_card(ch, run_date) for ch in changes]
     body.append(_html_ecartes(jorf_out, changes_out))
     if site_url and not for_site:
-        body.append(f"<p class='muted nav'><a href='{site_url}/'>Tous les rapports</a>"
+        body.append(f"<p class='muted nav'><a href='{site_url}/veille.html'>Tous les rapports</a>"
                     f"<a href='{site_url}/a-venir.html'>Calendrier des échéances</a></p>")
     body.append(f"<p class='warn'>{esc(DISCLAIMER)}</p>")
     top = _topbar("../", "report") if for_site else ""
@@ -535,7 +584,9 @@ def _restyle(path: Path) -> None:
     """Applique le style actuel aux anciens rapports du site (le contenu ne change pas)."""
     text = path.read_text(encoding="utf-8")
     new = _STYLE_RE.sub(lambda _: f"<style>{_css()}</style>", text, count=1)
-    if "class='topbar'" not in new:
+    if "<header class='topbar" in new:  # barre de navigation mise à jour (nouveaux menus)
+        new = _TOPBAR_RE.sub(lambda _: _topbar("../", "report"), new, count=1)
+    else:
         new = new.replace("<body>", "<body>" + _topbar("../", "report") + "<main class='wrap'>", 1)
         new = new.replace("</body>", "</main></body>", 1)
     if new != text:
@@ -577,8 +628,13 @@ def write_site(docs_dir: Path, site_url: str | None, upcoming_rows: list[dict] |
     else:
         body.append("<p class='empty'>Aucun rapport pour l'instant.</p>")
     body.append(f"<p class='warn'>{esc(DISCLAIMER)}</p>")
-    (docs_dir / "index.html").write_text(_page("Veille Code du travail", "\n".join(body), top=_topbar("", "home")),
-                                         encoding="utf-8")
+    (docs_dir / "veille.html").write_text(_page("Veille Code du travail", "\n".join(body), top=_topbar("", "veille")),
+                                          encoding="utf-8")
+    # l'accueil du site est l'espace enseignant (activités, programmes, circulaires) : on le régénère aussi,
+    # ce qui recalcule le statut des textes (en vigueur / bientôt obsolète / à venir) à la date du jour
+    from ecole.site import build as build_ecole
+
+    build_ecole(docs_dir, today)
 
     base = site_url or ""
     entries = []

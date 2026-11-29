@@ -1,4 +1,4 @@
-# Ouvre le site de la veille (rapports, calendrier des échéances) en local.
+# Ouvre le site en local : espace enseignant (activités, programmes, circulaires) et veille Code du travail.
 # Usage : .\voir-site.ps1          (Ctrl+C pour arrêter)
 # Option : .\voir-site.ps1 -Maj    récupère d'abord les derniers rapports depuis GitHub (git pull)
 param([switch]$Maj, [int]$Port = 8000)

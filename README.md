@@ -1,4 +1,46 @@
-# Veille Code du travail (Légifrance + IA)
+# Classe clé en main (enseignant remplaçant) + veille Code du travail
+
+## Espace enseignant remplaçant (premier degré)
+
+L'accueil du site (`docs/index.html`) est un espace pour enseignant remplaçant en maternelle et en élémentaire :
+
+| Page | Contenu | Où le modifier |
+|---|---|---|
+| **Activités** (`activites.html`) | 126 fiches clés en main pour tous les domaines des cycles 1, 2 et 3 (objectif, matériel, déroulement, différenciation, trace), filtrables par cycle, niveau et domaine, avec une page imprimable par fiche | `contenus/activites/cycle1.toml`, `cycle2.toml`, `cycle3.toml` |
+| **Sur le web** (`sur-le-web.html`) | Les nouvelles activités publiées par des enseignants sur leurs blogs, trouvées automatiquement chaque semaine et classées par niveau et matière | liste des sites : `contenus/sources.toml` |
+| **Programmes** (`programmes.html`) | Chaque programme en vigueur résumé, son calendrier d'application niveau par niveau (2024 → 2027) et un tableau « Ma classe aujourd'hui » | `contenus/programmes.toml` |
+| **Circulaires** (`circulaires.html`) | Les textes officiels utiles, classés en *en vigueur*, *bientôt obsolètes*, *à venir* et *abrogés* | `contenus/circulaires.toml` |
+| Accueil | Choix du cycle, nouveautés des blogs, prochains changements, liste « en arrivant dans une classe », activités flash | `contenus/kit.toml` |
+
+Les classements (en vigueur, bientôt obsolète, à venir) sont **recalculés à partir des dates** à chaque génération :
+inutile de les mettre à jour à la main. Un texte dont la fin est à moins d'un an passe en « bientôt obsolète ».
+Quand un nouveau texte paraît (par exemple la circulaire de rentrée 2027), ajoute-le dans `contenus/circulaires.toml`.
+
+**Découverte automatique sur le web.** Chaque lundi, GitHub Actions lance `python -m ecole.decouverte` : le script
+lit le flux RSS public de chaque site de `contenus/sources.toml`, garde les articles des 12 derniers mois, écarte ce
+qui vise le collège ou n'est pas pédagogique, devine le niveau et la matière, et enregistre le tout dans
+`data/activites_web.json`. Le site affiche le titre, un court extrait et le lien vers l'auteur : les fiches restent sur
+le site de leur auteur. Pour suivre un nouveau blog, ajoute un bloc `[[source]]` avec l'adresse de son flux
+(souvent `https://adresse-du-blog/feed/`).
+
+Commandes utiles (en local) :
+```bash
+python -m ecole.decouverte          # cherche les nouvelles activités et régénère le site
+python -m ecole.decouverte --test   # même chose sans rien enregistrer
+python -m ecole.site                # régénère seulement les pages enseignant
+python -m veille.rebuild_site       # régénère tout le site (veille comprise)
+pytest                              # vérifie aussi que les contenus sont bien saisis
+```
+
+Sources des programmes et circulaires : Bulletin officiel de l'Éducation nationale (BO n° 41 de 2024, n° 6 et 16 de
+2025, n° 12, 19, 22 et 24 de 2026) et calendrier officiel des nouveaux programmes (juillet 2026). Les résumés ne
+remplacent pas les textes : chaque fiche renvoie au texte officiel.
+
+---
+
+## Veille Code du travail (Légifrance + IA)
+
+La veille juridique d'origine continue de fonctionner ; ses rapports sont sur la page `veille.html` du site.
 
 Chaque lundi matin, ce projet fait le point sur la semaine écoulée :
 

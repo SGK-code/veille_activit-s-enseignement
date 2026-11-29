@@ -1,0 +1,1171 @@
+# Activités clés en main — cycle 3 (CM1, CM2). Même format que cycle1.toml.
+
+# =========================================================================== FRANÇAIS
+[[activite]]
+id = "c3-expose-flash"
+titre = "L'exposé flash de deux minutes"
+cycle = 3
+niveaux = ["CM1", "CM2"]
+domaine = "Français"
+sous_domaine = "Langage oral"
+competence = "Préparer et présenter un exposé court ; organiser son propos ; s'adapter à son auditoire."
+duree = "45 min"
+modalite = "Par deux"
+programme = "c3-francais-2025"
+materiel = ["documentaires de la bibliothèque de classe ou fiches thématiques", "feuilles pour une carte mentale"]
+objectif = "Présenter en deux minutes trois informations sur un sujet, avec une introduction et une conclusion."
+deroulement = [
+  "Chaque binôme choisit un sujet (un animal, un pays, un objet technique) et un documentaire.",
+  "Relever trois informations importantes sous forme de mots-clés (pas de phrases recopiées).",
+  "Organiser l'exposé : une phrase d'introduction, trois informations, une conclusion ou une question au public.",
+  "Répéter à voix basse en se chronométrant.",
+  "Passages : la classe évalue avec une grille (voix, regard, organisation, respect du temps).",
+]
+aide = "Fiche-plan à compléter avec des débuts de phrases."
+defi = "Ajouter un support visuel (dessin, schéma au tableau)."
+trace = "Grille d'évaluation par les pairs ; carte mentale du binôme."
+
+[[activite]]
+id = "c3-lecture-expressive"
+titre = "Théâtre lu à plusieurs voix"
+cycle = 3
+niveaux = ["CM1", "CM2"]
+domaine = "Français"
+sous_domaine = "Lecture à voix haute et fluence"
+competence = "Lire à voix haute de manière fluide et expressive ; respecter la ponctuation."
+duree = "40 min"
+modalite = "Groupes de 4"
+programme = "c3-francais-2025"
+materiel = ["une courte scène de théâtre ou un dialogue de roman (une copie par élève)", "surligneurs"]
+objectif = "Préparer la lecture d'un dialogue en donnant le bon ton à chaque personnage."
+deroulement = [
+  "Lecture de la scène par l'enseignant ; parler des personnages et de leurs émotions.",
+  "Par groupes, répartir les rôles et surligner sa réplique.",
+  "Annoter le texte : où faire une pause, où monter la voix, quel ton (colère, ironie, peur).",
+  "Répéter trois fois en groupe.",
+  "Lecture devant la classe ; retours positifs et un conseil.",
+]
+aide = "Rôle avec des répliques courtes ; répétition avec l'adulte."
+defi = "Ajouter des déplacements et apprendre une réplique par cœur."
+trace = "Texte annoté ; enregistrement audio possible."
+
+[[activite]]
+id = "c3-inferences"
+titre = "Les détectives de la lecture"
+cycle = 3
+niveaux = ["CM1", "CM2"]
+domaine = "Français"
+sous_domaine = "Compréhension"
+competence = "Comprendre un texte littéraire ; repérer les informations implicites ; justifier par le texte."
+duree = "40 min"
+modalite = "Groupes de 3 puis collectif"
+programme = "c3-francais-2025"
+materiel = ["un texte court énigmatique (début de roman policier, nouvelle à chute)", "trois questions d'inférence (qui parle ? où est-on ? que s'est-il passé avant ?)"]
+objectif = "Déduire ce qui n'est pas écrit à partir d'indices précis du texte."
+deroulement = [
+  "Lecture silencieuse puis lecture à voix haute par l'enseignant.",
+  "Par groupes, répondre aux questions en relevant pour chacune au moins deux indices (souligner).",
+  "Mise en commun : chaque groupe présente sa réponse et ses preuves ; on confronte les interprétations.",
+  "Montrer la différence entre une interprétation justifiée et une invention.",
+  "Écrire individuellement la réponse à une question, avec la citation qui la justifie.",
+]
+aide = "Indices déjà surlignés ; choisir parmi trois réponses."
+defi = "Écrire soi-même un court texte à énigme pour un autre groupe."
+trace = "Réponses justifiées dans le cahier de lecture."
+
+[[activite]]
+id = "c3-atelier-ecriture"
+titre = "Atelier d'écriture : l'objet magique"
+cycle = 3
+niveaux = ["CM1", "CM2"]
+domaine = "Français"
+sous_domaine = "Écriture d'invention"
+competence = "Rédiger un texte narratif cohérent d'une quinzaine de lignes ; réviser son texte."
+duree = "50 min"
+modalite = "Individuel"
+programme = "c3-francais-2025"
+materiel = ["un objet ordinaire (clé, boîte, vieille montre)", "consigne précise au tableau", "grille de relecture"]
+objectif = "Écrire un récit à partir d'une consigne précise, puis l'améliorer avec une grille."
+deroulement = [
+  "Montrer l'objet : « Cet objet a un pouvoir. Qui l'a trouvé ? Que s'est-il passé ? »",
+  "Consigne : récit au passé, 10 à 15 lignes, avec un personnage, un problème causé par le pouvoir et une fin.",
+  "Collecte orale d'idées et de mots utiles (connecteurs de temps, verbes de mouvement).",
+  "Écriture individuelle pendant 25 minutes.",
+  "Relecture avec la grille (majuscules, temps des verbes, accords, connecteurs) et amélioration d'une phrase au moins.",
+]
+aide = "Plan en trois cases (début, problème, fin) à remplir avant d'écrire."
+defi = "Ajouter un dialogue correctement ponctué."
+trace = "Texte daté et grille cochée ; lecture de quelques textes en fin de séance."
+astuce = "La circulaire de rentrée 2026 encourage l'écriture d'invention sur des énoncés précis : c'est une séance idéale pour un remplacement d'une journée."
+
+[[activite]]
+id = "c3-dictionnaire-etymologie"
+titre = "Le mystère des mots"
+cycle = 3
+niveaux = ["CM1", "CM2"]
+domaine = "Français"
+sous_domaine = "Vocabulaire"
+competence = "Utiliser le dictionnaire ; comprendre la formation des mots (préfixes, suffixes, racines latines et grecques)."
+duree = "40 min"
+modalite = "Par deux"
+programme = "c3-francais-2025"
+materiel = ["dictionnaires", "liste de mots construits (télescope, biologie, incassable, prévoir, géographie, aquarium)"]
+objectif = "Décomposer des mots pour en deviner le sens, puis vérifier dans le dictionnaire."
+deroulement = [
+  "Au tableau : « télé-phone ». Que veut dire « télé » (loin) ? « phone » (voix, son) ? Trouver d'autres mots avec « télé ».",
+  "Par deux, décomposer chaque mot de la liste et proposer une définition.",
+  "Vérifier dans le dictionnaire : repérer l'abréviation de l'origine (lat., gr.).",
+  "Construire un tableau des racines (géo = terre, bio = vie, aqua = eau).",
+  "Inventer un mot avec deux racines et en écrire la définition.",
+]
+aide = "Racines fournies avec leur sens."
+defi = "Trouver le plus de mots possible avec une même racine en 3 minutes."
+trace = "Tableau des racines dans le cahier de vocabulaire."
+
+[[activite]]
+id = "c3-classes-grammaticales"
+titre = "Le tri des classes de mots"
+cycle = 3
+niveaux = ["CM1", "CM2"]
+domaine = "Français"
+sous_domaine = "Grammaire"
+competence = "Identifier les classes de mots (nom, verbe, déterminant, adjectif, pronom, adverbe, préposition)."
+duree = "35 min"
+modalite = "Groupes de 3"
+programme = "c3-francais-2025"
+materiel = ["étiquettes-mots découpées dans deux phrases", "affiche des classes de mots avec un test pour chacune"]
+objectif = "Classer les mots d'une phrase en justifiant avec des manipulations (remplacer, déplacer, mettre au pluriel)."
+deroulement = [
+  "Rappeler les tests : un verbe se conjugue, un nom peut être précédé d'un déterminant, un adjectif s'accorde avec le nom.",
+  "Par groupes, trier les étiquettes dans les colonnes de l'affiche.",
+  "Chaque groupe justifie un classement difficile (« petit » est un adjectif car on peut dire « petite »).",
+  "Correction collective et ajout d'exemples dans chaque colonne.",
+  "Exercice individuel : indiquer la classe de chaque mot d'une phrase nouvelle.",
+]
+aide = "Seulement noms, verbes, déterminants, adjectifs."
+defi = "Repérer qu'un même mot peut changer de classe (« le dîner » / « dîner »)."
+trace = "Tableau des classes complété ; exercice corrigé."
+
+[[activite]]
+id = "c3-dictee-flash"
+titre = "Dictée flash et phrase dictée du jour"
+cycle = 3
+niveaux = ["CM1", "CM2"]
+domaine = "Français"
+sous_domaine = "Orthographe"
+competence = "Orthographier les mots fréquents ; réaliser les accords dans le groupe nominal et entre le sujet et le verbe."
+duree = "20 min"
+modalite = "Individuel puis collectif"
+programme = "c3-francais-2025"
+materiel = ["une phrase de 15 à 20 mots contenant un accord sujet-verbe éloigné et un groupe nominal au pluriel"]
+objectif = "Écrire une phrase dictée puis expliquer collectivement chaque difficulté orthographique."
+deroulement = [
+  "Dicter la phrase une fois en entier, puis par groupes de mots, puis la relire.",
+  "Les élèves relisent avec les questions : où sont les verbes ? Quels sont leurs sujets ? Les noms sont-ils au pluriel ?",
+  "Un élève écrit sa phrase au tableau ; la classe la corrige en justifiant chaque accord.",
+  "Chacun corrige sa phrase en couleur.",
+  "Noter un mot à retenir dans le carnet de mots.",
+]
+aide = "Phrase plus courte ; mots difficiles donnés."
+defi = "Transformer la phrase au singulier ou à un autre temps et refaire les accords."
+trace = "Phrase corrigée dans le cahier du jour ; erreurs les plus fréquentes notées pour le titulaire."
+
+[[activite]]
+id = "c3-conjugaison-transformation"
+titre = "Machine à remonter le temps"
+cycle = 3
+niveaux = ["CM1", "CM2"]
+domaine = "Français"
+sous_domaine = "Conjugaison"
+competence = "Conjuguer les verbes au présent, au passé composé, à l'imparfait et au futur ; choisir le temps adapté."
+duree = "35 min"
+modalite = "Individuel"
+programme = "c3-francais-2025"
+materiel = ["un court texte au présent (5 à 6 phrases)", "tableaux de conjugaison"]
+objectif = "Réécrire un texte à un autre temps en conjuguant correctement tous les verbes."
+deroulement = [
+  "Lire le texte ; repérer et souligner les verbes conjugués.",
+  "Annoncer la transformation : « Hier, … » (passé composé ou imparfait) ou « Demain, … » (futur).",
+  "Transformer collectivement la première phrase, en observant ce qui change.",
+  "Les élèves transforment le reste du texte.",
+  "Correction : chaque élève vérifie les terminaisons avec les tableaux.",
+]
+aide = "Verbes à l'infinitif fournis ; un seul temps à travailler."
+defi = "Réécrire au passé en distinguant imparfait (décor) et passé simple ou passé composé (actions)."
+trace = "Texte transformé dans le cahier ; erreurs d'accord du participe passé repérées."
+
+# =========================================================================== MATHÉMATIQUES
+[[activite]]
+id = "c3-compte-est-bon"
+titre = "Le compte est bon"
+cycle = 3
+niveaux = ["CM1", "CM2"]
+domaine = "Mathématiques"
+sous_domaine = "Calcul mental"
+competence = "Calculer mentalement avec les quatre opérations ; utiliser les propriétés des opérations."
+duree = "20 min"
+modalite = "Individuel puis par deux"
+programme = "c3-maths-2025"
+materiel = ["cartes de 1 à 10, 25, 50, 75, 100", "ardoises"]
+objectif = "Atteindre un nombre cible en combinant des nombres tirés au hasard."
+deroulement = [
+  "Tirer 6 cartes et un nombre cible entre 100 et 999.",
+  "En 3 minutes, chercher individuellement des calculs pour atteindre la cible (ou s'en approcher).",
+  "Par deux, comparer les solutions et choisir la meilleure.",
+  "Mise en commun : écrire au tableau les calculs en une seule expression avec parenthèses.",
+  "Rejouer une manche.",
+]
+aide = "Cible plus petite (moins de 100) et seulement additions et soustractions."
+defi = "Écrire la solution en une seule ligne avec des parenthèses."
+trace = "Calculs notés dans le cahier de recherche."
+
+[[activite]]
+id = "c3-automatismes-quotidiens"
+titre = "Les 10 minutes d'automatismes"
+cycle = 3
+niveaux = ["CM1", "CM2"]
+domaine = "Mathématiques"
+sous_domaine = "Automatismes"
+competence = "Mobiliser rapidement les faits numériques et les procédures de calcul (×10, ×100, doubles, moitiés, compléments)."
+duree = "10 min"
+modalite = "Individuel"
+programme = "c3-maths-2025"
+materiel = ["ardoises", "10 questions projetées ou dictées"]
+objectif = "Entraîner chaque jour la rapidité et l'exactitude en calcul."
+deroulement = [
+  "Dicter 10 questions variées, 10 à 15 secondes chacune : 37 × 10 ; moitié de 86 ; 0,5 + 0,25 ; 7 × 8 ; 100 − 37 ; 3/4 de 12…",
+  "Les élèves écrivent seulement le résultat.",
+  "Correction immédiate : pour deux questions, faire expliquer la stratégie.",
+  "Chaque élève note son score.",
+  "Repérer la question la plus ratée : elle reviendra le lendemain.",
+]
+aide = "Questions moins nombreuses ; temps plus long."
+defi = "Questions avec les décimaux (× 0,1) et les fractions."
+trace = "Score sur 10 reporté dans un tableau de suivi."
+astuce = "Rituel prioritaire selon la circulaire de rentrée 2026 : laisse les scores au titulaire."
+
+[[activite]]
+id = "c3-droite-decimaux"
+titre = "Les décimaux sur la droite graduée"
+cycle = 3
+niveaux = ["CM1", "CM2"]
+domaine = "Mathématiques"
+sous_domaine = "Nombres décimaux"
+competence = "Repérer, placer, comparer et encadrer des nombres décimaux sur une droite graduée."
+duree = "40 min"
+modalite = "Individuel puis par deux"
+programme = "c3-maths-2025"
+materiel = ["une grande droite graduée au tableau (de 0 à 2, graduée en dixièmes)", "fiches avec droites graduées", "étiquettes de nombres (0,3 ; 1,25 ; 0,07 ; 1,9)"]
+objectif = "Comprendre la valeur des chiffres après la virgule en plaçant des nombres sur une droite."
+deroulement = [
+  "Lire la droite : chaque intervalle vaut 1/10, soit 0,1.",
+  "Placer collectivement 0,5 ; 1,2 ; 0,9.",
+  "Problème : où placer 1,25 ? Zoomer entre 1,2 et 1,3 en partageant en 10 (centièmes).",
+  "Par deux, placer les étiquettes et ranger les nombres dans l'ordre croissant.",
+  "Débat sur une erreur fréquente : 0,7 est-il plus petit que 0,25 ? Justifier avec la droite.",
+]
+aide = "Seulement des dixièmes ; écriture fractionnaire associée (7/10)."
+defi = "Encadrer 1,437 au dixième et au centième."
+trace = "Fiche complétée ; règle de comparaison écrite avec un exemple."
+
+[[activite]]
+id = "c3-fractions-comparer"
+titre = "Qui a la plus grosse part ?"
+cycle = 3
+niveaux = ["CM1", "CM2"]
+domaine = "Mathématiques"
+sous_domaine = "Fractions"
+competence = "Comparer des fractions ; reconnaître des fractions égales ; écrire une fraction comme somme d'un entier et d'une fraction."
+duree = "40 min"
+modalite = "Groupes de 3"
+programme = "c3-maths-2025"
+materiel = ["bandes-unités de papier (ou disques) partagées en 2, 3, 4, 6, 8, 10, 12", "cartes-problèmes (« Léo mange 3/4 d'une pizza, Lina 5/8. Qui a mangé le plus ? »)"]
+objectif = "Comparer des fractions en s'appuyant sur des représentations, puis par le calcul."
+deroulement = [
+  "Problème de départ : 3/4 ou 5/8, qui a mangé le plus ? Laisser chercher avec les bandes.",
+  "Mise en commun : 3/4 = 6/8, donc 6/8 > 5/8.",
+  "Par groupes, résoudre les cartes-problèmes en justifiant par un dessin ou une égalité.",
+  "Institutionnaliser : pour comparer, on peut mettre les fractions au même dénominateur.",
+  "Ranger 5 fractions et placer 7/4 entre deux entiers (7/4 = 1 + 3/4).",
+]
+aide = "Fractions de même dénominateur pour commencer."
+defi = "Comparer 2/3 et 3/5 sans matériel."
+trace = "Règle et exemples dans le cahier de leçons."
+
+[[activite]]
+id = "c3-probleme-etapes"
+titre = "Le problème à étapes"
+cycle = 3
+niveaux = ["CM1", "CM2"]
+domaine = "Mathématiques"
+sous_domaine = "Résolution de problèmes"
+competence = "Résoudre des problèmes à plusieurs étapes ; modéliser par un schéma ; rédiger une solution."
+duree = "40 min"
+modalite = "Individuel puis groupes de 3"
+programme = "c3-maths-2025"
+materiel = ["un énoncé à deux ou trois étapes (« Une classe de 27 élèves part en sortie. Le car coûte 324 € et l'entrée 6 € par élève. Combien chaque famille paiera-t-elle ? »)"]
+objectif = "Identifier les questions intermédiaires et organiser les calculs."
+deroulement = [
+  "Lecture et reformulation : que cherche-t-on ? De quoi a-t-on besoin ?",
+  "Recherche individuelle pendant 10 minutes, avec un schéma en barres.",
+  "Par groupes, comparer les démarches et se mettre d'accord sur les étapes.",
+  "Mise en commun : écrire les questions intermédiaires et les calculs.",
+  "Rédiger la solution complète (étapes, calculs, phrase-réponse).",
+]
+aide = "Questions intermédiaires fournies."
+defi = "Modifier l'énoncé pour qu'il ait une étape de plus."
+trace = "Solution rédigée dans le cahier de problèmes."
+
+[[activite]]
+id = "c3-proportionnalite-recette"
+titre = "La recette pour toute la classe"
+cycle = 3
+niveaux = ["CM1", "CM2"]
+domaine = "Mathématiques"
+sous_domaine = "Proportionnalité"
+competence = "Résoudre des problèmes de proportionnalité (règle de trois, passage par l'unité, coefficient)."
+duree = "40 min"
+modalite = "Par deux"
+programme = "c3-maths-2025"
+materiel = ["une recette pour 4 personnes (crêpes : 250 g de farine, 4 œufs, 50 cl de lait, 2 cuillères de sucre)"]
+objectif = "Adapter les quantités d'une recette à un autre nombre de personnes."
+deroulement = [
+  "Présenter la recette pour 4 : combien de farine pour 8 personnes ? Pour 2 ?",
+  "Par deux, calculer la recette pour 12, puis pour 6, puis pour toute la classe.",
+  "Mise en commun des procédures : doubler, prendre la moitié, additionner (pour 6 = pour 4 + pour 2), passer par une personne.",
+  "Construire un tableau de proportionnalité.",
+  "Contre-exemple : l'âge et la taille sont-ils proportionnels ?",
+]
+aide = "Nombres de personnes multiples de 4."
+defi = "Trouver pour combien de personnes on peut cuisiner avec 1 kg de farine."
+trace = "Tableau de proportionnalité dans le cahier."
+
+[[activite]]
+id = "c3-perimetre-aire"
+titre = "Pentaminos : périmètre et aire"
+cycle = 3
+niveaux = ["CM1", "CM2"]
+domaine = "Mathématiques"
+sous_domaine = "Grandeurs et mesures"
+competence = "Distinguer périmètre et aire ; calculer le périmètre d'un polygone ; mesurer une aire par pavage."
+duree = "40 min"
+modalite = "Par deux"
+programme = "c3-maths-2025"
+materiel = ["papier quadrillé", "ciseaux", "crayons de couleur"]
+objectif = "Constater que des figures de même aire peuvent avoir des périmètres différents."
+deroulement = [
+  "Définir : l'aire, c'est la surface (nombre de carreaux) ; le périmètre, c'est le tour (nombre de côtés de carreaux).",
+  "Construire tous les pentaminos possibles (5 carreaux collés par un côté).",
+  "Pour chacun, calculer l'aire et le périmètre ; remplir un tableau.",
+  "Observer : tous ont la même aire (5) mais pas le même périmètre (10 ou 12).",
+  "Défi : construire une figure de 6 carreaux au plus petit puis au plus grand périmètre.",
+]
+aide = "Pentaminos pré-dessinés à analyser."
+defi = "Calculer l'aire d'un rectangle sans compter les carreaux (longueur × largeur)."
+trace = "Tableau aire / périmètre ; phrase de conclusion."
+
+[[activite]]
+id = "c3-figure-telephonee"
+titre = "La figure téléphonée"
+cycle = 3
+niveaux = ["CM1", "CM2"]
+domaine = "Mathématiques"
+sous_domaine = "Espace et géométrie"
+competence = "Décrire une figure avec le vocabulaire géométrique ; suivre un programme de construction."
+duree = "45 min"
+modalite = "Par deux (dos à dos)"
+programme = "c3-maths-2025"
+materiel = ["figures géométriques simples (carré et ses diagonales, cercle inscrit, triangle rectangle)", "règle, équerre, compas"]
+objectif = "Faire tracer une figure à un camarade uniquement par la description orale ou écrite."
+deroulement = [
+  "Rappeler le vocabulaire : segment, milieu, perpendiculaire, rayon, sommet, diagonale.",
+  "Élève A décrit sa figure à élève B, qui ne la voit pas ; B trace.",
+  "Comparer la figure tracée au modèle : quelles phrases ont posé problème ?",
+  "Inverser les rôles avec une autre figure.",
+  "Écrire collectivement un programme de construction précis pour une des figures.",
+]
+aide = "Liste de mots de vocabulaire et figure simple."
+defi = "Rédiger un programme de construction écrit qu'un autre binôme doit suivre."
+trace = "Programme de construction et figures dans le cahier."
+
+[[activite]]
+id = "c3-durees-horaires"
+titre = "Le grand voyage en train"
+cycle = 3
+niveaux = ["CM1", "CM2"]
+domaine = "Mathématiques"
+sous_domaine = "Durées"
+competence = "Calculer des durées ; lire des horaires ; convertir heures et minutes."
+duree = "40 min"
+modalite = "Par deux"
+programme = "c3-maths-2025"
+materiel = ["une fiche horaire de train ou de bus (réelle ou inventée)", "une ligne du temps graduée de 15 en 15 minutes"]
+objectif = "Calculer des durées de trajet et des horaires d'arrivée en utilisant une ligne du temps."
+deroulement = [
+  "Lire la fiche horaire : à quelle heure part le train de 8 h 47 ? Où s'arrête-t-il ?",
+  "Calculer une durée en passant par l'heure ronde sur la ligne du temps : 8 h 47 → 9 h 00 → 10 h 15.",
+  "Par deux, répondre à des questions (durée totale, train à prendre pour arriver avant midi).",
+  "Mise en commun des méthodes.",
+  "Problème final : organiser un voyage avec une correspondance.",
+]
+aide = "Durées en heures et demi-heures seulement."
+defi = "Convertir les durées en minutes et comparer deux itinéraires."
+trace = "Calculs et ligne du temps dans le cahier."
+
+[[activite]]
+id = "c3-programmation-debranchee"
+titre = "Programmer le robot sans écran"
+cycle = 3
+niveaux = ["CM1", "CM2"]
+domaine = "Mathématiques"
+sous_domaine = "Initiation à la pensée informatique"
+competence = "Écrire et exécuter un algorithme simple (séquence, boucle) pour un déplacement sur quadrillage."
+duree = "40 min"
+modalite = "Par deux"
+programme = "c3-maths-2025"
+materiel = ["quadrillages 8 × 8 avec un départ, une arrivée et des obstacles", "cartes-instructions : avancer, tourner à gauche, tourner à droite, répéter n fois"]
+objectif = "Écrire le programme le plus court pour amener un robot à l'arrivée."
+deroulement = [
+  "Un élève joue le robot dans la classe : la classe lui donne des instructions précises.",
+  "Montrer qu'une instruction ambiguë (« va là-bas ») ne marche pas pour un robot.",
+  "Par deux, écrire un programme sur le quadrillage ; l'échanger avec un autre binôme qui l'exécute.",
+  "Introduire la boucle « répéter 3 fois avancer » pour raccourcir.",
+  "Défi du programme le plus court.",
+]
+aide = "Quadrillage sans obstacles ; pas de boucle."
+defi = "Utiliser une boucle imbriquée ou dessiner un carré avec « répéter 4 fois »."
+trace = "Programmes écrits collés ; prolongement possible sur Scratch."
+
+# =========================================================================== SCIENCES ET TECHNOLOGIE
+[[activite]]
+id = "c3-melanges-separation"
+titre = "Mélanger puis séparer"
+cycle = 3
+niveaux = ["CM1", "CM2"]
+domaine = "Sciences et technologie"
+sous_domaine = "La matière : mélanges"
+competence = "Réaliser des mélanges ; distinguer mélange homogène et hétérogène ; séparer les constituants."
+duree = "45 min"
+modalite = "Groupes de 4"
+programme = "c3-sciences-2026"
+materiel = ["gobelets transparents, eau", "sel, sable, huile, sucre, petits cailloux", "filtres à café, passoire, entonnoir"]
+objectif = "Observer ce qui se mélange ou non avec l'eau, puis trouver comment récupérer chaque constituant."
+deroulement = [
+  "Prévoir : que va-t-il se passer si on met du sel, du sable, de l'huile dans l'eau ?",
+  "Réaliser les mélanges, observer et dessiner : on voit encore le sable (hétérogène), on ne voit plus le sel (homogène, dissolution).",
+  "Défi : récupérer le sable et les cailloux. Tester passoire, filtre, décantation.",
+  "Débat : comment récupérer le sel ? (évaporation : laisser une soucoupe d'eau salée près du radiateur).",
+  "Conclusion collective avec le vocabulaire : mélange, dissoudre, filtrer, décanter, évaporer.",
+]
+aide = "Fiche d'observation avec cases à cocher."
+defi = "Saturer l'eau en sucre : jusqu'à quand se dissout-il ?"
+trace = "Fiche d'expérience et lexique."
+astuce = "Prévoir des serviettes et rappeler qu'on ne goûte jamais en sciences."
+
+[[activite]]
+id = "c3-mouvements"
+titre = "Quel est ce mouvement ?"
+cycle = 3
+niveaux = ["CM1"]
+domaine = "Sciences et technologie"
+sous_domaine = "Les mouvements"
+competence = "Décrire un mouvement (trajectoire rectiligne, circulaire ; vitesse constante, qui augmente, qui diminue)."
+duree = "40 min"
+modalite = "Groupes de 3"
+programme = "c3-sciences-2026"
+materiel = ["une petite voiture, une balle, une planche inclinée", "chronomètre, mètre", "vidéos courtes (manège, chute d'un objet)"]
+objectif = "Observer et décrire des mouvements selon leur trajectoire et leur vitesse."
+deroulement = [
+  "Lancer la balle, faire rouler la voiture sur la planche : comment décrire ces mouvements ?",
+  "Introduire le vocabulaire : trajectoire rectiligne, circulaire, courbe ; vitesse qui augmente, constante, qui diminue.",
+  "Par groupes, classer des mouvements observés ou filmés (manège, toboggan, balançoire, voiture qui freine).",
+  "Mesurer la distance parcourue par la voiture selon la hauteur de la planche.",
+  "Conclure en un tableau.",
+]
+aide = "Images avec la trajectoire déjà tracée."
+defi = "Calculer une vitesse moyenne simple (distance / durée)."
+trace = "Tableau de classement des mouvements."
+
+[[activite]]
+id = "c3-chaine-alimentaire"
+titre = "Qui mange qui ? Les chaînes alimentaires"
+cycle = 3
+niveaux = ["CM1", "CM2"]
+domaine = "Sciences et technologie"
+sous_domaine = "Les écosystèmes"
+competence = "Décrire des relations alimentaires dans un écosystème ; comprendre l'interdépendance des êtres vivants."
+duree = "40 min"
+modalite = "Groupes de 4"
+programme = "c3-sciences-2026"
+materiel = ["cartes d'êtres vivants d'un même milieu (forêt : chêne, feuilles, chenille, mésange, épervier, champignon, ver de terre)", "pelote de laine (facultatif)"]
+objectif = "Construire des chaînes alimentaires puis un réseau, et prévoir l'effet de la disparition d'une espèce."
+deroulement = [
+  "Rappeler : une flèche « est mangé par » relie deux êtres vivants.",
+  "Par groupes, construire une chaîne alimentaire avec les cartes (feuille → chenille → mésange → épervier).",
+  "Relier toutes les chaînes pour obtenir un réseau ; repérer producteurs, consommateurs, décomposeurs.",
+  "Jeu de la pelote : chaque élève tient une carte et la laine montre les liens ; que se passe-t-il si les chenilles disparaissent ?",
+  "Conclusion écrite sur l'équilibre des écosystèmes.",
+]
+aide = "Chaînes de trois maillons seulement."
+defi = "Intégrer l'impact d'une action humaine (pesticides, haie arrachée)."
+trace = "Schéma du réseau alimentaire dans le cahier de sciences."
+
+[[activite]]
+id = "c3-classification-vivant"
+titre = "Classer les animaux comme les scientifiques"
+cycle = 3
+niveaux = ["CM1", "CM2"]
+domaine = "Sciences et technologie"
+sous_domaine = "Classification du vivant"
+competence = "Classer des êtres vivants selon les attributs qu'ils possèdent ; distinguer trier et classer."
+duree = "45 min"
+modalite = "Groupes de 3"
+programme = "c3-sciences-2026"
+materiel = ["cartes-animaux (chat, pigeon, truite, grenouille, escargot, araignée, papillon, requin, chauve-souris)", "liste d'attributs : squelette interne, poils, plumes, 4 membres, 6 pattes, mamelles"]
+objectif = "Regrouper les animaux selon ce qu'ils ont en commun (et non ce qu'ils font ou où ils vivent)."
+deroulement = [
+  "Premier tri libre : souvent par milieu de vie ou déplacement. Montrer ses limites (chauve-souris et pigeon volent tous deux).",
+  "Introduire la règle des scientifiques : on classe selon ce que les êtres vivants **possèdent**.",
+  "Par groupes, construire des ensembles emboîtés (tous ont une bouche ; certains un squelette interne ; parmi eux, certains ont des poils…).",
+  "Mise en commun et comparaison des classifications.",
+  "Placer un animal nouveau (dauphin) en justifiant.",
+]
+aide = "Tableau à double entrée animaux / attributs à cocher d'abord."
+defi = "Construire la classification sans aide sous forme de boîtes emboîtées."
+trace = "Classification en ensembles emboîtés dans le cahier."
+
+[[activite]]
+id = "c3-station-meteo"
+titre = "Notre station météo"
+cycle = 3
+niveaux = ["CM1", "CM2"]
+domaine = "Sciences et technologie"
+sous_domaine = "La météorologie"
+competence = "Mesurer et relever des données météorologiques ; les représenter et les interpréter."
+duree = "45 min puis relevés quotidiens"
+modalite = "Groupes de 4"
+programme = "c3-sciences-2026"
+materiel = ["thermomètre", "bouteille en plastique découpée (pluviomètre)", "ruban ou manche à air pour le vent", "tableau de relevés"]
+objectif = "Fabriquer des instruments simples et relever chaque jour température, précipitations, vent, nébulosité."
+deroulement = [
+  "Quelles informations donne un bulletin météo ? Lister les grandeurs mesurées.",
+  "Fabriquer le pluviomètre (bouteille graduée) et la manche à air.",
+  "Placer les instruments dans la cour ; faire le premier relevé à heure fixe.",
+  "Organiser un tableau de relevés et un roulement des responsables.",
+  "Au bout d'une semaine, tracer le graphique des températures et comparer avec les prévisions.",
+]
+aide = "Tableau de relevé avec pictogrammes."
+defi = "Comparer les relevés de l'ombre et du soleil, ou de deux heures différentes."
+trace = "Tableau et graphique affichés."
+
+[[activite]]
+id = "c3-alimentation-equilibre"
+titre = "Mon petit déjeuner est-il équilibré ?"
+cycle = 3
+niveaux = ["CM1", "CM2"]
+domaine = "Sciences et technologie"
+sous_domaine = "Le corps humain et la santé"
+competence = "Identifier les besoins alimentaires ; relier alimentation, activité physique et santé."
+duree = "40 min"
+modalite = "Groupes de 4"
+programme = "c3-sciences-2026"
+materiel = ["emballages ou photos d'aliments du petit déjeuner", "étiquettes nutritionnelles", "affiche des groupes d'aliments"]
+objectif = "Analyser des petits déjeuners et proposer des améliorations argumentées."
+deroulement = [
+  "Recueillir anonymement ce que les élèves mangent au petit déjeuner.",
+  "Rappeler les groupes d'aliments et leur rôle.",
+  "Par groupes, analyser trois petits déjeuners types (avec et sans fruit, produit laitier, céréales ; boisson sucrée).",
+  "Lire une étiquette : repérer les sucres ajoutés.",
+  "Chaque groupe propose un petit déjeuner équilibré et le justifie.",
+]
+aide = "Tableau des groupes pré-rempli avec images."
+defi = "Calculer la quantité de sucre d'une boisson en morceaux de sucre (1 morceau ≈ 5 g)."
+trace = "Affiche par groupe ; phrase de conclusion."
+astuce = "Évite tout jugement sur les repas des familles : on analyse des exemples, pas les élèves."
+
+[[activite]]
+id = "c3-objet-technique"
+titre = "Concevoir une catapulte"
+cycle = 3
+niveaux = ["CM1", "CM2"]
+domaine = "Sciences et technologie"
+sous_domaine = "Technologie : concevoir et réaliser un objet"
+competence = "Suivre une démarche de conception : cahier des charges, prototype, test, amélioration."
+duree = "55 min"
+modalite = "Groupes de 3"
+programme = "c3-sciences-2026"
+materiel = ["bâtonnets de glace, élastiques, cuillères en plastique, bouchons", "boulettes de papier comme projectiles", "mètre ruban"]
+objectif = "Construire un objet qui répond à un cahier des charges et l'améliorer après des essais mesurés."
+deroulement = [
+  "Cahier des charges : lancer une boulette de papier le plus loin possible, avec au maximum 8 bâtonnets et 4 élastiques.",
+  "Chaque groupe dessine un projet légendé avant de construire.",
+  "Construire le prototype et faire trois essais mesurés.",
+  "Analyser : qu'est-ce qui limite la distance ? Modifier une seule chose et refaire trois essais.",
+  "Présenter l'objet final et ses mesures ; comparer les solutions.",
+]
+aide = "Schéma d'une catapulte simple à reproduire."
+defi = "Viser une cible à une distance donnée au lieu de lancer loin."
+trace = "Fiche projet : dessin, tableau d'essais, amélioration."
+
+# =========================================================================== HISTOIRE-GÉOGRAPHIE
+[[activite]]
+id = "c3-chateau-fort"
+titre = "Vivre au Moyen Âge : le château et le village"
+cycle = 3
+niveaux = ["CM1"]
+domaine = "Histoire-géographie"
+sous_domaine = "Histoire : la vie quotidienne au Moyen Âge"
+competence = "Analyser un document iconographique ; décrire les cadres de vie des femmes et des hommes au Moyen Âge."
+duree = "45 min"
+modalite = "Groupes de 3 puis collectif"
+programme = "c3-hg-2026"
+materiel = ["une enluminure (par exemple un mois des *Très Riches Heures du duc de Berry*)", "questionnaire d'analyse (nature, date, auteur, ce que l'on voit, ce que l'on apprend)"]
+objectif = "Prélever des informations sur la société médiévale dans une image d'époque."
+deroulement = [
+  "Présenter le document : qu'est-ce qu'une enluminure ? Quand et pour qui a-t-elle été faite ?",
+  "Par groupes, observer et lister tout ce que l'on voit (château, paysans, travaux des champs, vêtements).",
+  "Classer les informations : qui travaille ? Qui possède ? Où vit chacun ?",
+  "Mise en commun : seigneurs, paysans, clergé ; le château, le village, l'église.",
+  "Rédiger collectivement une courte trace écrite.",
+]
+aide = "Zoom sur des détails de l'image avec une question par détail."
+defi = "Comparer avec un autre mois de l'année : comment change le travail ?"
+trace = "Document légendé et trace écrite de 4 à 5 lignes."
+
+[[activite]]
+id = "c3-louis-xiv-versailles"
+titre = "Louis XIV, le roi-soleil"
+cycle = 3
+niveaux = ["CM1"]
+domaine = "Histoire-géographie"
+sous_domaine = "Histoire : la monarchie en France"
+competence = "Comprendre comment le roi incarne le pouvoir aux XVIe et XVIIe siècles ; analyser un portrait officiel."
+duree = "45 min"
+modalite = "Classe entière puis individuel"
+programme = "c3-hg-2026"
+materiel = ["le portrait de Louis XIV en costume de sacre par Hyacinthe Rigaud (1701)", "une photo du château de Versailles"]
+objectif = "Repérer dans un portrait officiel les symboles du pouvoir royal."
+deroulement = [
+  "Observer le portrait en silence ; noter trois détails qui frappent.",
+  "Repérer les symboles : couronne, sceptre, main de justice, épée, fleurs de lys, manteau d'hermine.",
+  "Expliquer leur signification : un roi qui détient tous les pouvoirs (monarchie absolue).",
+  "Relier à Versailles : pourquoi construire un si grand château ?",
+  "Écrire individuellement trois phrases pour expliquer comment Louis XIV montre sa puissance.",
+]
+aide = "Liste des symboles avec leur image à retrouver sur le tableau."
+defi = "Comparer avec le portrait d'un président de la République."
+trace = "Portrait légendé et phrases rédigées."
+
+[[activite]]
+id = "c3-frise-histoire"
+titre = "La grande frise de la classe"
+cycle = 3
+niveaux = ["CM1", "CM2"]
+domaine = "Histoire-géographie"
+sous_domaine = "Se repérer dans le temps"
+competence = "Situer chronologiquement des périodes et des évènements ; utiliser les siècles."
+duree = "45 min"
+modalite = "Groupes de 4"
+programme = "c3-hg-2026"
+materiel = ["une longue bande de papier graduée par siècles", "cartes-évènements (an 1000, 1492, 1789, 1804, 1848, 1914, 1945…)"]
+objectif = "Placer des évènements sur une frise, calculer des durées et associer une date à un siècle."
+deroulement = [
+  "Rappeler : le XVe siècle va de 1401 à 1500 ; méthode pour trouver le siècle d'une date.",
+  "Placer les grandes périodes en couleur (Préhistoire, Antiquité, Moyen Âge, Temps modernes, époque contemporaine).",
+  "Par groupes, placer les cartes-évènements au bon endroit et indiquer le siècle.",
+  "Calculer des durées : combien d'années entre 1789 et 1945 ?",
+  "Jeu rapide : « Je dis une date, vous dites le siècle. »",
+]
+aide = "Frise avec les années déjà écrites tous les 100 ans."
+defi = "Placer des évènements avant J.-C. et calculer une durée qui traverse l'an 1."
+trace = "Frise affichée en classe ; méthode des siècles dans le cahier."
+
+[[activite]]
+id = "c3-revolution-ddhc"
+titre = "1789 : la Déclaration des droits de l'homme"
+cycle = 3
+niveaux = ["CM2"]
+domaine = "Histoire-géographie"
+sous_domaine = "Histoire : de la Révolution à la République"
+competence = "Comprendre un texte fondateur ; relier un évènement passé aux droits d'aujourd'hui."
+duree = "45 min"
+modalite = "Groupes de 3"
+programme = "c3-hg-2026"
+materiel = ["5 articles de la Déclaration des droits de l'homme et du citoyen (1, 4, 6, 9, 11) en version simplifiée", "l'image de la Déclaration de 1789"]
+objectif = "Expliquer avec ses mots des articles de la Déclaration et ce qu'ils changent par rapport à la monarchie."
+deroulement = [
+  "Rappeler la situation en 1789 : privilèges, inégalités entre ordres.",
+  "Observer l'image de la Déclaration : quels symboles reconnaît-on ?",
+  "Par groupes, reformuler un article avec ses mots et trouver un exemple aujourd'hui.",
+  "Mise en commun : quels droits nouveaux ? Pour qui ? (Discuter de l'absence des femmes et des esclaves.)",
+  "Trace : la Révolution affirme l'égalité des droits et la liberté.",
+]
+aide = "Articles déjà reformulés à associer à une image."
+defi = "Comparer avec un article de la Convention internationale des droits de l'enfant."
+trace = "Tableau article / reformulation / exemple."
+
+[[activite]]
+id = "c3-carte-france"
+titre = "Lire et compléter la carte de France"
+cycle = 3
+niveaux = ["CM1", "CM2"]
+domaine = "Histoire-géographie"
+sous_domaine = "Géographie : se repérer, l'organisation du territoire"
+competence = "Localiser les grands repères géographiques français ; lire et compléter une carte avec une légende."
+duree = "40 min"
+modalite = "Individuel"
+programme = "c3-hg-2026"
+materiel = ["carte muette de France", "atlas ou carte murale", "crayons de couleur"]
+objectif = "Placer fleuves, massifs, grandes villes et mers, et construire une légende."
+deroulement = [
+  "Observer la carte murale : où est notre commune ? Nommer les pays voisins et les mers.",
+  "Repérer les grands fleuves et les massifs ; les tracer sur la carte muette.",
+  "Placer 8 grandes villes et notre commune.",
+  "Construire la légende (figurés : ligne bleue, point, aplat de couleur).",
+  "Jeu de localisation : « Quelle ville est à l'embouchure de la Loire ? »",
+]
+aide = "Carte partiellement complétée ; nombre d'éléments réduit."
+defi = "Ajouter les régions et leur chef-lieu."
+trace = "Carte légendée dans le cahier de géographie."
+
+[[activite]]
+id = "c3-se-nourrir-monde"
+titre = "Se nourrir dans le monde"
+cycle = 3
+niveaux = ["CM1"]
+domaine = "Histoire-géographie"
+sous_domaine = "Géographie : la diversité des modes de vie"
+competence = "Décrire la diversité des pratiques alimentaires dans le monde ; comparer des documents."
+duree = "45 min"
+modalite = "Groupes de 4"
+programme = "c3-hg-2026"
+materiel = ["photos de familles du monde avec leur nourriture d'une semaine (type *Hungry Planet*) ou de repas typiques", "planisphère"]
+objectif = "Comparer ce que mangent des familles de différents pays et expliquer les différences."
+deroulement = [
+  "Chaque groupe reçoit deux photos de pays différents : décrire ce que l'on voit (quantités, produits frais ou transformés).",
+  "Localiser les pays sur le planisphère.",
+  "Comparer : qu'est-ce qui est semblable ? Différent ? Pourquoi (climat, ressources, revenus, culture) ?",
+  "Mise en commun dans un tableau collectif.",
+  "Conclusion : tout le monde n'a pas accès à la même alimentation.",
+]
+aide = "Grille d'observation avec catégories d'aliments."
+defi = "Faire le lien avec les inégalités de niveau de vie (thème suivant du programme)."
+trace = "Tableau comparatif et carte."
+
+[[activite]]
+id = "c3-union-europeenne"
+titre = "Qu'est-ce que l'Union européenne ?"
+cycle = 3
+niveaux = ["CM2"]
+domaine = "Histoire-géographie"
+sous_domaine = "Géographie : la France et l'Union européenne"
+competence = "Différencier Europe et Union européenne ; identifier quelques pays membres et symboles."
+duree = "40 min"
+modalite = "Par deux"
+programme = "c3-hg-2026"
+materiel = ["carte de l'Europe", "drapeau européen, pièces en euros, passeport (images)", "liste des pays membres"]
+objectif = "Situer les pays de l'Union européenne et comprendre ce qu'ils partagent."
+deroulement = [
+  "Montrer le drapeau et une pièce en euro : où les voit-on ? Que signifient-ils ?",
+  "Sur la carte, colorier les pays membres de l'Union européenne.",
+  "Repérer qu'il y a des pays européens hors de l'Union (Suisse, Norvège, Royaume-Uni).",
+  "Lister ce que partagent les pays : monnaie (pour certains), libre circulation, institutions, Parlement européen.",
+  "Rédiger une phrase pour différencier Europe et Union européenne.",
+]
+aide = "Carte avec les pays numérotés et liste à associer."
+defi = "Repérer les pays qui utilisent l'euro et ceux qui ne l'utilisent pas."
+trace = "Carte coloriée et définition."
+
+# =========================================================================== EMC
+[[activite]]
+id = "c3-vrai-ou-faux-info"
+titre = "Info ou intox ?"
+cycle = 3
+niveaux = ["CM1", "CM2"]
+domaine = "EMC"
+sous_domaine = "Esprit critique et éducation aux médias"
+competence = "Exercer son esprit critique ; vérifier une information et sa source."
+duree = "45 min"
+modalite = "Groupes de 3"
+programme = "emc-2024"
+materiel = ["5 courtes « informations » (titres, images légendées) : certaines vraies, certaines fausses ou trompeuses", "grille de vérification (Qui l'a publiée ? Quand ? Est-ce vérifiable ailleurs ? Est-ce un avis ou un fait ?)"]
+objectif = "Apprendre à se poser les bonnes questions avant de croire ou partager une information."
+deroulement = [
+  "Montrer une fausse information amusante (un animal imaginaire présenté comme réel) : y croit-on ? Pourquoi ?",
+  "Présenter la grille de vérification.",
+  "Par groupes, analyser les 5 informations et voter : info, intox ou on ne peut pas savoir.",
+  "Mise en commun : révéler la réponse et les indices qui permettaient de savoir.",
+  "Conclure : distinguer un fait d'une opinion, vérifier la source, se méfier des titres choc.",
+]
+aide = "Deux informations seulement, avec indices visibles."
+defi = "Transformer une vraie information en titre trompeur et expliquer la manipulation."
+trace = "Grille de vérification collée dans le cahier d'EMC."
+
+[[activite]]
+id = "c3-conseil-municipal"
+titre = "Si j'étais au conseil municipal"
+cycle = 3
+niveaux = ["CM1", "CM2"]
+domaine = "EMC"
+sous_domaine = "Engagement et vie démocratique"
+competence = "Connaître le fonctionnement de la commune ; débattre et voter démocratiquement."
+duree = "50 min"
+modalite = "Classe entière"
+programme = "emc-2024"
+materiel = ["un problème réel ou fictif de la commune (aménager la cour, un parc, une piste cyclable)", "bulletins de vote"]
+objectif = "Simuler une délibération : présenter des projets, débattre, voter et respecter le résultat."
+deroulement = [
+  "Expliquer : qui est le maire, qu'est-ce que le conseil municipal, comment est-il élu ?",
+  "Présenter le problème et le budget fictif.",
+  "Par groupes, préparer un projet avec deux arguments.",
+  "Débat réglé : chaque groupe présente ; questions ; le président de séance distribue la parole.",
+  "Vote à bulletin secret ; dépouillement ; discuter de l'acceptation du résultat.",
+]
+aide = "Rôles attribués (président, secrétaire, porte-parole) avec fiche-rôle."
+defi = "Écrire une lettre au maire pour présenter le projet retenu."
+trace = "Compte rendu de séance rédigé par le secrétaire."
+
+[[activite]]
+id = "c3-laicite"
+titre = "La laïcité, c'est quoi ?"
+cycle = 3
+niveaux = ["CM1", "CM2"]
+domaine = "EMC"
+sous_domaine = "Valeurs et principes de la République"
+competence = "Comprendre le principe de laïcité et son lien avec la liberté de conscience."
+duree = "40 min"
+modalite = "Classe entière puis groupes"
+programme = "emc-2024"
+materiel = ["la Charte de la laïcité à l'École (affichée dans l'école)", "situations à discuter sur cartes"]
+objectif = "Expliquer avec ses mots que la laïcité garantit la liberté de croire ou de ne pas croire et l'égalité de tous à l'école."
+deroulement = [
+  "Lire et expliquer deux ou trois articles de la Charte.",
+  "Par groupes, discuter des situations (un élève veut une exception à un cours, un camarade se moque de la religion d'un autre).",
+  "Pour chaque situation : que dit la règle ? Pourquoi existe-t-elle ?",
+  "Mise en commun ; relier à la devise de la République.",
+  "Trace écrite collective de 3 phrases.",
+]
+aide = "Situations simples avec deux réponses à choisir."
+defi = "Expliquer la différence entre la neutralité des enseignants et la liberté des élèves."
+trace = "Trace écrite et charte annotée."
+astuce = "Reste factuel et neutre, en t'appuyant sur le texte de la Charte."
+
+# =========================================================================== LANGUES VIVANTES
+[[activite]]
+id = "c3-guess-who"
+titre = "Guess who? Décrire une personne"
+cycle = 3
+niveaux = ["CM1", "CM2"]
+domaine = "Langues vivantes"
+sous_domaine = "S'exprimer et interagir à l'oral"
+competence = "Décrire physiquement une personne ; poser des questions fermées et y répondre."
+duree = "30 min"
+modalite = "Par deux"
+programme = "c3-lver-2026"
+materiel = ["grilles de portraits (type *Qui est-ce ?*) imprimées ou dessinées", "affiche du vocabulaire (hair, eyes, glasses, tall, short)"]
+objectif = "Utiliser *He's got / She's got* et *Has he got…?* pour faire deviner un personnage."
+deroulement = [
+  "Réviser le vocabulaire avec des portraits au tableau : *She's got long brown hair.*",
+  "Modéliser le jeu : l'enseignant choisit un personnage, la classe pose des questions *Has she got glasses?*",
+  "Par deux, jouer : chacun choisit secrètement un personnage.",
+  "Changer de partenaire après deux parties.",
+  "Production écrite : décrire un personnage en trois phrases.",
+]
+aide = "Banque de questions écrites à lire."
+defi = "Décrire aussi les vêtements (*He's wearing a red T-shirt*)."
+trace = "Description écrite illustrée."
+
+[[activite]]
+id = "c3-shopping-roleplay"
+titre = "At the market: jeu de rôle"
+cycle = 3
+niveaux = ["CM1", "CM2"]
+domaine = "Langues vivantes"
+sous_domaine = "Interagir : situation de la vie courante"
+competence = "Mener un échange simple dans une situation de la vie quotidienne (acheter, demander un prix)."
+duree = "35 min"
+modalite = "Par deux"
+programme = "c3-lver-2026"
+materiel = ["images de fruits et légumes avec prix en livres (£)", "fausse monnaie"]
+objectif = "Jouer un dialogue d'achat avec les formules de politesse et les nombres."
+deroulement = [
+  "Écouter ou lire un dialogue modèle : *Can I have two apples, please? — Here you are. That's one pound fifty.*",
+  "Répéter en chœur, puis par rangées.",
+  "Par deux, un marchand et un client : jouer le dialogue avec les images.",
+  "Varier les produits et les quantités ; changer de rôle.",
+  "Deux ou trois binômes jouent devant la classe.",
+]
+aide = "Dialogue à trous à lire (support oral uniquement)."
+defi = "Ajouter un problème (*Sorry, I haven't got any bananas*)."
+trace = "Dialogue copié dans le cahier ; lexique des aliments."
+
+[[activite]]
+id = "c3-culture-halloween-thanksgiving"
+titre = "Découvrir une fête des pays anglophones"
+cycle = 3
+niveaux = ["CM1", "CM2"]
+domaine = "Langues vivantes"
+sous_domaine = "Culture et compréhension de l'écrit"
+competence = "Comprendre un texte court et simple ; découvrir des aspects culturels des pays de la langue étudiée."
+duree = "40 min"
+modalite = "Groupes de 3"
+programme = "c3-lver-2026"
+materiel = ["un texte court en anglais sur une fête (Thanksgiving, Bonfire Night, Burns Night) avec images", "questions en français ou en anglais"]
+objectif = "Prélever des informations dans un texte court en s'appuyant sur les mots connus et transparents."
+deroulement = [
+  "Montrer les images : faire des hypothèses sur la fête.",
+  "Lecture silencieuse : souligner les mots connus et les mots transparents.",
+  "Par groupes, répondre aux questions (quand, où, quoi, comment on la fête).",
+  "Mise en commun ; situer le pays sur la carte.",
+  "Comparer avec une fête française.",
+]
+aide = "Mots-clés traduits en marge."
+defi = "Écrire trois phrases en anglais sur une fête française."
+trace = "Fiche culturelle dans le cahier d'anglais."
+
+# =========================================================================== ARTS PLASTIQUES
+[[activite]]
+id = "c3-perspective"
+titre = "Créer de la profondeur"
+cycle = 3
+niveaux = ["CM1", "CM2"]
+domaine = "Arts plastiques"
+sous_domaine = "Représentation plastique et dispositifs de présentation"
+competence = "Utiliser des procédés pour représenter l'espace (plans, taille, superposition, point de fuite)."
+duree = "50 min"
+modalite = "Individuel"
+programme = "arts-plastiques-2020"
+materiel = ["reproductions d'œuvres avec effet de profondeur (Caillebotte, *Rue de Paris, temps de pluie*)", "feuilles, règle, crayons de couleur"]
+objectif = "Représenter une rue ou un couloir qui semble s'enfoncer dans la feuille."
+deroulement = [
+  "Observer l'œuvre : pourquoi a-t-on l'impression que la rue est profonde ?",
+  "Lister les procédés : objets plus petits au loin, lignes qui se rejoignent, couleurs plus pâles.",
+  "Démonstration rapide : tracer un point de fuite et des lignes vers ce point.",
+  "Chaque élève dessine sa rue, son couloir ou une voie ferrée.",
+  "Exposition : chacun explique un procédé utilisé.",
+]
+aide = "Lignes de fuite déjà tracées."
+defi = "Ajouter des personnages à différentes distances en respectant les tailles."
+trace = "Productions exposées avec le procédé noté."
+
+[[activite]]
+id = "c3-bd-planche"
+titre = "Raconter en trois cases"
+cycle = 3
+niveaux = ["CM1", "CM2"]
+domaine = "Arts plastiques"
+sous_domaine = "Narration et images"
+competence = "Utiliser les codes de la bande dessinée (cadrage, bulle, onomatopée) pour raconter."
+duree = "50 min"
+modalite = "Individuel"
+programme = "arts-plastiques-2020"
+materiel = ["une planche de BD (projetée)", "feuilles avec trois cases"]
+objectif = "Réaliser une mini-BD de trois cases avec des cadrages différents."
+deroulement = [
+  "Observer la planche : cases, bulles, onomatopées, plans (gros plan, plan large).",
+  "Consigne : raconter une petite histoire (un problème et sa solution) en trois cases.",
+  "Faire un brouillon rapide de chaque case.",
+  "Réaliser la BD en utilisant au moins deux cadrages différents et une onomatopée.",
+  "Échanger les BD et les lire.",
+]
+aide = "Histoire proposée (le ballon coincé dans l'arbre)."
+defi = "Ajouter un effet de temps (bulle de pensée, case muette)."
+trace = "BD affichée ou reliée en album de classe."
+
+# =========================================================================== ÉDUCATION MUSICALE
+[[activite]]
+id = "c3-percussions-corporelles"
+titre = "Body percussion"
+cycle = 3
+niveaux = ["CM1", "CM2"]
+domaine = "Éducation musicale"
+sous_domaine = "Explorer, imaginer, créer"
+competence = "Reproduire et créer une séquence rythmique ; jouer ensemble en respectant une pulsation."
+duree = "30 min"
+modalite = "Classe entière puis groupes"
+programme = "education-musicale-2020"
+materiel = ["aucun (le corps)", "une musique avec une pulsation nette"]
+objectif = "Mémoriser une séquence de percussions corporelles puis en créer une en groupe."
+deroulement = [
+  "Trouver la pulsation d'une musique en marchant sur place.",
+  "Apprendre une séquence de 4 temps : taper les cuisses, frapper les mains, claquer des doigts, taper la poitrine.",
+  "Jouer la séquence en boucle sur la musique ; accélérer progressivement.",
+  "Par groupes, créer une séquence de 8 temps.",
+  "Superposer deux séquences de groupes différents.",
+]
+aide = "Séquence de 4 temps seulement avec deux gestes."
+defi = "Écrire sa séquence sous forme de partition codée."
+trace = "Partitions codées affichées ; vidéo possible."
+
+[[activite]]
+id = "c3-ecoute-comparee"
+titre = "Deux versions d'une même œuvre"
+cycle = 3
+niveaux = ["CM1", "CM2"]
+domaine = "Éducation musicale"
+sous_domaine = "Écouter, comparer, commenter"
+competence = "Comparer des interprétations ; décrire avec un vocabulaire précis (tempo, timbre, nuance)."
+duree = "30 min"
+modalite = "Classe entière"
+programme = "education-musicale-2020"
+materiel = ["deux interprétations d'une même œuvre (*Le Boléro* de Ravel par un orchestre et une version jazz, *La Marseillaise* chorale et orchestrale)"]
+objectif = "Repérer ce qui change et ce qui reste entre deux versions."
+deroulement = [
+  "Écoute de la version 1 : impressions, instruments.",
+  "Écoute de la version 2 : qu'est-ce qui est pareil ? Différent ?",
+  "Construire un tableau de comparaison : instruments, tempo, nuances, caractère.",
+  "Dire sa préférence en la justifiant avec le vocabulaire musical.",
+  "Fiche d'écoute individuelle.",
+]
+aide = "Choix parmi des mots proposés (rapide/lent, fort/doux)."
+defi = "Repérer la structure (répétition d'un thème) dans *Le Boléro*."
+trace = "Tableau comparatif et fiche d'écoute."
+
+# =========================================================================== EPS
+[[activite]]
+id = "c3-course-duree"
+titre = "La course longue à allure régulière"
+cycle = 3
+niveaux = ["CM1", "CM2"]
+domaine = "EPS"
+sous_domaine = "Produire une performance : courir longtemps"
+competence = "Courir à allure régulière sur une durée donnée ; se préparer, répéter et réguler son effort."
+duree = "45 min"
+modalite = "Cour ou stade"
+programme = "c3-eps-2026"
+materiel = ["plots tous les 20 m autour d'un parcours", "chronomètre, sifflet", "fiches de suivi"]
+objectif = "Prévoir puis tenir le nombre de plots que l'on peut atteindre à chaque coup de sifflet (toutes les 30 secondes)."
+deroulement = [
+  "Échauffement progressif ; rappel : courir sans s'essouffler, on doit pouvoir parler.",
+  "Courir 3 minutes en essayant d'arriver à un plot à chaque sifflet (régularité).",
+  "Récupération en marchant ; chacun annonce son allure (nombre de plots par sifflet).",
+  "Deuxième course de 6 à 8 minutes avec l'allure choisie ; un partenaire observe et note.",
+  "Bilan : ai-je tenu mon contrat ? Ressenti cardiaque (main sur le cœur).",
+]
+aide = "Durée plus courte ; alternance course et marche autorisée."
+defi = "Augmenter la durée ou courir à deux allures différentes."
+trace = "Fiche de suivi : prévision, réalisation, ressenti."
+astuce = "En cas de vigilance chaleur, reporte la séance (plan ministériel vagues de chaleur)."
+
+[[activite]]
+id = "c3-handball-simplifie"
+titre = "La balle au capitaine"
+cycle = 3
+niveaux = ["CM1", "CM2"]
+domaine = "EPS"
+sous_domaine = "Jeux collectifs"
+competence = "Coopérer pour faire progresser la balle ; se démarquer ; respecter les règles et l'arbitre."
+duree = "45 min"
+modalite = "Gymnase ou cour"
+programme = "c3-eps-2026"
+materiel = ["un ballon souple", "chasubles de deux couleurs", "deux cerceaux (zones des capitaines)"]
+objectif = "Marquer un point en passant la balle à son capitaine placé dans le cerceau adverse."
+deroulement = [
+  "Échauffement : passes à deux en se déplaçant.",
+  "Règles : on ne court pas avec la balle (3 pas maximum), on ne touche pas l'adversaire, point quand le capitaine attrape la balle.",
+  "Matchs de 5 minutes ; un élève arbitre par match.",
+  "Arrêt réflexif : comment recevoir plus souvent la balle ? (se démarquer, faire des passes courtes).",
+  "Nouveaux matchs en appliquant la stratégie ; changer de capitaine.",
+]
+aide = "Zone protégée où l'on ne peut pas être gêné."
+defi = "Obligation de 3 passes avant de marquer."
+trace = "Score et nombre de passes réussies notés par un observateur."
+
+[[activite]]
+id = "c3-acrosport"
+titre = "Acrosport : pyramides à deux et à trois"
+cycle = 3
+niveaux = ["CM1", "CM2"]
+domaine = "EPS"
+sous_domaine = "S'exprimer avec son corps"
+competence = "Réaliser des figures acrobatiques en sécurité ; créer un enchaînement ; parer et aider."
+duree = "45 min"
+modalite = "Groupes de 3, salle avec tapis"
+programme = "c3-eps-2026"
+materiel = ["tapis de gymnastique", "fiches-figures (photos de figures à 2 et à 3)"]
+objectif = "Construire et tenir 3 secondes des figures, puis enchaîner deux figures avec une transition."
+deroulement = [
+  "Règles de sécurité : on monte sur les zones solides (bassin, épaules), jamais sur le dos creux ; un pareur par figure.",
+  "Échauffement et gainage (planche, chaise).",
+  "Par groupes, réaliser trois figures de la fiche en changeant de rôle (porteur, voltigeur, pareur).",
+  "Créer un enchaînement : figure 1, transition, figure 2, salut.",
+  "Présentation aux autres groupes ; critères : tenue 3 secondes, sécurité, fluidité.",
+]
+aide = "Figures à deux, sans portés."
+defi = "Inventer une figure nouvelle et la dessiner."
+trace = "Fiche-groupe avec l'enchaînement dessiné."
+astuce = "Activité qui demande une salle avec tapis : vérifie la disponibilité avant de l'annoncer à la classe."
+
+[[activite]]
+id = "c3-orientation-parc"
+titre = "Course d'orientation avec carte"
+cycle = 3
+niveaux = ["CM1", "CM2"]
+domaine = "EPS"
+sous_domaine = "Se déplacer dans un environnement inhabituel"
+competence = "Lire une carte, l'orienter et choisir un itinéraire pour retrouver des balises."
+duree = "50 min"
+modalite = "Groupes de 2 ou 3"
+programme = "c3-eps-2026"
+materiel = ["plan de l'école, du stade ou du parc proche", "balises avec poinçon ou code", "cartons de contrôle"]
+objectif = "Retrouver un maximum de balises en un temps limité en orientant correctement la carte."
+deroulement = [
+  "Rappeler : orienter la carte avec des repères visibles (bâtiments, arbres).",
+  "Parcours en étoile : chaque équipe part chercher une balise et revient au centre.",
+  "Vérification au centre ; nouvelle balise.",
+  "Parcours en circuit : 5 balises à enchaîner dans l'ordre.",
+  "Bilan : qu'est-ce qui a fait perdre du temps ?",
+]
+aide = "Balises proches et carte avec photos."
+defi = "Choix d'itinéraire chronométré : balises à valeur de points différente."
+trace = "Cartons de contrôle et temps notés."
+
+# =========================================================================== EVAR
+[[activite]]
+id = "c3-stereotypes"
+titre = "Métiers et stéréotypes"
+cycle = 3
+niveaux = ["CM1", "CM2"]
+domaine = "EVAR"
+sous_domaine = "Égalité filles-garçons"
+competence = "Identifier et questionner les stéréotypes de genre ; argumenter."
+duree = "40 min"
+modalite = "Groupes de 3 puis collectif"
+programme = "evar-2025"
+materiel = ["publicités ou catalogues de jouets", "statistiques simples sur les métiers (part des femmes ingénieures, des hommes sages-femmes)"]
+objectif = "Repérer les stéréotypes dans des images et discuter de leurs effets sur les choix de chacun."
+deroulement = [
+  "Montrer deux pages de catalogue : que remarque-t-on (couleurs, jouets, attitudes) ?",
+  "Par groupes, analyser une publicité : à qui s'adresse-t-elle ? Pourquoi ?",
+  "Présenter quelques chiffres sur les métiers ; faire le lien avec les sciences (la circulaire de rentrée 2026 en fait un enjeu).",
+  "Débat : « Est-ce que ces images peuvent influencer nos choix ? »",
+  "Chaque groupe crée une publicité de jouet sans stéréotype.",
+]
+aide = "Questions guidées pour analyser l'image."
+defi = "Interviewer un adulte qui exerce un métier inattendu pour son genre."
+trace = "Publicités créées affichées ; phrase de conclusion."
+
+[[activite]]
+id = "c3-amitie-harcelement"
+titre = "Conflit ou harcèlement ?"
+cycle = 3
+niveaux = ["CM1", "CM2"]
+domaine = "EVAR"
+sous_domaine = "Relations aux autres et protection"
+competence = "Distinguer un conflit ponctuel d'une situation de harcèlement ; savoir à qui en parler."
+duree = "40 min"
+modalite = "Classe entière"
+programme = "evar-2025"
+materiel = ["situations courtes écrites sur cartes", "affiche : répétition, isolement, rapport de force"]
+objectif = "Reconnaître les critères du harcèlement et identifier les adultes ressources de l'école."
+deroulement = [
+  "Lire deux situations : une dispute qui se règle, des moqueries répétées contre le même élève.",
+  "Faire émerger les différences : la répétition, le groupe contre une personne, la souffrance de la victime.",
+  "Classer les autres situations : conflit ou harcèlement ?",
+  "Rôle des témoins : que peut-on faire ? (ne pas rire, soutenir, prévenir un adulte).",
+  "Lister les adultes à qui parler à l'école et à la maison.",
+]
+aide = "Pictogrammes des trois critères."
+defi = "Écrire une charte de classe contre le harcèlement."
+trace = "Affiche des critères et des adultes ressources."
+astuce = "Si un élève révèle une situation, écoute-le, ne promets pas le secret et informe la direction le jour même."

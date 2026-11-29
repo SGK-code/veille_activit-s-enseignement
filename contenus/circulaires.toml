@@ -1,0 +1,389 @@
+# Circulaires et textes officiels utiles à un enseignant remplaçant du premier degré.
+#
+# effet = date d'application (si elle est dans le futur, le texte apparaît « à venir »)
+# fin   = date à laquelle il cesse de s'appliquer, quand elle est connue ou prévue
+#         (moins d'un an avant : « bientôt obsolète » ; date passée : « abrogé »)
+# date_approx = true quand la date est une estimation (texte annoncé mais pas encore publié)
+# theme : Pédagogie, Sécurité, Statut et service, Inclusion et santé, Vie scolaire
+# Le classement est recalculé à chaque génération du site.
+
+# =========================================================================== PÉDAGOGIE
+[[texte]]
+id = "circulaire-rentree-2026"
+titre = "Circulaire de rentrée 2026 : priorités de l'année 2026-2027"
+nature = "Circulaire"
+reference = "Circulaire du 6 mai 2026, NOR MENE2612348C"
+bo = "BO n° 19 du 7 mai 2026"
+lien = "https://www.education.gouv.fr/bo/2026/Hebdo19/MENE2612348C"
+theme = "Pédagogie"
+effet = 2026-09-01
+fin = 2027-09-01
+date_approx = false
+fin_motif = "Une nouvelle circulaire de rentrée fixe chaque année les priorités : celle de 2027 la remplacera."
+resume = """
+Année centrée sur « instruire et protéger », **sans nouvelle réforme structurelle** : on consolide les nouveaux
+programmes. Deux priorités pédagogiques :
+
+- **le langage** : lecture, écriture et diversification massive du vocabulaire dès la maternelle ; travail sur le
+  **geste graphique** et la **rédaction de phrases complètes** ; écriture d'invention sur des énoncés précis. Les
+  **textes à trous sont à proscrire**, sauf besoins particuliers ;
+- **le raisonnement scientifique** : dans le premier degré, **automatismes en mathématiques et résolution de
+  problèmes sont la priorité absolue** ; attention particulière à l'égalité filles-garçons en sciences.
+
+Le texte insiste aussi sur le climat scolaire, la laïcité et la neutralité, la civilité, un nouveau lien avec les
+parents et la protection des personnels (protection fonctionnelle déclenchée sans délai).
+"""
+pour_toi = "Calcul mental et problème quotidiens, dictée et écriture de phrases complètes, vocabulaire : ce sont les attendus prioritaires de l'année, valables dans n'importe quelle classe."
+
+[[texte]]
+id = "evaluations-2026-2027"
+titre = "Évaluations nationales 2026-2027 (CP au CM2)"
+nature = "Calendrier"
+reference = "Calendrier annuel des évaluations des acquis, publié par le ministère (Éduscol)"
+lien = "https://eduscol.education.gouv.fr/"
+theme = "Pédagogie"
+effet = 2026-09-07
+fin = 2027-06-30
+fin_motif = "Calendrier valable pour l'année scolaire 2026-2027."
+resume = """
+Évaluations en français et en mathématiques **du CP au CM2 en début d'année** (fenêtre du 7 au 18 septembre 2026),
+puis un **point d'étape au CP en janvier 2027**. Les résultats servent à repérer les élèves en difficulté et à
+ajuster l'enseignement ; ils sont restitués aux familles.
+"""
+pour_toi = "Si tu remplaces pendant une période de passation, demande le protocole et les livrets à la direction : les consignes de passation (minutage, lecture des consignes) sont strictes."
+verif = "Dates relayées par plusieurs sources ; vérifie la note officielle sur Éduscol ou auprès de ta circonscription."
+
+[[texte]]
+id = "charte-laicite"
+titre = "Charte de la laïcité à l'École"
+nature = "Circulaire"
+reference = "Circulaire n° 2013-144 du 6 septembre 2013"
+bo = "BO n° 33 du 12 septembre 2013"
+theme = "Vie scolaire"
+effet = 2013-09-12
+resume = """
+La charte, en quinze articles, explique aux élèves et aux personnels le sens de la laïcité à l'École : liberté de
+conscience, égalité, neutralité du service public, refus de toute contestation d'un enseignement au nom de
+convictions. Elle doit être **affichée dans les écoles** et expliquée aux élèves.
+"""
+pour_toi = "En tant qu'agent public, tu es soumis à une stricte neutralité (religieuse, politique) dans l'exercice de tes fonctions, y compris en remplacement."
+
+# =========================================================================== SÉCURITÉ
+[[texte]]
+id = "surveillance-securite"
+titre = "Surveillance et sécurité des élèves dans les écoles"
+nature = "Circulaire"
+reference = "Circulaire n° 97-178 du 18 septembre 1997 modifiée"
+theme = "Sécurité"
+effet = 1997-09-18
+resume = """
+Texte de base sur la responsabilité de l'enseignant : la surveillance des élèves est **continue** pendant tout le
+temps scolaire (accueil **10 minutes avant** l'entrée en classe, récréations, déplacements, sortie). En maternelle,
+les enfants sont remis à leurs parents ou aux personnes désignées par écrit. Le service de surveillance des
+récréations est organisé en conseil des maîtres.
+"""
+pour_toi = "Ne laisse jamais un élève seul ni une classe sans surveillance, même quelques minutes : en cas d'urgence, confie le groupe à un collègue."
+
+[[texte]]
+id = "ppms-2023"
+titre = "Plan particulier de mise en sûreté (PPMS) unifié"
+nature = "Circulaire"
+reference = "Circulaire interministérielle du 8 juin 2023, NOR MENE2307453C"
+bo = "BO n° 26 du 29 juin 2023"
+lien = "https://www.education.gouv.fr/bo/2023/Hebdo26/MENE2307453C"
+theme = "Sécurité"
+effet = 2023-09-01
+remplace = "les PPMS séparés « risques majeurs » et « attentat-intrusion »"
+resume = """
+Un **PPMS unique** par école réunit les risques majeurs (tempête, inondation, accident industriel) et les menaces
+(attentat-intrusion). Il comprend la description de l'école, l'organisation interne et les **conduites à tenir**
+(mise à l'abri, confinement, évacuation, s'échapper). Des **exercices** ont lieu chaque année.
+"""
+pour_toi = "Dès ton arrivée, repère dans le PPMS le signal d'alerte, le lieu de mise à l'abri de ta classe et l'emplacement de la liste des élèves."
+
+[[texte]]
+id = "vagues-chaleur-2026"
+titre = "Plan ministériel de gestion des vagues de chaleur"
+nature = "Circulaire"
+reference = "Circulaire du 27 mai 2026, NOR MENG2614252C"
+bo = "BO n° 22 du 28 mai 2026"
+lien = "https://www.education.gouv.fr/bo/2026/Hebdo22/MENG2614252C"
+theme = "Sécurité"
+effet = 2026-05-28
+resume = """
+Plan national qui organise la réponse des écoles et établissements aux épisodes de **fortes chaleurs** : mesures
+selon le niveau de vigilance, adaptation des activités, des horaires et des locaux, hydratation et protection des
+élèves les plus fragiles.
+"""
+pour_toi = "En cas de vigilance chaleur : pas d'EPS intense aux heures chaudes, eau à disposition, élèves à l'ombre et pièces aérées tôt le matin."
+
+[[texte]]
+id = "sorties-voyages-2023"
+titre = "Organisation des sorties et voyages scolaires"
+nature = "Circulaire"
+reference = "Circulaire du 13 juin 2023"
+bo = "BO n° 26 du 29 juin 2023"
+lien = "https://www.education.gouv.fr/bo/2023/Hebdo26"
+theme = "Sécurité"
+effet = 2023-09-01
+remplace = "la circulaire n° 99-136 du 21 septembre 1999 et la circulaire n° 2005-001 du 5 janvier 2005"
+resume = """
+Cadre unique des sorties et voyages du premier et du second degré. À l'école : les **sorties sans nuitée** sont
+autorisées par le directeur d'école, les **voyages avec nuitée** par le directeur académique (Dasen). Le texte
+précise le taux d'encadrement, le rôle des accompagnateurs, l'assurance (obligatoire pour les sorties facultatives)
+et le transport.
+"""
+pour_toi = "Une sortie prévue par le titulaire peut être maintenue avec toi si la direction l'accepte : vérifie l'autorisation, la liste des accompagnateurs et les PAI à emporter."
+
+[[texte]]
+id = "aps-2017"
+titre = "Encadrement des activités physiques et sportives à l'école"
+nature = "Circulaire"
+reference = "Circulaire interministérielle n° 2017-116 du 6 octobre 2017"
+bo = "BO n° 34 du 12 octobre 2017"
+lien = "https://www.education.gouv.fr/bo/17/Hebdo34/MENE1717944C.htm"
+theme = "Sécurité"
+effet = 2017-10-12
+resume = """
+Fixe les conditions d'encadrement des activités physiques pendant le temps scolaire : l'enseignant reste
+responsable de l'organisation pédagogique ; les **intervenants extérieurs** doivent être agréés ; certaines activités
+exigent un **encadrement renforcé** (ski, escalade, activités nautiques…) et d'autres sont **interdites** à l'école
+primaire (tir, sports mécaniques, alpinisme…).
+"""
+pour_toi = "Un intervenant extérieur ne te remplace pas : tu restes présent et responsable de la séance."
+
+[[texte]]
+id = "natation-2022"
+titre = "Enseignement de la natation et aisance aquatique"
+nature = "Circulaire"
+reference = "Texte du 28 février 2022 relatif à l'enseignement de la natation"
+bo = "BO n° 9 du 3 mars 2022"
+lien = "https://www.education.gouv.fr/bo/22/Hebdo9/MENE2129643N.htm"
+theme = "Sécurité"
+effet = 2022-03-03
+remplace = "la circulaire n° 2017-127 du 22 août 2017"
+resume = """
+Organise l'enseignement de la natation de la maternelle au collège : objectif d'**aisance aquatique** dès la
+maternelle et d'**attestation du savoir nager en sécurité (ASSN)** en fin de cycle 3 ; taux d'encadrement,
+surveillance des bassins par un personnel qualifié distinct des enseignants, sécurité et hygiène.
+"""
+pour_toi = "Les élèves sont comptés à l'entrée et à la sortie du bassin : fais-le toi-même, à chaque fois."
+
+# =========================================================================== STATUT ET SERVICE
+[[texte]]
+id = "obligations-service-1d"
+titre = "Obligations de service des enseignants du premier degré"
+nature = "Circulaire"
+reference = "Décret n° 2008-775 du 30 juillet 2008 modifié ; circulaire n° 2013-019 du 4 février 2013"
+bo = "BO n° 8 du 21 février 2013"
+theme = "Statut et service"
+effet = 2013-02-21
+resume = """
+Service annuel : **24 heures hebdomadaires d'enseignement** devant les élèves, plus **108 heures annuelles**
+(activités pédagogiques complémentaires, travail en équipe, relations avec les parents, conseils d'école, animations
+pédagogiques et formation).
+"""
+pour_toi = "Remplaçant, tu participes aux 108 heures de l'école où tu es affecté ou de ta circonscription : renseigne-toi sur les animations pédagogiques auxquelles tu es inscrit."
+
+[[texte]]
+id = "issr"
+titre = "Indemnité de sujétions spéciales de remplacement (ISSR)"
+nature = "Décret"
+reference = "Décret n° 89-825 du 9 novembre 1989 modifié"
+theme = "Statut et service"
+effet = 1989-11-10
+resume = """
+Les titulaires remplaçants du premier degré perçoivent une indemnité **par jour de remplacement** effectué hors de
+leur école de rattachement, dont le montant dépend de la **distance** entre l'école de rattachement et l'école de
+remplacement. Elle n'est pas due pour un remplacement dans l'école de rattachement ni pendant les vacances.
+"""
+pour_toi = "Garde la trace de chaque remplacement (dates, école) : c'est la base du calcul de l'ISSR versée par la DSDEN."
+
+[[texte]]
+id = "remplacement-departemental"
+titre = "Organisation du remplacement dans ton département"
+nature = "Circulaire départementale"
+reference = "Circulaire annuelle de la DSDEN (brigade, zone de remplacement, rattachement)"
+theme = "Statut et service"
+effet = 2026-09-01
+fin = 2027-08-31
+fin_motif = "Les DSDEN publient en général une circulaire par année scolaire."
+resume = """
+Il n'existe pas de circulaire nationale unique sur l'organisation quotidienne du remplacement dans le premier
+degré : chaque **DSDEN** la fixe (brigade départementale, zone de remplacement, école de rattachement, procédure
+d'appel, frais de déplacement). Plusieurs départements ont regroupé leurs remplaçants dans une **brigade
+départementale unique** à partir de 2025-2026.
+"""
+pour_toi = "Récupère la circulaire de ta DSDEN sur son site ou auprès de ta circonscription : elle fixe tes droits (rattachement, ISSR) et la procédure à suivre le matin."
+
+# =========================================================================== INCLUSION ET SANTÉ
+[[texte]]
+id = "ecole-inclusive-2019"
+titre = "Pour une école inclusive"
+nature = "Circulaire"
+reference = "Circulaire n° 2019-088 du 5 juin 2019"
+bo = "BO n° 23 du 6 juin 2019"
+theme = "Inclusion et santé"
+effet = 2019-09-01
+resume = """
+Organise la scolarisation des élèves en situation de handicap : pôles inclusifs d'accompagnement localisés (PIAL),
+rôle des **AESH**, entretien d'accueil avec les familles, cellule d'écoute départementale. Elle complète la
+circulaire n° 2016-117 du 8 août 2016 sur le **projet personnalisé de scolarisation (PPS)**.
+"""
+pour_toi = "Prends connaissance des aménagements prévus (PPS, PAP) et travaille avec l'AESH : il ou elle connaît bien l'élève et la classe."
+
+[[texte]]
+id = "pai-2021"
+titre = "Projet d'accueil individualisé (PAI) pour raison de santé"
+nature = "Circulaire"
+reference = "Circulaire du 10 février 2021"
+bo = "BO n° 9 du 4 mars 2021"
+theme = "Inclusion et santé"
+effet = 2021-03-04
+resume = """
+Le PAI organise l'accueil d'un élève atteint d'une maladie chronique, d'une allergie ou d'une intolérance
+alimentaire : aménagements, régime alimentaire, **protocole d'urgence** et trousse de médicaments, qui doit suivre
+l'élève lors des sorties.
+"""
+pour_toi = "Lis les protocoles d'urgence le premier jour : c'est l'enseignant présent qui doit appliquer le PAI en cas de crise."
+
+[[texte]]
+id = "telephone-portable"
+titre = "Interdiction du téléphone portable à l'école et au collège"
+nature = "Loi"
+reference = "Loi n° 2018-698 du 3 août 2018 (article L. 511-5 du Code de l'éducation)"
+theme = "Vie scolaire"
+effet = 2018-09-01
+resume = """
+L'utilisation d'un téléphone portable ou de tout équipement de communication électronique par un élève est
+**interdite dans les écoles maternelles et élémentaires** (et au collège), sauf usages pédagogiques prévus par le
+règlement intérieur et pour les élèves en situation de handicap. La circulaire de rentrée 2026 étend la logique au
+lycée.
+"""
+
+[[texte]]
+id = "reglement-type-departemental"
+titre = "Règlement type départemental des écoles"
+nature = "Circulaire"
+reference = "Circulaire n° 2014-088 du 9 juillet 2014 modifiée"
+bo = "BO n° 28 du 10 juillet 2014"
+theme = "Vie scolaire"
+effet = 2014-09-01
+resume = """
+Cadre national dont s'inspire le **règlement départemental**, lui-même décliné en **règlement intérieur** de chaque
+école : fréquentation et assiduité, horaires, vie scolaire (droits et obligations des élèves, sanctions et
+interdiction des châtiments corporels), surveillance, relations avec les familles.
+"""
+pour_toi = "Le règlement intérieur de l'école s'applique aussi à toi : demande-le, surtout pour les règles de sortie des élèves et de gestion des retards."
+
+# =========================================================================== À VENIR
+[[texte]]
+id = "circulaire-rentree-2027"
+titre = "Circulaire de rentrée 2027"
+nature = "Circulaire"
+reference = "À paraître au Bulletin officiel (en général entre mai et juillet)"
+theme = "Pédagogie"
+effet = 2027-06-15
+date_approx = true
+resume = """
+Texte annuel qui fixera les priorités de l'année 2027-2028. Il accompagnera notamment l'**extension des nouveaux
+programmes de 2026** (histoire-géographie, EPS, sciences et technologie, langues vivantes) aux classes de CE1, CE2,
+CM2 et sixième.
+"""
+pour_toi = "La page se mettra à jour : ajoute la référence exacte dans contenus/circulaires.toml dès sa parution."
+
+[[texte]]
+id = "programmes-2026-extension-2027"
+titre = "Nouveaux programmes 2026 en CE1, CE2, CM2 et 6e"
+nature = "Arrêtés"
+reference = "Arrêtés des 26 février, 22 avril et 5 juin 2026 (langues vivantes, EPS et histoire-géographie, sciences et technologie)"
+bo = "BO n° 12, 22 et 24 de 2026"
+lien = "https://www.education.gouv.fr/bo/2026/Hebdo22/MENE2608631A"
+theme = "Pédagogie"
+effet = 2027-09-01
+resume = """
+Déjà publiés, ces programmes s'appliquent au CP et au CM1 depuis la rentrée 2026 et **s'étendront au CE1, au CE2,
+au CM2 (et à la sixième) à la rentrée 2027**. « Questionner le monde » disparaîtra alors du cycle 2, remplacé par
+« Sciences et technologie » et « Histoire-géographie ».
+"""
+pour_toi = "Si tu prépares des séquences longues en CE1, CE2 ou CM2 pour 2027-2028, pars directement des programmes de 2026."
+
+[[texte]]
+id = "horaires-2026"
+titre = "Nouvelle grille horaire du cycle 2"
+nature = "Arrêté"
+reference = "Arrêté du 12 juin 2026 modifiant l'arrêté du 9 novembre 2015 fixant les horaires des écoles"
+theme = "Pédagogie"
+lien = "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000054415270"
+effet = 2027-09-01
+resume = """
+Les horaires de « Sciences et technologie » et d'« Histoire-géographie et EMC » remplacent progressivement celui de
+« Questionner le monde » : grille appliquée au **CP depuis la rentrée 2026**, puis au **CE1 et au CE2 à la rentrée
+2027**.
+"""
+verif = "Référence relayée par une source secondaire : vérifie le texte sur Légifrance avant de t'y appuyer."
+
+[[texte]]
+id = "evaluations-point-etape-cp-2027"
+titre = "Point d'étape des évaluations nationales au CP"
+nature = "Calendrier"
+reference = "Calendrier annuel des évaluations des acquis (Éduscol)"
+theme = "Pédagogie"
+effet = 2027-01-11
+date_approx = true
+resume = """
+Deuxième passation au CP, en français et en mathématiques, prévue **en janvier 2027** (de l'ordre du 11 au 22
+janvier selon les sources), pour mesurer les progrès depuis septembre.
+"""
+verif = "Dates à confirmer sur Éduscol."
+
+[[texte]]
+id = "reseaux-sociaux-15-ans"
+titre = "Interdiction des réseaux sociaux aux moins de 15 ans"
+nature = "Projet de loi"
+reference = "Texte en débat au Parlement (mentionné par la circulaire de rentrée 2026)"
+theme = "Vie scolaire"
+effet = 2027-09-01
+date_approx = true
+resume = """
+La circulaire de rentrée 2026 indique qu'une interdiction des réseaux sociaux aux moins de 15 ans est **en débat au
+Parlement**. Date et contenu dépendront du texte adopté.
+"""
+verif = "Date indicative : aucun texte n'était adopté à la dernière mise à jour de cette fiche."
+
+# =========================================================================== ABROGÉS (archives)
+[[texte]]
+id = "sorties-1999"
+titre = "Sorties scolaires dans les écoles maternelles et élémentaires publiques (1999)"
+nature = "Circulaire"
+reference = "Circulaire n° 99-136 du 21 septembre 1999"
+theme = "Sécurité"
+effet = 1999-09-21
+fin = 2023-09-01
+fin_motif = "Abrogée et remplacée par la circulaire du 13 juin 2023 sur les sorties et voyages scolaires."
+resume = """
+Ancien cadre des sorties scolaires du premier degré. Les fiches et taux d'encadrement tirés de ce texte, encore
+affichés dans certaines écoles, ne sont plus à jour.
+"""
+
+[[texte]]
+id = "natation-2017"
+titre = "Enseignement de la natation (2017)"
+nature = "Circulaire"
+reference = "Circulaire n° 2017-127 du 22 août 2017"
+theme = "Sécurité"
+effet = 2017-08-22
+fin = 2022-03-03
+fin_motif = "Abrogée par le texte du 28 février 2022 sur l'enseignement de la natation."
+resume = "Ancien cadre de la natation scolaire, remplacé en 2022."
+
+[[texte]]
+id = "circulaire-rentree-2025"
+titre = "Circulaire de rentrée 2025"
+nature = "Circulaire"
+reference = "Circulaire de rentrée pour l'année scolaire 2025-2026"
+theme = "Pédagogie"
+effet = 2025-09-01
+fin = 2026-09-01
+fin_motif = "Remplacée par la circulaire de rentrée 2026."
+resume = "Priorités de l'année 2025-2026, remplacées par celles de la circulaire du 6 mai 2026."

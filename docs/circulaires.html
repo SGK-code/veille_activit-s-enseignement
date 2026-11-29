@@ -1,0 +1,287 @@
+<!DOCTYPE html><html lang='fr'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'><title>Circulaires — Classe clé en main</title><style>:root{--fg:#1a1f2b;--muted:#5d6576;--bg:#f4f5f8;--surface:#ffffff;--surface2:#f7f8fb;--line:#e2e5ec;--accent:#2348c9;--accent-soft:#e9eefc;--chip:#eef0f4;--mod:#2b67d6;--cre:#1d8a50;--abr:#c4372c;--jo:#7a4fd0;--del:#fde4e1;--ins:#dcf3e3;--soon:#fff5dd;--soon-line:#e0a100;--soon-fg:#7a5300;color-scheme:light dark}@media (prefers-color-scheme:dark){:root{--fg:#e7e9ee;--muted:#9aa1ae;--bg:#101217;--surface:#191c23;--surface2:#1f232b;--line:#2a2e38;--accent:#86a6ff;--accent-soft:#1f2944;--chip:#262a33;--mod:#76a2f2;--cre:#55c48a;--abr:#f0756a;--jo:#b393f5;--del:#4a2523;--ins:#1c3d29;--soon:#3a2f15;--soon-line:#d9a52a;--soon-fg:#f0cc7a}}
+*{box-sizing:border-box}
+body{margin:0;font:16px/1.6 "Segoe UI",system-ui,-apple-system,Roboto,"Helvetica Neue",sans-serif;color:var(--fg);
+background:var(--bg);-webkit-font-smoothing:antialiased}
+.wrap{max-width:920px;margin:0 auto;padding:0 18px 64px}
+a{color:var(--accent)}
+.topbar{background:var(--surface);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}
+.topbar .in{max-width:920px;margin:0 auto;padding:10px 18px;display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+.brand{font-weight:700;color:var(--fg);text-decoration:none;display:flex;align-items:center;gap:10px}
+.brand .mk{width:28px;height:28px;border-radius:8px;background:var(--accent);color:var(--surface);display:inline-block;
+text-align:center;line-height:28px;font-size:.78rem;font-weight:800;letter-spacing:.02em}
+.topbar nav{display:flex;gap:2px;margin-left:auto;flex-wrap:wrap}
+.topbar nav a{color:var(--muted);text-decoration:none;padding:6px 11px;border-radius:8px;font-size:.92rem}
+.topbar nav a:hover,.topbar nav a.on{background:var(--accent-soft);color:var(--accent)}
+.hero{padding:34px 0 6px}
+.eyebrow{text-transform:uppercase;letter-spacing:.09em;font-size:.74rem;color:var(--accent);font-weight:700;margin:0 0 4px}
+h1{font-size:1.95rem;line-height:1.2;margin:0 0 6px;letter-spacing:-.015em}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:22px 0 4px}
+.stat{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+.stat b{display:block;font-size:1.75rem;line-height:1.15;font-variant-numeric:tabular-nums}
+.stat b.sm{font-size:1.1rem;line-height:1.6}
+.stat span{color:var(--muted);font-size:.85rem}
+.stat.hot{background:var(--soon);border-color:var(--soon-line)}.stat.hot span{color:var(--soon-fg)}
+h2{font-size:1.15rem;margin:2.4rem 0 .8rem;display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+h2 .count{font-size:.76rem;font-weight:700;background:var(--accent-soft);color:var(--accent);border-radius:99px;padding:1px 9px}
+h2 .more{margin-left:auto;font-size:.88rem;font-weight:500}
+h3{font-size:1.03rem;margin:0 0 .4rem;line-height:1.35}
+h3 a{text-decoration:none}h3 a:hover{text-decoration:underline}
+.muted{color:var(--muted);font-size:.9rem}
+.lead{color:var(--muted);margin:0}
+.card{background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--line);border-radius:12px;
+padding:16px 18px;margin:12px 0}
+.card p:last-child{margin-bottom:0}
+.card.digest{border-left-color:var(--accent)}
+.card.k-mod{border-left-color:var(--mod)}.card.k-cre{border-left-color:var(--cre)}
+.card.k-abr{border-left-color:var(--abr)}.card.k-jo{border-left-color:var(--jo)}
+.card.soon{background:var(--soon);border-left-color:var(--soon-line)}
+.tags{margin:2px 0 4px}
+.tag{display:inline-block;font-size:.74rem;font-weight:600;padding:2px 9px;border-radius:99px;background:var(--chip);
+color:var(--muted);margin:0 6px 6px 0;white-space:nowrap}
+.tag.date{background:var(--accent-soft);color:var(--accent)}
+.tag.k-mod{color:var(--mod)}.tag.k-cre{color:var(--cre)}.tag.k-abr{color:var(--abr)}.tag.k-jo{color:var(--jo)}
+.tag.pop{background:var(--ins);color:var(--cre)}
+.tag.imp-Fort{background:var(--del);color:var(--abr)}.tag.imp-Moyen{background:var(--soon);color:var(--soon-fg)}
+.tag.urgent{background:var(--soon);color:var(--soon-fg)}
+.soon .tag:not(.date){background:var(--surface)}.soon .tag.urgent{background:var(--soon-line);color:#fff}
+details{margin-top:10px}
+summary{cursor:pointer;color:var(--accent);font-size:.9rem;font-weight:600}
+.diff{font-size:.9rem;line-height:1.65;background:var(--surface2);border:1px solid var(--line);padding:12px 14px;
+border-radius:10px;margin-top:8px}
+del{background:var(--del);text-decoration:line-through;border-radius:3px}
+ins{background:var(--ins);text-decoration:none;border-radius:3px}
+ul.ecartes{font-size:.88rem;color:var(--muted);padding-left:18px}ul.ecartes li{margin:3px 0}
+.warn{font-size:.84rem;color:var(--muted);border-top:1px solid var(--line);padding-top:16px;margin-top:3rem}
+.nav a{margin-right:14px}
+.list{list-style:none;padding:0;margin:0}
+.list li a{display:flex;gap:14px;align-items:center;background:var(--surface);border:1px solid var(--line);
+border-radius:12px;padding:12px 16px;margin:8px 0;text-decoration:none;color:var(--fg)}
+.list li a:hover{border-color:var(--accent)}
+.list .t{font-weight:600}.list .s{color:var(--muted);font-size:.86rem;margin-left:auto;text-align:right}
+.ev{display:grid;grid-template-columns:64px 1fr;gap:16px;background:var(--surface);border:1px solid var(--line);
+border-left:4px solid var(--line);border-radius:12px;padding:14px 16px;margin:10px 0}
+.ev.k-mod{border-left-color:var(--mod)}.ev.k-cre{border-left-color:var(--cre)}.ev.k-abr{border-left-color:var(--abr)}
+.ev.soon{background:var(--soon);border-left-color:var(--soon-line)}
+.ev .d{text-align:center;border-radius:10px;background:var(--accent-soft);color:var(--accent);padding:8px 0;align-self:start}
+.ev .d b{display:block;font-size:1.45rem;line-height:1.1}
+.ev .d small{display:block;font-size:.7rem;font-weight:700;text-transform:uppercase;letter-spacing:.04em}
+.ev h3{margin-bottom:.25rem}.ev .muted{margin:.2rem 0 0}
+.tools{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:20px 0 4px}
+.tools button{font:inherit;font-size:.88rem;border:1px solid var(--line);background:var(--surface);color:var(--fg);
+padding:6px 13px;border-radius:99px;cursor:pointer}
+.tools button.on{background:var(--accent);border-color:var(--accent);color:var(--surface)}
+.tools input{font:inherit;font-size:.92rem;flex:1;min-width:180px;border:1px solid var(--line);background:var(--surface);
+color:var(--fg);padding:7px 13px;border-radius:99px}
+.empty{color:var(--muted);text-align:center;padding:30px 0}
+.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px}
+.grid3 .card{margin:0}
+.tile{display:block;background:var(--surface);border:1px solid var(--line);border-top:4px solid var(--accent);
+border-radius:12px;padding:16px 18px;text-decoration:none;color:var(--fg)}
+.tile:hover{border-color:var(--accent)}.tile b{display:block;font-size:1.1rem}.tile span{color:var(--muted);font-size:.88rem}
+.tile.cy1{border-top-color:var(--cre)}.tile.cy2{border-top-color:var(--mod)}.tile.cy3{border-top-color:var(--jo)}
+.card.cy1{border-left-color:var(--cre)}.card.cy2{border-left-color:var(--mod)}.card.cy3{border-left-color:var(--jo)}
+.tag.cy1{background:var(--ins);color:var(--cre)}.tag.cy2{background:var(--accent-soft);color:var(--mod)}
+.tag.cy3{color:var(--jo)}
+.tag.st-en-vigueur{background:var(--ins);color:var(--cre)}.tag.st-bientot{background:var(--soon);color:var(--soon-fg)}
+.tag.st-a-venir{background:var(--accent-soft);color:var(--accent)}.tag.st-abroge{background:var(--chip);color:var(--muted)}
+.card.st-en-vigueur{border-left-color:var(--cre)}.card.st-bientot{border-left-color:var(--soon-line)}
+.card.st-a-venir{border-left-color:var(--accent)}.card.st-abroge{border-left-color:var(--line)}
+h3.dom{font-size:.8rem;text-transform:uppercase;letter-spacing:.07em;color:var(--muted);margin:1.6rem 0 .2rem}
+.comp{margin:.1rem 0 0}
+.fiche h4,.prog h4{font-size:.76rem;text-transform:uppercase;letter-spacing:.07em;color:var(--muted);margin:1.1rem 0 .3rem}
+.fiche ol,.fiche ul,.prog ul{padding-left:22px;margin:.2rem 0}.fiche li,.prog li{margin:.3rem 0}
+.fiche p{margin:.2rem 0}
+.tip{background:var(--soon);border-radius:10px;padding:10px 14px;margin-top:14px;font-size:.93rem}
+.tip b{color:var(--soon-fg)}
+.check{list-style:none;padding:0;margin:0}.check li{padding:9px 0 9px 32px;position:relative;border-bottom:1px solid var(--line)}
+.check li:last-child{border-bottom:0}
+.check li:before{content:"";position:absolute;left:4px;top:13px;width:14px;height:14px;border:2px solid var(--accent);
+border-radius:4px}
+.tools select{font:inherit;font-size:.9rem;border:1px solid var(--line);background:var(--surface);color:var(--fg);
+padding:6px 12px;border-radius:99px;max-width:100%}
+.btn{display:inline-block;font:inherit;font-size:.9rem;font-weight:600;border:1px solid var(--accent);background:var(--accent);
+color:var(--surface);padding:7px 16px;border-radius:99px;cursor:pointer;text-decoration:none;margin-top:8px}
+.btn.ghost{background:transparent;color:var(--accent)}
+.phase{font-size:.9rem;margin:.15rem 0}
+.list.plain li{display:flex;gap:14px;align-items:center;background:var(--surface);border:1px solid var(--line);
+border-radius:12px;padding:10px 16px;margin:6px 0}
+.tools label{display:inline-flex;gap:6px;align-items:center;cursor:pointer}
+.tools input[type=checkbox]{flex:none;min-width:0;width:16px;height:16px;padding:0;margin:0;accent-color:var(--accent)}
+.card.web{border-left-color:var(--jo)}.card.web h3 a{overflow-wrap:anywhere}
+.back{margin:18px 0 0;font-size:.92rem}
+table.mc{width:100%;border-collapse:collapse;font-size:.93rem;background:var(--surface);border:1px solid var(--line);
+border-radius:12px;overflow:hidden;margin-top:10px}
+table.mc th,table.mc td{border-bottom:1px solid var(--line);padding:9px 12px;text-align:left;vertical-align:top}
+table.mc th{width:30%;font-weight:600}table.mc tr:last-child th,table.mc tr:last-child td{border-bottom:0}
+@media (max-width:560px){h1{font-size:1.5rem}.hero{padding-top:24px}.ev{grid-template-columns:52px 1fr;gap:12px}
+.list .s{display:none}.topbar nav{margin-left:0}table.mc th{width:40%}}
+@media print{.noprint,.tools,.topbar{display:none!important}body{background:#fff;color:#000;font-size:12pt}
+.card{border:1px solid #bbb;break-inside:avoid}.wrap{max-width:none;padding:0}.warn{margin-top:1.5rem}
+details{display:block}details>summary{display:none}a{color:#000;text-decoration:none}}
+</style></head><body><header class='topbar noprint'><div class='in'><a class='brand' href='index.html'><span class='mk'>CM</span>Classe clé en main</a><nav><a href='index.html'>Accueil</a><a href='activites.html'>Activités</a><a href='sur-le-web.html'>Sur le web</a><a href='programmes.html'>Programmes</a><a href='circulaires.html' class=on>Circulaires</a><a href='veille.html'>Veille travail</a></nav></div></header><main class='wrap'><div class='hero'><p class='eyebrow'>Textes officiels</p><h1>Circulaires et textes de référence</h1><p class='lead'>Les textes utiles à un enseignant remplaçant du premier degré : ceux qui s'appliquent, ceux qui vont bientôt être remplacés et ceux qui sont annoncés. Classement recalculé automatiquement au 29 novembre 2026.</p>
+<div class='stats'><div class='stat '><b>13</b><span>en vigueur</span></div><div class='stat hot'><b>3</b><span>bientôt obsolètes</span></div><div class='stat '><b>5</b><span>à venir</span></div><div class='stat '><b>3</b><span>abrogés (archives)</span></div></div></div>
+<div class='tools'><button data-t='all' class=on>Tous les thèmes</button><button data-t='Inclusion et santé'>Inclusion et santé</button><button data-t='Pédagogie'>Pédagogie</button><button data-t='Statut et service'>Statut et service</button><button data-t='Sécurité'>Sécurité</button><button data-t='Vie scolaire'>Vie scolaire</button><input id='q' type='search' placeholder='Rechercher : natation, sortie, PPMS…' aria-label='Rechercher'></div>
+<section class='st' id='en-vigueur'><h2>En vigueur<span class='count'>13</span></h2><p class='muted'>Textes applicables aujourd'hui.</p><article class='card txt st-en-vigueur' data-theme='Inclusion et santé' data-q='pour une école inclusive circulaire n° 2019-088 du 5 juin 2019 bo n° 23 du 6 juin 2019 inclusion et santé organise la scolarisation des élèves en situation de handicap : pôles inclusifs d&#x27;accompagnement localisés (pial),
+rôle des **aesh**, entretien d&#x27;accueil avec les familles, cellule d&#x27;écoute départementale. elle complète la
+circulaire n° 2016-117 du 8 août 2016 sur le **projet personnalisé de scolarisation (pps)**.
+'><div class='tags'><span class='tag k-jo'>Circulaire</span><span class='tag '>Inclusion et santé</span><span class='tag st-en-vigueur'>En vigueur</span><span class='tag date'>en vigueur depuis le 1er septembre 2019</span></div><h3>Pour une école inclusive</h3><p class='muted'>Circulaire n° 2019-088 du 5 juin 2019 · BO n° 23 du 6 juin 2019</p><p>Organise la scolarisation des élèves en situation de handicap : pôles inclusifs d'accompagnement localisés (PIAL),
+rôle des <strong>AESH</strong>, entretien d'accueil avec les familles, cellule d'écoute départementale. Elle complète la
+circulaire n° 2016-117 du 8 août 2016 sur le <strong>projet personnalisé de scolarisation (PPS)</strong>.</p><div class='tip'><b>Pour toi, remplaçant :</b> Prends connaissance des aménagements prévus (PPS, PAP) et travaille avec l'AESH : il ou elle connaît bien l'élève et la classe.</div><p class='muted'></p></article><article class='card txt st-en-vigueur' data-theme='Inclusion et santé' data-q='projet d&#x27;accueil individualisé (pai) pour raison de santé circulaire du 10 février 2021 bo n° 9 du 4 mars 2021 inclusion et santé le pai organise l&#x27;accueil d&#x27;un élève atteint d&#x27;une maladie chronique, d&#x27;une allergie ou d&#x27;une intolérance
+alimentaire : aménagements, régime alimentaire, **protocole d&#x27;urgence** et trousse de médicaments, qui doit suivre
+l&#x27;élève lors des sorties.
+'><div class='tags'><span class='tag k-jo'>Circulaire</span><span class='tag '>Inclusion et santé</span><span class='tag st-en-vigueur'>En vigueur</span><span class='tag date'>en vigueur depuis le 4 mars 2021</span></div><h3>Projet d&#x27;accueil individualisé (PAI) pour raison de santé</h3><p class='muted'>Circulaire du 10 février 2021 · BO n° 9 du 4 mars 2021</p><p>Le PAI organise l'accueil d'un élève atteint d'une maladie chronique, d'une allergie ou d'une intolérance
+alimentaire : aménagements, régime alimentaire, <strong>protocole d'urgence</strong> et trousse de médicaments, qui doit suivre
+l'élève lors des sorties.</p><div class='tip'><b>Pour toi, remplaçant :</b> Lis les protocoles d'urgence le premier jour : c'est l'enseignant présent qui doit appliquer le PAI en cas de crise.</div><p class='muted'></p></article><article class='card txt st-en-vigueur' data-theme='Statut et service' data-q='indemnité de sujétions spéciales de remplacement (issr) décret n° 89-825 du 9 novembre 1989 modifié statut et service les titulaires remplaçants du premier degré perçoivent une indemnité **par jour de remplacement** effectué hors de
+leur école de rattachement, dont le montant dépend de la **distance** entre l&#x27;école de rattachement et l&#x27;école de
+remplacement. elle n&#x27;est pas due pour un remplacement dans l&#x27;école de rattachement ni pendant les vacances.
+'><div class='tags'><span class='tag k-jo'>Décret</span><span class='tag '>Statut et service</span><span class='tag st-en-vigueur'>En vigueur</span><span class='tag date'>en vigueur depuis le 10 novembre 1989</span></div><h3>Indemnité de sujétions spéciales de remplacement (ISSR)</h3><p class='muted'>Décret n° 89-825 du 9 novembre 1989 modifié</p><p>Les titulaires remplaçants du premier degré perçoivent une indemnité <strong>par jour de remplacement</strong> effectué hors de
+leur école de rattachement, dont le montant dépend de la <strong>distance</strong> entre l'école de rattachement et l'école de
+remplacement. Elle n'est pas due pour un remplacement dans l'école de rattachement ni pendant les vacances.</p><div class='tip'><b>Pour toi, remplaçant :</b> Garde la trace de chaque remplacement (dates, école) : c'est la base du calcul de l'ISSR versée par la DSDEN.</div><p class='muted'></p></article><article class='card txt st-en-vigueur' data-theme='Statut et service' data-q='obligations de service des enseignants du premier degré décret n° 2008-775 du 30 juillet 2008 modifié ; circulaire n° 2013-019 du 4 février 2013 bo n° 8 du 21 février 2013 statut et service service annuel : **24 heures hebdomadaires d&#x27;enseignement** devant les élèves, plus **108 heures annuelles**
+(activités pédagogiques complémentaires, travail en équipe, relations avec les parents, conseils d&#x27;école, animations
+pédagogiques et formation).
+'><div class='tags'><span class='tag k-jo'>Circulaire</span><span class='tag '>Statut et service</span><span class='tag st-en-vigueur'>En vigueur</span><span class='tag date'>en vigueur depuis le 21 février 2013</span></div><h3>Obligations de service des enseignants du premier degré</h3><p class='muted'>Décret n° 2008-775 du 30 juillet 2008 modifié ; circulaire n° 2013-019 du 4 février 2013 · BO n° 8 du 21 février 2013</p><p>Service annuel : <strong>24 heures hebdomadaires d'enseignement</strong> devant les élèves, plus <strong>108 heures annuelles</strong>
+(activités pédagogiques complémentaires, travail en équipe, relations avec les parents, conseils d'école, animations
+pédagogiques et formation).</p><div class='tip'><b>Pour toi, remplaçant :</b> Remplaçant, tu participes aux 108 heures de l'école où tu es affecté ou de ta circonscription : renseigne-toi sur les animations pédagogiques auxquelles tu es inscrit.</div><p class='muted'></p></article><article class='card txt st-en-vigueur' data-theme='Sécurité' data-q='encadrement des activités physiques et sportives à l&#x27;école circulaire interministérielle n° 2017-116 du 6 octobre 2017 bo n° 34 du 12 octobre 2017 sécurité fixe les conditions d&#x27;encadrement des activités physiques pendant le temps scolaire : l&#x27;enseignant reste
+responsable de l&#x27;organisation pédagogique ; les **intervenants extérieurs** doivent être agréés ; certaines activités
+exigent un **encadrement renforcé** (ski, escalade, activités nautiques…) et d&#x27;autres sont **interdites** à l&#x27;école
+primaire (tir, sports mécaniques, alpinisme…).
+'><div class='tags'><span class='tag k-jo'>Circulaire</span><span class='tag '>Sécurité</span><span class='tag st-en-vigueur'>En vigueur</span><span class='tag date'>en vigueur depuis le 12 octobre 2017</span></div><h3>Encadrement des activités physiques et sportives à l&#x27;école</h3><p class='muted'>Circulaire interministérielle n° 2017-116 du 6 octobre 2017 · BO n° 34 du 12 octobre 2017</p><p>Fixe les conditions d'encadrement des activités physiques pendant le temps scolaire : l'enseignant reste
+responsable de l'organisation pédagogique ; les <strong>intervenants extérieurs</strong> doivent être agréés ; certaines activités
+exigent un <strong>encadrement renforcé</strong> (ski, escalade, activités nautiques…) et d'autres sont <strong>interdites</strong> à l'école
+primaire (tir, sports mécaniques, alpinisme…).</p><div class='tip'><b>Pour toi, remplaçant :</b> Un intervenant extérieur ne te remplace pas : tu restes présent et responsable de la séance.</div><p class='muted'><a href='https://www.education.gouv.fr/bo/17/Hebdo34/MENE1717944C.htm' rel='noopener'>Lire le texte officiel ↗</a></p></article><article class='card txt st-en-vigueur' data-theme='Sécurité' data-q='enseignement de la natation et aisance aquatique texte du 28 février 2022 relatif à l&#x27;enseignement de la natation bo n° 9 du 3 mars 2022 sécurité organise l&#x27;enseignement de la natation de la maternelle au collège : objectif d&#x27;**aisance aquatique** dès la
+maternelle et d&#x27;**attestation du savoir nager en sécurité (assn)** en fin de cycle 3 ; taux d&#x27;encadrement,
+surveillance des bassins par un personnel qualifié distinct des enseignants, sécurité et hygiène.
+'><div class='tags'><span class='tag k-jo'>Circulaire</span><span class='tag '>Sécurité</span><span class='tag st-en-vigueur'>En vigueur</span><span class='tag date'>en vigueur depuis le 3 mars 2022</span></div><h3>Enseignement de la natation et aisance aquatique</h3><p class='muted'>Texte du 28 février 2022 relatif à l&#x27;enseignement de la natation · BO n° 9 du 3 mars 2022</p><p class='muted'>Remplace : la circulaire n° 2017-127 du 22 août 2017</p><p>Organise l'enseignement de la natation de la maternelle au collège : objectif d'<strong>aisance aquatique</strong> dès la
+maternelle et d'<strong>attestation du savoir nager en sécurité (ASSN)</strong> en fin de cycle 3 ; taux d'encadrement,
+surveillance des bassins par un personnel qualifié distinct des enseignants, sécurité et hygiène.</p><div class='tip'><b>Pour toi, remplaçant :</b> Les élèves sont comptés à l'entrée et à la sortie du bassin : fais-le toi-même, à chaque fois.</div><p class='muted'><a href='https://www.education.gouv.fr/bo/22/Hebdo9/MENE2129643N.htm' rel='noopener'>Lire le texte officiel ↗</a></p></article><article class='card txt st-en-vigueur' data-theme='Sécurité' data-q='organisation des sorties et voyages scolaires circulaire du 13 juin 2023 bo n° 26 du 29 juin 2023 sécurité cadre unique des sorties et voyages du premier et du second degré. à l&#x27;école : les **sorties sans nuitée** sont
+autorisées par le directeur d&#x27;école, les **voyages avec nuitée** par le directeur académique (dasen). le texte
+précise le taux d&#x27;encadrement, le rôle des accompagnateurs, l&#x27;assurance (obligatoire pour les sorties facultatives)
+et le transport.
+'><div class='tags'><span class='tag k-jo'>Circulaire</span><span class='tag '>Sécurité</span><span class='tag st-en-vigueur'>En vigueur</span><span class='tag date'>en vigueur depuis le 1er septembre 2023</span></div><h3>Organisation des sorties et voyages scolaires</h3><p class='muted'>Circulaire du 13 juin 2023 · BO n° 26 du 29 juin 2023</p><p class='muted'>Remplace : la circulaire n° 99-136 du 21 septembre 1999 et la circulaire n° 2005-001 du 5 janvier 2005</p><p>Cadre unique des sorties et voyages du premier et du second degré. À l'école : les <strong>sorties sans nuitée</strong> sont
+autorisées par le directeur d'école, les <strong>voyages avec nuitée</strong> par le directeur académique (Dasen). Le texte
+précise le taux d'encadrement, le rôle des accompagnateurs, l'assurance (obligatoire pour les sorties facultatives)
+et le transport.</p><div class='tip'><b>Pour toi, remplaçant :</b> Une sortie prévue par le titulaire peut être maintenue avec toi si la direction l'accepte : vérifie l'autorisation, la liste des accompagnateurs et les PAI à emporter.</div><p class='muted'><a href='https://www.education.gouv.fr/bo/2023/Hebdo26' rel='noopener'>Lire le texte officiel ↗</a></p></article><article class='card txt st-en-vigueur' data-theme='Sécurité' data-q='plan ministériel de gestion des vagues de chaleur circulaire du 27 mai 2026, nor meng2614252c bo n° 22 du 28 mai 2026 sécurité plan national qui organise la réponse des écoles et établissements aux épisodes de **fortes chaleurs** : mesures
+selon le niveau de vigilance, adaptation des activités, des horaires et des locaux, hydratation et protection des
+élèves les plus fragiles.
+'><div class='tags'><span class='tag k-jo'>Circulaire</span><span class='tag '>Sécurité</span><span class='tag st-en-vigueur'>En vigueur</span><span class='tag date'>en vigueur depuis le 28 mai 2026</span></div><h3>Plan ministériel de gestion des vagues de chaleur</h3><p class='muted'>Circulaire du 27 mai 2026, NOR MENG2614252C · BO n° 22 du 28 mai 2026</p><p>Plan national qui organise la réponse des écoles et établissements aux épisodes de <strong>fortes chaleurs</strong> : mesures
+selon le niveau de vigilance, adaptation des activités, des horaires et des locaux, hydratation et protection des
+élèves les plus fragiles.</p><div class='tip'><b>Pour toi, remplaçant :</b> En cas de vigilance chaleur : pas d'EPS intense aux heures chaudes, eau à disposition, élèves à l'ombre et pièces aérées tôt le matin.</div><p class='muted'><a href='https://www.education.gouv.fr/bo/2026/Hebdo22/MENG2614252C' rel='noopener'>Lire le texte officiel ↗</a></p></article><article class='card txt st-en-vigueur' data-theme='Sécurité' data-q='plan particulier de mise en sûreté (ppms) unifié circulaire interministérielle du 8 juin 2023, nor mene2307453c bo n° 26 du 29 juin 2023 sécurité un **ppms unique** par école réunit les risques majeurs (tempête, inondation, accident industriel) et les menaces
+(attentat-intrusion). il comprend la description de l&#x27;école, l&#x27;organisation interne et les **conduites à tenir**
+(mise à l&#x27;abri, confinement, évacuation, s&#x27;échapper). des **exercices** ont lieu chaque année.
+'><div class='tags'><span class='tag k-jo'>Circulaire</span><span class='tag '>Sécurité</span><span class='tag st-en-vigueur'>En vigueur</span><span class='tag date'>en vigueur depuis le 1er septembre 2023</span></div><h3>Plan particulier de mise en sûreté (PPMS) unifié</h3><p class='muted'>Circulaire interministérielle du 8 juin 2023, NOR MENE2307453C · BO n° 26 du 29 juin 2023</p><p class='muted'>Remplace : les PPMS séparés « risques majeurs » et « attentat-intrusion »</p><p>Un <strong>PPMS unique</strong> par école réunit les risques majeurs (tempête, inondation, accident industriel) et les menaces
+(attentat-intrusion). Il comprend la description de l'école, l'organisation interne et les <strong>conduites à tenir</strong>
+(mise à l'abri, confinement, évacuation, s'échapper). Des <strong>exercices</strong> ont lieu chaque année.</p><div class='tip'><b>Pour toi, remplaçant :</b> Dès ton arrivée, repère dans le PPMS le signal d'alerte, le lieu de mise à l'abri de ta classe et l'emplacement de la liste des élèves.</div><p class='muted'><a href='https://www.education.gouv.fr/bo/2023/Hebdo26/MENE2307453C' rel='noopener'>Lire le texte officiel ↗</a></p></article><article class='card txt st-en-vigueur' data-theme='Sécurité' data-q='surveillance et sécurité des élèves dans les écoles circulaire n° 97-178 du 18 septembre 1997 modifiée sécurité texte de base sur la responsabilité de l&#x27;enseignant : la surveillance des élèves est **continue** pendant tout le
+temps scolaire (accueil **10 minutes avant** l&#x27;entrée en classe, récréations, déplacements, sortie). en maternelle,
+les enfants sont remis à leurs parents ou aux personnes désignées par écrit. le service de surveillance des
+récréations est organisé en conseil des maîtres.
+'><div class='tags'><span class='tag k-jo'>Circulaire</span><span class='tag '>Sécurité</span><span class='tag st-en-vigueur'>En vigueur</span><span class='tag date'>en vigueur depuis le 18 septembre 1997</span></div><h3>Surveillance et sécurité des élèves dans les écoles</h3><p class='muted'>Circulaire n° 97-178 du 18 septembre 1997 modifiée</p><p>Texte de base sur la responsabilité de l'enseignant : la surveillance des élèves est <strong>continue</strong> pendant tout le
+temps scolaire (accueil <strong>10 minutes avant</strong> l'entrée en classe, récréations, déplacements, sortie). En maternelle,
+les enfants sont remis à leurs parents ou aux personnes désignées par écrit. Le service de surveillance des
+récréations est organisé en conseil des maîtres.</p><div class='tip'><b>Pour toi, remplaçant :</b> Ne laisse jamais un élève seul ni une classe sans surveillance, même quelques minutes : en cas d'urgence, confie le groupe à un collègue.</div><p class='muted'></p></article><article class='card txt st-en-vigueur' data-theme='Vie scolaire' data-q='charte de la laïcité à l&#x27;école circulaire n° 2013-144 du 6 septembre 2013 bo n° 33 du 12 septembre 2013 vie scolaire la charte, en quinze articles, explique aux élèves et aux personnels le sens de la laïcité à l&#x27;école : liberté de
+conscience, égalité, neutralité du service public, refus de toute contestation d&#x27;un enseignement au nom de
+convictions. elle doit être **affichée dans les écoles** et expliquée aux élèves.
+'><div class='tags'><span class='tag k-jo'>Circulaire</span><span class='tag '>Vie scolaire</span><span class='tag st-en-vigueur'>En vigueur</span><span class='tag date'>en vigueur depuis le 12 septembre 2013</span></div><h3>Charte de la laïcité à l&#x27;École</h3><p class='muted'>Circulaire n° 2013-144 du 6 septembre 2013 · BO n° 33 du 12 septembre 2013</p><p>La charte, en quinze articles, explique aux élèves et aux personnels le sens de la laïcité à l'École : liberté de
+conscience, égalité, neutralité du service public, refus de toute contestation d'un enseignement au nom de
+convictions. Elle doit être <strong>affichée dans les écoles</strong> et expliquée aux élèves.</p><div class='tip'><b>Pour toi, remplaçant :</b> En tant qu'agent public, tu es soumis à une stricte neutralité (religieuse, politique) dans l'exercice de tes fonctions, y compris en remplacement.</div><p class='muted'></p></article><article class='card txt st-en-vigueur' data-theme='Vie scolaire' data-q='interdiction du téléphone portable à l&#x27;école et au collège loi n° 2018-698 du 3 août 2018 (article l. 511-5 du code de l&#x27;éducation) vie scolaire l&#x27;utilisation d&#x27;un téléphone portable ou de tout équipement de communication électronique par un élève est
+**interdite dans les écoles maternelles et élémentaires** (et au collège), sauf usages pédagogiques prévus par le
+règlement intérieur et pour les élèves en situation de handicap. la circulaire de rentrée 2026 étend la logique au
+lycée.
+'><div class='tags'><span class='tag k-jo'>Loi</span><span class='tag '>Vie scolaire</span><span class='tag st-en-vigueur'>En vigueur</span><span class='tag date'>en vigueur depuis le 1er septembre 2018</span></div><h3>Interdiction du téléphone portable à l&#x27;école et au collège</h3><p class='muted'>Loi n° 2018-698 du 3 août 2018 (article L. 511-5 du Code de l&#x27;éducation)</p><p>L'utilisation d'un téléphone portable ou de tout équipement de communication électronique par un élève est
+<strong>interdite dans les écoles maternelles et élémentaires</strong> (et au collège), sauf usages pédagogiques prévus par le
+règlement intérieur et pour les élèves en situation de handicap. La circulaire de rentrée 2026 étend la logique au
+lycée.</p><p class='muted'></p></article><article class='card txt st-en-vigueur' data-theme='Vie scolaire' data-q='règlement type départemental des écoles circulaire n° 2014-088 du 9 juillet 2014 modifiée bo n° 28 du 10 juillet 2014 vie scolaire cadre national dont s&#x27;inspire le **règlement départemental**, lui-même décliné en **règlement intérieur** de chaque
+école : fréquentation et assiduité, horaires, vie scolaire (droits et obligations des élèves, sanctions et
+interdiction des châtiments corporels), surveillance, relations avec les familles.
+'><div class='tags'><span class='tag k-jo'>Circulaire</span><span class='tag '>Vie scolaire</span><span class='tag st-en-vigueur'>En vigueur</span><span class='tag date'>en vigueur depuis le 1er septembre 2014</span></div><h3>Règlement type départemental des écoles</h3><p class='muted'>Circulaire n° 2014-088 du 9 juillet 2014 modifiée · BO n° 28 du 10 juillet 2014</p><p>Cadre national dont s'inspire le <strong>règlement départemental</strong>, lui-même décliné en <strong>règlement intérieur</strong> de chaque
+école : fréquentation et assiduité, horaires, vie scolaire (droits et obligations des élèves, sanctions et
+interdiction des châtiments corporels), surveillance, relations avec les familles.</p><div class='tip'><b>Pour toi, remplaçant :</b> Le règlement intérieur de l'école s'applique aussi à toi : demande-le, surtout pour les règles de sortie des élèves et de gestion des retards.</div><p class='muted'></p></article></section>
+<section class='st' id='bientot'><h2>Bientôt obsolète<span class='count'>3</span></h2><p class='muted'>Encore applicables, mais leur remplacement est daté (moins d'un an).</p><article class='card txt st-bientot' data-theme='Pédagogie' data-q='évaluations nationales 2026-2027 (cp au cm2) calendrier annuel des évaluations des acquis, publié par le ministère (éduscol) pédagogie évaluations en français et en mathématiques **du cp au cm2 en début d&#x27;année** (fenêtre du 7 au 18 septembre 2026),
+puis un **point d&#x27;étape au cp en janvier 2027**. les résultats servent à repérer les élèves en difficulté et à
+ajuster l&#x27;enseignement ; ils sont restitués aux familles.
+'><div class='tags'><span class='tag k-jo'>Calendrier</span><span class='tag '>Pédagogie</span><span class='tag st-bientot'>Bientôt obsolète</span><span class='tag date'>en vigueur depuis le 7 septembre 2026</span><span class='tag urgent'>fin prévue le 30 juin 2027</span></div><h3>Évaluations nationales 2026-2027 (CP au CM2)</h3><p class='muted'>Calendrier annuel des évaluations des acquis, publié par le ministère (Éduscol)</p><p class='muted'><b>Pourquoi :</b> Calendrier valable pour l&#x27;année scolaire 2026-2027.</p><p>Évaluations en français et en mathématiques <strong>du CP au CM2 en début d'année</strong> (fenêtre du 7 au 18 septembre 2026),
+puis un <strong>point d'étape au CP en janvier 2027</strong>. Les résultats servent à repérer les élèves en difficulté et à
+ajuster l'enseignement ; ils sont restitués aux familles.</p><div class='tip'><b>Pour toi, remplaçant :</b> Si tu remplaces pendant une période de passation, demande le protocole et les livrets à la direction : les consignes de passation (minutage, lecture des consignes) sont strictes.</div><p class='muted'>⚠ Dates relayées par plusieurs sources ; vérifie la note officielle sur Éduscol ou auprès de ta circonscription.</p><p class='muted'><a href='https://eduscol.education.gouv.fr/' rel='noopener'>Lire le texte officiel ↗</a></p></article><article class='card txt st-bientot' data-theme='Statut et service' data-q='organisation du remplacement dans ton département circulaire annuelle de la dsden (brigade, zone de remplacement, rattachement) statut et service il n&#x27;existe pas de circulaire nationale unique sur l&#x27;organisation quotidienne du remplacement dans le premier
+degré : chaque **dsden** la fixe (brigade départementale, zone de remplacement, école de rattachement, procédure
+d&#x27;appel, frais de déplacement). plusieurs départements ont regroupé leurs remplaçants dans une **brigade
+départementale unique** à partir de 2025-2026.
+'><div class='tags'><span class='tag k-jo'>Circulaire départementale</span><span class='tag '>Statut et service</span><span class='tag st-bientot'>Bientôt obsolète</span><span class='tag date'>en vigueur depuis le 1er septembre 2026</span><span class='tag urgent'>fin prévue le 31 août 2027</span></div><h3>Organisation du remplacement dans ton département</h3><p class='muted'>Circulaire annuelle de la DSDEN (brigade, zone de remplacement, rattachement)</p><p class='muted'><b>Pourquoi :</b> Les DSDEN publient en général une circulaire par année scolaire.</p><p>Il n'existe pas de circulaire nationale unique sur l'organisation quotidienne du remplacement dans le premier
+degré : chaque <strong>DSDEN</strong> la fixe (brigade départementale, zone de remplacement, école de rattachement, procédure
+d'appel, frais de déplacement). Plusieurs départements ont regroupé leurs remplaçants dans une <strong>brigade
+départementale unique</strong> à partir de 2025-2026.</p><div class='tip'><b>Pour toi, remplaçant :</b> Récupère la circulaire de ta DSDEN sur son site ou auprès de ta circonscription : elle fixe tes droits (rattachement, ISSR) et la procédure à suivre le matin.</div><p class='muted'></p></article><article class='card txt st-bientot' data-theme='Pédagogie' data-q='circulaire de rentrée 2026 : priorités de l&#x27;année 2026-2027 circulaire du 6 mai 2026, nor mene2612348c bo n° 19 du 7 mai 2026 pédagogie année centrée sur « instruire et protéger », **sans nouvelle réforme structurelle** : on consolide les nouveaux
+programmes. deux priorités pédagogiques :
+
+- **le langage** : lecture, écriture et diversification massive du vocabulaire dès la maternelle ; travail sur le
+  **geste graphique** et la **rédaction de phrases complètes** ; écriture d&#x27;invention sur des énoncés précis. les
+  **textes à trous sont à proscrire**, sauf besoins particuliers ;
+- **le raisonnement scientifique** : dans le premier degré, **automatismes en mathématiques et résolution de
+  problèmes sont la priorité absolue** ; attention particulière à l&#x27;égalité filles-garçons en sciences.
+
+le texte insiste aussi sur le climat scolaire, la laïcité et la neutralité, la civilité, un nouveau lien avec les
+parents et la protection des personnels (protection fonctionnelle déclenchée sans délai).
+'><div class='tags'><span class='tag k-jo'>Circulaire</span><span class='tag '>Pédagogie</span><span class='tag st-bientot'>Bientôt obsolète</span><span class='tag date'>en vigueur depuis le 1er septembre 2026</span><span class='tag urgent'>fin prévue le 1er septembre 2027</span></div><h3>Circulaire de rentrée 2026 : priorités de l&#x27;année 2026-2027</h3><p class='muted'>Circulaire du 6 mai 2026, NOR MENE2612348C · BO n° 19 du 7 mai 2026</p><p class='muted'><b>Pourquoi :</b> Une nouvelle circulaire de rentrée fixe chaque année les priorités : celle de 2027 la remplacera.</p><p>Année centrée sur « instruire et protéger », <strong>sans nouvelle réforme structurelle</strong> : on consolide les nouveaux
+programmes. Deux priorités pédagogiques :</p>
+<ul>
+<li><strong>le langage</strong> : lecture, écriture et diversification massive du vocabulaire dès la maternelle ; travail sur le
+  <strong>geste graphique</strong> et la <strong>rédaction de phrases complètes</strong> ; écriture d'invention sur des énoncés précis. Les
+  <strong>textes à trous sont à proscrire</strong>, sauf besoins particuliers ;</li>
+<li><strong>le raisonnement scientifique</strong> : dans le premier degré, <strong>automatismes en mathématiques et résolution de
+  problèmes sont la priorité absolue</strong> ; attention particulière à l'égalité filles-garçons en sciences.</li>
+</ul>
+<p>Le texte insiste aussi sur le climat scolaire, la laïcité et la neutralité, la civilité, un nouveau lien avec les
+parents et la protection des personnels (protection fonctionnelle déclenchée sans délai).</p><div class='tip'><b>Pour toi, remplaçant :</b> Calcul mental et problème quotidiens, dictée et écriture de phrases complètes, vocabulaire : ce sont les attendus prioritaires de l'année, valables dans n'importe quelle classe.</div><p class='muted'><a href='https://www.education.gouv.fr/bo/2026/Hebdo19/MENE2612348C' rel='noopener'>Lire le texte officiel ↗</a></p></article></section>
+<section class='st' id='a-venir'><h2>À venir<span class='count'>5</span></h2><p class='muted'>Publiés ou annoncés, pas encore applicables.</p><article class='card txt st-a-venir' data-theme='Pédagogie' data-q='point d&#x27;étape des évaluations nationales au cp calendrier annuel des évaluations des acquis (éduscol) pédagogie deuxième passation au cp, en français et en mathématiques, prévue **en janvier 2027** (de l&#x27;ordre du 11 au 22
+janvier selon les sources), pour mesurer les progrès depuis septembre.
+'><div class='tags'><span class='tag k-jo'>Calendrier</span><span class='tag '>Pédagogie</span><span class='tag st-a-venir'>À venir</span><span class='tag date'>prévu s’applique le 11 janvier 2027</span><span class='tag '>dans 43 jours</span></div><h3>Point d&#x27;étape des évaluations nationales au CP</h3><p class='muted'>Calendrier annuel des évaluations des acquis (Éduscol)</p><p>Deuxième passation au CP, en français et en mathématiques, prévue <strong>en janvier 2027</strong> (de l'ordre du 11 au 22
+janvier selon les sources), pour mesurer les progrès depuis septembre.</p><p class='muted'>⚠ Dates à confirmer sur Éduscol.</p><p class='muted'></p></article><article class='card txt st-a-venir' data-theme='Pédagogie' data-q='circulaire de rentrée 2027 à paraître au bulletin officiel (en général entre mai et juillet) pédagogie texte annuel qui fixera les priorités de l&#x27;année 2027-2028. il accompagnera notamment l&#x27;**extension des nouveaux
+programmes de 2026** (histoire-géographie, eps, sciences et technologie, langues vivantes) aux classes de ce1, ce2,
+cm2 et sixième.
+'><div class='tags'><span class='tag k-jo'>Circulaire</span><span class='tag '>Pédagogie</span><span class='tag st-a-venir'>À venir</span><span class='tag date'>prévu s’applique le 15 juin 2027</span><span class='tag '>dans 7 mois</span></div><h3>Circulaire de rentrée 2027</h3><p class='muted'>À paraître au Bulletin officiel (en général entre mai et juillet)</p><p>Texte annuel qui fixera les priorités de l'année 2027-2028. Il accompagnera notamment l'<strong>extension des nouveaux
+programmes de 2026</strong> (histoire-géographie, EPS, sciences et technologie, langues vivantes) aux classes de CE1, CE2,
+CM2 et sixième.</p><div class='tip'><b>Pour toi, remplaçant :</b> La page se mettra à jour : ajoute la référence exacte dans contenus/circulaires.toml dès sa parution.</div><p class='muted'></p></article><article class='card txt st-a-venir' data-theme='Pédagogie' data-q='nouveaux programmes 2026 en ce1, ce2, cm2 et 6e arrêtés des 26 février, 22 avril et 5 juin 2026 (langues vivantes, eps et histoire-géographie, sciences et technologie) bo n° 12, 22 et 24 de 2026 pédagogie déjà publiés, ces programmes s&#x27;appliquent au cp et au cm1 depuis la rentrée 2026 et **s&#x27;étendront au ce1, au ce2,
+au cm2 (et à la sixième) à la rentrée 2027**. « questionner le monde » disparaîtra alors du cycle 2, remplacé par
+« sciences et technologie » et « histoire-géographie ».
+'><div class='tags'><span class='tag k-jo'>Arrêtés</span><span class='tag '>Pédagogie</span><span class='tag st-a-venir'>À venir</span><span class='tag date'>s’applique le 1er septembre 2027</span><span class='tag '>dans 9 mois</span></div><h3>Nouveaux programmes 2026 en CE1, CE2, CM2 et 6e</h3><p class='muted'>Arrêtés des 26 février, 22 avril et 5 juin 2026 (langues vivantes, EPS et histoire-géographie, sciences et technologie) · BO n° 12, 22 et 24 de 2026</p><p>Déjà publiés, ces programmes s'appliquent au CP et au CM1 depuis la rentrée 2026 et <strong>s'étendront au CE1, au CE2,
+au CM2 (et à la sixième) à la rentrée 2027</strong>. « Questionner le monde » disparaîtra alors du cycle 2, remplacé par
+« Sciences et technologie » et « Histoire-géographie ».</p><div class='tip'><b>Pour toi, remplaçant :</b> Si tu prépares des séquences longues en CE1, CE2 ou CM2 pour 2027-2028, pars directement des programmes de 2026.</div><p class='muted'><a href='https://www.education.gouv.fr/bo/2026/Hebdo22/MENE2608631A' rel='noopener'>Lire le texte officiel ↗</a></p></article><article class='card txt st-a-venir' data-theme='Pédagogie' data-q='nouvelle grille horaire du cycle 2 arrêté du 12 juin 2026 modifiant l&#x27;arrêté du 9 novembre 2015 fixant les horaires des écoles pédagogie les horaires de « sciences et technologie » et d&#x27;« histoire-géographie et emc » remplacent progressivement celui de
+« questionner le monde » : grille appliquée au **cp depuis la rentrée 2026**, puis au **ce1 et au ce2 à la rentrée
+2027**.
+'><div class='tags'><span class='tag k-jo'>Arrêté</span><span class='tag '>Pédagogie</span><span class='tag st-a-venir'>À venir</span><span class='tag date'>s’applique le 1er septembre 2027</span><span class='tag '>dans 9 mois</span></div><h3>Nouvelle grille horaire du cycle 2</h3><p class='muted'>Arrêté du 12 juin 2026 modifiant l&#x27;arrêté du 9 novembre 2015 fixant les horaires des écoles</p><p>Les horaires de « Sciences et technologie » et d'« Histoire-géographie et EMC » remplacent progressivement celui de
+« Questionner le monde » : grille appliquée au <strong>CP depuis la rentrée 2026</strong>, puis au <strong>CE1 et au CE2 à la rentrée
+2027</strong>.</p><p class='muted'>⚠ Référence relayée par une source secondaire : vérifie le texte sur Légifrance avant de t&#x27;y appuyer.</p><p class='muted'><a href='https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000054415270' rel='noopener'>Lire le texte officiel ↗</a></p></article><article class='card txt st-a-venir' data-theme='Vie scolaire' data-q='interdiction des réseaux sociaux aux moins de 15 ans texte en débat au parlement (mentionné par la circulaire de rentrée 2026) vie scolaire la circulaire de rentrée 2026 indique qu&#x27;une interdiction des réseaux sociaux aux moins de 15 ans est **en débat au
+parlement**. date et contenu dépendront du texte adopté.
+'><div class='tags'><span class='tag k-jo'>Projet de loi</span><span class='tag '>Vie scolaire</span><span class='tag st-a-venir'>À venir</span><span class='tag date'>prévu s’applique le 1er septembre 2027</span><span class='tag '>dans 9 mois</span></div><h3>Interdiction des réseaux sociaux aux moins de 15 ans</h3><p class='muted'>Texte en débat au Parlement (mentionné par la circulaire de rentrée 2026)</p><p>La circulaire de rentrée 2026 indique qu'une interdiction des réseaux sociaux aux moins de 15 ans est <strong>en débat au
+Parlement</strong>. Date et contenu dépendront du texte adopté.</p><p class='muted'>⚠ Date indicative : aucun texte n&#x27;était adopté à la dernière mise à jour de cette fiche.</p><p class='muted'></p></article></section>
+<section class='st'><h2>Abrogé / remplacé<span class='count'>3</span></h2><p class='muted'>Textes remplacés : utile pour repérer une consigne périmée encore affichée dans une école.</p><details><summary>Afficher les textes abrogés</summary><article class='card txt st-abroge' data-theme='Pédagogie' data-q='circulaire de rentrée 2025 circulaire de rentrée pour l&#x27;année scolaire 2025-2026 pédagogie priorités de l&#x27;année 2025-2026, remplacées par celles de la circulaire du 6 mai 2026.'><div class='tags'><span class='tag k-jo'>Circulaire</span><span class='tag '>Pédagogie</span><span class='tag st-abroge'>Abrogé / remplacé</span><span class='tag date'>en vigueur depuis le 1er septembre 2025</span><span class='tag '>fin le 1er septembre 2026</span></div><h3>Circulaire de rentrée 2025</h3><p class='muted'>Circulaire de rentrée pour l&#x27;année scolaire 2025-2026</p><p class='muted'><b>Pourquoi :</b> Remplacée par la circulaire de rentrée 2026.</p><p>Priorités de l'année 2025-2026, remplacées par celles de la circulaire du 6 mai 2026.</p><p class='muted'></p></article><article class='card txt st-abroge' data-theme='Sécurité' data-q='sorties scolaires dans les écoles maternelles et élémentaires publiques (1999) circulaire n° 99-136 du 21 septembre 1999 sécurité ancien cadre des sorties scolaires du premier degré. les fiches et taux d&#x27;encadrement tirés de ce texte, encore
+affichés dans certaines écoles, ne sont plus à jour.
+'><div class='tags'><span class='tag k-jo'>Circulaire</span><span class='tag '>Sécurité</span><span class='tag st-abroge'>Abrogé / remplacé</span><span class='tag date'>en vigueur depuis le 21 septembre 1999</span><span class='tag '>fin le 1er septembre 2023</span></div><h3>Sorties scolaires dans les écoles maternelles et élémentaires publiques (1999)</h3><p class='muted'>Circulaire n° 99-136 du 21 septembre 1999</p><p class='muted'><b>Pourquoi :</b> Abrogée et remplacée par la circulaire du 13 juin 2023 sur les sorties et voyages scolaires.</p><p>Ancien cadre des sorties scolaires du premier degré. Les fiches et taux d'encadrement tirés de ce texte, encore
+affichés dans certaines écoles, ne sont plus à jour.</p><p class='muted'></p></article><article class='card txt st-abroge' data-theme='Sécurité' data-q='enseignement de la natation (2017) circulaire n° 2017-127 du 22 août 2017 sécurité ancien cadre de la natation scolaire, remplacé en 2022.'><div class='tags'><span class='tag k-jo'>Circulaire</span><span class='tag '>Sécurité</span><span class='tag st-abroge'>Abrogé / remplacé</span><span class='tag date'>en vigueur depuis le 22 août 2017</span><span class='tag '>fin le 3 mars 2022</span></div><h3>Enseignement de la natation (2017)</h3><p class='muted'>Circulaire n° 2017-127 du 22 août 2017</p><p class='muted'><b>Pourquoi :</b> Abrogée par le texte du 28 février 2022 sur l&#x27;enseignement de la natation.</p><p>Ancien cadre de la natation scolaire, remplacé en 2022.</p><p class='muted'></p></article></details></section>
+<p id='empty' class='empty' style='display:none'>Aucun texte ne correspond.</p>
+<p class='warn'>Contenus rédigés à partir des textes publiés au Bulletin officiel de l&#x27;Éducation nationale. Les résumés ne remplacent pas les textes : vérifie toujours la version en vigueur (liens fournis) et les circulaires de ton département (DSDEN), qui précisent l&#x27;application locale.</p>
+<script>
+(function(){
+  var theme='all', q='';
+  var cards=[].slice.call(document.querySelectorAll('.txt')), secs=[].slice.call(document.querySelectorAll('section.st'));
+  var empty=document.getElementById('empty');
+  function apply(){
+    var shown=0;
+    cards.forEach(function(c){
+      var ok=(theme==='all'||c.dataset.theme===theme)&&(!q||c.dataset.q.indexOf(q)>=0);
+      c.style.display=ok?'':'none'; if(ok) shown++;
+    });
+    secs.forEach(function(s){
+      var n=s.querySelectorAll('.txt:not([style*="none"])').length;
+      s.style.display=n?'':'none'; var b=s.querySelector('h2 .count'); if(b) b.textContent=n;
+    });
+    if(empty) empty.style.display=shown?'none':'';
+  }
+  document.querySelectorAll('.tools button[data-t]').forEach(function(b){
+    b.addEventListener('click',function(){
+      document.querySelectorAll('.tools button[data-t]').forEach(function(x){x.classList.remove('on');});
+      b.classList.add('on'); theme=b.dataset.t; apply();
+    });
+  });
+  var s=document.getElementById('q');
+  if(s) s.addEventListener('input',function(){ q=s.value.trim().toLowerCase(); apply(); });
+})();
+</script>
+</main></body></html>

@@ -1,0 +1,121 @@
+<!DOCTYPE html><html lang='fr'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'><title>Acrosport : pyramides à deux et à trois — fiche d&#x27;activité</title><style>:root{--fg:#1a1f2b;--muted:#5d6576;--bg:#f4f5f8;--surface:#ffffff;--surface2:#f7f8fb;--line:#e2e5ec;--accent:#2348c9;--accent-soft:#e9eefc;--chip:#eef0f4;--mod:#2b67d6;--cre:#1d8a50;--abr:#c4372c;--jo:#7a4fd0;--del:#fde4e1;--ins:#dcf3e3;--soon:#fff5dd;--soon-line:#e0a100;--soon-fg:#7a5300;color-scheme:light dark}@media (prefers-color-scheme:dark){:root{--fg:#e7e9ee;--muted:#9aa1ae;--bg:#101217;--surface:#191c23;--surface2:#1f232b;--line:#2a2e38;--accent:#86a6ff;--accent-soft:#1f2944;--chip:#262a33;--mod:#76a2f2;--cre:#55c48a;--abr:#f0756a;--jo:#b393f5;--del:#4a2523;--ins:#1c3d29;--soon:#3a2f15;--soon-line:#d9a52a;--soon-fg:#f0cc7a}}
+*{box-sizing:border-box}
+body{margin:0;font:16px/1.6 "Segoe UI",system-ui,-apple-system,Roboto,"Helvetica Neue",sans-serif;color:var(--fg);
+background:var(--bg);-webkit-font-smoothing:antialiased}
+.wrap{max-width:920px;margin:0 auto;padding:0 18px 64px}
+a{color:var(--accent)}
+.topbar{background:var(--surface);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}
+.topbar .in{max-width:920px;margin:0 auto;padding:10px 18px;display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+.brand{font-weight:700;color:var(--fg);text-decoration:none;display:flex;align-items:center;gap:10px}
+.brand .mk{width:28px;height:28px;border-radius:8px;background:var(--accent);color:var(--surface);display:inline-block;
+text-align:center;line-height:28px;font-size:.78rem;font-weight:800;letter-spacing:.02em}
+.topbar nav{display:flex;gap:2px;margin-left:auto;flex-wrap:wrap}
+.topbar nav a{color:var(--muted);text-decoration:none;padding:6px 11px;border-radius:8px;font-size:.92rem}
+.topbar nav a:hover,.topbar nav a.on{background:var(--accent-soft);color:var(--accent)}
+.hero{padding:34px 0 6px}
+.eyebrow{text-transform:uppercase;letter-spacing:.09em;font-size:.74rem;color:var(--accent);font-weight:700;margin:0 0 4px}
+h1{font-size:1.95rem;line-height:1.2;margin:0 0 6px;letter-spacing:-.015em}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:22px 0 4px}
+.stat{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+.stat b{display:block;font-size:1.75rem;line-height:1.15;font-variant-numeric:tabular-nums}
+.stat b.sm{font-size:1.1rem;line-height:1.6}
+.stat span{color:var(--muted);font-size:.85rem}
+.stat.hot{background:var(--soon);border-color:var(--soon-line)}.stat.hot span{color:var(--soon-fg)}
+h2{font-size:1.15rem;margin:2.4rem 0 .8rem;display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+h2 .count{font-size:.76rem;font-weight:700;background:var(--accent-soft);color:var(--accent);border-radius:99px;padding:1px 9px}
+h2 .more{margin-left:auto;font-size:.88rem;font-weight:500}
+h3{font-size:1.03rem;margin:0 0 .4rem;line-height:1.35}
+h3 a{text-decoration:none}h3 a:hover{text-decoration:underline}
+.muted{color:var(--muted);font-size:.9rem}
+.lead{color:var(--muted);margin:0}
+.card{background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--line);border-radius:12px;
+padding:16px 18px;margin:12px 0}
+.card p:last-child{margin-bottom:0}
+.card.digest{border-left-color:var(--accent)}
+.card.k-mod{border-left-color:var(--mod)}.card.k-cre{border-left-color:var(--cre)}
+.card.k-abr{border-left-color:var(--abr)}.card.k-jo{border-left-color:var(--jo)}
+.card.soon{background:var(--soon);border-left-color:var(--soon-line)}
+.tags{margin:2px 0 4px}
+.tag{display:inline-block;font-size:.74rem;font-weight:600;padding:2px 9px;border-radius:99px;background:var(--chip);
+color:var(--muted);margin:0 6px 6px 0;white-space:nowrap}
+.tag.date{background:var(--accent-soft);color:var(--accent)}
+.tag.k-mod{color:var(--mod)}.tag.k-cre{color:var(--cre)}.tag.k-abr{color:var(--abr)}.tag.k-jo{color:var(--jo)}
+.tag.pop{background:var(--ins);color:var(--cre)}
+.tag.imp-Fort{background:var(--del);color:var(--abr)}.tag.imp-Moyen{background:var(--soon);color:var(--soon-fg)}
+.tag.urgent{background:var(--soon);color:var(--soon-fg)}
+.soon .tag:not(.date){background:var(--surface)}.soon .tag.urgent{background:var(--soon-line);color:#fff}
+details{margin-top:10px}
+summary{cursor:pointer;color:var(--accent);font-size:.9rem;font-weight:600}
+.diff{font-size:.9rem;line-height:1.65;background:var(--surface2);border:1px solid var(--line);padding:12px 14px;
+border-radius:10px;margin-top:8px}
+del{background:var(--del);text-decoration:line-through;border-radius:3px}
+ins{background:var(--ins);text-decoration:none;border-radius:3px}
+ul.ecartes{font-size:.88rem;color:var(--muted);padding-left:18px}ul.ecartes li{margin:3px 0}
+.warn{font-size:.84rem;color:var(--muted);border-top:1px solid var(--line);padding-top:16px;margin-top:3rem}
+.nav a{margin-right:14px}
+.list{list-style:none;padding:0;margin:0}
+.list li a{display:flex;gap:14px;align-items:center;background:var(--surface);border:1px solid var(--line);
+border-radius:12px;padding:12px 16px;margin:8px 0;text-decoration:none;color:var(--fg)}
+.list li a:hover{border-color:var(--accent)}
+.list .t{font-weight:600}.list .s{color:var(--muted);font-size:.86rem;margin-left:auto;text-align:right}
+.ev{display:grid;grid-template-columns:64px 1fr;gap:16px;background:var(--surface);border:1px solid var(--line);
+border-left:4px solid var(--line);border-radius:12px;padding:14px 16px;margin:10px 0}
+.ev.k-mod{border-left-color:var(--mod)}.ev.k-cre{border-left-color:var(--cre)}.ev.k-abr{border-left-color:var(--abr)}
+.ev.soon{background:var(--soon);border-left-color:var(--soon-line)}
+.ev .d{text-align:center;border-radius:10px;background:var(--accent-soft);color:var(--accent);padding:8px 0;align-self:start}
+.ev .d b{display:block;font-size:1.45rem;line-height:1.1}
+.ev .d small{display:block;font-size:.7rem;font-weight:700;text-transform:uppercase;letter-spacing:.04em}
+.ev h3{margin-bottom:.25rem}.ev .muted{margin:.2rem 0 0}
+.tools{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:20px 0 4px}
+.tools button{font:inherit;font-size:.88rem;border:1px solid var(--line);background:var(--surface);color:var(--fg);
+padding:6px 13px;border-radius:99px;cursor:pointer}
+.tools button.on{background:var(--accent);border-color:var(--accent);color:var(--surface)}
+.tools input{font:inherit;font-size:.92rem;flex:1;min-width:180px;border:1px solid var(--line);background:var(--surface);
+color:var(--fg);padding:7px 13px;border-radius:99px}
+.empty{color:var(--muted);text-align:center;padding:30px 0}
+.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px}
+.grid3 .card{margin:0}
+.tile{display:block;background:var(--surface);border:1px solid var(--line);border-top:4px solid var(--accent);
+border-radius:12px;padding:16px 18px;text-decoration:none;color:var(--fg)}
+.tile:hover{border-color:var(--accent)}.tile b{display:block;font-size:1.1rem}.tile span{color:var(--muted);font-size:.88rem}
+.tile.cy1{border-top-color:var(--cre)}.tile.cy2{border-top-color:var(--mod)}.tile.cy3{border-top-color:var(--jo)}
+.card.cy1{border-left-color:var(--cre)}.card.cy2{border-left-color:var(--mod)}.card.cy3{border-left-color:var(--jo)}
+.tag.cy1{background:var(--ins);color:var(--cre)}.tag.cy2{background:var(--accent-soft);color:var(--mod)}
+.tag.cy3{color:var(--jo)}
+.tag.st-en-vigueur{background:var(--ins);color:var(--cre)}.tag.st-bientot{background:var(--soon);color:var(--soon-fg)}
+.tag.st-a-venir{background:var(--accent-soft);color:var(--accent)}.tag.st-abroge{background:var(--chip);color:var(--muted)}
+.card.st-en-vigueur{border-left-color:var(--cre)}.card.st-bientot{border-left-color:var(--soon-line)}
+.card.st-a-venir{border-left-color:var(--accent)}.card.st-abroge{border-left-color:var(--line)}
+h3.dom{font-size:.8rem;text-transform:uppercase;letter-spacing:.07em;color:var(--muted);margin:1.6rem 0 .2rem}
+.comp{margin:.1rem 0 0}
+.fiche h4,.prog h4{font-size:.76rem;text-transform:uppercase;letter-spacing:.07em;color:var(--muted);margin:1.1rem 0 .3rem}
+.fiche ol,.fiche ul,.prog ul{padding-left:22px;margin:.2rem 0}.fiche li,.prog li{margin:.3rem 0}
+.fiche p{margin:.2rem 0}
+.tip{background:var(--soon);border-radius:10px;padding:10px 14px;margin-top:14px;font-size:.93rem}
+.tip b{color:var(--soon-fg)}
+.check{list-style:none;padding:0;margin:0}.check li{padding:9px 0 9px 32px;position:relative;border-bottom:1px solid var(--line)}
+.check li:last-child{border-bottom:0}
+.check li:before{content:"";position:absolute;left:4px;top:13px;width:14px;height:14px;border:2px solid var(--accent);
+border-radius:4px}
+.tools select{font:inherit;font-size:.9rem;border:1px solid var(--line);background:var(--surface);color:var(--fg);
+padding:6px 12px;border-radius:99px;max-width:100%}
+.btn{display:inline-block;font:inherit;font-size:.9rem;font-weight:600;border:1px solid var(--accent);background:var(--accent);
+color:var(--surface);padding:7px 16px;border-radius:99px;cursor:pointer;text-decoration:none;margin-top:8px}
+.btn.ghost{background:transparent;color:var(--accent)}
+.phase{font-size:.9rem;margin:.15rem 0}
+.list.plain li{display:flex;gap:14px;align-items:center;background:var(--surface);border:1px solid var(--line);
+border-radius:12px;padding:10px 16px;margin:6px 0}
+.tools label{display:inline-flex;gap:6px;align-items:center;cursor:pointer}
+.tools input[type=checkbox]{flex:none;min-width:0;width:16px;height:16px;padding:0;margin:0;accent-color:var(--accent)}
+.card.web{border-left-color:var(--jo)}.card.web h3 a{overflow-wrap:anywhere}
+.back{margin:18px 0 0;font-size:.92rem}
+table.mc{width:100%;border-collapse:collapse;font-size:.93rem;background:var(--surface);border:1px solid var(--line);
+border-radius:12px;overflow:hidden;margin-top:10px}
+table.mc th,table.mc td{border-bottom:1px solid var(--line);padding:9px 12px;text-align:left;vertical-align:top}
+table.mc th{width:30%;font-weight:600}table.mc tr:last-child th,table.mc tr:last-child td{border-bottom:0}
+@media (max-width:560px){h1{font-size:1.5rem}.hero{padding-top:24px}.ev{grid-template-columns:52px 1fr;gap:12px}
+.list .s{display:none}.topbar nav{margin-left:0}table.mc th{width:40%}}
+@media print{.noprint,.tools,.topbar{display:none!important}body{background:#fff;color:#000;font-size:12pt}
+.card{border:1px solid #bbb;break-inside:avoid}.wrap{max-width:none;padding:0}.warn{margin-top:1.5rem}
+details{display:block}details>summary{display:none}a{color:#000;text-decoration:none}}
+</style></head><body><header class='topbar noprint'><div class='in'><a class='brand' href='../index.html'><span class='mk'>CM</span>Classe clé en main</a><nav><a href='../index.html'>Accueil</a><a href='../activites.html' class=on>Activités</a><a href='../sur-le-web.html'>Sur le web</a><a href='../programmes.html'>Programmes</a><a href='../circulaires.html'>Circulaires</a><a href='../veille.html'>Veille travail</a></nav></div></header><main class='wrap'><p class='noprint back'><a href='../activites.html#c3'>← Toutes les activités du cycle 3</a></p><div class='hero'><p class='eyebrow'>Fiche d'activité · EPS</p><h1>Acrosport : pyramides à deux et à trois</h1><div class='tags'><span class='tag cy3'>Cycle 3</span><span class='tag date'>CM1 · CM2</span><span class='tag '>EPS</span><span class='tag '>⏱ 45 min</span><span class='tag '>Groupes de 3, salle avec tapis</span></div><p class='lead'>S&#x27;exprimer avec son corps · Compétence visée : Réaliser des figures acrobatiques en sécurité ; créer un enchaînement ; parer et aider.</p><p class='muted'>Programme de référence : <a href='../programmes.html#c3-eps-2026'>EPS cycle 3 (2026)</a></p><p class='noprint'><button class='btn' onclick='window.print()'>Imprimer la fiche</button></p></div><div class='card cy3'><div class='fiche'><h4>Objectif</h4><p>Construire et tenir 3 secondes des figures, puis enchaîner deux figures avec une transition.</p><h4>Matériel</h4><ul><li>tapis de gymnastique</li><li>fiches-figures (photos de figures à 2 et à 3)</li></ul><h4>Déroulement</h4><ol><li>Règles de sécurité : on monte sur les zones solides (bassin, épaules), jamais sur le dos creux ; un pareur par figure.</li><li>Échauffement et gainage (planche, chaise).</li><li>Par groupes, réaliser trois figures de la fiche en changeant de rôle (porteur, voltigeur, pareur).</li><li>Créer un enchaînement : figure 1, transition, figure 2, salut.</li><li>Présentation aux autres groupes ; critères : tenue 3 secondes, sécurité, fluidité.</li></ol><h4>Différenciation</h4><ul><li><strong>Pour aider :</strong> Figures à deux, sans portés.</li><li><strong>Pour aller plus loin :</strong> Inventer une figure nouvelle et la dessiner.</li></ul><h4>Trace et évaluation</h4><p>Fiche-groupe avec l'enchaînement dessiné.</p><div class='tip'><b>Astuce de remplaçant :</b> Activité qui demande une salle avec tapis : vérifie la disponibilité avant de l'annoncer à la classe.</div></div></div><p class='warn'>Contenus rédigés à partir des textes publiés au Bulletin officiel de l&#x27;Éducation nationale. Les résumés ne remplacent pas les textes : vérifie toujours la version en vigueur (liens fournis) et les circulaires de ton département (DSDEN), qui précisent l&#x27;application locale.</p></main></body></html>

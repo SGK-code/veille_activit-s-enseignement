@@ -73,9 +73,52 @@ padding:6px 13px;border-radius:99px;cursor:pointer}
 .tools input{font:inherit;font-size:.92rem;flex:1;min-width:180px;border:1px solid var(--line);background:var(--surface);
 color:var(--fg);padding:7px 13px;border-radius:99px}
 .empty{color:var(--muted);text-align:center;padding:30px 0}
+.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px}
+.grid3 .card{margin:0}
+.tile{display:block;background:var(--surface);border:1px solid var(--line);border-top:4px solid var(--accent);
+border-radius:12px;padding:16px 18px;text-decoration:none;color:var(--fg)}
+.tile:hover{border-color:var(--accent)}.tile b{display:block;font-size:1.1rem}.tile span{color:var(--muted);font-size:.88rem}
+.tile.cy1{border-top-color:var(--cre)}.tile.cy2{border-top-color:var(--mod)}.tile.cy3{border-top-color:var(--jo)}
+.card.cy1{border-left-color:var(--cre)}.card.cy2{border-left-color:var(--mod)}.card.cy3{border-left-color:var(--jo)}
+.tag.cy1{background:var(--ins);color:var(--cre)}.tag.cy2{background:var(--accent-soft);color:var(--mod)}
+.tag.cy3{color:var(--jo)}
+.tag.st-en-vigueur{background:var(--ins);color:var(--cre)}.tag.st-bientot{background:var(--soon);color:var(--soon-fg)}
+.tag.st-a-venir{background:var(--accent-soft);color:var(--accent)}.tag.st-abroge{background:var(--chip);color:var(--muted)}
+.card.st-en-vigueur{border-left-color:var(--cre)}.card.st-bientot{border-left-color:var(--soon-line)}
+.card.st-a-venir{border-left-color:var(--accent)}.card.st-abroge{border-left-color:var(--line)}
+h3.dom{font-size:.8rem;text-transform:uppercase;letter-spacing:.07em;color:var(--muted);margin:1.6rem 0 .2rem}
+.comp{margin:.1rem 0 0}
+.fiche h4,.prog h4{font-size:.76rem;text-transform:uppercase;letter-spacing:.07em;color:var(--muted);margin:1.1rem 0 .3rem}
+.fiche ol,.fiche ul,.prog ul{padding-left:22px;margin:.2rem 0}.fiche li,.prog li{margin:.3rem 0}
+.fiche p{margin:.2rem 0}
+.tip{background:var(--soon);border-radius:10px;padding:10px 14px;margin-top:14px;font-size:.93rem}
+.tip b{color:var(--soon-fg)}
+.check{list-style:none;padding:0;margin:0}.check li{padding:9px 0 9px 32px;position:relative;border-bottom:1px solid var(--line)}
+.check li:last-child{border-bottom:0}
+.check li:before{content:"";position:absolute;left:4px;top:13px;width:14px;height:14px;border:2px solid var(--accent);
+border-radius:4px}
+.tools select{font:inherit;font-size:.9rem;border:1px solid var(--line);background:var(--surface);color:var(--fg);
+padding:6px 12px;border-radius:99px;max-width:100%}
+.btn{display:inline-block;font:inherit;font-size:.9rem;font-weight:600;border:1px solid var(--accent);background:var(--accent);
+color:var(--surface);padding:7px 16px;border-radius:99px;cursor:pointer;text-decoration:none;margin-top:8px}
+.btn.ghost{background:transparent;color:var(--accent)}
+.phase{font-size:.9rem;margin:.15rem 0}
+.list.plain li{display:flex;gap:14px;align-items:center;background:var(--surface);border:1px solid var(--line);
+border-radius:12px;padding:10px 16px;margin:6px 0}
+.tools label{display:inline-flex;gap:6px;align-items:center;cursor:pointer}
+.tools input[type=checkbox]{flex:none;min-width:0;width:16px;height:16px;padding:0;margin:0;accent-color:var(--accent)}
+.card.web{border-left-color:var(--jo)}.card.web h3 a{overflow-wrap:anywhere}
+.back{margin:18px 0 0;font-size:.92rem}
+table.mc{width:100%;border-collapse:collapse;font-size:.93rem;background:var(--surface);border:1px solid var(--line);
+border-radius:12px;overflow:hidden;margin-top:10px}
+table.mc th,table.mc td{border-bottom:1px solid var(--line);padding:9px 12px;text-align:left;vertical-align:top}
+table.mc th{width:30%;font-weight:600}table.mc tr:last-child th,table.mc tr:last-child td{border-bottom:0}
 @media (max-width:560px){h1{font-size:1.5rem}.hero{padding-top:24px}.ev{grid-template-columns:52px 1fr;gap:12px}
-.list .s{display:none}.topbar nav{margin-left:0}}
-</style></head><body><header class='topbar'><div class='in'><a class='brand' href='../index.html'><span class='mk'>CT</span>Veille Code du travail</a><nav><a href='../index.html'>Rapports</a><a href='../a-venir.html'>Échéances</a><a href='../feed.xml'>RSS</a></nav></div></header><main class='wrap'><h1>Veille Code du travail</h1><p class='muted'>2026-11-20 · 96 texte(s) au JO · 0 article(s) modifié(s) · 139 changement(s) à venir annoncé(s)</p>
+.list .s{display:none}.topbar nav{margin-left:0}table.mc th{width:40%}}
+@media print{.noprint,.tools,.topbar{display:none!important}body{background:#fff;color:#000;font-size:12pt}
+.card{border:1px solid #bbb;break-inside:avoid}.wrap{max-width:none;padding:0}.warn{margin-top:1.5rem}
+details{display:block}details>summary{display:none}a{color:#000;text-decoration:none}}
+</style></head><body><header class='topbar noprint'><div class='in'><a class='brand' href='../index.html'><span class='mk'>CM</span>Classe clé en main</a><nav><a href='../index.html'>Accueil</a><a href='../activites.html'>Activités</a><a href='../sur-le-web.html'>Sur le web</a><a href='../programmes.html'>Programmes</a><a href='../circulaires.html'>Circulaires</a><a href='../veille.html' class=on>Veille travail</a></nav></div></header><main class='wrap'><h1>Veille Code du travail</h1><p class='muted'>2026-11-20 · 96 texte(s) au JO · 0 article(s) modifié(s) · 139 changement(s) à venir annoncé(s)</p>
 <h2>Nouveaux textes au Journal officiel</h2>
 <div class='card'><h3><a href='https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055087571'>Décret n° 2026-1043 du 12 novembre 2026 relatif à la pratique médicale des actes, des procédés, des techniques et des méthodes à visée esthétique</a></h3><div><span class='tag'>DECRET</span><span class='tag'>2026-11-14</span></div><p><em>Pas de synthèse disponible.</em></p></div>
 <div class='card'><h3><a href='https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055075486'>Décret n° 2026-1037 du 6 novembre 2026 relatif aux conditions et modalités dérogatoires de calcul de la réduction générale dégressive unique prévues au III bis de l&#x27;article L. 241-13 du code de la sécurité sociale en fonction du salaire minimum national professionnel</a></h3><div><span class='tag'>DECRET</span><span class='tag'>2026-11-10</span></div><p><em>Pas de synthèse disponible.</em></p></div>

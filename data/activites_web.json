@@ -1,0 +1,3348 @@
+{
+ "maj": "2026-11-29",
+ "sources": {
+  "Lutin Bazar": {
+   "ok": true,
+   "articles": 10,
+   "verifie": "2026-11-29"
+  },
+  "Charivari à l'école": {
+   "ok": true,
+   "articles": 12,
+   "verifie": "2026-11-29"
+  },
+  "La classe de Mallory": {
+   "ok": true,
+   "articles": 10,
+   "verifie": "2026-11-29"
+  },
+  "Orphéecole": {
+   "ok": true,
+   "articles": 3,
+   "verifie": "2026-11-29"
+  },
+  "Cenicienta": {
+   "ok": true,
+   "articles": 10,
+   "verifie": "2026-11-29"
+  },
+  "L'école de Crevette": {
+   "ok": true,
+   "articles": 14,
+   "verifie": "2026-11-29"
+  },
+  "Le cartable de Séverine": {
+   "ok": true,
+   "articles": 4,
+   "verifie": "2026-11-29"
+  },
+  "Récréatisse": {
+   "ok": true,
+   "articles": 10,
+   "verifie": "2026-11-29"
+  },
+  "La classe de Sophie": {
+   "ok": true,
+   "articles": 10,
+   "verifie": "2026-11-29"
+  },
+  "Maitresseuh": {
+   "ok": true,
+   "articles": 1,
+   "verifie": "2026-11-29"
+  },
+  "Mon école": {
+   "ok": true,
+   "articles": 3,
+   "verifie": "2026-11-29"
+  },
+  "L'école maternelle en Moselle (DSDEN 57)": {
+   "ok": true,
+   "articles": 8,
+   "verifie": "2026-11-29"
+  },
+  "Prim à bord (Éduscol, numérique au primaire)": {
+   "ok": true,
+   "articles": 10,
+   "verifie": "2026-11-29"
+  },
+  "Pass Education": {
+   "ok": true,
+   "articles": 5,
+   "verifie": "2026-11-29"
+  }
+ },
+ "items": [
+  {
+   "titre": "Scratch Junior",
+   "lien": "https://primabord.eduscol.education.fr/scratch-junior",
+   "date": "2026-11-28",
+   "categories": [],
+   "niveaux": [
+    "PS",
+    "MS",
+    "GS",
+    "CP",
+    "CE1",
+    "CE2",
+    "CM1",
+    "CM2"
+   ],
+   "cycles": [
+    1,
+    2,
+    3
+   ],
+   "cycle_estime": false,
+   "matieres": [
+    "Sciences"
+   ],
+   "source": "Prim à bord (Éduscol, numérique au primaire)",
+   "site": "https://primabord.eduscol.education.fr/",
+   "extrait": "ScratchJr propose une approche visuelle et intuitive de la programmation, particulièrement adaptée aux élèves de maternelle et de début d'école élémentaire. - Au national / cycle 2 , cycle 3 , codage/programmation , création de contenu , Enseigner",
+   "id": "067e938bbbe6c51b",
+   "trouve_le": "2026-11-29"
+  },
+  {
+   "titre": "Décembre autrement",
+   "lien": "https://primabord.eduscol.education.fr/decembre-autrement",
+   "date": "2026-11-26",
+   "categories": [],
+   "niveaux": [],
+   "cycles": [
+    1,
+    2,
+    3
+   ],
+   "cycle_estime": true,
+   "matieres": [
+    "Musique",
+    "EPS"
+   ],
+   "source": "Prim à bord (Éduscol, numérique au primaire)",
+   "site": "https://primabord.eduscol.education.fr/",
+   "extrait": "Le SEI de la Haute-Savoie vous propose de créer des situations d'échanges sur la différence à partir de films d'animation, de chansons, de portraits artistiques et sportifs... - Académie de Grenoble / inclusion , jeu numérique , logiciel/application , différenciation , Se former…",
+   "id": "29a4aec693647431",
+   "trouve_le": "2026-11-29"
+  },
+  {
+   "titre": "Les groupes dans la phrase",
+   "lien": "https://lutinbazar.fr/les-groupes-dans-la-phrase/",
+   "date": "2026-11-25",
+   "categories": [
+    "Grammaire CE1",
+    "Grammaire CE2",
+    "ce1",
+    "ce2",
+    "compléments",
+    "grammaire",
+    "groupes",
+    "phrase",
+    "prédicat",
+    "sujet"
+   ],
+   "niveaux": [
+    "CE1",
+    "CE2"
+   ],
+   "cycles": [
+    2
+   ],
+   "cycle_estime": false,
+   "matieres": [
+    "Français"
+   ],
+   "source": "Lutin Bazar",
+   "site": "https://lutinbazar.fr/",
+   "extrait": "",
+   "id": "5ba3fa6222201dfa",
+   "trouve_le": "2026-11-29"
+  },
+  {
+   "titre": "Les ressources pédagogiques de Citeo cycle 2, 3 et 4 « Passeport du tri »",
+   "lien": "https://www.lecartabledeseverine.fr/les-ressources-pedagogiques-de-citeo-cycle-2-3-et-4-passeport-du-tri/?utm_source=rss&utm_medium=rss&utm_campaign=les-ressources-pedagogiques-de-citeo-cycle-2-3-et-4-passeport-du-tri",
+   "date": "2026-11-25",
+   "categories": [
+    "EMC",
+    "Projets classe",
+    "citeo",
+    "cycle 2",
+    "cycle 3",
+    "cycle 4",
+    "eco junior",
+    "environnement durable",
+    "passeport du tri",
+    "tri sélectif"
+   ],
+   "niveaux": [
+    "CP",
+    "CE1",
+    "CE2",
+    "CM1",
+    "CM2"
+   ],
+   "cycles": [
+    2,
+    3
+   ],
+   "cycle_estime": false,
+   "matieres": [
+    "EMC",
+    "Fêtes et projets"
+   ],
+   "source": "Le cartable de Séverine",
+   "site": "https://www.lecartabledeseverine.fr/",
+   "extrait": "Comme tous les ans, je m’abonne au magazine « Ecojunior » de Citeo, le magazine des jeunes écocitoyens que l’on peut recevoir pour sa classe tous les ans en version papier ou en version numérique. Citeo est aussi une plateforme de… Plus L’article Les ressources pédagogiques de…",
+   "id": "1b485b942652c374",
+   "trouve_le": "2026-11-29"
+  },
+  {
+   "titre": "CAZ, pour créer des BD et des dessins animés",
+   "lien": "https://primabord.eduscol.education.fr/caz-pour-creer-des-bd-et-des-dessins-animes",
+   "date": "2026-11-23",
+   "categories": [],
+   "niveaux": [
+    "CM1",
+    "CM2"
+   ],
+   "cycles": [
+    3
+   ],
+   "cycle_estime": false,
+   "matieres": [
+    "Arts"
+   ],
+   "source": "Prim à bord (Éduscol, numérique au primaire)",
+   "site": "https://primabord.eduscol.education.fr/",
+   "extrait": "Un service de l'académie de Lille, créé et entretenu par Thomas Pimmel, ERUN - Académie de Lille / cycle 3 , écriture , français , enseignements artistiques , logiciel/application , création de contenu , communication/collaboration , Enseigner , inter-degré",
+   "id": "8238c78552d10ee3",
+   "trouve_le": "2026-11-29"
+  },
+  {
+   "titre": "Le musée personnel en 3D CP/CE1",
+   "lien": "https://www.lecartabledeseverine.fr/le-musee-personnel-en-3d-cp-ce1/?utm_source=rss&utm_medium=rss&utm_campaign=le-musee-personnel-en-3d-cp-ce1",
+   "date": "2026-11-22",
+   "categories": [
+    "Culture artistique",
+    "art",
+    "CE1",
+    "Cp",
+    "musée 3D"
+   ],
+   "niveaux": [
+    "CP",
+    "CE1"
+   ],
+   "cycles": [
+    2
+   ],
+   "cycle_estime": false,
+   "matieres": [
+    "Autre"
+   ],
+   "source": "Le cartable de Séverine",
+   "site": "https://www.lecartabledeseverine.fr/",
+   "extrait": "A partir de l’ouvrage « Le musée d’Iris » nous avons proposé à mes élèves de CP/CE1 de créer leur propre musée (enfin une salle de musée) avec leurs tableaux préférés accrochés aux murs de cette salle.… Plus L’article Le musée personnel en 3D CP/CE1 est apparu en premier sur Le…",
+   "id": "1a57d1f1dddc4faf",
+   "trouve_le": "2026-11-29"
+  },
+  {
+   "titre": "Les nymphéas de Monet CP CE1",
+   "lien": "https://www.lecartabledeseverine.fr/les-nympheas-de-monet-cp-ce1/?utm_source=rss&utm_medium=rss&utm_campaign=les-nympheas-de-monet-cp-ce1",
+   "date": "2026-11-22",
+   "categories": [
+    "Culture artistique",
+    "art plastique",
+    "CE1",
+    "Cp",
+    "Monet",
+    "nymphéas"
+   ],
+   "niveaux": [
+    "CP",
+    "CE1"
+   ],
+   "cycles": [
+    2
+   ],
+   "cycle_estime": false,
+   "matieres": [
+    "Arts"
+   ],
+   "source": "Le cartable de Séverine",
+   "site": "https://www.lecartabledeseverine.fr/",
+   "extrait": "En collaboration avec la bibliothécaire de notre village, elle vient nous lire un livre qui débouche sur une activité artistique. Double approche culturelle : littéraire et artistique ! A partir d’une histoire sur les nympeas… Plus L’article Les nymphéas de Monet CP CE1 est…",
+   "id": "5098a4389c868322",
+   "trouve_le": "2026-11-29"
+  },
+  {
+   "titre": "Pegase",
+   "lien": "https://primabord.eduscol.education.fr/pegase",
+   "date": "2026-11-22",
+   "categories": [],
+   "niveaux": [
+    "CP",
+    "CE1",
+    "CE2",
+    "CM1",
+    "CM2"
+   ],
+   "cycles": [
+    2,
+    3
+   ],
+   "cycle_estime": false,
+   "matieres": [
+    "Autre"
+   ],
+   "source": "Prim à bord (Éduscol, numérique au primaire)",
+   "site": "https://primabord.eduscol.education.fr/",
+   "extrait": "Un outil développé par Réseau Canopé, permettant aux enseignants de concevoir gratuitement des parcours numériques interactifs. - Au national / cycle 2 , cycle 3 , jeu numérique , logiciel/application , tablette , création de contenu , communication/collaboration , environnement…",
+   "id": "de788afb312778a5",
+   "trouve_le": "2026-11-29"
+  },
+  {
+   "titre": "Algo'rythme !",
+   "lien": "https://primabord.eduscol.education.fr/algo-rythme",
+   "date": "2026-11-22",
+   "categories": [],
+   "niveaux": [
+    "CP",
+    "CE1",
+    "CE2",
+    "CM1",
+    "CM2"
+   ],
+   "cycles": [
+    2,
+    3
+   ],
+   "cycle_estime": false,
+   "matieres": [
+    "Musique"
+   ],
+   "source": "Prim à bord (Éduscol, numérique au primaire)",
+   "site": "https://primabord.eduscol.education.fr/",
+   "extrait": "Des défis, « en mouvement », à vivre dans ou hors la classe. - Académie de Poitiers / cycle 2 , cycle 3 , codage/programmation , éducation physique et sportive , création de contenu , Enseigner",
+   "id": "6f879975f070f49b",
+   "trouve_le": "2026-11-29"
+  },
+  {
+   "titre": "Décembre : à vos énigmes, prêts, cherchez !",
+   "lien": "https://primabord.eduscol.education.fr/decembre-a-vos-enigmes-prets-partez",
+   "date": "2026-11-21",
+   "categories": [],
+   "niveaux": [
+    "PS",
+    "MS",
+    "GS",
+    "CP",
+    "CE1",
+    "CE2",
+    "CM1",
+    "CM2"
+   ],
+   "cycles": [
+    1,
+    2,
+    3
+   ],
+   "cycle_estime": false,
+   "matieres": [
+    "Mathématiques",
+    "Fêtes et projets"
+   ],
+   "source": "Prim à bord (Éduscol, numérique au primaire)",
+   "site": "https://primabord.eduscol.education.fr/",
+   "extrait": "Une action du groupe départemental de l'Oise qui propose des activités sous la forme d'escape games numériques, de la GS au CM2. - Académie d'Amiens / cycle 1 , cycle 2 , cycle 3 , mathématiques , jeu numérique , Enseigner , acquisition des premiers outils mathématiques , À la…",
+   "id": "4f5fe6748e2dba89",
+   "trouve_le": "2026-11-29"
+  },
+  {
+   "titre": "Langage, programmation et robots en Grande Section de maternelle",
+   "lien": "https://primabord.eduscol.education.fr/langage-programmation-et-robots-en-grande-section-de-maternelle",
+   "date": "2026-11-21",
+   "categories": [],
+   "niveaux": [
+    "PS",
+    "MS",
+    "GS"
+   ],
+   "cycles": [
+    1
+   ],
+   "cycle_estime": false,
+   "matieres": [
+    "Français",
+    "Sciences",
+    "Rituels et gestion de classe"
+   ],
+   "source": "Prim à bord (Éduscol, numérique au primaire)",
+   "site": "https://primabord.eduscol.education.fr/",
+   "extrait": "De décembre 2020 à juin 2021, les élèves de Grande Section de l'école Henri Dès de Notre-Dame-d'Oé ont expérimenté l'utilisation de robots pédagogiques en classe. L'objectif était que les élèves utilisent une démarche scientifique avec des robots pédagogiques afin de les…",
+   "id": "c5b028452afb2cdd",
+   "trouve_le": "2026-11-29"
+  },
+  {
+   "titre": "Le chaudron de la sorcière",
+   "lien": "https://primabord.eduscol.education.fr/le-chaudron-de-la-sorciere",
+   "date": "2026-11-20",
+   "categories": [],
+   "niveaux": [
+    "CP",
+    "CE1",
+    "CE2"
+   ],
+   "cycles": [
+    2
+   ],
+   "cycle_estime": false,
+   "matieres": [
+    "Mathématiques"
+   ],
+   "source": "Prim à bord (Éduscol, numérique au primaire)",
+   "site": "https://primabord.eduscol.education.fr/",
+   "extrait": "Les énigmes portent sur des notions de grandeurs et mesures à partir du CE1. - Académie de Versailles / cycle 2 , mathématiques , grandeurs et mesures , jeu numérique , tablette , Enseigner",
+   "id": "bd65b7433e23eb14",
+   "trouve_le": "2026-11-29"
+  },
+  {
+   "titre": "Num'en fêtes, un défi par jour du cycle 1 au cycle 3",
+   "lien": "https://primabord.eduscol.education.fr/num-en-fetes-un-defi-par-jour-du-cycle-1-au-cycle-3",
+   "date": "2026-11-20",
+   "categories": [],
+   "niveaux": [
+    "PS",
+    "MS",
+    "GS",
+    "CM1",
+    "CM2"
+   ],
+   "cycles": [
+    1,
+    3
+   ],
+   "cycle_estime": false,
+   "matieres": [
+    "Fêtes et projets"
+   ],
+   "source": "Prim à bord (Éduscol, numérique au primaire)",
+   "site": "https://primabord.eduscol.education.fr/",
+   "extrait": "Des défis aux saveurs de Noël composé d'énigmes mathématiques (en français ou en anglais), de devinettes et de recherches culturelles. - Académie de Poitiers / cycle 1 , cycle 2 , cycle 3 , langues vivantes étrangères et régionales , mathématiques , jeu numérique …",
+   "id": "74573923702e9300",
+   "trouve_le": "2026-11-29"
+  },
+  {
+   "titre": "L'île oubliée",
+   "lien": "https://primabord.eduscol.education.fr/l-ile-oubliee",
+   "date": "2026-11-20",
+   "categories": [],
+   "niveaux": [
+    "CP",
+    "CE1",
+    "CE2"
+   ],
+   "cycles": [
+    2
+   ],
+   "cycle_estime": false,
+   "matieres": [
+    "Mathématiques"
+   ],
+   "source": "Prim à bord (Éduscol, numérique au primaire)",
+   "site": "https://primabord.eduscol.education.fr/",
+   "extrait": "Les énigmes reposent sur des situations nécessitant des compétences de calcul avec des nombres entiers (calculs réfléchis ou calculs posés) - Académie de Versailles / cycle 2 , mathématiques , nombres, calcul et résolution de problèmes , jeu numérique …",
+   "id": "95fc316291a01c7d",
+   "trouve_le": "2026-11-29"
+  },
+  {
+   "titre": "[Histoire de l’art] Oeuvre d’art du jour",
+   "lien": "https://monecole.fr/fonctionnement-de-classe/rituels/histoire-de-lart-loeuvre-dart-de-la-semaine",
+   "date": "2026-11-19",
+   "categories": [
+    "Rituels"
+   ],
+   "niveaux": [],
+   "cycles": [
+    1,
+    2,
+    3
+   ],
+   "cycle_estime": true,
+   "matieres": [
+    "Arts",
+    "Rituels et gestion de classe"
+   ],
+   "source": "Mon école",
+   "site": "https://www.monecole.fr/",
+   "extrait": "Le rituel Oeuvre d’art du jour propose de faire découvrir des œuvres d’art aux élèves en les projetant au tableau, à partir d’une sélection de plus de 200 œuvres. On choisit une œuvre, on l’observe, on la décrit, et on s’appuie sur la fiche artiste associée pour contextualiser…",
+   "id": "27f15295fda96e79",
+   "trouve_le": "2026-11-29"
+  },
+  {
+   "titre": "Calendrier de l’Avent : MS – GS – CP – CE1 – CE2",
+   "lien": "https://www.recreatisse.com/2026/11/18/calendrier-de-lavent-ms-gs-cp-ce1-ce2/",
+   "date": "2026-11-18",
+   "categories": [
+    "Divers",
+    "Outils",
+    "Pratiques artistiques",
+    "Calendrier Avent",
+    "CE1",
+    "CE2",
+    "CP",
+    "GS",
+    "MS",
+    "Noël",
+    "rituel Noël"
+   ],
+   "niveaux": [
+    "MS",
+    "GS",
+    "CP",
+    "CE1",
+    "CE2"
+   ],
+   "cycles": [
+    1,
+    2
+   ],
+   "cycle_estime": false,
+   "matieres": [
+    "Rituels et gestion de classe",
+    "Fêtes et projets"
+   ],
+   "source": "Récréatisse",
+   "site": "https://www.recreatisse.com/",
+   "extrait": "Nouvelle ressource autour du thème de noël : le calendrier de l’Avent. Plusieurs utilisations : Pour les plus petits, il est possible d’imprimer un sapin déjà coloré. Les enfants le disposent sur une grande feuille, ils colorient et ajoutent le tronc et collent le triangle 25…",
+   "id": "a5dcd147227923d9",
+   "trouve_le": "2026-11-29"
+  },
+  {
+   "titre": "Les homophones lexicaux",
+   "lien": "https://lutinbazar.fr/les-homonymes-lexicaux/",
+   "date": "2026-11-15",
+   "categories": [
+    "Vocabulaire CE2",
+    "ce2",
+    "domino",
+    "fiche",
+    "homonymes",
+    "homophones",
+    "homophones lexicaux",
+    "jeu",
+    "lexique",
+    "vocabulaire"
+   ],
+   "niveaux": [
+    "CE2"
+   ],
+   "cycles": [
+    2
+   ],
+   "cycle_estime": false,
+   "matieres": [
+    "Français"
+   ],
+   "source": "Lutin Bazar",
+   "site": "https://lutinbazar.fr/",
+   "extrait": "",
+   "id": "dddb51e9e1ee95e6",
+   "trouve_le": "2026-11-29"
+  },
+  {
+   "titre": "Bilan du manuel « Maths explicites » CP et CE1 Hachette Education",
+   "lien": "https://www.lecartabledeseverine.fr/bilan-du-manuel-maths-explicites-cp-et-ce1-hachette-education/?utm_source=rss&utm_medium=rss&utm_campaign=bilan-du-manuel-maths-explicites-cp-et-ce1-hachette-education",
+   "date": "2026-11-14",
+   "categories": [
+    "Mathématiques",
+    "CE1",
+    "Cp",
+    "fichier maths",
+    "Hachette Education",
+    "maths explicites"
+   ],
+   "niveaux": [
+    "CP",
+    "CE1"
+   ],
+   "cycles": [
+    2
+   ],
+   "cycle_estime": false,
+   "matieres": [
+    "Mathématiques"
+   ],
+   "source": "Le cartable de Séverine",
+   "site": "https://www.lecartabledeseverine.fr/",
+   "extrait": "Liens : Maths explicites CE1 fichier élève + guide ressources Maths explicites CP fichier élève + guide ressources Présentation de la méthode –>Pourquoi l’ouvrage s’intitule « Maths explicites » ? Extraits du manuel : « La méthode explicite… Plus L’article Bilan du manuel «…",
+   "id": "af5a815784efb1a7",
+   "trouve_le": "2026-11-29"
+  },
+  {
+   "titre": "LECTURE : « Le secret de la barbe du père Noël »",
+   "lien": "https://www.recreatisse.com/2026/10/29/lecture-le-secret-de-la-barbe-du-pere-noel/",
+   "date": "2026-10-29",
+   "categories": [
+    "Ateliers",
+    "Français",
+    "Lecture",
+    "atelier lecture",
+    "CE1",
+    "CP",
+    "lecture Noël",
+    "Lesecret de la barbe du père Noël"
+   ],
+   "niveaux": [
+    "CP",
+    "CE1"
+   ],
+   "cycles": [
+    2
+   ],
+   "cycle_estime": false,
+   "matieres": [
+    "Français",
+    "Fêtes et projets"
+   ],
+   "source": "Récréatisse",
+   "site": "https://www.recreatisse.com/",
+   "extrait": "Une façon originale et tendre d’introduire le thème de Noël avec l’album : « Le secret de la barbe du Père Noël » (collection Benjamin chez Milan). Cette lecture est idéale en période 2 (novembre et décembre) en CE1 avec une différenciation pour le CP : Le récit aborde la…",
+   "id": "8b254d2cb0ed888f",
+   "trouve_le": "2026-11-29"
+  },
+  {
+   "titre": "CE1 • Littérature • Projet fantastique – Les yétis",
+   "lien": "https://cenicienta.fr/ce1-litterature-projet-fantastique-les-yetis/",
+   "date": "2026-10-26",
+   "categories": [
+    "Arts",
+    "CE1-CE2",
+    "Littérature",
+    "art",
+    "ce1",
+    "chanson",
+    "fantastique",
+    "lecture suivie",
+    "littérature",
+    "musique",
+    "poésie",
+    "projet",
+    "rallye lecture",
+    "yéti"
+   ],
+   "niveaux": [
+    "CE1",
+    "CE2"
+   ],
+   "cycles": [
+    2
+   ],
+   "cycle_estime": false,
+   "matieres": [
+    "Français",
+    "Musique",
+    "Fêtes et projets"
+   ],
+   "source": "Cenicienta",
+   "site": "https://cenicienta.fr/",
+   "extrait": "Documents – Yétis ♥ La page de garde ♥ Lecture suivie: CE1 Yéti ♥ Rallye lecture : récapitulatif visuel + suivi collectif J’utilise le site Rallye Lecture pour faire les questionnaires en ligne sur tablette en classe. ♥ Rallye copie : 8 cartes + fiche de suivi (Pour découvrir…",
+   "id": "1dbd4f0be79962fa",
+   "trouve_le": "2026-11-29"
+  },
+  {
+   "titre": "Découvrir la représentation en perspective – CE2 – Leçon",
+   "lien": "https://www.pass-education.fr/decouvrir-la-representation-en-perspective-ce2-lecon/",
+   "date": "2026-10-26",
+   "categories": [
+    ".BE-classes",
+    ".CH-classes",
+    ".FR-classes",
+    "3eme Primaire",
+    "5ème Harmos",
+    "CE2",
+    "Cours Leçons",
+    "Cycle 3",
+    "Géométrie",
+    "Mathématiques",
+    "Primaire",
+    "Ressources gratuites",
+    "Ressources pédagogiques",
+    "Solides et patrons",
+    "WP-PE Ressources",
+    "WP-PE Ressources Types",
+    "Découvrir la représentation en perspective-ce2-nr"
+   ],
+   "niveaux": [
+    "CE2",
+    "CM1",
+    "CM2"
+   ],
+   "cycles": [
+    2,
+    3
+   ],
+   "cycle_estime": false,
+   "matieres": [
+    "Mathématiques"
+   ],
+   "source": "Pass Education",
+   "site": "https://www.pass-education.fr/",
+   "extrait": "Leçon sur Découvrir la représentation en perspective - CE2 Pour représenter un solide, on peut utiliser la perspective : on dessine l’objet pour donner l’impression qu’il est en volume. On peut représenter uniquement les faces et arêtes visibles. On peut représenter les arêtes…",
+   "id": "9e7145de7e8c94ee",
+   "trouve_le": "2026-11-29"
+  },
+  {
+   "titre": "Découvrir la représentation en perspective – CE2 – Exercices",
+   "lien": "https://www.pass-education.fr/decouvrir-la-representation-en-perspective-ce2-exercices/",
+   "date": "2026-10-26",
+   "categories": [
+    ".BE-classes",
+    ".CH-classes",
+    ".FR-classes",
+    "3eme Primaire",
+    "5ème Harmos",
+    "CE2",
+    "Cycle 3",
+    "Exercices",
+    "Géométrie",
+    "Mathématiques",
+    "Primaire",
+    "Ressources pédagogiques",
+    "Solides et patrons",
+    "WP-PE Ressources",
+    "WP-PE Ressources Types",
+    "Découvrir la représentation en perspective-ce2-nr"
+   ],
+   "niveaux": [
+    "CE2",
+    "CM1",
+    "CM2"
+   ],
+   "cycles": [
+    2,
+    3
+   ],
+   "cycle_estime": false,
+   "matieres": [
+    "Mathématiques"
+   ],
+   "source": "Pass Education",
+   "site": "https://www.pass-education.fr/",
+   "extrait": "Exercices avec les corrections sur Découvrir la représentation en perspective - CE2 Consignes pour ces exercices : ❶ Entoure de la même couleur chaque illustration et sa représentation en perspective. ❷ Entoure de la même couleur les représentations d’un même solide. ❸ a)…",
+   "id": "3b12d10c83cacd95",
+   "trouve_le": "2026-11-29"
+  },
+  {
+   "titre": "Découvrir la représentation en perspective – CE2 – Evaluation",
+   "lien": "https://www.pass-education.fr/decouvrir-la-representation-en-perspective-ce2-evaluation/",
+   "date": "2026-10-26",
+   "categories": [
+    ".BE-classes",
+    ".CH-classes",
+    ".FR-classes",
+    "3eme Primaire",
+    "5ème Harmos",
+    "CE2",
+    "Cycle 3",
+    "Evaluation Bilan",
+    "Géométrie",
+    "Mathématiques",
+    "Primaire",
+    "Ressources pédagogiques",
+    "Solides et patrons",
+    "WP-PE Ressources",
+    "WP-PE Ressources Types",
+    "Découvrir la représentation en perspective-ce2-nr"
+   ],
+   "niveaux": [
+    "CE2",
+    "CM1",
+    "CM2"
+   ],
+   "cycles": [
+    2,
+    3
+   ],
+   "cycle_estime": false,
+   "matieres": [
+    "Mathématiques"
+   ],
+   "source": "Pass Education",
+   "site": "https://www.pass-education.fr/",
+   "extrait": "Evaluation avec les corrigés sur Découvrir la représentation en perspective - CE2 Évaluation des compétences Identifier un solide à partir de sa représentation en perspective. Repérer les éléments visibles ou invisibles d’un solide représenté en perspective. Consignes pour cette…",
+   "id": "2e557369bb89d33b",
+   "trouve_le": "2026-11-29"
+  },
+  {
+   "titre": "Soustraire 9, 19, 29… et 8, 18, 28 – CE2 – Exercices",
+   "lien": "https://www.pass-education.fr/soustraire-9-19-29-et-8-18-28-ce2-exercices/",
+   "date": "2026-10-26",
+   "categories": [
+    ".BE-classes",
+    ".CH-classes",
+    ".FR-classes",
+    "3eme Primaire",
+    "5ème Harmos",
+    "Calcul mental",
+    "Calculs",
+    "CE2",
+    "Cycle 3",
+    "Exercices",
+    "Mathématiques",
+    "Primaire",
+    "Ressources pédagogiques",
+    "Stratégie de calcul mental",
+    "WP-PE Ressources",
+    "WP-PE Ressources Types",
+    "Soustraire 9 19 29-CE2-nr"
+   ],
+   "niveaux": [
+    "CE2",
+    "CM1",
+    "CM2"
+   ],
+   "cycles": [
+    2,
+    3
+   ],
+   "cycle_estime": false,
+   "matieres": [
+    "Mathématiques"
+   ],
+   "source": "Pass Education",
+   "site": "https://www.pass-education.fr/",
+   "extrait": "Exercices avec les corrections sur Soustraire 9, 19, 29..... et 8, 18, 28 - CE2 Consignes pour ces exercices : Calcule. Calcule. Calcule. Calcule. Résous les problèmes. ❶ Calcule. a. 46 - 9 46 - 10 = . . . . . . + 1 = . . . b. 64 - 9 64 - 10 = . . . . . . + 1 = . . . c. 43 - 8…",
+   "id": "2dd2ef489953c7c7",
+   "trouve_le": "2026-11-29"
+  },
+  {
+   "titre": "Soustraire 9, 19, 29… et 8, 18, 28 – CE2 – Evaluation",
+   "lien": "https://www.pass-education.fr/soustraire-9-19-29-et-8-18-28-ce2-evaluation/",
+   "date": "2026-10-26",
+   "categories": [
+    ".BE-classes",
+    ".CH-classes",
+    ".FR-classes",
+    "3eme Primaire",
+    "5ème Harmos",
+    "Calcul mental",
+    "Calculs",
+    "CE2",
+    "Cycle 3",
+    "Evaluation Bilan",
+    "Mathématiques",
+    "Primaire",
+    "Ressources pédagogiques",
+    "Stratégie de calcul mental",
+    "WP-PE Ressources",
+    "WP-PE Ressources Types",
+    "Soustraire 9 19 29-CE2-nr"
+   ],
+   "niveaux": [
+    "CE2",
+    "CM1",
+    "CM2"
+   ],
+   "cycles": [
+    2,
+    3
+   ],
+   "cycle_estime": false,
+   "matieres": [
+    "Mathématiques"
+   ],
+   "source": "Pass Education",
+   "site": "https://www.pass-education.fr/",
+   "extrait": "Evaluation avec les corrigés sur Soustraire 9, 19, 29..... et 8, 18, 28 - CE2 Évaluation des compétences Je sais soustraire mentalement 9, 19, 29, ..... , 99 à un nombre. Je sais soustraire mentalement 8, 18, 28, ..... , 98 à un nombre. Consignes pour cette évaluation : Calcule…",
+   "id": "d1c32ce62268f905",
+   "trouve_le": "2026-11-29"
+  },
+  {
+   "titre": "CE1 • Culture religieuse • Toussaint et Jour des morts",
+   "lien": "https://cenicienta.fr/ce1-culture-religieuse-toussaint-et-jour-des-morts/",
+   "date": "2026-10-25",
+   "categories": [
+    "Culture religieuse",
+    "culture religieuse",
+    "el dia de los muertos",
+    "jour des morts",
+    "religion",
+    "toussaint"
+   ],
+   "niveaux": [
+    "CE1"
+   ],
+   "cycles": [
+    2
+   ],
+   "cycle_estime": false,
+   "matieres": [
+    "Français"
+   ],
+   "source": "Cenicienta",
+   "site": "https://cenicienta.fr/",
+   "extrait": "🍂 La Toussaint et le Día de los Muertos – Culture religieuse À l’approche de la Toussaint, j’ai préparé de nouvelles fiches de culture religieuse pour mes élèves de CE1 afin de découvrir différentes traditions autour du souvenir des personnes disparues. L’objectif est de…",
+   "id": "e5e2e459ae1f5f4d",
+   "trouve_le": "2026-11-29"
+  },
+  {
+   "titre": "CP/CE1 • Français • Copie “Créatures fantastiques”",
+   "lien": "https://cenicienta.fr/cp-ce1-francais-copie-creatures-fantastiques/",
+   "date": "2026-10-19",
+   "categories": [
+    "Ateliers",
+    "CE1-CE2",
+    "CP",
+    "Français",
+    "atelier",
+    "ce1",
+    "copie",
+    "créatures",
+    "cycle 2",
+    "dragons",
+    "écriture",
+    "fantastique",
+    "fantôme",
+    "français",
+    "monstres",
+    "ogres",
+    "sirènes",
+    "sorcières",
+    "yéti"
+   ],
+   "niveaux": [
+    "CP",
+    "CE1",
+    "CE2"
+   ],
+   "cycles": [
+    2
+   ],
+   "cycle_estime": false,
+   "matieres": [
+    "Français"
+   ],
+   "source": "Cenicienta",
+   "site": "https://cenicienta.fr/",
+   "extrait": "Explication Voici mes nouvelles cartes de copie CE1. Je reprends ma formule de cartes à copier cette année en lien avec mon projet “créatures fantastiques”. (Vous pouvez retrouver la version “voyage dans le temps” ou “tour du monde” dans les articles dédiés.) Thèmes à venir…",
+   "id": "d54d4b81e0a72348",
+   "trouve_le": "2026-11-29"
+  },
+  {
+   "titre": "Le plan de la classe",
+   "lien": "https://www.ecoledecrevette.fr/le-plan-de-la-classe/",
+   "date": "2026-10-12",
+   "categories": [
+    "Géographie CP",
+    "Histoire - Géographie"
+   ],
+   "niveaux": [
+    "CP"
+   ],
+   "cycles": [
+    2
+   ],
+   "cycle_estime": false,
+   "matieres": [
+    "Histoire-géographie"
+   ],
+   "source": "L'école de Crevette",
+   "site": "https://ecoledecrevette.fr/",
+   "extrait": "Bienvenue dans les ressources conçues pour vous accompagner dans l’utilisation de mon fichier photocopiable d’Histoire – Géographie CP, CE1 et CE2. Vous y trouverez toutes…",
+   "id": "261448a421527dd7",
+   "trouve_le": "2026-11-29"
+  },
+  {
+   "titre": "Halloween : Les défis CE2",
+   "lien": "https://www.recreatisse.com/2026/10/11/halloween-les-defis-ce2/",
+   "date": "2026-10-11",
+   "categories": [
+    "Ateliers",
+    "Divers",
+    "Français",
+    "Maths",
+    "Outils",
+    "autonomie",
+    "cycle 2",
+    "défis Halloween CE2",
+    "halloween"
+   ],
+   "niveaux": [
+    "CP",
+    "CE1",
+    "CE2"
+   ],
+   "cycles": [
+    2
+   ],
+   "cycle_estime": false,
+   "matieres": [
+    "Français",
+    "Mathématiques",
+    "Fêtes et projets"
+   ],
+   "source": "Récréatisse",
+   "site": "https://www.recreatisse.com/",
+   "extrait": "Dans la série défis, voici les 16 défis pour Halloween, niveau CE2 ! DEFIS HALLOWEEN CE2 fiches 1 et 2 DEFIS HALLOWEEN CE2 fiches 3 et 4 DEFIS HALLOWEEN CE2 fiches 5 et 6 DEFIS HALLOWEEN CE2 fiches 7 et 8 DEFIS HALLOWEEN CE2 fiches 9 et 10 DEFIS HALLOWEEN CE2 fiches 11 et 12 […]…",
+   "id": "94964c93856d3c3c",
+   "trouve_le": "2026-11-29"
+  },
+  {
+   "titre": "Séquence littérature : Tintin et le trésor de Rackham le rouge",
+   "lien": "https://laclassedesophie.fr/sequence-litterature-tintin-et-le-tresor-de-rackham-le-rouge/",
+   "date": "2026-10-10",
+   "categories": [
+    "Ressources pour les profs"
+   ],
+   "niveaux": [
+    "CM1"
+   ],
+   "cycles": [
+    3
+   ],
+   "cycle_estime": false,
+   "matieres": [
+    "Français"
+   ],
+   "source": "La classe de Sophie",
+   "site": "https://www.laclassedesophie.fr/",
+   "extrait": "Embarquement immédiat pour une aventure entre bande dessinée, chasse au trésor et exploration sous-marine ! Pour cette première période, j’ai choisi de faire découvrir à mes CM1 Le Trésor de Rackham le Rouge, d’Hergé, une œuvre qui s’inscrit parfaitement dans notre thème annuel…",
+   "id": "d2103ddc9b00405b",
+   "trouve_le": "2026-11-29"
+  },
+  {
+   "titre": "Mission Route du Rhum : un rituel quotidien pour explorer l’océan !",
+   "lien": "https://laclassedesophie.fr/mission-route-du-rhum-un-rituel-quotidien-pour-explorer-locean/",
+   "date": "2026-10-10",
+   "categories": [
+    "Ressources pour les profs"
+   ],
+   "niveaux": [
+    "CM1"
+   ],
+   "cycles": [
+    3
+   ],
+   "cycle_estime": false,
+   "matieres": [
+    "Rituels et gestion de classe"
+   ],
+   "source": "La classe de Sophie",
+   "site": "https://www.laclassedesophie.fr/",
+   "extrait": "Et si la Route du Rhum devenait un fil rouge pour apprendre autrement ? À l’occasion de la Route du Rhum 2026, je propose à mes élèves de CM1 un rituel quotidien de 10 minutes pour découvrir l’univers de la course au large, tout en travaillant différentes notions de géographie…",
+   "id": "f3bd7e77b0d05cd7",
+   "trouve_le": "2026-11-29"
+  },
+  {
+   "titre": "Les principaux foyers de peuplement",
+   "lien": "https://www.ecoledecrevette.fr/les-principaux-foyers-de-peuplement/",
+   "date": "2026-10-08",
+   "categories": [
+    "Géographie CE1",
+    "Géographie CE2",
+    "Histoire - Géographie"
+   ],
+   "niveaux": [
+    "CE1",
+    "CE2"
+   ],
+   "cycles": [
+    2
+   ],
+   "cycle_estime": false,
+   "matieres": [
+    "Histoire-géographie"
+   ],
+   "source": "L'école de Crevette",
+   "site": "https://ecoledecrevette.fr/",
+   "extrait": "Bienvenue dans les ressources conçues pour vous accompagner dans l’utilisation de mon fichier photocopiable d’Histoire – Géographie CP, CE1 et CE2. Vous y trouverez toutes…",
+   "id": "7e1dbf75781e2b1f",
+   "trouve_le": "2026-11-29"
+  },
+  {
+   "titre": "Les étoiles de Charivari : ressources annexes",
+   "lien": "https://lutinbazar.fr/les-etoiles-de-charivari-ressources-annexes/",
+   "date": "2026-10-05",
+   "categories": [
+    "Calcul CE1",
+    "Calcul CE2",
+    "Conjugaison CE1",
+    "Conjugaison CE2",
+    "Géométrie et Mesures CE1",
+    "Géométrie et Mesures CE2",
+    "Grammaire CE1",
+    "Grammaire CE2",
+    "calcul posé",
+    "ceintures de compétences",
+    "charivari",
+    "conjugaison",
+    "étoiles",
+    "grammaire",
+    "grille de suivi",
+    "marque-page",
+    "mesures",
+    "suivi des élèves"
+   ],
+   "niveaux": [
+    "CE1",
+    "CE2"
+   ],
+   "cycles": [
+    2
+   ],
+   "cycle_estime": false,
+   "matieres": [
+    "Français",
+    "Mathématiques"
+   ],
+   "source": "Lutin Bazar",
+   "site": "https://lutinbazar.fr/",
+   "extrait": "",
+   "id": "912db0d4837dd7c8",
+   "trouve_le": "2026-11-29"
+  },
+  {
+   "titre": "Pour une classe paisible mais active",
+   "lien": "https://www.charivarialecole.fr/archives/2159?utm_source=rss&utm_medium=rss&utm_campaign=a5107162",
+   "date": "2026-10-04",
+   "categories": [
+    "Organiser",
+    "Spécial débutants",
+    "bavardage",
+    "calme",
+    "silence",
+    "Spécial profs débutants"
+   ],
+   "niveaux": [],
+   "cycles": [
+    2,
+    3
+   ],
+   "cycle_estime": true,
+   "matieres": [
+    "Vivre ensemble et EVAR",
+    "Rituels et gestion de classe"
+   ],
+   "source": "Charivari à l'école",
+   "site": "https://www.charivarialecole.fr/",
+   "extrait": "Les futurs profs ou néo profs ont souvent besoin de conseils sur la gestion du bavardage, de l’attention des élèves, du calme. Comment avoir une classe calme ? Je vais peut-être oublier plein de choses, mais voilà ce que le sujet m’inspire : D’abord, tous les « systèmes » de…",
+   "id": "d90e4efab3d10eff",
+   "trouve_le": "2026-11-29"
+  },
+  {
+   "titre": "La soustraction",
+   "lien": "https://laclassedesophie.fr/la-soustraction/",
+   "date": "2026-10-04",
+   "categories": [
+    "Non classé",
+    "Opérations"
+   ],
+   "niveaux": [],
+   "cycles": [
+    2,
+    3
+   ],
+   "cycle_estime": true,
+   "matieres": [
+    "Mathématiques"
+   ],
+   "source": "La classe de Sophie",
+   "site": "https://www.laclassedesophie.fr/",
+   "extrait": "Définition La soustraction est une opération qui consiste à enlever une quantité à une autre, à trouver une quantité manquante ou à comparer des quantités entre elles. Ces quantités qui forment la soustraction se nomment des termes. La différence est le résultat de cette…",
+   "id": "27af6106b843e116",
+   "trouve_le": "2026-11-29"
+  },
+  {
+   "titre": "Le présent",
+   "lien": "https://laclassedesophie.fr/le-present/",
+   "date": "2026-10-04",
+   "categories": [
+    "Conjugaison",
+    "Non classé"
+   ],
+   "niveaux": [],
+   "cycles": [
+    2,
+    3
+   ],
+   "cycle_estime": true,
+   "matieres": [
+    "Français"
+   ],
+   "source": "La classe de Sophie",
+   "site": "https://www.laclassedesophie.fr/",
+   "extrait": "Définition Ce temps exprime un fait ou une action qui se déroule au moment où nous nous exprimons. Mais, on peut l’utiliser pour raconter un fait passé « comme si on y était » ou pour exprimer une vérité scientifique ou un fait habituel.Exemple : La Terre tourne autour du…",
+   "id": "35c8a904f73a0590",
+   "trouve_le": "2026-11-29"
+  },
+  {
+   "titre": "Les fractions",
+   "lien": "https://laclassedesophie.fr/les-fractions/",
+   "date": "2026-10-04",
+   "categories": [
+    "Non classé",
+    "Numération"
+   ],
+   "niveaux": [],
+   "cycles": [
+    2,
+    3
+   ],
+   "cycle_estime": true,
+   "matieres": [
+    "Mathématiques"
+   ],
+   "source": "La classe de Sophie",
+   "site": "https://www.laclassedesophie.fr/",
+   "extrait": "Définition Pour commencer, regarde cette vidéo qui t’expliquera le principe des fractions : Tu peux aussi revoir le diaporama travaillé en classe ! Ensuite, direction le Padlet pour lire la première carte mentale qui te résumera ce que tu viens de voir. A toi de jouer Vise les…",
+   "id": "362e34e5e75191e5",
+   "trouve_le": "2026-11-29"
+  },
+  {
+   "titre": "Les familles de mots, préfixes et suffixes",
+   "lien": "https://laclassedesophie.fr/les-familles-de-mots/",
+   "date": "2026-10-04",
+   "categories": [
+    "Non classé",
+    "Vocabulaire"
+   ],
+   "niveaux": [],
+   "cycles": [
+    2,
+    3
+   ],
+   "cycle_estime": true,
+   "matieres": [
+    "Français"
+   ],
+   "source": "La classe de Sophie",
+   "site": "https://www.laclassedesophie.fr/",
+   "extrait": "Une famille de mots, mais qu’est ce que c’est ? Une famille de mots est composée de tous les mots dérivés et de tous les mots composés formés à partir de la même base. Les mots qui font partie de la même famille doivent aussi partager le même sens. Pour mieux comprendre, tu peux…",
+   "id": "ef728c15be8b5daa",
+   "trouve_le": "2026-11-29"
+  },
+  {
+   "titre": "Le groupe nominal",
+   "lien": "https://laclassedesophie.fr/le-groupe-nominal/",
+   "date": "2026-10-04",
+   "categories": [
+    "Grammaire",
+    "Non classé"
+   ],
+   "niveaux": [],
+   "cycles": [
+    2,
+    3
+   ],
+   "cycle_estime": true,
+   "matieres": [
+    "Français"
+   ],
+   "source": "La classe de Sophie",
+   "site": "https://www.laclassedesophie.fr/",
+   "extrait": "Définition Le groupe nominal (GN), aussi appelé groupe du nom, est un groupe de mots dont le noyau est un nom. Pour mieux comprendre c’est ici : Les déterminants Leur rôle Les articles Les déterminants possessifs et démonstratifs A toi de jouer ! Tu peux t’entraîner ici à…",
+   "id": "0fbcadc779c9a572",
+   "trouve_le": "2026-11-29"
+  },
+  {
+   "titre": "Les mesures de durée",
+   "lien": "https://laclassedesophie.fr/les-durees/",
+   "date": "2026-10-04",
+   "categories": [
+    "Grandeurs et mesures",
+    "Non classé"
+   ],
+   "niveaux": [
+    "CP",
+    "CE1",
+    "CE2"
+   ],
+   "cycles": [
+    2
+   ],
+   "cycle_estime": false,
+   "matieres": [
+    "Mathématiques"
+   ],
+   "source": "La classe de Sophie",
+   "site": "https://www.laclassedesophie.fr/",
+   "extrait": "Révisions de cycle 2 : savoir lire l’heure Pour lire l’heure sur un cadran à aiguilles, il faut regarder ce qu’indiquent les aiguilles par rapport au cadran. Pour être certain d’avoir bien compris, Lumni nous aide encore avec ses vidéos : Pour t’entraîner, tu peux t’amuser à…",
+   "id": "80d902d27350bf9b",
+   "trouve_le": "2026-11-29"
+  },
+  {
+   "titre": "La Marseillaise",
+   "lien": "https://laclassedesophie.fr/la-marseillaise/",
+   "date": "2026-10-04",
+   "categories": [
+    "Musique",
+    "Non classé"
+   ],
+   "niveaux": [],
+   "cycles": [
+    2,
+    3
+   ],
+   "cycle_estime": true,
+   "matieres": [
+    "Musique"
+   ],
+   "source": "La classe de Sophie",
+   "site": "https://www.laclassedesophie.fr/",
+   "extrait": "Au départ composée pour encourager les troupes dans une guerre face à l’Autriche, elle s’appelait alors « Chant de guerre pour l’armée du Rhin ». Elle a ensuite été reprise par un groupe de soldats Marseillais montant à Paris. C’est là qu’elle a trouvé son nom. Aujourd’hui,en…",
+   "id": "50bb09bbc02fc767",
+   "trouve_le": "2026-11-29"
+  },
+  {
+   "titre": "Gaulois et Romains au temps de l’Antiquité",
+   "lien": "https://laclassedesophie.fr/gaulois-et-romains-au-temps-de-lantiquite/",
+   "date": "2026-10-04",
+   "categories": [
+    "Histoire",
+    "Non classé"
+   ],
+   "niveaux": [],
+   "cycles": [
+    2,
+    3
+   ],
+   "cycle_estime": true,
+   "matieres": [
+    "Histoire-géographie"
+   ],
+   "source": "La classe de Sophie",
+   "site": "https://www.laclassedesophie.fr/",
+   "extrait": "Séance 1 : les Gaulois D’où viennent nos ancêtres les Gaulois, que l’on dit « irréductibles » ? Découvre leurs origines, leurs coutumes, leurs croyances et l’un de leurs célèbres chefs, Vercingétorix, qui résistèrent aux Romains. Sans oublier, les druides ! Clique ici pour…",
+   "id": "c7cb0dfeb1a535fa",
+   "trouve_le": "2026-11-29"
+  },
+  {
+   "titre": "La Préhistoire",
+   "lien": "https://www.ecoledecrevette.fr/la-prehistoire/",
+   "date": "2026-10-01",
+   "categories": [
+    "DDM - Temps",
+    "Histoire - Géographie",
+    "Histoire CE1",
+    "Histoire CE2",
+    "La préhistoire"
+   ],
+   "niveaux": [
+    "CE1",
+    "CE2"
+   ],
+   "cycles": [
+    2
+   ],
+   "cycle_estime": false,
+   "matieres": [
+    "Sciences",
+    "Histoire-géographie"
+   ],
+   "source": "L'école de Crevette",
+   "site": "https://ecoledecrevette.fr/",
+   "extrait": "Bienvenue dans les ressources conçues pour vous accompagner dans l’utilisation de mon fichier photocopiable d’Histoire – Géographie CP, CE1 et CE2. Vous y trouverez toutes…",
+   "id": "e0e67252cd82b359",
+   "trouve_le": "2026-11-29"
+  },
+  {
+   "titre": "Marrons et châtaignes",
+   "lien": "https://lutinbazar.fr/marrons-et-chataignes/",
+   "date": "2026-09-30",
+   "categories": [
+    "Sciences",
+    "automne",
+    "ce1",
+    "ce2",
+    "châtaigne",
+    "châtaignes",
+    "cp",
+    "cycle 2",
+    "diaporama",
+    "différence",
+    "fruits",
+    "marron",
+    "marrons",
+    "observation",
+    "séance"
+   ],
+   "niveaux": [
+    "CP",
+    "CE1",
+    "CE2"
+   ],
+   "cycles": [
+    2
+   ],
+   "cycle_estime": false,
+   "matieres": [
+    "Sciences"
+   ],
+   "source": "Lutin Bazar",
+   "site": "https://lutinbazar.fr/",
+   "extrait": "",
+   "id": "316e48e6ceb40834",
+   "trouve_le": "2026-11-29"
+  },
+  {
+   "titre": "Des étoiles d’Histoire (CE1-CE2)",
+   "lien": "https://www.charivarialecole.fr/archives/15820?utm_source=rss&utm_medium=rss&utm_campaign=des-etoiles-dhistoire-ce1-ce2",
+   "date": "2026-09-30",
+   "categories": [
+    "Cycle 2",
+    "Etoiles (CE1 CE2)",
+    "HG Sciences",
+    "étoiles",
+    "Histoire",
+    "QLM"
+   ],
+   "niveaux": [
+    "CP",
+    "CE1",
+    "CE2"
+   ],
+   "cycles": [
+    2
+   ],
+   "cycle_estime": false,
+   "matieres": [
+    "Sciences",
+    "Histoire-géographie"
+   ],
+   "source": "Charivari à l'école",
+   "site": "https://www.charivarialecole.fr/",
+   "extrait": "Depuis plusieurs années, en décloisonnement, je prends les CE1-CE2 de ma collègue Florine en QLM Temps. Depuis 2026, on dit désormais Histoire. Bon.Tous les ans, nous avions le même problème : on avait encore au CM des élèves qui ne connaissaient pas les mois de l’année, ou leur…",
+   "id": "d3c8b26c414c8b19",
+   "trouve_le": "2026-11-29"
+  },
+  {
+   "titre": "CE1 • Littérature • Projet fantastique – Les fantômes",
+   "lien": "https://cenicienta.fr/ce1-litterature-projet-fantastique-les-fantomes/",
+   "date": "2026-09-29",
+   "categories": [
+    "Arts",
+    "CE1-CE2",
+    "Littérature",
+    "art",
+    "ce1",
+    "chanson",
+    "fantastique",
+    "fantôme",
+    "lecture suivie",
+    "littérature",
+    "musique",
+    "poésie",
+    "projet",
+    "rallye lecture"
+   ],
+   "niveaux": [
+    "CE1",
+    "CE2"
+   ],
+   "cycles": [
+    2
+   ],
+   "cycle_estime": false,
+   "matieres": [
+    "Français",
+    "Musique",
+    "Fêtes et projets"
+   ],
+   "source": "Cenicienta",
+   "site": "https://cenicienta.fr/",
+   "extrait": "Documents – Fantômes ♥ La page de garde ♥ Lecture suivie: CE1 Gustavo le petit fantôme ♥ Rallye lecture : récapitulatif visuel + suivi collectif J’utilise le site Rallye Lecture pour faire les questionnaires en ligne sur tablette en classe. ♥ Rallye copie : 8 cartes + fiche de…",
+   "id": "0f98cba304572254",
+   "trouve_le": "2026-11-29"
+  },
+  {
+   "titre": "Comment mesurer le temps ?",
+   "lien": "https://lutinbazar.fr/comment-mesurer-le-temps/",
+   "date": "2026-09-22",
+   "categories": [
+    "DDM - Le temps",
+    "grandeurs et mesures",
+    "instruments",
+    "mesurer le temps",
+    "mesures",
+    "séance",
+    "temps"
+   ],
+   "niveaux": [],
+   "cycles": [
+    2
+   ],
+   "cycle_estime": true,
+   "matieres": [
+    "Mathématiques",
+    "Sciences"
+   ],
+   "source": "Lutin Bazar",
+   "site": "https://lutinbazar.fr/",
+   "extrait": "",
+   "id": "1775523d3f6d7a81",
+   "trouve_le": "2026-11-29"
+  },
+  {
+   "titre": "CP – Fichier AUTOMNE",
+   "lien": "https://www.recreatisse.com/2026/09/21/cp-fichier-automne/",
+   "date": "2026-09-21",
+   "categories": [
+    "Ateliers",
+    "Français",
+    "Maths",
+    "Outils",
+    "activité automne CP",
+    "atelier CP",
+    "automne",
+    "autonomie",
+    "CP"
+   ],
+   "niveaux": [
+    "CP"
+   ],
+   "cycles": [
+    2
+   ],
+   "cycle_estime": false,
+   "matieres": [
+    "Français",
+    "Mathématiques"
+   ],
+   "source": "Récréatisse",
+   "site": "https://www.recreatisse.com/",
+   "extrait": "Thème : AUTOMNE Un livret à utiliser en autonomie pour le niveau CP. FICHIER AUTOMNE CP images : PIXABAY A consulter : Exploitation de l’album « La soupe au potiron » (2 niveaux) Exploitation de l’album Splat à la chasse aux citrouilles GS, CP, CE1 ATELIERS phrases […] Cet…",
+   "id": "460540bff70f01db",
+   "trouve_le": "2026-11-29"
+  },
+  {
+   "titre": "La journée de l’enfant",
+   "lien": "https://www.ecoledecrevette.fr/le-journee-de-lenfant/",
+   "date": "2026-09-18",
+   "categories": [
+    "DDM - Temps",
+    "Histoire CP"
+   ],
+   "niveaux": [
+    "CP"
+   ],
+   "cycles": [
+    2
+   ],
+   "cycle_estime": false,
+   "matieres": [
+    "Sciences",
+    "Histoire-géographie"
+   ],
+   "source": "L'école de Crevette",
+   "site": "https://ecoledecrevette.fr/",
+   "extrait": "Bienvenue dans les ressources conçues pour vous accompagner dans l’utilisation de mon fichier photocopiable d’Histoire – Géographie CP, CE1 et CE2. Vous y trouverez toutes…",
+   "id": "e5b637019192da88",
+   "trouve_le": "2026-11-29"
+  },
+  {
+   "titre": "Fichier d’Histoire Géographie Cycle 2",
+   "lien": "https://www.ecoledecrevette.fr/fichier-dhistoire-geographie-cycle-2/",
+   "date": "2026-09-14",
+   "categories": [
+    "DDM - Temps",
+    "L'antiquité",
+    "La préhistoire",
+    "Les saisons",
+    "Moyen Age",
+    "Voyage dans le temps"
+   ],
+   "niveaux": [
+    "CP",
+    "CE1",
+    "CE2"
+   ],
+   "cycles": [
+    2
+   ],
+   "cycle_estime": false,
+   "matieres": [
+    "Sciences",
+    "Histoire-géographie"
+   ],
+   "source": "L'école de Crevette",
+   "site": "https://ecoledecrevette.fr/",
+   "extrait": "Ça y est, il est enfin disponible ! Je suis très heureuse de vous présenter mon nouveau livre d’histoire-géographie pour le cycle 2 entier :…",
+   "id": "c1603a1050043e73",
+   "trouve_le": "2026-11-29"
+  },
+  {
+   "titre": "ANIMALIN : Des images et des phrases",
+   "lien": "https://www.recreatisse.com/2026/09/08/animalin-des-images-et-des-phrases/",
+   "date": "2026-09-08",
+   "categories": [
+    "Ateliers",
+    "Français",
+    "Lecture",
+    "atelier lecture",
+    "CE1",
+    "CE2",
+    "CP",
+    "des images et des phrases",
+    "jeux de lecture",
+    "lecture cycle 2"
+   ],
+   "niveaux": [
+    "CP",
+    "CE1",
+    "CE2"
+   ],
+   "cycles": [
+    2
+   ],
+   "cycle_estime": false,
+   "matieres": [
+    "Français"
+   ],
+   "source": "Récréatisse",
+   "site": "https://www.recreatisse.com/",
+   "extrait": "A la maison ou à l’école, le jeu permet d’apprendre différemment ! Il mobilise l’implication des élèves, l’attention, l’organisation et la mémoire. Les cartes images peuvent être utilisées en maternelle pour le langage oral. Ateliers de LECTURE : « ANIMALIN » (CP, CE1) 4 jeux …",
+   "id": "67af3987b50a4756",
+   "trouve_le": "2026-11-29"
+  },
+  {
+   "titre": "Des marque-pages à colorier",
+   "lien": "https://lutinbazar.fr/des-marque-pages-a-colorier/",
+   "date": "2026-09-05",
+   "categories": [
+    "Lecture",
+    "Outils pour la classe",
+    "Amazonie",
+    "bibliothèque",
+    "coin lecture",
+    "coloriage",
+    "colorier",
+    "dragon",
+    "jungle",
+    "lecture",
+    "lire",
+    "marque-page"
+   ],
+   "niveaux": [],
+   "cycles": [
+    2
+   ],
+   "cycle_estime": true,
+   "matieres": [
+    "Français"
+   ],
+   "source": "Lutin Bazar",
+   "site": "https://lutinbazar.fr/",
+   "extrait": "Chaque année, la semaine de la rentrée, je donne un marque-page à colorier à mes élèves.",
+   "id": "578a1c79f4066be4",
+   "trouve_le": "2026-11-29"
+  },
+  {
+   "titre": "Si j’étais un objet… : activité brise-glace pour la rentrée",
+   "lien": "https://lutinbazar.fr/si-jetais-un-objet-activite-brise-glace-pour-la-rentree/",
+   "date": "2026-09-02",
+   "categories": [
+    "Bien-être & Vie de classe",
+    "Rédaction"
+   ],
+   "niveaux": [],
+   "cycles": [
+    2
+   ],
+   "cycle_estime": true,
+   "matieres": [
+    "Rituels et gestion de classe"
+   ],
+   "source": "Lutin Bazar",
+   "site": "https://lutinbazar.fr/",
+   "extrait": "Voici une activité d'expression orale et écrite toute simple, qui peut servir de brise-glace pendant…",
+   "id": "a38f0de1442028ae",
+   "trouve_le": "2026-11-29"
+  },
+  {
+   "titre": "Étoiles de géométrie (2026)",
+   "lien": "https://www.charivarialecole.fr/archives/15789?utm_source=rss&utm_medium=rss&utm_campaign=etoiles-de-geometrie-2026",
+   "date": "2026-08-28",
+   "categories": [
+    "Cycle 1",
+    "Etoiles (CE1 CE2)",
+    "Evaluer",
+    "Maths",
+    "CE1",
+    "CE2",
+    "ceintures",
+    "étoiles",
+    "géométrie"
+   ],
+   "niveaux": [
+    "PS",
+    "MS",
+    "GS",
+    "CE1",
+    "CE2"
+   ],
+   "cycles": [
+    1,
+    2
+   ],
+   "cycle_estime": false,
+   "matieres": [
+    "Mathématiques"
+   ],
+   "source": "Charivari à l'école",
+   "site": "https://www.charivarialecole.fr/",
+   "extrait": "Ma collègue Florine a publié, aux éditions Nathan, les étoiles de mesures.Or, sur ce blog, il y a beaucoup d’années, j’avais publié des étoiles de géométrie-mesure qu’elle utilisait avant. Donc c’était embêtant parce que la partie mesures des étoiles du blog faisait doublon avec…",
+   "id": "f30a7e9a2b6f5f3a",
+   "trouve_le": "2026-11-29"
+  },
+  {
+   "titre": "Réunion de rentrée avec les familles + infolettre – version 2026-2027",
+   "lien": "https://laclassedemallory.net/2026/08/25/reunion-de-rentree-avec-les-familles-infolettre-version-2026-2027/",
+   "date": "2026-08-25",
+   "categories": [
+    "Gestion de classe",
+    "outils"
+   ],
+   "niveaux": [],
+   "cycles": [
+    3
+   ],
+   "cycle_estime": true,
+   "matieres": [
+    "Rituels et gestion de classe"
+   ],
+   "source": "La classe de Mallory",
+   "site": "https://laclassedemallory.net/",
+   "extrait": "Vous trouverez dans cet article les documents que je vais utiliser pour ma réunion de rentrée à destination des familles que je vais faire durant la deuxième semaine de classe. Vous trouverez également l’infolettre école de rentrée que je transmets par mail la semaine précédant…",
+   "id": "619ba6fc88504864",
+   "trouve_le": "2026-11-29"
+  },
+  {
+   "titre": "La phrase du jour en cycle 2",
+   "lien": "https://www.ecoledecrevette.fr/la-phrase-du-jour-en-cycle-2/",
+   "date": "2026-08-25",
+   "categories": [
+    "Jeux et ateliers en grammaire",
+    "Rituels"
+   ],
+   "niveaux": [
+    "CP",
+    "CE1",
+    "CE2"
+   ],
+   "cycles": [
+    2
+   ],
+   "cycle_estime": false,
+   "matieres": [
+    "Français",
+    "Rituels et gestion de classe"
+   ],
+   "source": "L'école de Crevette",
+   "site": "https://ecoledecrevette.fr/",
+   "extrait": "Dans une classe de cycle 2, les routines sont essentielles pour structurer la journée et instaurer des habitudes d’apprentissage. Vous en trouverez beaucoup sur mon…",
+   "id": "238dc5fc0b42d8f5",
+   "trouve_le": "2026-11-29"
+  },
+  {
+   "titre": "Des tampons pour motiver !",
+   "lien": "https://lutinbazar.fr/des-tampons-pour-motiver/",
+   "date": "2026-08-24",
+   "categories": [
+    "Outils pour la classe",
+    "encouragement",
+    "motivation",
+    "tampons"
+   ],
+   "niveaux": [],
+   "cycles": [
+    2
+   ],
+   "cycle_estime": true,
+   "matieres": [
+    "Autre"
+   ],
+   "source": "Lutin Bazar",
+   "site": "https://lutinbazar.fr/",
+   "extrait": "",
+   "id": "237cbde523c7ba37",
+   "trouve_le": "2026-11-29"
+  },
+  {
+   "titre": "Une année de petits rituels en vocabulaire – année 2",
+   "lien": "https://laclassedemallory.net/2026/08/23/une-annee-de-petits-rituels-en-vocabulaire-annee-2/",
+   "date": "2026-08-23",
+   "categories": [
+    "Exercices F",
+    "rituel français",
+    "Rituels F",
+    "cycle 3",
+    "lexique",
+    "rituel",
+    "une année de rituels",
+    "vocabulaire"
+   ],
+   "niveaux": [
+    "CM1",
+    "CM2"
+   ],
+   "cycles": [
+    3
+   ],
+   "cycle_estime": false,
+   "matieres": [
+    "Français",
+    "Rituels et gestion de classe"
+   ],
+   "source": "La classe de Mallory",
+   "site": "https://laclassedemallory.net/",
+   "extrait": "Après avoir partagé l’an passé un rituel de vocabulaire que vous trouverez ici, je partage désormais avec vous l’année B de ce rituel. Vous trouverez donc dans cet article un fichier de 100 pages contenant de quoi fonctionner quasi toute l’année (33 semaines). Ce fichier…",
+   "id": "2210645eb92eeb19",
+   "trouve_le": "2026-11-29"
+  },
+  {
+   "titre": "Défis rentrée CE1",
+   "lien": "https://www.recreatisse.com/2026/08/21/defis-rentree-ce1/",
+   "date": "2026-08-21",
+   "categories": [
+    "Ateliers",
+    "Français",
+    "Maths",
+    "Outils",
+    "autonomie CE1",
+    "cycle 2",
+    "défis rentrée CE1",
+    "rentrée 2026",
+    "rentrée CE1"
+   ],
+   "niveaux": [
+    "CP",
+    "CE1",
+    "CE2"
+   ],
+   "cycles": [
+    2
+   ],
+   "cycle_estime": false,
+   "matieres": [
+    "Français",
+    "Mathématiques",
+    "Rituels et gestion de classe",
+    "Fêtes et projets"
+   ],
+   "source": "Récréatisse",
+   "site": "https://www.recreatisse.com/",
+   "extrait": "Une nouveauté dans la série « Défis », les défis rentrée CE1 ! Liens vers tous les défis au bas de l’article. DEFIS 1 et 2 Rentrée DEFIS 3 et 4 Rentrée DEFIS 5 et 6 Rentrée DEFIS 7 et 8 Rentrée DEFIS 9 et 10 Rentrée DEFIS 11 et 12 Rentrée DEFIS 13 et […] Cet article Défis…",
+   "id": "bf4210787239fd6b",
+   "trouve_le": "2026-11-29"
+  },
+  {
+   "titre": "Grand jeu de rentrée – En route pour l’école des sorciers et sorcières – Escape game numérique",
+   "lien": "https://laclassedemallory.net/2026/08/18/grand-jeu-de-rentree-en-route-pour-lecole-des-sorciers-et-sorcieres-escape-game-numerique/",
+   "date": "2026-08-18",
+   "categories": [
+    "classe Harry Potter",
+    "escape game",
+    "Escape Games",
+    "harry potter",
+    "rentrée"
+   ],
+   "niveaux": [],
+   "cycles": [
+    3
+   ],
+   "cycle_estime": true,
+   "matieres": [
+    "Rituels et gestion de classe",
+    "Fêtes et projets"
+   ],
+   "source": "La classe de Mallory",
+   "site": "https://laclassedemallory.net/",
+   "extrait": "Je partage avec vous dans cet article le jeu de rentrée que je vais proposer à mes élèves cette année. Il s’agit d’un jeu à la manière d’un escape game numérique qui permettra de réviser tout en s’amusant et en récupérant les petits cadeaux de rentrée. Ce jeu se déroule dans…",
+   "id": "07df0245c86fdc9f",
+   "trouve_le": "2026-11-29"
+  },
+  {
+   "titre": "Le quart d’heure de l’enquêteur : travailler l’esprit critique en EMC au CM1-CM2",
+   "lien": "https://orpheecole.com/2026/08/salutations/",
+   "date": "2026-08-18",
+   "categories": [
+    "EMC CM1",
+    "EMC CM2",
+    "cycle 3",
+    "EMC",
+    "esprit critique",
+    "guide du maitre",
+    "projet",
+    "rituel",
+    "séquence"
+   ],
+   "niveaux": [
+    "CM1",
+    "CM2"
+   ],
+   "cycles": [
+    3
+   ],
+   "cycle_estime": false,
+   "matieres": [
+    "EMC",
+    "Rituels et gestion de classe",
+    "Fêtes et projets"
+   ],
+   "source": "Orphéecole",
+   "site": "https://www.orpheecole.com/",
+   "extrait": "Cela fait des années que je vois mes élèves me parler de ce qu’ils ont vu ou entendu chez eux sur internet, et que je trouve nécessaire de leur enseigner l’esprit critique. Mais quand ? Et comment ? Pour l’année qui arrive, j’avais donc envie de construire un travail vraiment…",
+   "id": "c62c6b3a9c3b2481",
+   "trouve_le": "2026-11-29"
+  },
+  {
+   "titre": "Calendrier : tous les formats pour la classe !",
+   "lien": "https://lutinbazar.fr/calendrier/",
+   "date": "2026-08-16",
+   "categories": [
+    "DDM - Le temps",
+    "Outils pour la classe",
+    "affichage",
+    "calendrier",
+    "questionner le monde",
+    "scolaire",
+    "temps"
+   ],
+   "niveaux": [],
+   "cycles": [
+    2
+   ],
+   "cycle_estime": true,
+   "matieres": [
+    "Sciences",
+    "Rituels et gestion de classe"
+   ],
+   "source": "Lutin Bazar",
+   "site": "https://lutinbazar.fr/",
+   "extrait": "",
+   "id": "cedad9e0a03e0a5f",
+   "trouve_le": "2026-11-29"
+  },
+  {
+   "titre": "Classe • Organisation • Gestion du travail et du comportement",
+   "lien": "https://cenicienta.fr/classe-organisation-gestion-du-travail-et-du-comportement/",
+   "date": "2026-08-15",
+   "categories": [
+    "Classe",
+    "Organisation",
+    "classe",
+    "comportement",
+    "diplômes",
+    "gestion",
+    "joker",
+    "travail"
+   ],
+   "niveaux": [],
+   "cycles": [
+    2
+   ],
+   "cycle_estime": true,
+   "matieres": [
+    "Rituels et gestion de classe"
+   ],
+   "source": "Cenicienta",
+   "site": "https://cenicienta.fr/",
+   "extrait": "Après plusieurs années d’utilisation et de peaufinage, voici où j’en suis aujourd’hui dans ma gestion du comportement et du travail. J’utilise un système très simple, basé sur des points verts et des points rouges, qui permet à la fois de valoriser le positif et de sanctionner…",
+   "id": "4af0dfc1a99ce5e7",
+   "trouve_le": "2026-11-29"
+  },
+  {
+   "titre": "Cagnotte Leetchi pour mon hébergement web",
+   "lien": "https://cenicienta.fr/cagnotte-leetchi-pour-mon-hebergement-web/",
+   "date": "2026-08-15",
+   "categories": [
+    "Accueil",
+    "blog",
+    "hébergement",
+    "leetchi"
+   ],
+   "niveaux": [],
+   "cycles": [
+    2
+   ],
+   "cycle_estime": true,
+   "matieres": [
+    "Français",
+    "Mathématiques"
+   ],
+   "source": "Cenicienta",
+   "site": "https://cenicienta.fr/",
+   "extrait": "Suite à mon message publié sur Instagram concernant la forte augmentation des frais d’hébergement de mon blog pour l’année 2026-2027, j’ai reçu énormément de messages de soutien. ❤️ Vous avez été nombreux à me proposer de participer collectivement à ces frais afin que le blog et…",
+   "id": "7a0ab45d9e754049",
+   "trouve_le": "2026-11-29"
+  },
+  {
+   "titre": "Petit matériel utile ou superflu pour la classe",
+   "lien": "https://www.charivarialecole.fr/archives/8257?utm_source=rss&utm_medium=rss&utm_campaign=ecrire-sur-les-vitres-pour-un-affichage-ephemere",
+   "date": "2026-08-13",
+   "categories": [
+    "Organiser",
+    "Pour le prof",
+    "Pratique",
+    "affichage",
+    "affichages",
+    "aimanté",
+    "aimants",
+    "cabaia",
+    "craie",
+    "crayons de couleur",
+    "fenêtres",
+    "magnétique",
+    "maped",
+    "marqueurs",
+    "pince",
+    "scotch",
+    "tampon",
+    "télécommande",
+    "vitres"
+   ],
+   "niveaux": [],
+   "cycles": [
+    2,
+    3
+   ],
+   "cycle_estime": true,
+   "matieres": [
+    "Rituels et gestion de classe"
+   ],
+   "source": "Charivari à l'école",
+   "site": "https://www.charivarialecole.fr/",
+   "extrait": "La rentrée, c’est le moment où on s’équipe ! Voici 10 « bidules » que j’adore dans ma classe. Les feutres à la craie pour écrire sur les vitres Je ne sais pas vous, mais, jusque-là, j’avais beaucoup de mal à faire « vivre » mes affichages. Faire une affiche, cela prend un temps…",
+   "id": "88bb196a731a4202",
+   "trouve_le": "2026-11-29"
+  },
+  {
+   "titre": "Fiches repères périodes – Histoire programmes 2026",
+   "lien": "https://laclassedemallory.net/2026/08/13/petits-recapitulatifs-des-periodes-histoire-programmes-2026/",
+   "date": "2026-08-13",
+   "categories": [
+    "antiquité",
+    "histoire",
+    "le 19ème siècle",
+    "le 20ème siècle",
+    "moyen-âge",
+    "préhistoire",
+    "révolution et empire",
+    "rituel histoire et géo",
+    "temps moderne",
+    "cycle3"
+   ],
+   "niveaux": [
+    "CM1",
+    "CM2"
+   ],
+   "cycles": [
+    3
+   ],
+   "cycle_estime": false,
+   "matieres": [
+    "Histoire-géographie",
+    "Rituels et gestion de classe"
+   ],
+   "source": "La classe de Mallory",
+   "site": "https://laclassedemallory.net/",
+   "extrait": "Je partage avec vous dans cet article une série de fiches que j’ai créées pour les élèves et que je leur remettrai en fin d’étude d’un thème afin de récapituler les notions importantes. Ces fiches reprennent l’ensemble des repères figurant dans les programmes d’histoire 2026…",
+   "id": "bf10acda15729aa5",
+   "trouve_le": "2026-11-29"
+  },
+  {
+   "titre": "Géographie programmes 2026 – Diaporamas des séances",
+   "lien": "https://laclassedemallory.net/2026/08/11/geographie-programmes-2026-diaporamas-des-seances/",
+   "date": "2026-08-11",
+   "categories": [
+    "Géographie",
+    "cycle3",
+    "diaporamas",
+    "programmes 2026",
+    "programmes géographie 2026",
+    "se nourrir"
+   ],
+   "niveaux": [
+    "CM1",
+    "CM2"
+   ],
+   "cycles": [
+    3
+   ],
+   "cycle_estime": false,
+   "matieres": [
+    "Histoire-géographie"
+   ],
+   "source": "La classe de Mallory",
+   "site": "https://laclassedemallory.net/",
+   "extrait": "Je partage avec vous les supports pour les séances de géographie que je vais mener cette année en conformité avec les nouveaux programmes sortis en 2026. Ayant un double niveau CM1-CM2, j’ai décidé de fusionner les programmes CM1/CM2 et de les répartir sur 2 années : année 1 et…",
+   "id": "c0ec0ad8a83b2889",
+   "trouve_le": "2026-11-29"
+  },
+  {
+   "titre": "Histoire programmes 2026 – Diaporamas des séances",
+   "lien": "https://laclassedemallory.net/2026/08/09/histoire-programmes-2026-diaporamas-des-seances/",
+   "date": "2026-08-09",
+   "categories": [
+    "antiquité",
+    "histoire",
+    "le 19ème siècle",
+    "le 20ème siècle",
+    "moyen-âge",
+    "Non classé",
+    "préhistoire",
+    "révolution et empire",
+    "temps moderne",
+    "cm1",
+    "cm2",
+    "histoire cm1",
+    "histoire cm1 cm2",
+    "histoire cm2",
+    "programmes 2026"
+   ],
+   "niveaux": [
+    "CM1",
+    "CM2"
+   ],
+   "cycles": [
+    3
+   ],
+   "cycle_estime": false,
+   "matieres": [
+    "Histoire-géographie"
+   ],
+   "source": "La classe de Mallory",
+   "site": "https://laclassedemallory.net/",
+   "extrait": "Je partage avec vous les supports pour les séances d’histoire que je vais mener cette année en conformité avec les nouveaux programmes sortis en 2026. Ayant un double niveau CM1-CM2, j’ai décidé de fusionner les programmes CM1/CM2 et de les répartir sur 2 années : année 1 et…",
+   "id": "bb403eba28487446",
+   "trouve_le": "2026-11-29"
+  },
+  {
+   "titre": "Mini évaluations français CM – programmes 2025",
+   "lien": "https://laclassedemallory.net/2026/08/09/mini-evaluations-francais-cm-programmes-2025/",
+   "date": "2026-08-09",
+   "categories": [
+    "Exercices F",
+    "leçons et outils PE F",
+    "évaluation",
+    "évaluation français",
+    "cm1",
+    "cm2",
+    "destination français",
+    "Français"
+   ],
+   "niveaux": [
+    "CM1",
+    "CM2"
+   ],
+   "cycles": [
+    3
+   ],
+   "cycle_estime": false,
+   "matieres": [
+    "Français"
+   ],
+   "source": "La classe de Mallory",
+   "site": "https://laclassedemallory.net/",
+   "extrait": "Je partage avec vous dans cet article, le fichier contenant les évaluations de français que je vais utiliser en lien avec la méthode que j’ai co-écrite aux éditions Nathan : Destination Français. La méthode comprend une évaluation par grille de compétences que je vais utiliser…",
+   "id": "0b1576864363171f",
+   "trouve_le": "2026-11-29"
+  },
+  {
+   "titre": "CE1 • Mathématiques • Fichier de calcul mental",
+   "lien": "https://cenicienta.fr/ce1-mathematiques-fichier-de-calcul-mental/",
+   "date": "2026-08-09",
+   "categories": [
+    "CE1-CE2",
+    "Mathématiques",
+    "calcul",
+    "calcul mental",
+    "ce1",
+    "cm1",
+    "cycle 2",
+    "mathématiques"
+   ],
+   "niveaux": [
+    "CP",
+    "CE1",
+    "CE2",
+    "CM1"
+   ],
+   "cycles": [
+    2,
+    3
+   ],
+   "cycle_estime": false,
+   "matieres": [
+    "Mathématiques"
+   ],
+   "source": "Cenicienta",
+   "site": "https://cenicienta.fr/",
+   "extrait": "Explication Si vous me suivez depuis quelques années, vous savez que j’aime bien faire des petits fichiers de calcul mental pour faire le quart d’heure quotidien sans me prendre la tête! Il existe en version CM et CE sur le blog si ça vous intéresse. Quel est l’intérêt du…",
+   "id": "60e7641b339f5ce8",
+   "trouve_le": "2026-11-29"
+  },
+  {
+   "titre": "Pages de garde CM1 – CM2 2026/2027",
+   "lien": "https://www.recreatisse.com/2026/08/09/pages-de-garde-cm1-cm2-2026-2027/",
+   "date": "2026-08-09",
+   "categories": [
+    "Outils",
+    "CM1",
+    "CM2",
+    "cycle 3",
+    "Pages de garde 2026/2027",
+    "rentrée 2026"
+   ],
+   "niveaux": [
+    "CM1",
+    "CM2"
+   ],
+   "cycles": [
+    3
+   ],
+   "cycle_estime": false,
+   "matieres": [
+    "Rituels et gestion de classe"
+   ],
+   "source": "Récréatisse",
+   "site": "https://www.recreatisse.com/",
+   "extrait": "Suite à vos demandes… MATHS CM 2026 2027 MATHS CM GEOMETRIE 2026 2027 MATHS CM NUM et CALCUL 2026 2027 MATHS CM grandeurs et mesures 2026 2027 MATHS CM PROBLEMES 2026 2027 FRANCAIS CM 2026 2027 PETITS CAHIERS leçons 2026 2027 PETITS CAHIERS Ecrivain poesies chants PETITS CAHIERS…",
+   "id": "1732bdafbda724eb",
+   "trouve_le": "2026-11-29"
+  },
+  {
+   "titre": "Entrainements au Kangourou des maths",
+   "lien": "https://www.charivarialecole.fr/archives/15706?utm_source=rss&utm_medium=rss&utm_campaign=entrainements-au-kangourou-des-maths",
+   "date": "2026-08-08",
+   "categories": [
+    "Cycle 3",
+    "Maths",
+    "concours",
+    "énigmes maths",
+    "kangourou"
+   ],
+   "niveaux": [
+    "CM1",
+    "CM2"
+   ],
+   "cycles": [
+    3
+   ],
+   "cycle_estime": false,
+   "matieres": [
+    "Mathématiques"
+   ],
+   "source": "Charivari à l'école",
+   "site": "https://www.charivarialecole.fr/",
+   "extrait": "Dans nos classes, nous avons tous des élèves plutôt performants qu’il faut « nourrir ». Pour l’année prochaine, j’aimerais proposer un atelier d’énigmes mathématiques pour mes petites fusées de CM2 (oui, ce sont des filles 🎉) et j’ai décidé d’utiliser les annales du concours…",
+   "id": "f421e5b3c13d48ef",
+   "trouve_le": "2026-11-29"
+  },
+  {
+   "titre": "Ceintures d’anglais",
+   "lien": "https://www.charivarialecole.fr/archives/15686?utm_source=rss&utm_medium=rss&utm_campaign=ceintures-danglais",
+   "date": "2026-08-07",
+   "categories": [
+    "Anglais",
+    "Ceintures (CM1 CM2)"
+   ],
+   "niveaux": [
+    "CM1",
+    "CM2"
+   ],
+   "cycles": [
+    3
+   ],
+   "cycle_estime": false,
+   "matieres": [
+    "Langues vivantes"
+   ],
+   "source": "Charivari à l'école",
+   "site": "https://www.charivarialecole.fr/",
+   "extrait": "J’utilise des ceintures d’anglais depuis une dizaine d’années et, grâce aux progrès de la technologie et en particulier mon utilisation des outils La Digitale et de Wordwall, je viens de profiter de ces vacances d’été (2026) pour les « packager » afin qu’elles soient…",
+   "id": "ec256421f815f20c",
+   "trouve_le": "2026-11-29"
+  },
+  {
+   "titre": "Faut-il travailler pendant les vacances ?",
+   "lien": "https://www.charivarialecole.fr/archives/32?utm_source=rss&utm_medium=rss&utm_campaign=a126307172",
+   "date": "2026-08-06",
+   "categories": [
+    "Pratique",
+    "Idées en vrac"
+   ],
+   "niveaux": [],
+   "cycles": [
+    2,
+    3
+   ],
+   "cycle_estime": true,
+   "matieres": [
+    "Autre"
+   ],
+   "source": "Charivari à l'école",
+   "site": "https://www.charivarialecole.fr/",
+   "extrait": "Je remonte ce vieil article de 2016, dont je n’ai pas changé une virgule sauf pour actualiser les références des cahiers, en fin d’article. Je préfère annoncer la couleur d’emblée : je ne suis pas fan des cahiers de vacances. Je parle de ces cahiers qui ont envahi les têtes…",
+   "id": "a16e679ac860e5c5",
+   "trouve_le": "2026-11-29"
+  },
+  {
+   "titre": "Cycle 2 / Cycle 3 • Français • Champion de copie",
+   "lien": "https://cenicienta.fr/cycle-2-cycle-3-francais-champion-de-copie/",
+   "date": "2026-08-04",
+   "categories": [
+    "CE1-CE2",
+    "CM1-CM2",
+    "Français",
+    "champion",
+    "copie",
+    "cycle 2",
+    "cycle 3",
+    "français",
+    "orthographe",
+    "tampon"
+   ],
+   "niveaux": [
+    "CP",
+    "CE1",
+    "CE2",
+    "CM1",
+    "CM2"
+   ],
+   "cycles": [
+    2,
+    3
+   ],
+   "cycle_estime": false,
+   "matieres": [
+    "Français"
+   ],
+   "source": "Cenicienta",
+   "site": "https://cenicienta.fr/",
+   "extrait": "À l’origine, lorsque j’ai publié cet article en 2017, j’avais découvert ce système sur le site de Charivari, qui présentait les “Champions de copie”. Même si j’insiste beaucoup auprès de mes élèves sur la qualité de leur écriture et, surtout, sur les erreurs de copie dans les…",
+   "id": "7e111912497dc823",
+   "trouve_le": "2026-11-29"
+  },
+  {
+   "titre": "GOTD : Une énigme par jour",
+   "lien": "https://lutinbazar.fr/gotd-une-enigme-par-jour/",
+   "date": "2026-08-01",
+   "categories": [
+    "J'ai testé pour vous",
+    "Rituels",
+    "ce1",
+    "ce2",
+    "culture générale",
+    "cycle 2",
+    "énigme",
+    "GOTD",
+    "Grej of the day",
+    "Micael Hermansson",
+    "Retz",
+    "rituel",
+    "une énigme par jour"
+   ],
+   "niveaux": [
+    "CP",
+    "CE1",
+    "CE2"
+   ],
+   "cycles": [
+    2
+   ],
+   "cycle_estime": false,
+   "matieres": [
+    "Rituels et gestion de classe"
+   ],
+   "source": "Lutin Bazar",
+   "site": "https://lutinbazar.fr/",
+   "extrait": "",
+   "id": "0d8e5a31a9835c9d",
+   "trouve_le": "2026-11-29"
+  },
+  {
+   "titre": "Progressions CM1 – Ma pochette de maths",
+   "lien": "https://www.ecoledecrevette.fr/progressions-cm1-ma-pochette-de-maths/",
+   "date": "2026-08-01",
+   "categories": [
+    "Les pochettes ateliers CM1"
+   ],
+   "niveaux": [
+    "CM1"
+   ],
+   "cycles": [
+    3
+   ],
+   "cycle_estime": false,
+   "matieres": [
+    "Mathématiques",
+    "Rituels et gestion de classe"
+   ],
+   "source": "L'école de Crevette",
+   "site": "https://ecoledecrevette.fr/",
+   "extrait": "Ces progressions ne sont qu’un conseil d’organisation. Vous pouvez les modeler à votre image.",
+   "id": "29a880ec0aebe9d4",
+   "trouve_le": "2026-11-29"
+  },
+  {
+   "titre": "Mini évaluations maths CM – programmes 2025",
+   "lien": "https://laclassedemallory.net/2026/07/30/mini-evaluations-maths-cm-programmes-2025/",
+   "date": "2026-07-30",
+   "categories": [
+    "Leçons et outils PE M",
+    "évaluation"
+   ],
+   "niveaux": [
+    "CM1",
+    "CM2"
+   ],
+   "cycles": [
+    3
+   ],
+   "cycle_estime": false,
+   "matieres": [
+    "Mathématiques"
+   ],
+   "source": "La classe de Mallory",
+   "site": "https://laclassedemallory.net/",
+   "extrait": "Je partage avec vous dans cet article, le fichier contenant les évaluations de maths en lien avec mes leçons que vous trouverez ici pour les CM1 et là pour les CM2. Cette année, je vais évaluer chaque notion dès qu’elle sera terminée à l’aide des courtes évaluations que vous…",
+   "id": "2ecd74328849bc6a",
+   "trouve_le": "2026-11-29"
+  },
+  {
+   "titre": "Classe • Organisation • Jokers pour motiver les élèves",
+   "lien": "https://cenicienta.fr/jokers-pour-motiver-les-eleves/",
+   "date": "2026-07-30",
+   "categories": [
+    "Classe",
+    "Organisation",
+    "champion",
+    "classe",
+    "copie",
+    "français",
+    "joker",
+    "motivation",
+    "orthographe",
+    "privilège"
+   ],
+   "niveaux": [],
+   "cycles": [
+    2
+   ],
+   "cycle_estime": true,
+   "matieres": [
+    "Français",
+    "Rituels et gestion de classe"
+   ],
+   "source": "Cenicienta",
+   "site": "https://cenicienta.fr/",
+   "extrait": "Suite à la lecture du livre Joker de Susie Morgenstern, Bruce Demaugé avait repris l’idée des jokers pour sa classe. Puis Charivari les avait transformés en petits privilèges. C’est d’ailleurs sur son site que j’avais découvert ce système il y a plusieurs années ! Dans ma…",
+   "id": "2bbf7e711c0cef3a",
+   "trouve_le": "2026-11-29"
+  },
+  {
+   "titre": "PE • Outils • Digital Teacher Planner",
+   "lien": "https://cenicienta.fr/pe-outils-digital-teacher-planner/",
+   "date": "2026-07-29",
+   "categories": [
+    "Enseignant",
+    "Outils",
+    "cahier journal",
+    "carnet de bord",
+    "digital",
+    "enseignant",
+    "fantastique",
+    "ipad",
+    "mojito",
+    "numérique",
+    "planner",
+    "teacher"
+   ],
+   "niveaux": [],
+   "cycles": [
+    2
+   ],
+   "cycle_estime": true,
+   "matieres": [
+    "Rituels et gestion de classe"
+   ],
+   "source": "Cenicienta",
+   "site": "https://cenicienta.fr/",
+   "extrait": "Présentation Durant le confinement, je me suis attelée à préparer un Digital Teacher Planner suite à une idée enregistrée l’année dernière chez Maîtresse de la Forêt ! J’avais adoré son document et je m’étais dit que lorsque j’aurai le temps je regarderai comment…",
+   "id": "950c5aa81c997410",
+   "trouve_le": "2026-11-29"
+  },
+  {
+   "titre": "Poèmes sur les contes",
+   "lien": "https://www.charivarialecole.fr/archives/15673?utm_source=rss&utm_medium=rss&utm_campaign=poemes-sur-les-contes",
+   "date": "2026-07-28",
+   "categories": [
+    "Cycle 2",
+    "Cycle 3",
+    "Français",
+    "Poèmes à étudier",
+    "contes",
+    "poèmes",
+    "poésie"
+   ],
+   "niveaux": [
+    "CP",
+    "CE1",
+    "CE2",
+    "CM1",
+    "CM2"
+   ],
+   "cycles": [
+    2,
+    3
+   ],
+   "cycle_estime": false,
+   "matieres": [
+    "Français"
+   ],
+   "source": "Charivari à l'école",
+   "site": "https://www.charivarialecole.fr/",
+   "extrait": "Voici une sélection de mes poèmes préférés sur le thème des contes traditionnels. Il y en a 12. Les premiers sont adaptés au cycle 2, les derniers au CM. Ils sont tous beaux et bien écrits. Certains sont amusants. Pour chaque poème, les élèves pourront flasher le QR code qui…",
+   "id": "def8d5f0eeb150c9",
+   "trouve_le": "2026-11-29"
+  },
+  {
+   "titre": "POUTRE du TEMPS 2026/2027 et calendriers",
+   "lien": "https://www.recreatisse.com/2026/07/28/poutre-du-temps-2026-2027/",
+   "date": "2026-07-28",
+   "categories": [
+    "Questionner le monde",
+    "Temps",
+    "calendrier 2026 2027",
+    "CE1",
+    "CP",
+    "les mois de l'année",
+    "maternelle",
+    "poutre du temps",
+    "questionner le monde",
+    "rentrée 2026",
+    "se repérer dans le temps"
+   ],
+   "niveaux": [
+    "PS",
+    "MS",
+    "GS",
+    "CP",
+    "CE1"
+   ],
+   "cycles": [
+    1,
+    2
+   ],
+   "cycle_estime": false,
+   "matieres": [
+    "Sciences",
+    "Histoire-géographie",
+    "Rituels et gestion de classe"
+   ],
+   "source": "Récréatisse",
+   "site": "https://www.recreatisse.com/",
+   "extrait": "Un matériel intéressant à télécharger et fabriquer pour l’école ou la maison ! Ressources d’accompagnement pour questionner l’espace et le temps / histoire-géographie, au cycle 2 (juillet 2026). Le nouveau programme d’histoire-géographie du cycle 2, paru au Bulletin officiel n°…",
+   "id": "859440c1caedee54",
+   "trouve_le": "2026-11-29"
+  },
+  {
+   "titre": "Fonctionnement 2026-2027-Programmations et EDT",
+   "lien": "https://laclassedemallory.net/2026/07/19/fonctionnement-2026-2027-programmations-et-edt/",
+   "date": "2026-07-19",
+   "categories": [
+    "Non classé",
+    "programmations et EDT"
+   ],
+   "niveaux": [],
+   "cycles": [
+    3
+   ],
+   "cycle_estime": true,
+   "matieres": [
+    "Sciences",
+    "Rituels et gestion de classe"
+   ],
+   "source": "La classe de Mallory",
+   "site": "https://laclassedemallory.net/",
+   "extrait": "Vous trouverez dans cet article des explications sur les outils que je vais utiliser en 2026/2027. Vous trouverez également les programmations pour les matières que je prends en charge (je suis directrice et déchargée un jour par semaine). Vous y trouverez enfin mon emploi du…",
+   "id": "7498e2ead360240d",
+   "trouve_le": "2026-11-29"
+  },
+  {
+   "titre": "Tour du monde des pays anglophones – Rituels d’énigmes",
+   "lien": "https://laclassedemallory.net/2026/07/17/tour-du-monde-des-pays-anglophones-rituels-denigmes/",
+   "date": "2026-07-17",
+   "categories": [
+    "rituel arts",
+    "rituel histoire et géo",
+    "gotd",
+    "rituel"
+   ],
+   "niveaux": [],
+   "cycles": [
+    3
+   ],
+   "cycle_estime": true,
+   "matieres": [
+    "Histoire-géographie",
+    "Rituels et gestion de classe"
+   ],
+   "source": "La classe de Mallory",
+   "site": "https://laclassedemallory.net/",
+   "extrait": "Cette année, toutes les classes de l’école se sont accordées pour mener un projet commun autour du tour du monde des pays anglophones car notre école intègre le dispositif EMILE d’enseignement en langues étrangères. Chaque période sera donc consacrée à un pays anglophone…",
+   "id": "86aa136b9b76ac07",
+   "trouve_le": "2026-11-29"
+  },
+  {
+   "titre": "Littérature CM1-CM2 – « Dix minutes à perdre »",
+   "lien": "https://orpheecole.com/2026/07/litterature-cm1-cm2-dix-minutes-a-perdre/",
+   "date": "2026-07-11",
+   "categories": [
+    "Français CM1",
+    "Français CM2",
+    "cahier de lecteur",
+    "fiches de préparation",
+    "littérature",
+    "polar",
+    "policier",
+    "séquence"
+   ],
+   "niveaux": [
+    "CM1",
+    "CM2"
+   ],
+   "cycles": [
+    3
+   ],
+   "cycle_estime": false,
+   "matieres": [
+    "Français"
+   ],
+   "source": "Orphéecole",
+   "site": "https://www.orpheecole.com/",
+   "extrait": "Hello ! L’année prochaine, nous continuons de suivre avec nos CM1-CM2 le défi lecture, dans le cadre de la liaison école-collège. En gros, nous avons 4 romans à lire sur l’année, en commun avec les autres écoles de ma ville et les élèves de 6ème de notre secteur, et nous nous…",
+   "id": "4e5fe21f145c4c97",
+   "trouve_le": "2026-11-29"
+  },
+  {
+   "titre": "Pages de garde ou étiquettes 2026/2027 – CE2 / CE1/ CP",
+   "lien": "https://www.recreatisse.com/2026/07/08/pages-de-garde-ou-etiquettes-2026-2027-ce2-ce1-cp/",
+   "date": "2026-07-08",
+   "categories": [
+    "Outils",
+    "CE1",
+    "CE2",
+    "CP",
+    "étiquettes",
+    "outils rentrée 2026",
+    "Pages de garde",
+    "rentrée 2026"
+   ],
+   "niveaux": [
+    "CP",
+    "CE1",
+    "CE2"
+   ],
+   "cycles": [
+    2
+   ],
+   "cycle_estime": false,
+   "matieres": [
+    "Rituels et gestion de classe"
+   ],
+   "source": "Récréatisse",
+   "site": "https://www.recreatisse.com/",
+   "extrait": "CE2 : 2 MATHS CE2 2026 2027 Etiquettes MATHS CE2 FRANCAIS CE2 2026 2027 Etiquettes FRANCAIS CE2 PETITS CAHIERS CE2 2026 2027 Etiquettes PETITS CAHIERS CE2 QLM CE2 2026 2027 Etiquettes DDM CE2 ARTS CE2 2026 2027 ANGLAIS 2026 2027 Etiquettes ART ANGLAIS CE2 Evaluations 2026 2027…",
+   "id": "99dc72a6a2227eb9",
+   "trouve_le": "2026-11-29"
+  },
+  {
+   "titre": "Les programmes en application au cycle 1 à la rentrée scolaire 2026",
+   "lien": "https://sites.ac-nancy-metz.fr/maternelle57/2026/07/07/les-programmes-en-application-au-cycle-1-a-la-rentree-scolaire-2026/",
+   "date": "2026-07-07",
+   "categories": [
+    "Actualité",
+    "Programmes"
+   ],
+   "niveaux": [
+    "PS",
+    "MS",
+    "GS"
+   ],
+   "cycles": [
+    1
+   ],
+   "cycle_estime": false,
+   "matieres": [
+    "Rituels et gestion de classe"
+   ],
+   "source": "L'école maternelle en Moselle (DSDEN 57)",
+   "site": "https://sites.ac-nancy-metz.fr/maternelle57/",
+   "extrait": "Le nouveau programme d’enseignement de l’école maternelle (cycle 1), paru au Bulletin Officiel n° 19 du 7 mai 2026, entre en vigueur à la rentrée de l’année scolaire… L’article Les programmes en application au cycle 1 à la rentrée scolaire 2026 est apparu en premier sur L'école…",
+   "id": "a6c828e0c308a47c",
+   "trouve_le": "2026-11-29"
+  },
+  {
+   "titre": "Un problème par jour : fichier pour les CM",
+   "lien": "https://orpheecole.com/2026/07/un-probleme-par-jour-fichier-pour-les-cm/",
+   "date": "2026-07-06",
+   "categories": [
+    "CM1",
+    "CM2",
+    "Mathématiques CM1",
+    "Mathématiques CM2",
+    "fichier élève",
+    "frations",
+    "organisation et gestion de données",
+    "probabilités",
+    "problème"
+   ],
+   "niveaux": [
+    "CM1",
+    "CM2"
+   ],
+   "cycles": [
+    3
+   ],
+   "cycle_estime": false,
+   "matieres": [
+    "Mathématiques",
+    "Rituels et gestion de classe"
+   ],
+   "source": "Orphéecole",
+   "site": "https://www.orpheecole.com/",
+   "extrait": "Bien le bonjour ! En résolution de problème cette année, nous avons utilisé ma collègue et moi le super fichier Problematix de chez Retz. Nous avons observé de réels progrès chez nos élèves et nous le reprenons donc l’année prochaine. Cependant, un point négatif : les problèmes…",
+   "id": "c82a0cf2be0c5dac",
+   "trouve_le": "2026-11-29"
+  },
+  {
+   "titre": "Spécial foot : Défi maths pour des Segpa ou CM",
+   "lien": "https://www.charivarialecole.fr/archives/476?utm_source=rss&utm_medium=rss&utm_campaign=a108118812",
+   "date": "2026-06-14",
+   "categories": [
+    "Cycle 3",
+    "Maths",
+    "ULIS Segpa",
+    "Cycle III Maths"
+   ],
+   "niveaux": [
+    "CM1",
+    "CM2"
+   ],
+   "cycles": [
+    3
+   ],
+   "cycle_estime": false,
+   "matieres": [
+    "Mathématiques",
+    "Fêtes et projets"
+   ],
+   "source": "Charivari à l'école",
+   "site": "https://www.charivarialecole.fr/",
+   "extrait": "Aujourd’hui [juin 2018], je devais aller à la piscine (bassin extérieur) avec mes CM1-CM2 et il y avait de violents orages. Obligée d’annuler la piscine, j’ai déterré ce défi maths, « spécial coupe du monde », que j’avais créé en 2014 quand j’enseignais en maths à des 4e…",
+   "id": "aafc30fc69e3b91e",
+   "trouve_le": "2026-11-29"
+  },
+  {
+   "titre": "Loto de calcul mental au CM (en classe entière)",
+   "lien": "https://www.charivarialecole.fr/archives/15651?utm_source=rss&utm_medium=rss&utm_campaign=loto-de-calcul-mental-au-cm-en-classe-entiere",
+   "date": "2026-06-06",
+   "categories": [
+    "Cycle 3",
+    "Jouer en classe",
+    "Maths",
+    "calcul mental"
+   ],
+   "niveaux": [
+    "CM1",
+    "CM2"
+   ],
+   "cycles": [
+    3
+   ],
+   "cycle_estime": false,
+   "matieres": [
+    "Mathématiques"
+   ],
+   "source": "Charivari à l'école",
+   "site": "https://www.charivarialecole.fr/",
+   "extrait": "J’utilise souvent le formidable générateur de grilles de loto de MicetF (hein ? Tu ne connais pas ? Clique ici : clic) Je vous propose donc un loto que j’utilise en fin d’année pour réviser en classe entière. Comment on joue ? Cliquez sur l’image, ou ici (clic) pour télécharger…",
+   "id": "799d76763f84f35c",
+   "trouve_le": "2026-11-29"
+  },
+  {
+   "titre": "Organiser sa fin d’année",
+   "lien": "https://www.ecoledecrevette.fr/organiser-sa-fin-dannee/",
+   "date": "2026-05-20",
+   "categories": [
+    "Mon organisation au CE1",
+    "Mon organisation au CE2",
+    "Mon organisation au CP",
+    "Préparer la rentrée",
+    "Préparer sa rentrée",
+    "Tout pour la maîtresse",
+    "Trucs et astuces"
+   ],
+   "niveaux": [
+    "CP",
+    "CE1",
+    "CE2"
+   ],
+   "cycles": [
+    2
+   ],
+   "cycle_estime": false,
+   "matieres": [
+    "Rituels et gestion de classe"
+   ],
+   "source": "L'école de Crevette",
+   "site": "https://ecoledecrevette.fr/",
+   "extrait": "La fin d’année en primaire a quelque chose d’unique :des élèves fatigués mais attachants, des classes qui vivent leurs derniers moments ensemble, le spectacle de…",
+   "id": "37a17ec91cd704e3",
+   "trouve_le": "2026-11-29"
+  },
+  {
+   "titre": "Défis fin CE1",
+   "lien": "https://www.recreatisse.com/2026/05/17/defis-fin-ce1/",
+   "date": "2026-05-17",
+   "categories": [
+    "Ateliers",
+    "Français",
+    "Maths",
+    "Outils",
+    "activités de fin d'année",
+    "ateliers",
+    "autonomie",
+    "CE1",
+    "défis CE1"
+   ],
+   "niveaux": [
+    "CE1"
+   ],
+   "cycles": [
+    2
+   ],
+   "cycle_estime": false,
+   "matieres": [
+    "Français",
+    "Mathématiques",
+    "Fêtes et projets"
+   ],
+   "source": "Récréatisse",
+   "site": "https://www.recreatisse.com/",
+   "extrait": "Une nouvelle série pour les défis CE1 ! DEFI JUIN CE1 -1 et 2 DEFI JUIN CE1 -3 et 4 DEFI JUIN CE1 5 et 6 DEFI JUIN CE1 7 et 8 DEFI JUIN CE1 9 et 10 DEFI JUIN CE1 11 et 12 DEFI JUIN CE1 13 et 14 DEFI JUIN CE1 15 […] Cet article Défis fin CE1 est apparu en premier sur ReCreatisse .",
+   "id": "79d5842be64724db",
+   "trouve_le": "2026-11-29"
+  },
+  {
+   "titre": "Planners de professeur des écoles",
+   "lien": "https://www.ecoledecrevette.fr/planners-de-professeur-des-ecoles/",
+   "date": "2026-05-14",
+   "categories": [
+    "Mon organisation au CE1",
+    "Mon organisation au CE2",
+    "Mon organisation au CP",
+    "Préparer la rentrée",
+    "Préparer sa rentrée",
+    "Tout pour la maîtresse",
+    "Trucs et astuces"
+   ],
+   "niveaux": [
+    "CP",
+    "CE1",
+    "CE2"
+   ],
+   "cycles": [
+    2
+   ],
+   "cycle_estime": false,
+   "matieres": [
+    "Rituels et gestion de classe"
+   ],
+   "source": "L'école de Crevette",
+   "site": "https://ecoledecrevette.fr/",
+   "extrait": "Voilà le dernier né dans la famille des petites crevettes ! Les planners de professeur des écoles, que j’ai hérités de Mysticlolly et que j’ai…",
+   "id": "ad626be53dafa5b4",
+   "trouve_le": "2026-11-29"
+  },
+  {
+   "titre": "La synthèse des acquis des élèves en fin d’école maternelle",
+   "lien": "https://sites.ac-nancy-metz.fr/maternelle57/2026/05/06/la-synthese-des-acquis-des-eleves-en-fin-decole-maternelle/",
+   "date": "2026-05-06",
+   "categories": [
+    "Actualité",
+    "Evaluation"
+   ],
+   "niveaux": [
+    "PS",
+    "MS",
+    "GS"
+   ],
+   "cycles": [
+    1
+   ],
+   "cycle_estime": false,
+   "matieres": [
+    "Autre"
+   ],
+   "source": "L'école maternelle en Moselle (DSDEN 57)",
+   "site": "https://sites.ac-nancy-metz.fr/maternelle57/",
+   "extrait": "Nouveauté 2026 La synthèse des acquis scolaires de l’élève, volontairement brève, est renseignée à partir du suivi des apprentissages réalisé en situation ordinaire, tout au… L’article La synthèse des acquis des élèves en fin d’école maternelle est apparu en premier sur L'école…",
+   "id": "6de9d60a4d02aecb",
+   "trouve_le": "2026-11-29"
+  },
+  {
+   "titre": "Autour des onomatopées",
+   "lien": "https://www.ecoledecrevette.fr/autour-des-onomatopees/",
+   "date": "2026-04-26",
+   "categories": [
+    "Jeux et ateliers de lecture",
+    "Littérature",
+    "Affichage",
+    "bande dessinée",
+    "BD",
+    "CE1",
+    "CE2",
+    "CP",
+    "Lecture"
+   ],
+   "niveaux": [
+    "CP",
+    "CE1",
+    "CE2"
+   ],
+   "cycles": [
+    2
+   ],
+   "cycle_estime": false,
+   "matieres": [
+    "Français",
+    "Arts",
+    "Rituels et gestion de classe"
+   ],
+   "source": "L'école de Crevette",
+   "site": "https://ecoledecrevette.fr/",
+   "extrait": "En classe, certains petits mots provoquent immédiatement des sourires, des rires… et beaucoup d’attention : Boum !, Crac !, Splash !, Aïe !Ces mots, ce…",
+   "id": "9cf463ee9371f162",
+   "trouve_le": "2026-11-29"
+  },
+  {
+   "titre": "Des diplômes pour les tuteurs",
+   "lien": "https://www.charivarialecole.fr/archives/15626?utm_source=rss&utm_medium=rss&utm_campaign=des-diplomes-pour-les-tuteurs",
+   "date": "2026-04-18",
+   "categories": [
+    "Ceintures (CM1 CM2)",
+    "Ceintures (CM1 et CM2)",
+    "Motiver, encourager",
+    "ceintures",
+    "coach",
+    "coaching",
+    "diplôme",
+    "tuteur",
+    "tutorat"
+   ],
+   "niveaux": [
+    "CM1",
+    "CM2"
+   ],
+   "cycles": [
+    3
+   ],
+   "cycle_estime": false,
+   "matieres": [
+    "Français",
+    "EPS"
+   ],
+   "source": "Charivari à l'école",
+   "site": "https://www.charivarialecole.fr/",
+   "extrait": "Dans ma classe, j’utilise les ceintures de compétences (kesaco ? Clic) et ce dispositif prévoit que les élèves avancés peuvent devenir tuteurs de leurs camarades dans une discipline. J’ai emprunté au vocabulaire sportif le terme de coach, parce qu’il parle bien à mes élèves. Le…",
+   "id": "987d41052b42cb1a",
+   "trouve_le": "2026-11-29"
+  },
+  {
+   "titre": "Inscription au concours Kili+ 2026 – Les Petits Mythos",
+   "lien": "https://monecole.fr/non-classe/inscription-au-concours-kili-2026-les-petits-mythos",
+   "date": "2026-04-08",
+   "categories": [
+    "Bamboo Edition",
+    "concours kili",
+    "Les Petits Mythosn",
+    "mythologie",
+    "rallye lecture"
+   ],
+   "niveaux": [
+    "CE2"
+   ],
+   "cycles": [
+    2
+   ],
+   "cycle_estime": false,
+   "matieres": [
+    "Français"
+   ],
+   "source": "Mon école",
+   "site": "https://www.monecole.fr/",
+   "extrait": "Du 5 mai au 4 juin 2026, le concours Kili+ propose aux élèves du CE2 à la 6ème de partir à la découverte de la mythologie en s’amusant avec la collection des Petits Mythos de Bamboo Edition.Les élèves découvriront des dizaines de planches de BD, des documentaires, des podcasts…",
+   "id": "0ada861c439cb2fd",
+   "trouve_le": "2026-11-29"
+  },
+  {
+   "titre": "Les accords des participes passés, c’est si simple !",
+   "lien": "https://www.charivarialecole.fr/archives/6420?utm_source=rss&utm_medium=rss&utm_campaign=les-accords-des-participes-passes-cest-si-simple",
+   "date": "2026-03-29",
+   "categories": [
+    "Cycle 3",
+    "Français",
+    "accord",
+    "accords",
+    "COD",
+    "orthographe",
+    "participes",
+    "passé",
+    "wilmet"
+   ],
+   "niveaux": [
+    "CM1",
+    "CM2"
+   ],
+   "cycles": [
+    3
+   ],
+   "cycle_estime": false,
+   "matieres": [
+    "Français"
+   ],
+   "source": "Charivari à l'école",
+   "site": "https://www.charivarialecole.fr/",
+   "extrait": "Mise à jour mars 2026 : ajout d’un affichage pour la classe, en fin d’article. Cette année [2017], avec l’affaire du prédicat, l’utilisation du COD a fait la Une (pour accorder les participes), et, parmi les pédagogues de l’orthographe, de nombreuses voix ont rappelé la méthode…",
+   "id": "a5345de4476266c1",
+   "trouve_le": "2026-11-29"
+  },
+  {
+   "titre": "Comment pousse une plante ?",
+   "lien": "https://www.ecoledecrevette.fr/comment-pousse-une-plante/",
+   "date": "2026-03-19",
+   "categories": [
+    "DDM - Sciences",
+    "Le printemps",
+    "Vivant",
+    "Cycle de vie"
+   ],
+   "niveaux": [],
+   "cycles": [
+    2
+   ],
+   "cycle_estime": true,
+   "matieres": [
+    "Sciences"
+   ],
+   "source": "L'école de Crevette",
+   "site": "https://ecoledecrevette.fr/",
+   "extrait": "L’étude de la germination et de la croissance des plantes va permettre aux élèves de manipuler, observer et formuler des hypothèses ainsi que de mener…",
+   "id": "bc2ad0f9f7854bec",
+   "trouve_le": "2026-11-29"
+  },
+  {
+   "titre": "Point d’étape à mi-parcours de la grande section 2026",
+   "lien": "https://sites.ac-nancy-metz.fr/maternelle57/2026/03/06/point-detape-mi-parcours-de-la-grande-section-2026/",
+   "date": "2026-03-06",
+   "categories": [
+    "Actualité",
+    "Bulletin d'information",
+    "Evaluation"
+   ],
+   "niveaux": [
+    "GS"
+   ],
+   "cycles": [
+    1
+   ],
+   "cycle_estime": false,
+   "matieres": [
+    "Autre"
+   ],
+   "source": "L'école maternelle en Moselle (DSDEN 57)",
+   "site": "https://sites.ac-nancy-metz.fr/maternelle57/",
+   "extrait": "Le groupe de travail départemental école maternelle vous propose un dispositif d’évaluation à mi-parcours de la grande section. Cette démarche s’inscrit dans le cadre de… L’article Point d’étape à mi-parcours de la grande section 2026 est apparu en premier sur L'école maternelle…",
+   "id": "6be5638cd5208c1e",
+   "trouve_le": "2026-11-29"
+  },
+  {
+   "titre": "Les motifs organisés",
+   "lien": "https://sites.ac-nancy-metz.fr/maternelle57/2026/03/06/les-motifs-organises/",
+   "date": "2026-03-06",
+   "categories": [
+    "Acquisition des premiers outils mathématiques",
+    "Actualité",
+    "Programmes"
+   ],
+   "niveaux": [
+    "PS",
+    "MS",
+    "GS"
+   ],
+   "cycles": [
+    1
+   ],
+   "cycle_estime": false,
+   "matieres": [
+    "Mathématiques"
+   ],
+   "source": "L'école maternelle en Moselle (DSDEN 57)",
+   "site": "https://sites.ac-nancy-metz.fr/maternelle57/",
+   "extrait": "Tout enseignant de maternelle le sait : les enfants adorent ranger des blocs de couleurs, alterner des sons musicaux ou vocaux de manière régulière, ou… L’article Les motifs organisés est apparu en premier sur L'école maternelle en Moselle .",
+   "id": "f1f23cdbbcf0e38e",
+   "trouve_le": "2026-11-29"
+  },
+  {
+   "titre": "Stage départemental Langage oral et compréhension à l’école maternelle",
+   "lien": "https://sites.ac-nancy-metz.fr/maternelle57/2026/03/06/stage-departemental-langage-oral-et-comprehension-a-lecole-maternelle/",
+   "date": "2026-03-06",
+   "categories": [
+    "Développement et structuration du langage oral et écrit"
+   ],
+   "niveaux": [
+    "PS",
+    "MS",
+    "GS"
+   ],
+   "cycles": [
+    1
+   ],
+   "cycle_estime": false,
+   "matieres": [
+    "Français"
+   ],
+   "source": "L'école maternelle en Moselle (DSDEN 57)",
+   "site": "https://sites.ac-nancy-metz.fr/maternelle57/",
+   "extrait": "Depuis trois ans, la mission départementale « école maternelle » forme des enseignants de cycle 1 sur les aspects du développement du langage oral et… L’article Stage départemental Langage oral et compréhension à l’école maternelle est apparu en premier sur L'école maternelle en…",
+   "id": "2d716d62ab9517e3",
+   "trouve_le": "2026-11-29"
+  },
+  {
+   "titre": "Carnet de suivi des élèves",
+   "lien": "https://sites.ac-nancy-metz.fr/maternelle57/2026/03/05/carnet-de-suivi-des-eleves/",
+   "date": "2026-03-05",
+   "categories": [
+    "Actualité",
+    "Evaluation",
+    "Textes et références"
+   ],
+   "niveaux": [
+    "PS",
+    "MS",
+    "GS"
+   ],
+   "cycles": [
+    1
+   ],
+   "cycle_estime": false,
+   "matieres": [
+    "Autre"
+   ],
+   "source": "L'école maternelle en Moselle (DSDEN 57)",
+   "site": "https://sites.ac-nancy-metz.fr/maternelle57/",
+   "extrait": "Décret n° 2015-1929 du 31 décembre 2015 relatif à l’évaluation des acquis scolaires des élèves. Les parents sont tenus régulièrement informés de l’évolution des acquis… L’article Carnet de suivi des élèves est apparu en premier sur L'école maternelle en Moselle .",
+   "id": "6c9091f8eabc00df",
+   "trouve_le": "2026-11-29"
+  },
+  {
+   "titre": "MonTablo.fr : activités et outils interactifs pour TBI et vidéoprojecteurs",
+   "lien": "https://monecole.fr/fonctionnement-de-classe/rituels/montablo-fr-activites-et-outils-interactifs-pour-tbi-et-videoprojecteurs",
+   "date": "2026-03-04",
+   "categories": [
+    "Actualités",
+    "le top de monecole",
+    "Outils pour la classe",
+    "Rituels",
+    "TICE",
+    "activité interactive",
+    "classe",
+    "école",
+    "élémentaire",
+    "montablo",
+    "outil interactif",
+    "primaire",
+    "tableau",
+    "TBI",
+    "vidéoprojecteur"
+   ],
+   "niveaux": [],
+   "cycles": [
+    1,
+    2,
+    3
+   ],
+   "cycle_estime": true,
+   "matieres": [
+    "Rituels et gestion de classe"
+   ],
+   "source": "Mon école",
+   "site": "https://www.monecole.fr/",
+   "extrait": "Après plus d’un an de conception, de tests, d’ajustements et de réflexions, nous sommes très heureux de vous annoncer le lancement officiel de MonTablo.fr. Il s’adresse à tous collègues qui ont un vidéoprojecteur en classe (ou un TBI, un TNI, un VPI, un ENI… les dénominations ne…",
+   "id": "d12e90cc3d86715d",
+   "trouve_le": "2026-11-29"
+  },
+  {
+   "titre": "Stage EDD cycle 1 Ecole dehors",
+   "lien": "https://sites.ac-nancy-metz.fr/maternelle57/2026/03/03/stage-edd-cycle-1-ecole-dehors/",
+   "date": "2026-03-03",
+   "categories": [
+    "Acquisition des premiers outils mathématiques",
+    "Actualité",
+    "Agir, s’exprimer, comprendre à travers l’activité physique",
+    "Agir, s’exprimer, comprendre à travers les activités artistiques",
+    "Enseignants débutants en maternelle",
+    "Explorer le monde",
+    "Pratique de classe"
+   ],
+   "niveaux": [
+    "PS",
+    "MS",
+    "GS"
+   ],
+   "cycles": [
+    1
+   ],
+   "cycle_estime": false,
+   "matieres": [
+    "Mathématiques",
+    "Sciences",
+    "Rituels et gestion de classe"
+   ],
+   "source": "L'école maternelle en Moselle (DSDEN 57)",
+   "site": "https://sites.ac-nancy-metz.fr/maternelle57/",
+   "extrait": "Des collègues d’écoles maternelles ont participé, du 2 au 6 mars 2026, au stage départemental Éducation au développement durable, piloté par Guy Chatelain, CPD, et… L’article Stage EDD cycle 1 Ecole dehors est apparu en premier sur L'école maternelle en Moselle .",
+   "id": "8bb9f489165e7086",
+   "trouve_le": "2026-11-29"
+  },
+  {
+   "titre": "Programmes 2025 Repères de progressivité Support de programmation, de progression et de suivi des élèves",
+   "lien": "https://sites.ac-nancy-metz.fr/maternelle57/2026/01/08/programmes-2025-reperes-de-progressivite/",
+   "date": "2026-01-08",
+   "categories": [
+    "Actualité",
+    "Enseignants débutants en maternelle",
+    "Evaluation",
+    "Organiser son enseignement",
+    "Programmes"
+   ],
+   "niveaux": [
+    "PS",
+    "MS",
+    "GS"
+   ],
+   "cycles": [
+    1
+   ],
+   "cycle_estime": false,
+   "matieres": [
+    "Sciences",
+    "Rituels et gestion de classe"
+   ],
+   "source": "L'école maternelle en Moselle (DSDEN 57)",
+   "site": "https://sites.ac-nancy-metz.fr/maternelle57/",
+   "extrait": "Programmation – Progressions – Fiche de suivi des élèves La CPD Ecole maternelle de la DSDEN De Moselle propose aux écoles un outil structurant de… L’article Programmes 2025 Repères de progressivité Support de programmation, de progression et de suivi des élèves est apparu en…",
+   "id": "f3886267223866d8",
+   "trouve_le": "2026-11-29"
+  },
+  {
+   "titre": "Rituels de français",
+   "lien": "https://www.ecoledecrevette.fr/rituels-de-francais/",
+   "date": "2026-01-06",
+   "categories": [
+    "Faire de la grammaire",
+    "Jeux et ateliers en grammaire",
+    "Rituels"
+   ],
+   "niveaux": [],
+   "cycles": [
+    2
+   ],
+   "cycle_estime": true,
+   "matieres": [
+    "Français",
+    "Rituels et gestion de classe"
+   ],
+   "source": "L'école de Crevette",
+   "site": "https://ecoledecrevette.fr/",
+   "extrait": "Chaque matin lors de l’accueil en classe, je propose de petits exercices à mes élèves. Ils ne durent pas longtemps et leur permettent de se…",
+   "id": "2300e8d9d5aa0d45",
+   "trouve_le": "2026-11-29"
+  },
+  {
+   "titre": "Espace à scénario : Le village de Noël",
+   "lien": "https://www.ecoledecrevette.fr/espace-a-scenario-le-village-de-noel/",
+   "date": "2025-12-14",
+   "categories": [
+    "Espaces à scénario",
+    "Noël"
+   ],
+   "niveaux": [],
+   "cycles": [
+    2
+   ],
+   "cycle_estime": true,
+   "matieres": [
+    "Fêtes et projets"
+   ],
+   "source": "L'école de Crevette",
+   "site": "https://ecoledecrevette.fr/",
+   "extrait": "À l’approche de Noël, la classe se transforme en un véritable village de Noël dans lequel les élèves deviennent tour à tour lutins, décorateurs, facteurs…",
+   "id": "9361392030cca2b3",
+   "trouve_le": "2026-11-29"
+  },
+  {
+   "titre": "Aider les élèves à progresser en fluence grâce aux textes audio",
+   "lien": "https://maitresseuh.fr/comment-utiliser-des-textes-audio-pour-progresser-en-fluence-a210317318/?utm_source=rss&utm_medium=rss&utm_campaign=comment-utiliser-des-textes-audio-pour-progresser-en-fluence-a210317318",
+   "date": "2025-12-13",
+   "categories": [
+    "Astuces pour la LECTURE",
+    "Fluence",
+    "Lecture",
+    "TICE"
+   ],
+   "niveaux": [],
+   "cycles": [
+    1,
+    2,
+    3
+   ],
+   "cycle_estime": true,
+   "matieres": [
+    "Français"
+   ],
+   "source": "Maitresseuh",
+   "site": "https://maitresseuh.fr/",
+   "extrait": "Et si, pour aider nos élèves à mieux lire , on commençait par leur proposer d’écouter … des textes audio ? Parce que lire à voix haute, ce n’est pas juste dire des mots les uns après les autres le plus vite possible. C’est trouver le bon rythme, marquer des pauses, respirer au…",
+   "id": "c6e8fc2a06dbe1fb",
+   "trouve_le": "2026-11-29"
+  },
+  {
+   "titre": "Pauses actives Noël",
+   "lien": "https://www.ecoledecrevette.fr/pauses-actives-noel/",
+   "date": "2025-12-03",
+   "categories": [
+    "Classe flexible",
+    "Noël",
+    "Pauses actives"
+   ],
+   "niveaux": [],
+   "cycles": [
+    2
+   ],
+   "cycle_estime": true,
+   "matieres": [
+    "Fêtes et projets"
+   ],
+   "source": "L'école de Crevette",
+   "site": "https://ecoledecrevette.fr/",
+   "extrait": "Et si on intégrait de petites pauses actives ludiques pour nos élèves entre deux activités ? Les pauses actives sont de courts moments durant lesquels…",
+   "id": "686f6c434149995f",
+   "trouve_le": "2026-11-29"
+  }
+ ]
+}

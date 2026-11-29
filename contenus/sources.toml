@@ -1,0 +1,97 @@
+# Sites d'enseignants suivis automatiquement chaque semaine (page « Sur le web » du site).
+#
+# Le site lit le flux RSS public de chaque site : il récupère le titre, la date, un court extrait et le lien
+# vers l'article. Il ne copie pas les fiches : pour les télécharger, on va toujours sur le site de l'auteur.
+#
+# Pour ajouter un site : copie un bloc [[source]] et remplace les valeurs.
+#   - flux : adresse du flux RSS. Sur un blog WordPress, c'est presque toujours l'adresse du site suivie de /feed/
+#   - cycles : cycles habituels du site, utilisés seulement quand l'article ne précise pas le niveau
+#   - exclure : mots qui écartent un article (publicité, actualité sans activité…)
+#   - actif = false pour mettre un site en pause sans le supprimer
+# Tous les flux ci-dessous ont été vérifiés le 29 novembre 2026.
+
+[[source]]
+nom = "Lutin Bazar"
+site = "https://lutinbazar.fr/"
+flux = "https://lutinbazar.fr/feed/"
+cycles = [2]
+
+[[source]]
+nom = "Charivari à l'école"
+site = "https://www.charivarialecole.fr/"
+flux = "https://www.charivarialecole.fr/feed"
+cycles = [2, 3]
+
+[[source]]
+nom = "La classe de Mallory"
+site = "https://laclassedemallory.net/"
+flux = "https://laclassedemallory.net/feed/"
+cycles = [3]
+
+[[source]]
+nom = "Orphéecole"
+site = "https://www.orpheecole.com/"
+flux = "https://www.orpheecole.com/feed/"
+cycles = [3]
+
+[[source]]
+nom = "Cenicienta"
+site = "https://cenicienta.fr/"
+flux = "https://cenicienta.fr/feed/"
+cycles = [2]
+
+[[source]]
+nom = "L'école de Crevette"
+site = "https://ecoledecrevette.fr/"
+flux = "https://ecoledecrevette.fr/feed/"
+cycles = [2]
+
+[[source]]
+nom = "Le cartable de Séverine"
+site = "https://www.lecartabledeseverine.fr/"
+flux = "https://www.lecartabledeseverine.fr/feed/"
+cycles = [2]
+exclure = ["bons plans"]
+
+[[source]]
+nom = "Récréatisse"
+site = "https://www.recreatisse.com/"
+flux = "https://www.recreatisse.com/feed/"
+cycles = [1, 2]
+
+[[source]]
+nom = "La classe de Sophie"
+site = "https://www.laclassedesophie.fr/"
+flux = "https://www.laclassedesophie.fr/feed/"
+cycles = [2, 3]
+
+[[source]]
+nom = "Maitresseuh"
+site = "https://maitresseuh.fr/"
+flux = "https://maitresseuh.fr/feed/"
+cycles = [1, 2, 3]
+
+[[source]]
+nom = "Mon école"
+site = "https://www.monecole.fr/"
+flux = "https://www.monecole.fr/feed"
+cycles = [1, 2, 3]
+exclure = ["bilan du concours", "nouveautés de la rentrée", "fait le plein"]
+
+[[source]]
+nom = "L'école maternelle en Moselle (DSDEN 57)"
+site = "https://sites.ac-nancy-metz.fr/maternelle57/"
+flux = "https://sites.ac-nancy-metz.fr/maternelle57/feed/"
+cycles = [1]
+
+[[source]]
+nom = "Prim à bord (Éduscol, numérique au primaire)"
+site = "https://primabord.eduscol.education.fr/"
+flux = "https://primabord.eduscol.education.fr/spip.php?page=backend"
+cycles = [1, 2, 3]
+
+[[source]]
+nom = "Pass Education"
+site = "https://www.pass-education.fr/"
+flux = "https://www.pass-education.fr/feed/"
+cycles = [1, 2, 3]
