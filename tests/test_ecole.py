@@ -414,3 +414,33 @@ def test_recherche_en_direct(tmp_path):
     assert "wp-json/wp/v2/posts" in act
     home = (docs / "index.html").read_text(encoding="utf-8")
     assert "action='activites.html'" in home and "name='direct' value='1'" in home
+
+
+# --------------------------------------------------------------------------- Edumoov
+EDU = """<html><body>
+<a href="/documents_sequences/view/487142" class="sequence-card vue-js sequence-item color-brown" id="s1">
+<div class="sequence-card-header"><div class="sequence-card-overlay"><div class="sequence-grades">
+<strong>CM1 - CM2</strong></div><h6>Mon voisin Totoro</h6></div></div>
+<div class="subjects"><div class="subject-icon" title="Arts plastiques"><span>AP</span></div></div>
+<p class="sequence-card-num"><strong>1 séance(s)</strong></p>
+<div class="sequence-card-description">Dessiner à la manière de Miyazaki.</div>
+<div class="sequence-card-footer"><p class="small"><strong>6</strong> <strong>202</strong>
+<span style="float: right;"><strong>M. Vaudrey</strong> le 08/11/2026</span></p></div></a>
+<a href="/documents_sequences/view/2" class="sequence-card vue-js sequence-item" id="s2">
+<div class="sequence-grades"><strong>CP</strong></div><h6>Écriture chiffrée des nombres</h6>
+<div class="subject-icon" title="Nombres, calcul et résolution de problèmes"></div>
+<p class="sequence-card-num"><strong>4 séance(s)</strong></p>
+<span><strong>L. Teton</strong> le 12/10/2026</span></a></body></html>"""
+
+
+def test_edumoov():
+    items = dec.parse_edumoov(EDU)
+    assert [i["titre"] for i in items] == ["Mon voisin Totoro", "Écriture chiffrée des nombres"]
+    a, b = items
+    assert a["lien"] == "https://www.edumoov.com/documents_sequences/view/487142" and a["date"] == "2026-11-08"
+    assert "partagée par M. Vaudrey" in a["resume"] and "Séquence de 1 séance " in a["resume"]
+    src = {"nom": "Edumoov", "site": "https://www.edumoov.com/", "type": "edumoov", "cycles": [1, 2, 3]}
+    ca, cb = dec.classer(a, src), dec.classer(b, src)
+    assert ca["niveaux"] == ["CM1", "CM2"] and ca["matieres"] == ["Arts"] and ca.get("courte")
+    assert cb["niveaux"] == ["CP"] and cb["matieres"] == ["Mathématiques"] and not cb.get("courte")
+    assert dec._page_url("https://www.edumoov.com/x/cycle2/Cycle-II/2", 3, "edumoov").endswith("/Cycle-II/2/page:3")

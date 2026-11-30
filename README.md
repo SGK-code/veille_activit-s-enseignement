@@ -35,7 +35,9 @@ récupérer ces mises à jour.
 prochain démarrage si l'ordinateur était éteint), elle lance `mettre-a-jour.ps1`. Cette mise à jour ne touche que le
 site local ; la mise à jour en ligne est faite par GitHub. Dans les deux cas, la mise à jour :
 
-1. lit les nouvelles publications des sites d'enseignants suivis ;
+1. lit les nouvelles publications des sites d'enseignants suivis, ainsi que les **fiches de préparation partagées
+   sur Edumoov** (séquences et séances, avec niveau, domaine et auteur ; Edumoov n'ayant pas de flux RSS, ses pages
+   de liste par cycle sont lues directement : `type = "edumoov"` dans `contenus/sources.toml`) ;
 2. **découvre de nouveaux sites d'enseignants** en suivant les liens que publient les sites déjà suivis (articles,
    listes de blogs amis). Un site n'est ajouté que s'il est en français, actif depuis moins d'un an et consacré
    surtout à l'école primaire ; les sites refusés sont retestés au bout de quatre mois ;

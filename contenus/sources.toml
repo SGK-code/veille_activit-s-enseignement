@@ -224,3 +224,21 @@ cycles = [1, 2, 3]
 flux_extra = [
   { flux = "https://taniere-de-kyban.fr/category/disciplines/arts/feed", matiere = "Arts" },
 ]
+
+# --------------------------------------------------------------------------- Edumoov
+# Fiches de préparation (séquences et séances) que les enseignants partagent publiquement sur Edumoov, avec leur
+# niveau, leur domaine et le nom de l'auteur. Edumoov n'a pas de flux RSS : on lit ses pages de liste par cycle
+# (les plus récentes d'abord ; type = "edumoov"). Une séquence d'une seule séance est marquée « Activité courte ».
+# Pages vérifiées le 30 novembre 2026 ; le fichier robots.txt d'Edumoov autorise leur lecture.
+[[source]]
+nom = "Edumoov (fiches partagées par des enseignants)"
+site = "https://www.edumoov.com/"
+type = "edumoov"
+flux = "https://www.edumoov.com/fiches-de-preparation-sequences/cycle1/Cycle-I/1"
+flux_extra = [
+  "https://www.edumoov.com/fiches-de-preparation-sequences/cycle2/Cycle-II/2",
+  "https://www.edumoov.com/fiches-de-preparation-sequences/cycle3/Cycle-III/76",
+]
+cycles = [1, 2, 3]
+pages_historique = 20   # environ 180 séquences par cycle la première fois
+pages_semaine = 3

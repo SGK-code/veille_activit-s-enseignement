@@ -124,7 +124,7 @@ COURTE = re.compile(
     r"dictees?( flash)?|copie cachee|quart d.heure|(5|10|15) minutes|remplacements? courts?|remplacant|"
     r"sans preparation|coloriages? magiques?|mots (croises|meles)|bataille navale|loto|memory|domino|"
     r"brain ?breaks?|chaque jour compte|ceintures?|cartes? a taches|ateliers? (autonomes?|de lecture)|"
-    r"fond de classe|activites? (rapides?|courtes?)|comptines?|jeux de doigts)\b")
+    r"fond de classe|activites? (rapides?|courtes?)|comptines?|jeux de doigts|seance unique)\b")
 # Vieil article republié : sa date de publication ne reflète pas sa nouveauté
 REPUBLIE = re.compile(r"\b(fais|fait|je fais) remonter|\bremonte (un|cet) (tres )?(vieil|ancien) article|"
                       r"\barticle (initialement|deja) publie|\brepublication\b|\bvieil article\b")
@@ -254,6 +254,40 @@ def parse_feed(data: bytes | str) -> list[dict]:
     return out
 
 
+# --------------------------------------------------------------------------- Edumoov (pas de flux RSS)
+# Edumoov publie les fiches de préparation que les enseignants partagent, sur des pages de liste par cycle
+# (9 séquences par page, les plus récentes d'abord). On lit ces pages comme un flux.
+_EDU_CARTE = re.compile(r'<a href="(/documents_sequences/view/\d+)"[^>]*class="sequence-card(.*?)</a>', re.S)
+
+
+def parse_edumoov(page_html: str, base: str = "https://www.edumoov.com") -> list[dict]:
+    """Séquences d'une page de liste Edumoov, au même format que parse_feed."""
+    out = []
+    for lien, carte in _EDU_CARTE.findall(page_html):
+        def champ(rx: str) -> str:
+            m = re.search(rx, carte, re.S)
+            return clean_html(m.group(1)) if m else ""
+
+        titre = champ(r"<h6>(.*?)</h6>")
+        if not titre:
+            continue
+        niveaux = champ(r'class="sequence-grades">\s*<strong>(.*?)</strong>')
+        matieres = list(dict.fromkeys(re.findall(r'class="subject-icon" title="([^"]+)"', carte)))
+        nb = champ(r'class="sequence-card-num"><strong>(\d+) s')
+        desc = champ(r'class="sequence-card-description">(.*?)</div>')
+        auteur = re.search(r"<strong>([^<]+)</strong> le (\d\d)/(\d\d)/(\d{4})", carte)
+        cats = [c for c in [niveaux, *matieres] if c]
+        if nb == "1":
+            cats.append("séance unique")
+        resume = " ".join(x for x in [
+            desc, f"Séquence de {nb} séance{'s' if nb not in ('', '1') else ''}" if nb else "",
+            f"partagée par {clean_html(auteur.group(1))}." if auteur else ""] if x)
+        out.append({"titre": titre, "lien": urljoin(base, lien),
+                    "date": f"{auteur.group(4)}-{auteur.group(3)}-{auteur.group(2)}" if auteur else None,
+                    "resume": resume, "categories": cats, "liens": []})
+    return out
+
+
 def feed_title(data: bytes | str) -> str | None:
     """Titre du site d'après son flux (balise title du channel RSS ou du feed Atom)."""
     if isinstance(data, str):
@@ -307,6 +341,9 @@ def classer(item: dict, source: dict) -> dict | None:
     src_cycles = list(source.get("cycles") or [])
     cycles = sorted({CYCLE_DE[n] for n in niveaux}) or (src_cycles if len(src_cycles) == 1 else [])
     matieres = matieres_de(head) or matieres_de(full) or ["Autre"]
+    # Edumoov : l'auteur choisit lui-même le domaine de sa fiche, plus sûr que les mots du titre
+    if source.get("type") == "edumoov":
+        matieres = matieres_de(" ".join(item.get("categories", []))) or matieres
     # article lu dans une rubrique thématique du blog (« Arts visuels »…) : sa matière est connue
     if item.get("matiere_flux") and item["matiere_flux"] not in matieres:
         matieres = [m for m in matieres if m != "Autre"] + [item["matiere_flux"]]
@@ -376,25 +413,32 @@ def fetch(url: str, timeout: int = 20) -> bytes:
     return r.content
 
 
-def _page_url(flux: str, n: int) -> str:
-    """Page n d'un flux (WordPress : ?paged=n ; les autres moteurs ignorent le paramètre)."""
+def _page_url(flux: str, n: int, type_: str | None = None) -> str:
+    """Page n d'un flux (WordPress : ?paged=n ; les autres moteurs ignorent le paramètre ; Edumoov : /page:n)."""
     if n == 1:
         return flux
+    if type_ == "edumoov":
+        return f"{flux.rstrip('/')}/page:{n}"
     return f"{flux}{'&' if '?' in flux else '?'}paged={n}"
 
 
 def lire_source(s: dict, pages: int, fetcher=fetch, sleep=time.sleep) -> list[dict]:
     """Lit jusqu'à `pages` pages du flux d'un site ; s'arrête dès qu'une page n'apporte rien de nouveau."""
     items, seen = [], set()
+    type_ = s.get("type")
+
+    def lire(url: str) -> list[dict]:
+        data = fetcher(url)
+        return parse_edumoov(data.decode("utf-8", "ignore")) if type_ == "edumoov" else parse_feed(data)
+
     for n in range(1, pages + 1):
         try:
-            data = fetcher(_page_url(s["flux"], n))
-            page = parse_feed(data)
+            page = lire(_page_url(s["flux"], n, type_))
         except Exception:
             if n > 1:
                 break
             sleep(PAUSE)
-            page = parse_feed(fetcher(_page_url(s["flux"], n)))  # second essai, sinon l'erreur remonte
+            page = lire(_page_url(s["flux"], n, type_))  # second essai, sinon l'erreur remonte
         new = [i for i in page if i["lien"] not in seen]
         if not new:
             break
@@ -428,7 +472,8 @@ def collect(sources: list[dict], today: str, fetcher=fetch, log=print, historiqu
         for n, (flux, matiere, cle) in enumerate(_flux_de(s)):
             first = cle not in historique
             try:
-                items = lire_source({**s, "flux": flux}, PAGES_HISTORIQUE if first else PAGES_SEMAINE, fetcher, sleep)
+                pages = s.get("pages_historique", PAGES_HISTORIQUE) if first else s.get("pages_semaine", PAGES_SEMAINE)
+                items = lire_source({**s, "flux": flux}, pages, fetcher, sleep)
             except Exception as exc:  # noqa: BLE001 — on note l'erreur et on passe au site suivant
                 if n == 0:
                     status[s["nom"]] = {"ok": False, "erreur": f"{type(exc).__name__}: {str(exc)[:160]}",
