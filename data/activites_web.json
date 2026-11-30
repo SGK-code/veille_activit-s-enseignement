@@ -62,8 +62,8 @@
    "verifie": "2026-11-30"
   },
   "Prim à bord (Éduscol, numérique au primaire)": {
-   "ok": false,
-   "erreur": "ConnectionError: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))",
+   "ok": true,
+   "articles": 10,
    "verifie": "2026-11-30"
   },
   "Pass Education": {
@@ -117,8 +117,8 @@
    "verifie": "2026-11-30"
   },
   "Mes tresses D Zécolles": {
-   "ok": true,
-   "articles": 23,
+   "ok": false,
+   "erreur": "ConnectTimeout: HTTPSConnectionPool(host='maitressedzecolles.fr', port=443): Max retries exceeded with url: /rss (Caused by ConnectTimeoutError(<HTTPSConnection(host='maitresse",
    "verifie": "2026-11-30"
   },
   "La tanière de Kyban": {
@@ -128,7 +128,7 @@
   },
   "Edumoov (fiches partagées par des enseignants)": {
    "ok": true,
-   "articles": 466,
+   "articles": 81,
    "verifie": "2026-11-30"
   },
   "Rallye lecture en ligne": {
@@ -163,6 +163,23 @@
   }
  },
  "items": [
+  {
+   "titre": "IA et formation des enseignants",
+   "lien": "https://primabord.eduscol.education.fr/ia-et-formation-des-enseignants",
+   "date": "2026-11-30",
+   "categories": [],
+   "niveaux": [],
+   "cycles": [],
+   "cycle_estime": true,
+   "matieres": [
+    "Autre"
+   ],
+   "source": "Prim à bord (Éduscol, numérique au primaire)",
+   "site": "https://primabord.eduscol.education.fr/",
+   "extrait": "Ce podcast propose un accompagnement à la fois pédagogique, éthique et concret autour des enjeux de l'intelligence artificielle dans le monde scolaire. - Académie de Grenoble / intelligence artificielle, Se former, S'inspirer",
+   "id": "0c5c25fa6aa8f2a1",
+   "trouve_le": "2026-11-30"
+  },
   {
    "titre": "Nouvelles frises pour cahier d’écriture",
    "lien": "https://monsieurmathieu.fr/2026/11/29/nouvelles-frises-pour-cahier-decriture/",
@@ -3131,6 +3148,25 @@
    "extrait": "",
    "id": "fc4dd7829bb3f370",
    "trouve_le": "2026-11-29"
+  },
+  {
+   "titre": "[Album] Chasse au trésor en Sologne",
+   "lien": "https://rallye-lecture.fr/album-chasse-au-tresor-en-sologne-2/",
+   "date": "2026-10-08",
+   "categories": [
+    "Album"
+   ],
+   "niveaux": [],
+   "cycles": [],
+   "cycle_estime": true,
+   "matieres": [
+    "Français"
+   ],
+   "source": "Rallye lecture en ligne",
+   "site": "https://rallye-lecture.fr/",
+   "extrait": "",
+   "id": "f95124c817d39ccb",
+   "trouve_le": "2026-11-30"
   },
   {
    "titre": "Les principaux foyers de peuplement",
@@ -16429,7 +16465,7 @@
    ],
    "cycle_estime": false,
    "matieres": [
-    "Rituels et gestion de classe"
+    "Autre"
    ],
    "source": "Edumoov (fiches partagées par des enseignants)",
    "site": "https://www.edumoov.com/",
@@ -26361,10 +26397,7 @@
    ],
    "cycle_estime": false,
    "matieres": [
-    "Mathématiques",
-    "Sciences",
-    "Découvrir le monde",
-    "EMC"
+    "Découvrir le monde"
    ],
    "source": "Edumoov (fiches partagées par des enseignants)",
    "site": "https://www.edumoov.com/",
@@ -52182,6 +52215,106 @@
   "3623c398.delivery.rocketcdn.me": {
    "le": "2026-11-30",
    "raison": "copie d'un site déjà suivi"
+  },
+  "app.edumoov.com": {
+   "le": "2026-11-30",
+   "raison": "aucun flux RSS trouvé"
+  },
+  "bloglovin.com": {
+   "le": "2026-11-30",
+   "raison": "aucun flux RSS trouvé"
+  },
+  "espace-orthophonie.fr": {
+   "le": "2026-11-30",
+   "raison": "aucun flux RSS trouvé"
+  },
+  "assets.jimstatic.com": {
+   "le": "2026-11-30",
+   "raison": "aucun flux RSS trouvé"
+  },
+  "chezlulu.eklablog.fr": {
+   "le": "2026-11-30",
+   "raison": "aucun flux RSS trouvé"
+  },
+  "citeo.page": {
+   "le": "2026-11-30",
+   "raison": "aucun flux RSS trouvé"
+  },
+  "editions-larousse.fr": {
+   "le": "2026-11-30",
+   "raison": "aucun flux RSS trouvé"
+  },
+  "fuzeau.com": {
+   "le": "2026-11-30",
+   "raison": "aucun flux RSS trouvé"
+  },
+  "medias.hachette-livre.fr": {
+   "le": "2026-11-30",
+   "raison": "aucun flux RSS trouvé"
+  },
+  "micetf.fr": {
+   "le": "2026-11-30",
+   "raison": "aucun flux RSS trouvé"
+  },
+  "nicolvan.eklablog.com": {
+   "le": "2026-11-30",
+   "raison": "aucun flux RSS trouvé"
+  },
+  "onevofloor.com": {
+   "le": "2026-11-30",
+   "raison": "aucun flux RSS trouvé"
+  },
+  "pepins-et-citrons.fr": {
+   "le": "2026-11-30",
+   "raison": "aucun flux RSS trouvé"
+  },
+  "valecou.eklablog.com": {
+   "le": "2026-11-30",
+   "raison": "aucun flux RSS trouvé"
+  },
+  "chabadou.eklablog.com": {
+   "le": "2026-11-30",
+   "raison": "aucun flux RSS trouvé"
+  },
+  "dixmois.fr": {
+   "le": "2026-11-30",
+   "raison": "peu d'articles pédagogiques pour l'école"
+  },
+  "flaticon.com": {
+   "le": "2026-11-30",
+   "raison": "aucun flux RSS trouvé"
+  },
+  "fofyalecole.fr": {
+   "le": "2026-11-30",
+   "raison": "aucun flux RSS trouvé"
+  },
+  "generationvelo.fr": {
+   "le": "2026-11-30",
+   "raison": "aucun flux RSS trouvé"
+  },
+  "laclassedeluccia.eklablog.com": {
+   "le": "2026-11-30",
+   "raison": "aucun flux RSS trouvé"
+  },
+  "laclassedezazou.eklablog.com": {
+   "le": "2026-11-30",
+   "raison": "aucun flux RSS trouvé"
+  },
+  "lepetitcoindepartagederomy.fr": {
+   "le": "2026-11-30",
+   "raison": "aucun flux RSS trouvé"
+  },
+  "magnard.fr": {
+   "le": "2026-11-30",
+   "raison": "aucun flux RSS trouvé"
+  },
+  "mybookinou.com": {
+   "le": "2026-11-30",
+   "raison": "aucun flux RSS trouvé"
+  },
+  "paroles.net": {
+   "le": "2026-11-30",
+   "raison": "aucun flux RSS trouvé"
   }
  },
  "recherche_directe": [
@@ -52244,6 +52377,10 @@
   {
    "nom": "Mais que fait la maîtresse ?",
    "site": "https://maisquefaitlamaitresse.com/"
+  },
+  {
+   "nom": "Maitresseuh",
+   "site": "https://maitresseuh.fr/"
   },
   {
    "nom": "Maîtresse de la forêt",
