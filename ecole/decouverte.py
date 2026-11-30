@@ -472,7 +472,9 @@ BLOQUES = ("facebook.", "fb.me", "instagram.", "pinterest.", "youtube.", "youtu.
            "vimeo.", "dailymotion.", "twitch.", "cloudflare.", "gstatic.", "doubleclick.", "bing.", "yahoo.",
            "qwant.", "lemonde.", "lefigaro.", "francetvinfo.", "ouest-france.", "20minutes.", "leparisien.",
            # boutiques en ligne : pas des activités partagées par des enseignants
-           "boutique.", "shop.", "store.", "magasin.", "-shop.", "-boutique.")
+           "boutique.", "shop.", "store.", "magasin.", "-shop.", "-boutique.",
+           # réseaux de diffusion (CDN) : copies d'un site déjà suivi, pas un nouveau site
+           "rocketcdn.", "cdn.", "cloudfront.", "akamai", "fastly.", "b-cdn.", "wp.com")
 TEACHER_WORDS = ("classe", "eleve", "maternelle", "cycle", "sequence", "seance", "fiche", "lecon", "maitresse",
                  "maitre", "ecole", "rituel", "exercice", "evaluation", "atelier", "album", "lecture", "calcul",
                  "grammaire", "conjugaison", "orthographe", "numeration", "geometrie", "rentree", "programmation",
@@ -575,8 +577,10 @@ def decouvrir(store: dict, sources: list[dict], links: list[str], today: str, ex
                     nom = feed_title(found["data"]) or h
                 except ET.ParseError:
                     nom = h
-                if any(nom == s["nom"] for s in sources + ajoutes):
-                    nom = f"{nom} ({h})"
+                # même nom qu'un site déjà suivi (à l'accent près) : c'est une copie de ce site, pas un nouveau
+                if any(norm(nom) == norm(s["nom"]) for s in sources + ajoutes):
+                    rejetes[h] = {"le": today, "raison": "copie d'un site déjà suivi"}
+                    continue
                 ajoutes.append({"nom": nom, "site": site, "flux": found["flux"], "cycles": cycles, "ajoute_le": today})
                 connus.add(h)
                 rejetes.pop(h, None)
@@ -597,13 +601,20 @@ def api_ouverte(site: str, timeout: int = 15) -> bool:
     """Le site répond-il à la recherche WordPress depuis une autre page web (CORS) ?"""
     import requests
 
+    def chercher(mot: str):
+        return requests.get(site.rstrip("/") + "/wp-json/wp/v2/posts",
+                            params={"search": mot, "per_page": 1, "_fields": "link"},
+                            headers={"User-Agent": USER_AGENT, "Origin": ORIGINE_SITE}, timeout=timeout)
+
     try:
-        r = requests.get(site.rstrip("/") + "/wp-json/wp/v2/posts",
-                         params={"search": "classe", "per_page": 1, "_fields": "link"},
-                         headers={"User-Agent": USER_AGENT, "Origin": ORIGINE_SITE}, timeout=timeout)
+        r = chercher("classe")
         acao = r.headers.get("Access-Control-Allow-Origin", "")
-        return (r.ok and r.headers.get("Content-Type", "").startswith("application/json")
-                and acao in ("*", ORIGINE_SITE) and isinstance(r.json(), list))
+        if not (r.ok and r.headers.get("Content-Type", "").startswith("application/json")
+                and acao in ("*", ORIGINE_SITE) and isinstance(r.json(), list)):
+            return False
+        # un moteur qui renvoie des articles pour un mot qui n'existe pas ignore la demande : inutilisable
+        r2 = chercher("zqxjvwk")
+        return r2.ok and r2.json() == []
     except Exception:  # noqa: BLE001
         return False
 

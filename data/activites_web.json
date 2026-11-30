@@ -1,158 +1,236 @@
 {
- "maj": "2026-11-29",
+ "maj": "2026-11-30",
  "sources": {
   "Lutin Bazar": {
    "ok": true,
-   "articles": 20,
-   "verifie": "2026-11-29"
+   "articles": 27,
+   "verifie": "2026-11-30"
   },
   "Charivari à l'école": {
    "ok": true,
-   "articles": 24,
-   "verifie": "2026-11-29"
+   "articles": 30,
+   "verifie": "2026-11-30"
   },
   "La classe de Mallory": {
    "ok": true,
-   "articles": 20,
-   "verifie": "2026-11-29"
+   "articles": 22,
+   "verifie": "2026-11-30"
   },
   "Orphéecole": {
    "ok": true,
-   "articles": 20,
-   "verifie": "2026-11-29"
+   "articles": 14,
+   "verifie": "2026-11-30"
   },
   "Cenicienta": {
    "ok": true,
-   "articles": 19,
-   "verifie": "2026-11-29"
+   "articles": 36,
+   "verifie": "2026-11-30"
   },
   "L'école de Crevette": {
    "ok": true,
-   "articles": 30,
-   "verifie": "2026-11-29"
+   "articles": 31,
+   "verifie": "2026-11-30"
   },
   "Le cartable de Séverine": {
    "ok": true,
-   "articles": 9,
-   "verifie": "2026-11-29"
+   "articles": 19,
+   "verifie": "2026-11-30"
   },
   "Récréatisse": {
    "ok": true,
    "articles": 10,
-   "verifie": "2026-11-29"
+   "verifie": "2026-11-30"
   },
   "La classe de Sophie": {
    "ok": true,
    "articles": 20,
-   "verifie": "2026-11-29"
+   "verifie": "2026-11-30"
   },
   "Maitresseuh": {
    "ok": true,
    "articles": 5,
-   "verifie": "2026-11-29"
+   "verifie": "2026-11-30"
   },
   "Mon école": {
    "ok": true,
    "articles": 4,
-   "verifie": "2026-11-29"
+   "verifie": "2026-11-30"
   },
   "L'école maternelle en Moselle (DSDEN 57)": {
    "ok": true,
    "articles": 20,
-   "verifie": "2026-11-29"
+   "verifie": "2026-11-30"
   },
   "Prim à bord (Éduscol, numérique au primaire)": {
-   "ok": true,
-   "articles": 10,
-   "verifie": "2026-11-29"
+   "ok": false,
+   "erreur": "ConnectionError: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))",
+   "verifie": "2026-11-30"
   },
   "Pass Education": {
    "ok": true,
    "articles": 5,
-   "verifie": "2026-11-29"
+   "verifie": "2026-11-30"
   },
   "Dessine-moi une histoire": {
    "ok": true,
-   "articles": 16,
-   "verifie": "2026-11-29"
+   "articles": 29,
+   "verifie": "2026-11-30"
   },
   "Maîtresse de la forêt": {
    "ok": true,
-   "articles": 48,
-   "verifie": "2026-11-29"
+   "articles": 19,
+   "verifie": "2026-11-30"
   },
   "Fiches de prep": {
    "ok": true,
    "articles": 18,
-   "verifie": "2026-11-29"
+   "verifie": "2026-11-30"
   },
   "Le blog de Mysticlolly": {
    "ok": true,
-   "articles": 17,
-   "verifie": "2026-11-29"
+   "articles": 18,
+   "verifie": "2026-11-30"
   },
   "Lala aime sa classe": {
    "ok": true,
-   "articles": 18,
-   "verifie": "2026-11-29"
+   "articles": 19,
+   "verifie": "2026-11-30"
   },
   "Mais que fait la maîtresse ?": {
    "ok": true,
    "articles": 18,
-   "verifie": "2026-11-29"
+   "verifie": "2026-11-30"
   },
   "Monsieur Mathieu": {
    "ok": true,
    "articles": 15,
-   "verifie": "2026-11-29"
+   "verifie": "2026-11-30"
   },
   "Melimelune": {
    "ok": true,
    "articles": 13,
-   "verifie": "2026-11-29"
+   "verifie": "2026-11-30"
   },
   "Un prof d'z'écoles": {
    "ok": true,
    "articles": 35,
-   "verifie": "2026-11-29"
+   "verifie": "2026-11-30"
+  },
+  "Mes tresses D Zécolles": {
+   "ok": true,
+   "articles": 23,
+   "verifie": "2026-11-30"
+  },
+  "La tanière de Kyban": {
+   "ok": true,
+   "articles": 25,
+   "verifie": "2026-11-30"
   },
   "Rallye lecture en ligne": {
    "ok": true,
    "articles": 10,
-   "verifie": "2026-11-29"
+   "verifie": "2026-11-30"
   },
   "Clic ! Ma Classe": {
    "ok": true,
    "articles": 9,
-   "verifie": "2026-11-29"
-  },
-  "La tanière de Kyban": {
-   "ok": true,
-   "articles": 20,
-   "verifie": "2026-11-29"
+   "verifie": "2026-11-30"
   },
   "Mon école (montablo.fr)": {
    "ok": true,
    "articles": 6,
-   "verifie": "2026-11-29"
+   "verifie": "2026-11-30"
   },
   "Corneille": {
    "ok": true,
    "articles": 6,
-   "verifie": "2026-11-29"
+   "verifie": "2026-11-30"
   },
   "laclassededefine.fr": {
    "ok": true,
    "articles": 20,
-   "verifie": "2026-11-29"
+   "verifie": "2026-11-30"
   },
   "maitresseaurel.fr": {
    "ok": true,
    "articles": 20,
-   "verifie": "2026-11-29"
+   "verifie": "2026-11-30"
   }
  },
  "items": [
+  {
+   "titre": "Nouvelles frises pour cahier d’écriture",
+   "lien": "https://monsieurmathieu.fr/2026/11/29/nouvelles-frises-pour-cahier-decriture/",
+   "date": "2026-11-29",
+   "categories": [
+    "CP",
+    "Graphisme/Ecriture",
+    "Maîtrise de la langue CP",
+    "autonomie",
+    "cahiers d'écriture",
+    "coloriage",
+    "écriture",
+    "frises",
+    "modèles"
+   ],
+   "niveaux": [
+    "CP"
+   ],
+   "cycles": [
+    2
+   ],
+   "cycle_estime": false,
+   "matieres": [
+    "Français",
+    "Histoire-géographie",
+    "Découvrir le monde"
+   ],
+   "source": "Monsieur Mathieu",
+   "site": "https://monsieurmathieu.fr/",
+   "extrait": "L’an passé je vous avais partagé mes frises pour les cahiers d’écriture de mes élèves. J’en ai conçu une nouvelle série que voici. Elles me servent essentiellement à différencier sur le rythme d’écriture. Pendant que…",
+   "id": "be49b9d43959cbe7",
+   "trouve_le": "2026-11-30"
+  },
+  {
+   "titre": "Noël : Images séquentielles",
+   "lien": "https://maitressedzecolles.fr/2026/11/noel-images-sequentielles.html",
+   "date": "2026-11-29",
+   "categories": [],
+   "niveaux": [
+    "GS"
+   ],
+   "cycles": [
+    1
+   ],
+   "cycle_estime": false,
+   "matieres": [
+    "Fêtes et projets"
+   ],
+   "source": "Mes tresses D Zécolles",
+   "site": "https://maitressedzecolles.fr/",
+   "extrait": "À l'approche de Noël, voici une activité gourmande qui permet de travailler la chronologie, le langage oral et la structuration du temps avec les élèves de moyenne et grande section. C'est rare lorsque j'utilise l'IA mais là, je ne trouvais pas ce que...",
+   "id": "0aff1f2ff43639af",
+   "trouve_le": "2026-11-30"
+  },
+  {
+   "titre": "Boules : Papier Alu et feuille à plastifier",
+   "lien": "https://maitressedzecolles.fr/2026/11/boules-papier-alu-et-feuille-a-plastifier.html",
+   "date": "2026-11-29",
+   "categories": [],
+   "niveaux": [],
+   "cycles": [
+    1
+   ],
+   "cycle_estime": true,
+   "matieres": [
+    "Fêtes et projets"
+   ],
+   "source": "Mes tresses D Zécolles",
+   "site": "https://maitressedzecolles.fr/",
+   "extrait": "Boules : Papier Alu et feuille à plastifier Voici le fichier des boules de Noël qui peuvent être utilisées pour l'activité Papier Alu et Papier à plastifier. Voir cette publication sur Instagram Une publication partagée par @mestressesdzecolles J'ai utilisé...",
+   "id": "bc52117f2ab89949",
+   "trouve_le": "2026-11-30"
+  },
   {
    "titre": "IA et éthique",
    "lien": "https://primabord.eduscol.education.fr/ia-et-ethique",
@@ -336,6 +414,7 @@
     "Cp",
     "musée 3D"
    ],
+   "matiere_flux": "Arts",
    "niveaux": [
     "CP",
     "CE1"
@@ -345,7 +424,7 @@
    ],
    "cycle_estime": false,
    "matieres": [
-    "Autre"
+    "Arts"
    ],
    "source": "Le cartable de Séverine",
    "site": "https://www.lecartabledeseverine.fr/",
@@ -365,6 +444,7 @@
     "Monet",
     "nymphéas"
    ],
+   "matiere_flux": "Arts",
    "niveaux": [
     "CP",
     "CE1"
@@ -453,35 +533,6 @@
    "site": "https://clicmaclasse.fr/",
    "extrait": "Bella and Pan est une aventure de maths dans un univers de conte illustré. Les enfants résolvent des problèmes de calcul pour parcourir ce monde et aider à rapporter les jouets disparus. Des défis de…",
    "id": "5178817f3a3e71f0",
-   "trouve_le": "2026-11-29"
-  },
-  {
-   "titre": "Calcul Labyrinthe « Sur les traces de l’elfe »",
-   "lien": "https://maitressedelaforet.fr/calcul-labyrinthe-sur-les-traces-de-lelfe/",
-   "date": "2026-11-22",
-   "categories": [
-    "Mathématiques",
-    "Mes docs pédagogiques",
-    "atelier",
-    "calcul",
-    "elfe",
-    "noel",
-    "opération"
-   ],
-   "niveaux": [],
-   "cycles": [
-    3
-   ],
-   "cycle_estime": true,
-   "matieres": [
-    "Mathématiques",
-    "Fêtes et projets"
-   ],
-   "courte": true,
-   "source": "Maîtresse de la forêt",
-   "site": "https://maitressedelaforet.fr/",
-   "extrait": "Ça y est, la magie de Noël commence doucement à s’installer dans la classe ! Et comme les semaines qui nous séparent des vacances s’annoncent bien chargées, j’avais envie de proposer à mes élèves une petite activité pour réviser les calculs posés, tout en douceur et dans…",
-   "id": "b45d05df974c2821",
    "trouve_le": "2026-11-29"
   },
   {
@@ -677,6 +728,27 @@
    "trouve_le": "2026-11-29"
   },
   {
+   "titre": "Nos pommes d'automne pour apprendre à bien écrire",
+   "lien": "https://maitressedzecolles.fr/2026/11/nos-pommes-d-automne-pour-apprendre-a-bien-ecrire.html",
+   "date": "2026-11-15",
+   "categories": [],
+   "niveaux": [
+    "GS"
+   ],
+   "cycles": [
+    1
+   ],
+   "cycle_estime": false,
+   "matieres": [
+    "Français"
+   ],
+   "source": "Mes tresses D Zécolles",
+   "site": "https://maitressedzecolles.fr/",
+   "extrait": "Nos pommes d'automne pour apprendre à bien écrire Avec mes GS, nous avons réalisé de jolies pommes colorées en travaillant de nombreuses compétences essentielles à la préparation de l’écriture. ✏️ 1. Tracer et estomper Les enfants commencent par tracer...",
+   "id": "6da481ad2ed7ccb7",
+   "trouve_le": "2026-11-30"
+  },
+  {
    "titre": "Les homophones lexicaux",
    "lien": "https://lutinbazar.fr/les-homonymes-lexicaux/",
    "date": "2026-11-15",
@@ -810,6 +882,27 @@
    "trouve_le": "2026-11-29"
   },
   {
+   "titre": "Automne et Arts Visuels",
+   "lien": "https://maitressedzecolles.fr/2026/10/automne-et-arts-visuels.html",
+   "date": "2026-10-29",
+   "categories": [],
+   "niveaux": [
+    "GS"
+   ],
+   "cycles": [
+    1
+   ],
+   "cycle_estime": false,
+   "matieres": [
+    "Arts"
+   ],
+   "source": "Mes tresses D Zécolles",
+   "site": "https://maitressedzecolles.fr/",
+   "extrait": "Arts visuels en GS : Faire bouger les doigts pour créer une œuvre d’automne En Grande Section, les arts visuels sont bien plus qu’un simple moment de création. Ils permettent aux enfants d’explorer des gestes, d’affiner leur motricité fine, de gagner...",
+   "id": "31b571fa4ffe3279",
+   "trouve_le": "2026-11-30"
+  },
+  {
    "titre": "LECTURE : « Le secret de la barbe du père Noël »",
    "lien": "https://www.recreatisse.com/2026/10/29/lecture-le-secret-de-la-barbe-du-pere-noel/",
    "date": "2026-10-29",
@@ -882,6 +975,7 @@
     "rallye lecture",
     "yéti"
    ],
+   "matiere_flux": "Arts",
    "niveaux": [
     "CE1"
    ],
@@ -892,7 +986,8 @@
    "matieres": [
     "Français",
     "Musique",
-    "Fêtes et projets"
+    "Fêtes et projets",
+    "Arts"
    ],
    "source": "Cenicienta",
    "site": "https://cenicienta.fr/",
@@ -1156,35 +1251,23 @@
    "trouve_le": "2026-11-29"
   },
   {
-   "titre": "11 novembre : Des pistes pour préparer la cérémonie commémorative",
-   "lien": "https://maitressedelaforet.fr/11-novembre-preparer-la-ceremonie/",
-   "date": "2026-10-26",
-   "categories": [
-    "Histoire & Géographie",
-    "Lecture",
-    "Mes docs pédagogiques",
-    "11 novembre",
-    "cérémonie",
-    "documentaire",
-    "projet"
-   ],
-   "niveaux": [
-    "CM1"
-   ],
+   "titre": "Nature : La suite alphabétique",
+   "lien": "https://maitressedzecolles.fr/2026/10/nature-la-suite-alphabetique.html",
+   "date": "2026-10-25",
+   "categories": [],
+   "niveaux": [],
    "cycles": [
-    3
+    1
    ],
-   "cycle_estime": false,
+   "cycle_estime": true,
    "matieres": [
-    "Français",
-    "Histoire-géographie",
-    "Fêtes et projets"
+    "Autre"
    ],
-   "source": "Maîtresse de la forêt",
-   "site": "https://maitressedelaforet.fr/",
-   "extrait": "Depuis cette rentrée, chaque école élémentaire doit organiser une cérémonie en hommage aux « Morts pour la France ». Elle concerne les élèves à partir du CM1 et a lieu dans les quatre jours avant ou après le 11 novembre. Mais avant de commémorer, encore faut-il comprendre…",
-   "id": "54711f2a51d5e940",
-   "trouve_le": "2026-11-29"
+   "source": "Mes tresses D Zécolles",
+   "site": "https://maitressedzecolles.fr/",
+   "extrait": "Je viens de créer un petit jeu simple à réaliser avec nos élèves pour travailler la suite alphabétique. L'idée est de travailler dans la nature ce principe. En bougeant ! Oui, oui, on va bouger.. un peu de pratique motrice avec les lettres. Comment faire...",
+   "id": "0623f2d55ba2c0d3",
+   "trouve_le": "2026-11-30"
   },
   {
    "titre": "CE1 • Culture religieuse • Toussaint et Jour des morts",
@@ -1308,34 +1391,6 @@
    "site": "https://laclassededefine.fr/",
    "extrait": "L’arrivée de l’intelligence artificielle dans nos pratiques professionnelles soulève autant d’enthousiasme que de questions. Face aux idées reçues, disposer d’un cadre commun aide à avancer avec confiance. L’objectif n’est pas d’utiliser l’IA partout, mais de comprendre quand…",
    "id": "8bbf720c333fd78a",
-   "trouve_le": "2026-11-29"
-  },
-  {
-   "titre": "la Frise historique – Nouvelle version",
-   "lien": "https://maitressedelaforet.fr/la-frise-historique-nouvelle-version/",
-   "date": "2026-10-21",
-   "categories": [
-    "Affichages",
-    "Histoire & Géographie",
-    "Mes docs pédagogiques",
-    "Mon organisation",
-    "affichage",
-    "frise historique",
-    "histoire"
-   ],
-   "niveaux": [],
-   "cycles": [
-    3
-   ],
-   "cycle_estime": true,
-   "matieres": [
-    "Histoire-géographie",
-    "Rituels et gestion de classe"
-   ],
-   "source": "Maîtresse de la forêt",
-   "site": "https://maitressedelaforet.fr/",
-   "extrait": "Il y a maintenant 8 ans, je fabriquais ma toute première frise historique pour ma classe. Et autant dire qu’elle en a vu passer, des élèves ! Elle a plutôt bien résisté à l’épreuve du temps (sans mauvais jeu de mots !), mais depuis quelques années, j’avais envie de lui offrir…",
-   "id": "ff4f4d248689ba58",
    "trouve_le": "2026-11-29"
   },
   {
@@ -2721,31 +2776,6 @@
    "trouve_le": "2026-11-29"
   },
   {
-   "titre": "La copie cachée : écrire vite et bien",
-   "lien": "https://maitressedelaforet.fr/la-copie-cachee-ecrire-vite-et-bien/",
-   "date": "2026-10-07",
-   "categories": [
-    "Français",
-    "Mes docs pédagogiques",
-    "copie cachée",
-    "vidéos"
-   ],
-   "niveaux": [],
-   "cycles": [
-    3
-   ],
-   "cycle_estime": true,
-   "matieres": [
-    "Français"
-   ],
-   "courte": true,
-   "source": "Maîtresse de la forêt",
-   "site": "https://maitressedelaforet.fr/",
-   "extrait": "Il y a quelque temps, j’ai fait un constat assez simple dans ma classe : mes élèves ont de plus en plus de mal à copier vite et bien. Et je pense que je ne suis pas la seule à l’avoir remarqué au vu des réactions sur instagram ! Quand il faut copier quelques lignes…",
-   "id": "7b9993f71b79a144",
-   "trouve_le": "2026-11-29"
-  },
-  {
    "titre": "Victime de cyberharcèlement : comment réagir ?",
    "lien": "https://laclassededefine.fr/victime-de-cyberharcelement-comment-reagir/",
    "date": "2026-10-06",
@@ -3757,6 +3787,7 @@
     "projet",
     "rallye lecture"
    ],
+   "matiere_flux": "Arts",
    "niveaux": [
     "CE1"
    ],
@@ -3767,7 +3798,8 @@
    "matieres": [
     "Français",
     "Musique",
-    "Fêtes et projets"
+    "Fêtes et projets",
+    "Arts"
    ],
    "source": "Cenicienta",
    "site": "https://cenicienta.fr/",
@@ -6017,6 +6049,25 @@
    "trouve_le": "2026-11-29"
   },
   {
+   "titre": "Projet : LA NORMANDIE",
+   "lien": "https://maitressedzecolles.fr/2026/08/projet-la-normandie.html",
+   "date": "2026-08-30",
+   "categories": [],
+   "niveaux": [],
+   "cycles": [
+    1
+   ],
+   "cycle_estime": true,
+   "matieres": [
+    "Fêtes et projets"
+   ],
+   "source": "Mes tresses D Zécolles",
+   "site": "https://maitressedzecolles.fr/",
+   "extrait": "Cette année, je vais travailler sur le thème de la NORMANDIE, quoi de mieux que de travailler sur le lieu qui nous entoure tout en donnant du sens aux apprentissages. Je vais regrouper ici toutes mes idées pour ce thème afin de centraliser tout et vous...",
+   "id": "c5581995310ae098",
+   "trouve_le": "2026-11-30"
+  },
+  {
    "titre": "Des affiches positives",
    "lien": "https://laclassededefine.fr/des-affiches-positives/",
    "date": "2026-08-30",
@@ -6159,6 +6210,30 @@
    "extrait": "Imprimer les deux pages en recto verso sur « bords courts » afin de ne faire qu’une photocopie et avoir les deux pages dans le bon sens et plier en 2 afin de faire un petit cahier.…",
    "id": "7a4b157cf2dd0d33",
    "trouve_le": "2026-11-29"
+  },
+  {
+   "titre": "Ma progression pour la Pâte à modeler en MATERNELLE",
+   "lien": "https://maitressedzecolles.fr/2026/08/ma-progression-pour-la-pate-a-modeler-en-maternelle.html",
+   "date": "2026-08-25",
+   "categories": [],
+   "niveaux": [
+    "PS",
+    "MS",
+    "GS"
+   ],
+   "cycles": [
+    1
+   ],
+   "cycle_estime": false,
+   "matieres": [
+    "Arts",
+    "Rituels et gestion de classe"
+   ],
+   "source": "Mes tresses D Zécolles",
+   "site": "https://maitressedzecolles.fr/",
+   "extrait": "Mes progressions en pâte à modeler Je vous présente aujourd’hui un document consacré aux progressions en pâte à modeler. Cela faisait un moment que je souhaitais formaliser ces progressions : c’est maintenant chose faite ! Je suis trop contente d'y être...",
+   "id": "9a44161ee5beb25e",
+   "trouve_le": "2026-11-30"
   },
   {
    "titre": "Réunion de rentrée avec les familles + infolettre – version 2026-2027",
@@ -6603,32 +6678,6 @@
    "trouve_le": "2026-11-29"
   },
   {
-   "titre": "Activités de rentrée : toutes mes idées pour bien commencer l’année",
-   "lien": "https://maitressedelaforet.fr/toutes-mes-idees-dactivites-pour-la-rentree-scolaire/",
-   "date": "2026-08-19",
-   "categories": [
-    "Jeux & Projets",
-    "La rentrée des classes",
-    "activité rentrée",
-    "rentrée des classes"
-   ],
-   "niveaux": [],
-   "cycles": [
-    3
-   ],
-   "cycle_estime": true,
-   "matieres": [
-    "Rituels et gestion de classe",
-    "Fêtes et projets"
-   ],
-   "courte": true,
-   "source": "Maîtresse de la forêt",
-   "site": "https://maitressedelaforet.fr/",
-   "extrait": "Depuis presque 10 ans maintenant, je prends toujours autant de plaisir à imaginer et à créer une petite activité pour accompagner mes élèves lors des premiers jours de rentrée. Une activité pour faire connaissance, pour créer les premiers liens, pour se retrouver après les…",
-   "id": "761615406b7aa377",
-   "trouve_le": "2026-11-29"
-  },
-  {
    "titre": "Grand jeu de rentrée – En route pour l’école des sorciers et sorcières – Escape game numérique",
    "lien": "https://laclassedemallory.net/2026/08/18/grand-jeu-de-rentree-en-route-pour-lecole-des-sorciers-et-sorcieres-escape-game-numerique/",
    "date": "2026-08-18",
@@ -6980,31 +7029,6 @@
    "site": "https://cenicienta.fr/",
    "extrait": "Suite à mon message publié sur Instagram concernant la forte augmentation des frais d’hébergement de mon blog pour l’année 2026-2027, j’ai reçu énormément de messages de soutien. ❤️ Vous avez été nombreux à me proposer de participer collectivement à ces frais afin que le blog et…",
    "id": "7a0ab45d9e754049",
-   "trouve_le": "2026-11-29"
-  },
-  {
-   "titre": "Le Marque-page Aide à la présentation",
-   "lien": "https://maitressedelaforet.fr/le-marque-page-aide-a-la-presentation/",
-   "date": "2026-08-15",
-   "categories": [
-    "Autonomie",
-    "Mon organisation",
-    "Supports des élèves",
-    "marque-page",
-    "présentation"
-   ],
-   "niveaux": [],
-   "cycles": [
-    3
-   ],
-   "cycle_estime": true,
-   "matieres": [
-    "Rituels et gestion de classe"
-   ],
-   "source": "Maîtresse de la forêt",
-   "site": "https://maitressedelaforet.fr/",
-   "extrait": "L’année dernière, j’avais créé un premier marque-page aide à la présentation pour accompagner mes élèves dans leur travail quotidien. L’idée était simple : avoir sous la main les principaux repères pour bien présenter son travail, sans avoir besoin de rappeler constamment les…",
-   "id": "1446e179572ed610",
    "trouve_le": "2026-11-29"
   },
   {
@@ -7450,6 +7474,49 @@
    "trouve_le": "2026-11-29"
   },
   {
+   "titre": "Programmations / Progressions 2026.2027 en lien avec les NOUVEAUX PROGRAMMES",
+   "lien": "https://maitressedzecolles.fr/2025/07/programmations/progressions-2025.206-en-lien-avec-les-nouveaux-programmes.html",
+   "date": "2026-08-08",
+   "categories": [],
+   "niveaux": [],
+   "cycles": [
+    1
+   ],
+   "cycle_estime": true,
+   "matieres": [
+    "Rituels et gestion de classe"
+   ],
+   "source": "Mes tresses D Zécolles",
+   "site": "https://maitressedzecolles.fr/",
+   "extrait": "Programmations / Progressions 2025.206 en lien avec les NOUVEAUX PROGRAMMES Remontée de mon article du 31/07/2025 avec mises à jour des programmes 2026; Aujourd'hui, je fais cet article pour vous présenter mes programmations et progressions en lien avec...",
+   "id": "5030e47e6bccfa86",
+   "trouve_le": "2026-11-30"
+  },
+  {
+   "titre": "La grammaire avec les jeux de cartes en MATERNELLE chez Retz",
+   "lien": "https://maitressedzecolles.fr/2026/08/la-grammaire-avec-les-jeux-de-cartes-en-maternelle.html",
+   "date": "2026-08-08",
+   "categories": [],
+   "niveaux": [
+    "PS",
+    "MS",
+    "GS"
+   ],
+   "cycles": [
+    1
+   ],
+   "cycle_estime": false,
+   "matieres": [
+    "Français"
+   ],
+   "courte": true,
+   "source": "Mes tresses D Zécolles",
+   "site": "https://maitressedzecolles.fr/",
+   "extrait": "La grammaire avec les jeux de cartes en MATERNELLE chez Retz La grammaire en maternelle… et si on jouait avec les mots ? En maternelle, travailler la grammaire peut parfois sembler bien abstrait pour de jeunes élèves. Pourtant, les enfants manipulent...",
+   "id": "00ae8cca2b239583",
+   "trouve_le": "2026-11-30"
+  },
+  {
    "titre": "Entrainements au Kangourou des maths",
    "lien": "https://www.charivarialecole.fr/archives/15706?utm_source=rss&utm_medium=rss&utm_campaign=entrainements-au-kangourou-des-maths",
    "date": "2026-08-08",
@@ -7503,6 +7570,25 @@
    "extrait": "J’utilise des ceintures d’anglais depuis une dizaine d’années et, grâce aux progrès de la technologie et en particulier mon utilisation des outils La Digitale et de Wordwall, je viens de profiter de ces vacances d’été (2026) pour les « packager » afin qu’elles soient…",
    "id": "ec256421f815f20c",
    "trouve_le": "2026-11-29"
+  },
+  {
+   "titre": "Rentrée des classes : Associer les lettres scriptes et capitales avec les sacs à dos !",
+   "lien": "https://maitressedzecolles.fr/2026/08/rentree-des-classes-associer-les-lettres-scriptes-et-capitales-avec-les-sacs-a-dos.html",
+   "date": "2026-08-06",
+   "categories": [],
+   "niveaux": [],
+   "cycles": [
+    1
+   ],
+   "cycle_estime": true,
+   "matieres": [
+    "Rituels et gestion de classe"
+   ],
+   "source": "Mes tresses D Zécolles",
+   "site": "https://maitressedzecolles.fr/",
+   "extrait": "Vous cherchez un atelier de manipulation simple, efficace et motivant pour travailler la connaissance des lettres ? Cet atelier est fait pour vous ! Je vous propose aujourd'hui un jeu de correspondance entre les lettres scriptes et les lettres capitales,...",
+   "id": "6df82a98210e8c6c",
+   "trouve_le": "2026-11-30"
   },
   {
    "titre": "Faut-il travailler pendant les vacances ?",
@@ -7795,38 +7881,6 @@
    "trouve_le": "2026-11-29"
   },
   {
-   "titre": "«En route pour la dictée CM» : Merveilles du monde",
-   "lien": "https://maitressedelaforet.fr/mes-dictees-en-cm-avec-en-route-pour-la-dictee-merveilles-du-monde/",
-   "date": "2026-08-04",
-   "categories": [
-    "Français",
-    "Mes docs pédagogiques",
-    "Mes outils",
-    "Programmations & Méthodes",
-    "dictée",
-    "méthode",
-    "numérique"
-   ],
-   "niveaux": [
-    "CM1",
-    "CM2"
-   ],
-   "cycles": [
-    3
-   ],
-   "cycle_estime": false,
-   "matieres": [
-    "Français",
-    "Rituels et gestion de classe"
-   ],
-   "courte": true,
-   "source": "Maîtresse de la forêt",
-   "site": "https://maitressedelaforet.fr/",
-   "extrait": "L’année dernière, j’ai découvert la méthode « En route pour la dictée » aux éditions Hatier que j’ai utilisée avec mes élèves de CM tout au long de l’année. Et je dois dire que j’ai rapidement été conquise ! Cette méthode correspondait parfaitement à mon fonctionnement en classe…",
-   "id": "bb8ab40a80d9cdaa",
-   "trouve_le": "2026-11-29"
-  },
-  {
    "titre": "[Album] En route pour Bruxelles",
    "lien": "https://rallye-lecture.fr/album-en-route-pour-bruxelles/",
    "date": "2026-08-03",
@@ -7879,37 +7933,6 @@
    "site": "https://laclassededefine.fr/",
    "extrait": "Proposée par le Ministère de l’Éducation Nationale, créée par une team de 4 enseignants et 3 designers dont je fais partie, la police Marelle s’impose progressivement comme une référence pour l’apprentissage de l’écriture. Ce carrousel rassemble les publications que je lui ai…",
    "id": "3f769e460db36401",
-   "trouve_le": "2026-11-29"
-  },
-  {
-   "titre": "Enseigner l’Histoire en CM – Nouveaux programmes",
-   "lien": "https://maitressedelaforet.fr/enseigner-histoire-cm1-cm2/",
-   "date": "2026-08-03",
-   "categories": [
-    "Histoire & Géographie",
-    "Mes docs pédagogiques",
-    "Mes outils",
-    "Programmations & Méthodes",
-    "diaporama",
-    "histoire",
-    "programmation"
-   ],
-   "niveaux": [
-    "CM1",
-    "CM2"
-   ],
-   "cycles": [
-    3
-   ],
-   "cycle_estime": false,
-   "matieres": [
-    "Histoire-géographie",
-    "Rituels et gestion de classe"
-   ],
-   "source": "Maîtresse de la forêt",
-   "site": "https://maitressedelaforet.fr/",
-   "extrait": "S’il y a bien une discipline qui m’a toujours demandé beaucoup de réflexion, c’est l’Histoire. J’enseigne depuis près de dix ans dans une classe de triple niveau. Très vite, je me suis rendue compte qu’il était compliqué de faire vivre les programmes sans avoir l’impression de…",
-   "id": "5aebd51bf7077e35",
    "trouve_le": "2026-11-29"
   },
   {
@@ -8700,30 +8723,6 @@
    "trouve_le": "2026-11-29"
   },
   {
-   "titre": "Evaluer ses élèves sans stress : les étiquettes compétences",
-   "lien": "https://maitressedelaforet.fr/evaluer-ses-eleves-sans-stress-les-etiquettes-competences/",
-   "date": "2026-07-22",
-   "categories": [
-    "Évaluations",
-    "Mon organisation",
-    "étiquettes",
-    "évaluations"
-   ],
-   "niveaux": [],
-   "cycles": [
-    3
-   ],
-   "cycle_estime": true,
-   "matieres": [
-    "Rituels et gestion de classe"
-   ],
-   "source": "Maîtresse de la forêt",
-   "site": "https://maitressedelaforet.fr/",
-   "extrait": "Avec mon triple niveau et mes petits effectifs, j’ai fini, depuis quelques années déjà, par dire stop aux traditionnelles évaluations sur table en fin de séquence (d’ailleurs, l’évaluation était déjà le sujet de mon mémoire de CAFIPEMF) ! Pourquoi ce choix ? Tout simplement…",
-   "id": "ca70a838dc9d5c42",
-   "trouve_le": "2026-11-29"
-  },
-  {
    "titre": "Accompagner les enfants dans leurs usages numériques",
    "lien": "https://laclassededefine.fr/accompagner-les-enfants-dans-leurs-usages-numeriques/",
    "date": "2026-07-20",
@@ -8759,6 +8758,29 @@
    "trouve_le": "2026-11-29"
   },
   {
+   "titre": "Mes progressions CLASSE DEHORS Cycle 1: Ebla Editions et MestressesDZecolles",
+   "lien": "https://maitressedzecolles.fr/2026/07/mes-progressions-classe-dehors-cycle-1-ebla-editions-et-mestressesdzecolles.html",
+   "date": "2026-07-19",
+   "categories": [],
+   "niveaux": [
+    "PS",
+    "MS",
+    "GS"
+   ],
+   "cycles": [
+    1
+   ],
+   "cycle_estime": false,
+   "matieres": [
+    "Rituels et gestion de classe"
+   ],
+   "source": "Mes tresses D Zécolles",
+   "site": "https://maitressedzecolles.fr/",
+   "extrait": "A la suite de la sortie de mon livre aux éditions EBLA, je vous propose une mise en page de mes progressions pour le cycle 1. Toutes les séances sont détaillées dans mon livre. Vous retrouverez mon livre sur le site d'Ebla, mais aussi sur le site Cultura......",
+   "id": "7a960c510679df20",
+   "trouve_le": "2026-11-30"
+  },
+  {
    "titre": "Fonctionnement 2026-2027-Programmations et EDT",
    "lien": "https://laclassedemallory.net/2026/07/19/fonctionnement-2026-2027-programmations-et-edt/",
    "date": "2026-07-19",
@@ -8790,6 +8812,7 @@
     "gotd",
     "rituel"
    ],
+   "matiere_flux": "Arts",
    "niveaux": [],
    "cycles": [
     3
@@ -8798,7 +8821,8 @@
    "matieres": [
     "Découvrir le monde",
     "Histoire-géographie",
-    "Rituels et gestion de classe"
+    "Rituels et gestion de classe",
+    "Arts"
    ],
    "courte": true,
    "source": "La classe de Mallory",
@@ -8841,33 +8865,6 @@
    "site": "https://laclassededefine.fr/",
    "extrait": "L’esprit critique ne se résume pas à repérer une fausse information.Il se construit au quotidien, en apprenant à questionner, vérifier, confronter et argumenter. J’ai rassemblé dans ce carrousel cinq publications de mon compte Instagram qui abordent cette compétence sous…",
    "id": "0372e4b7f74a9d70",
-   "trouve_le": "2026-11-29"
-  },
-  {
-   "titre": "Ressources Tour du Monde",
-   "lien": "https://maitressedelaforet.fr/ressources-tour-du-monde/",
-   "date": "2026-07-16",
-   "categories": [
-    "Affichages",
-    "Jeux & Projets",
-    "Mes projets",
-    "Mon organisation"
-   ],
-   "niveaux": [],
-   "cycles": [
-    3
-   ],
-   "cycle_estime": true,
-   "matieres": [
-    "Découvrir le monde",
-    "Rituels et gestion de classe",
-    "Fêtes et projets"
-   ],
-   "courte": true,
-   "source": "Maîtresse de la forêt",
-   "site": "https://maitressedelaforet.fr/",
-   "extrait": "L’année prochaine, nous partons en Tour du Monde avec mes élèves ! C’est un thème plutôt classique, mais que je n’ai encore jamais eu l’occasion de proposer en classe. Cette année, c’est décidé : nous allons partir à la découverte des continents, des cultures, des monuments…",
-   "id": "e193f2052470d761",
    "trouve_le": "2026-11-29"
   },
   {
@@ -9274,36 +9271,6 @@
    "trouve_le": "2026-11-29"
   },
   {
-   "titre": "Document Synthèse Programmes scolaires",
-   "lien": "https://maitressedelaforet.fr/document-synthese-programmes-scolaires/",
-   "date": "2026-07-02",
-   "categories": [
-    "Mes outils",
-    "Programmations & Méthodes",
-    "interactif",
-    "programmes",
-    "synthèse"
-   ],
-   "niveaux": [
-    "CE2",
-    "CM1",
-    "CM2"
-   ],
-   "cycles": [
-    2,
-    3
-   ],
-   "cycle_estime": false,
-   "matieres": [
-    "Rituels et gestion de classe"
-   ],
-   "source": "Maîtresse de la forêt",
-   "site": "https://maitressedelaforet.fr/",
-   "extrait": "Si, comme moi, vous enseignez en CE2-CM1-CM2, vous avez sûrement remarqué que les programmes scolaires évoluent… et que leur entrée en vigueur n’est pas la même selon les niveaux et les domaines. Autant dire qu’en triple niveau, ce n’est pas toujours simple de s’y retrouver !…",
-   "id": "e4efad08209d7571",
-   "trouve_le": "2026-11-29"
-  },
-  {
    "titre": "[Album] Le Serpent de Chichén Itzá",
    "lien": "https://rallye-lecture.fr/album-le-serpent-de-chichen-itza/",
    "date": "2026-06-29",
@@ -9437,32 +9404,6 @@
    "site": "https://cenicienta.fr/",
    "extrait": "Présentation Depuis que je fonctionne sous forme d’ateliers ou de centres d’autonomie, la plupart des activités sont auto-correctives. Du coup, il est difficile de savoir où en sont les élèves: si la notion est plutôt acquise ou non par l’ensemble de la classe. Afin d’avoir une…",
    "id": "fca33373f601c7ef",
-   "trouve_le": "2026-11-29"
-  },
-  {
-   "titre": "L’accordéon souvenir",
-   "lien": "https://maitressedelaforet.fr/laccordeon-souvenir/",
-   "date": "2026-06-21",
-   "categories": [
-    "Activités de fin d'année",
-    "Jeux & Projets",
-    "activité",
-    "bricolage",
-    "fin année"
-   ],
-   "niveaux": [],
-   "cycles": [
-    3
-   ],
-   "cycle_estime": true,
-   "matieres": [
-    "Fêtes et projets"
-   ],
-   "courte": true,
-   "source": "Maîtresse de la forêt",
-   "site": "https://maitressedelaforet.fr/",
-   "extrait": "Comme chaque année, je vous propose un petit bricolage de fin d’année ! Mes élèves adorent ce moment qui nous permet à tous de se remémorer nos plus beaux souvenirs ! Il sera parfait pour ces derniers jours sous le signe de la chaleur ! Il est disponible en 4 versions …",
-   "id": "d19bcaa407f1b193",
    "trouve_le": "2026-11-29"
   },
   {
@@ -9621,31 +9562,6 @@
    "site": "https://rallye-lecture.fr/",
    "extrait": "",
    "id": "1783e2b979eb826d",
-   "trouve_le": "2026-11-29"
-  },
-  {
-   "titre": "Pages de Garde 2026-2027",
-   "lien": "https://maitressedelaforet.fr/pages-de-garde-2026-2027/",
-   "date": "2026-06-14",
-   "categories": [
-    "Mon organisation",
-    "Supports des élèves",
-    "organisation",
-    "pages de garde",
-    "rentrée scolaire"
-   ],
-   "niveaux": [],
-   "cycles": [
-    3
-   ],
-   "cycle_estime": true,
-   "matieres": [
-    "Rituels et gestion de classe"
-   ],
-   "source": "Maîtresse de la forêt",
-   "site": "https://maitressedelaforet.fr/",
-   "extrait": "Comme chaque année, je vous propose de jolies pages de garde à télécharger gratuitement. C’est un rendez-vous que j’adore préparer (souvent au lieu d’avancer sur mes livrets !). J’aime prendre le temps de choisir de belles couleurs, des illustrations harmonieuses et des polices…",
-   "id": "d876485e4e4478b2",
    "trouve_le": "2026-11-29"
   },
   {
@@ -9854,37 +9770,6 @@
    "site": "https://monsieurmathieu.fr/",
    "extrait": "Bonjour à tous, La fin d’année approche et je me projette déjà sur les projets de l’année prochaine. L’an prochain justement je vais mener le projet la Course Bleue avec mes 30 élèves de CP.…",
    "id": "3896a16fc9d20b03",
-   "trouve_le": "2026-11-29"
-  },
-  {
-   "titre": "Supports des élèves & Commandes 2026-2027",
-   "lien": "https://maitressedelaforet.fr/supports-des-eleves-commandes-2026-2027/",
-   "date": "2026-05-31",
-   "categories": [
-    "La rentrée des classes",
-    "Mon organisation",
-    "Supports des élèves",
-    "commande",
-    "outil",
-    "rentrée"
-   ],
-   "niveaux": [
-    "CE2",
-    "CM1",
-    "CM2"
-   ],
-   "cycles": [
-    2,
-    3
-   ],
-   "cycle_estime": false,
-   "matieres": [
-    "Rituels et gestion de classe"
-   ],
-   "source": "Maîtresse de la forêt",
-   "site": "https://maitressedelaforet.fr/",
-   "extrait": "La fin de l’année approche et il est temps de se plonger dans les commandes pour la rentrée prochaine. Peu de changements pour moi, je reste sur mon triple niveau chouchou CE2-CM1-CM2. Cela sera ma 10ème année dans ce niveau si atypique. J’ai donc pu affiner mon organisation et…",
-   "id": "76b422275d029316",
    "trouve_le": "2026-11-29"
   },
   {
@@ -10103,7 +9988,8 @@
    "cycles": [],
    "cycle_estime": true,
    "matieres": [
-    "Histoire-géographie"
+    "Histoire-géographie",
+    "Arts"
    ],
    "source": "La classe de Sophie",
    "site": "https://www.laclassedesophie.fr/",
@@ -10181,6 +10067,7 @@
     "rallye lecture",
     "sirène"
    ],
+   "matiere_flux": "Arts",
    "niveaux": [
     "CE1"
    ],
@@ -10191,7 +10078,8 @@
    "matieres": [
     "Français",
     "Musique",
-    "Fêtes et projets"
+    "Fêtes et projets",
+    "Arts"
    ],
    "source": "Cenicienta",
    "site": "https://cenicienta.fr/",
@@ -10267,31 +10155,6 @@
    "trouve_le": "2026-11-29"
   },
   {
-   "titre": "Le Carnet journal 2026-2027 : l’agenda digital personnalisé des profs des écoles",
-   "lien": "https://maitressedelaforet.fr/le-carnet-journal-2026-2027-lagenda-digital-personnalise-des-profs-des-ecoles/",
-   "date": "2026-05-08",
-   "categories": [
-    "Mes outils",
-    "Teacher planner & Cahier journal",
-    "boutique",
-    "organisation",
-    "teacher planner"
-   ],
-   "niveaux": [],
-   "cycles": [
-    3
-   ],
-   "cycle_estime": true,
-   "matieres": [
-    "Rituels et gestion de classe"
-   ],
-   "source": "Maîtresse de la forêt",
-   "site": "https://maitressedelaforet.fr/",
-   "extrait": "Mon histoire avec le digital teacher planner Difficile de dire exactement quand tout a commencé, mais cela fait presque 10 ans que la question de l’organisation en classe revient, encore et encore. Avec le temps, et surtout avec l’évolution de mes pratiques de classe, le…",
-   "id": "b67da474435b189f",
-   "trouve_le": "2026-11-29"
-  },
-  {
    "titre": "La synthèse des acquis des élèves en fin d’école maternelle",
    "lien": "https://sites.ac-nancy-metz.fr/maternelle57/2026/05/06/la-synthese-des-acquis-des-eleves-en-fin-decole-maternelle/",
    "date": "2026-05-06",
@@ -10357,31 +10220,23 @@
    "trouve_le": "2026-11-29"
   },
   {
-   "titre": "le 1er et le 8 mai : les jours fériés",
-   "lien": "https://maitressedelaforet.fr/le-1er-et-le-8-mai-les-jours-feries/",
-   "date": "2026-04-29",
-   "categories": [
-    "Histoire & Géographie",
-    "Lecture",
-    "Mes docs pédagogiques",
-    "fiche documentaire",
-    "jours fériés",
-    "lecture"
-   ],
+   "titre": "Les Insectes : Retrouver les lettres dans 2 graphies",
+   "lien": "https://maitressedzecolles.fr/2026/05/les-insectes-retrouver-les-lettres-dans-2-graphies.html",
+   "date": "2026-05-03",
+   "categories": [],
    "niveaux": [],
    "cycles": [
-    3
+    1
    ],
    "cycle_estime": true,
    "matieres": [
-    "Français",
-    "Histoire-géographie"
+    "Autre"
    ],
-   "source": "Maîtresse de la forêt",
-   "site": "https://maitressedelaforet.fr/",
-   "extrait": "Chaque année, c’est la même chose. Dès que le mois de mai approche. Très vite, la question arrive, souvent avec un mélange de joie (on va pas se cacher l’idée de ne pas avoir école les ravit) : “Maîtresse, pourquoi y’a pas école demain ?” Derrière ce simple jour sans classe, il…",
-   "id": "2e344851fc387a78",
-   "trouve_le": "2026-11-29"
+   "source": "Mes tresses D Zécolles",
+   "site": "https://maitressedzecolles.fr/",
+   "extrait": "Nouveau fichier en ligne pour trouver les lettres et la correspondance. Sous pochette, les enfants chercheront les lettres une à une, capitale en premier et script en 2ème. Ils pourront facilement entourer et effacer. Je vous laisse le fichier ci-dessous...",
+   "id": "5748c13692ff3115",
+   "trouve_le": "2026-11-30"
   },
   {
    "titre": "CE1 • EMC / EVAR • Egalité filles-garçons",
@@ -10471,6 +10326,50 @@
    "trouve_le": "2026-11-29"
   },
   {
+   "titre": "Faire Classe dehors : Oui mais comment ?",
+   "lien": "https://maitressedzecolles.fr/2026/04/faire-classe-dehors-oui-mais-comment.html",
+   "date": "2026-04-22",
+   "categories": [],
+   "niveaux": [
+    "PS",
+    "MS",
+    "GS"
+   ],
+   "cycles": [
+    1
+   ],
+   "cycle_estime": false,
+   "matieres": [
+    "Sciences",
+    "Fêtes et projets",
+    "Découvrir le monde"
+   ],
+   "source": "Mes tresses D Zécolles",
+   "site": "https://maitressedzecolles.fr/",
+   "extrait": "🌿 Et si l’école se vivait aussi dehors ? Mon livre pour tenter l'expérience de la classe dehors en maternelle, pour se lancer dans cette aventure. Depuis plusieurs années, une conviction guide mon travail : les enfants ont besoin de nature pour apprendre,...",
+   "id": "df794d5ad8dde009",
+   "trouve_le": "2026-11-30"
+  },
+  {
+   "titre": "1er Mai ... arts visuels",
+   "lien": "https://maitressedzecolles.fr/2026/04/1er-mai.arts-visuels.html",
+   "date": "2026-04-21",
+   "categories": [],
+   "niveaux": [],
+   "cycles": [
+    1
+   ],
+   "cycle_estime": true,
+   "matieres": [
+    "Arts"
+   ],
+   "source": "Mes tresses D Zécolles",
+   "site": "https://maitressedzecolles.fr/",
+   "extrait": "1er Mai... arts visuels Je remonte ce vieux post... qui date de 2023... voir même 2018... que le temps file. - Découpage du chiffre 1, fichier à télécharger ci-dessous. - Peinture pour le fond avec le doigt qui bouge... - Découpage du muguet que l'on...",
+   "id": "f51fbb8d61e85fa1",
+   "trouve_le": "2026-11-30"
+  },
+  {
    "titre": "Des diplômes pour les tuteurs",
    "lien": "https://www.charivarialecole.fr/archives/15626?utm_source=rss&utm_medium=rss&utm_campaign=des-diplomes-pour-les-tuteurs",
    "date": "2026-04-18",
@@ -10503,6 +10402,29 @@
    "extrait": "Dans ma classe, j’utilise les ceintures de compétences (kesaco ? Clic) et ce dispositif prévoit que les élèves avancés peuvent devenir tuteurs de leurs camarades dans une discipline. J’ai emprunté au vocabulaire sportif le terme de coach, parce qu’il parle bien à mes élèves. Le…",
    "id": "987d41052b42cb1a",
    "trouve_le": "2026-11-29"
+  },
+  {
+   "titre": "Une année en phonologie GS de MC en Maternelle et La maternelle Pailletée",
+   "lien": "https://maitressedzecolles.fr/2026/04/une-annee-en-phonologie-gs-de-mc-en-maternelle-et-la-maternelle-pailletee.html",
+   "date": "2026-04-17",
+   "categories": [],
+   "niveaux": [
+    "PS",
+    "MS",
+    "GS"
+   ],
+   "cycles": [
+    1
+   ],
+   "cycle_estime": false,
+   "matieres": [
+    "Français"
+   ],
+   "source": "Mes tresses D Zécolles",
+   "site": "https://maitressedzecolles.fr/",
+   "extrait": "Une année de phonologie en GS... et bientôt en MS Une année de phonologie en GS Un outil incontournable dans ma classe Depuis maintenant deux ans, j’utilise Une année de phonologie GS – 200 activités testées en classe dans ma classe, et je peux dire sans...",
+   "id": "01d60fe35507cdfc",
+   "trouve_le": "2026-11-30"
   },
   {
    "titre": "Mes commandes de rentrée : un guide simple à télécharger",
@@ -10707,63 +10629,6 @@
    "trouve_le": "2026-11-29"
   },
   {
-   "titre": "Affichage de Conjugaison – Version 2026",
-   "lien": "https://maitressedelaforet.fr/affichage-de-conjugaison-version-2026/",
-   "date": "2026-04-08",
-   "categories": [
-    "Affichages",
-    "Français",
-    "Mon organisation",
-    "affichage",
-    "conjugaison"
-   ],
-   "niveaux": [],
-   "cycles": [
-    3
-   ],
-   "cycle_estime": true,
-   "matieres": [
-    "Français",
-    "Rituels et gestion de classe"
-   ],
-   "source": "Maîtresse de la forêt",
-   "site": "https://maitressedelaforet.fr/",
-   "extrait": "Il y a maintenant 10 ans, à l’époque de la fameuse école de la forêt, je démarrais en triple niveau. Trois niveaux, peu de place sur les murs et une formation qui allait transformer ma pratique de classe à tout jamais. Naissait alors le fameux affichage de conjugaison, qui a…",
-   "id": "1e6ddba7a16281af",
-   "trouve_le": "2026-11-29"
-  },
-  {
-   "titre": "Le calendrier des rituels – En vadrouille en France",
-   "lien": "https://maitressedelaforet.fr/le-calendrier-des-rituels-en-vadrouille-en-france/",
-   "date": "2026-04-08",
-   "categories": [
-    "Mes docs pédagogiques",
-    "Ressources numériques",
-    "boutique",
-    "calendrier",
-    "france",
-    "géogéraphie",
-    "numérique",
-    "projet",
-    "rituels"
-   ],
-   "niveaux": [],
-   "cycles": [
-    3
-   ],
-   "cycle_estime": true,
-   "matieres": [
-    "Rituels et gestion de classe",
-    "Fêtes et projets"
-   ],
-   "courte": true,
-   "source": "Maîtresse de la forêt",
-   "site": "https://maitressedelaforet.fr/",
-   "extrait": "Après le succès des 2 premiers calendriers des rituels, mes élèves et moi ne pouvons plus nous en passer ! Ils adorent commencer la journée toute en douceur et moi, gagner du temps dans mes préparations ! J’ai donc décidé de leur proposer une nouvelle aventure pour cette…",
-   "id": "73361eb5befe4a1f",
-   "trouve_le": "2026-11-29"
-  },
-  {
    "titre": "Faut-il avoir peur des écrans ? Mon point de vue d’enseignante",
    "lien": "https://www.lecartabledeseverine.fr/ecrans-a-usage-raisonne/?utm_source=rss&utm_medium=rss&utm_campaign=ecrans-a-usage-raisonne",
    "date": "2026-04-06",
@@ -10892,6 +10757,7 @@
     "projet",
     "rallye lecture"
    ],
+   "matiere_flux": "Arts",
    "niveaux": [
     "CE1"
    ],
@@ -10902,7 +10768,8 @@
    "matieres": [
     "Français",
     "Musique",
-    "Fêtes et projets"
+    "Fêtes et projets",
+    "Arts"
    ],
    "source": "Cenicienta",
    "site": "https://cenicienta.fr/",
@@ -10984,6 +10851,7 @@
     "projet",
     "rallye lecture"
    ],
+   "matiere_flux": "Arts",
    "niveaux": [
     "CE1"
    ],
@@ -10994,7 +10862,8 @@
    "matieres": [
     "Français",
     "Musique",
-    "Fêtes et projets"
+    "Fêtes et projets",
+    "Arts"
    ],
    "source": "Cenicienta",
    "site": "https://cenicienta.fr/",
@@ -11187,6 +11056,7 @@
     "projet",
     "rallye lecture"
    ],
+   "matiere_flux": "Arts",
    "niveaux": [
     "CE1"
    ],
@@ -11197,7 +11067,8 @@
    "matieres": [
     "Français",
     "Musique",
-    "Fêtes et projets"
+    "Fêtes et projets",
+    "Arts"
    ],
    "source": "Cenicienta",
    "site": "https://cenicienta.fr/",
@@ -11251,6 +11122,25 @@
    "trouve_le": "2026-11-29"
   },
   {
+   "titre": "Petite Salamandre : Les revues parfaites pour la classe dehors",
+   "lien": "https://maitressedzecolles.fr/2026/03/petite-salamandre-les-revues-parfaites-pour-la-classe-dehors.html",
+   "date": "2026-03-08",
+   "categories": [],
+   "niveaux": [],
+   "cycles": [
+    1
+   ],
+   "cycle_estime": true,
+   "matieres": [
+    "Autre"
+   ],
+   "source": "Mes tresses D Zécolles",
+   "site": "https://maitressedzecolles.fr/",
+   "extrait": "Les revues de la Petite Salamandre, c'est une pause pour observer, feuilleter, s’émerveiller. Et très vite, une irrésistible envie d’accélérer : sortir, chercher, explorer. Pour qui veut faire vivre la classe dehors avec ses élèves, les publications...",
+   "id": "a45939bb2c493c54",
+   "trouve_le": "2026-11-30"
+  },
+  {
    "titre": "CE1 • Littérature • Projet fantastique – Les sorcières",
    "lien": "https://cenicienta.fr/ce1-litterature-projet-fantastique-les-sorcieres/",
    "date": "2026-03-07",
@@ -11271,6 +11161,7 @@
     "sorcière",
     "soupe"
    ],
+   "matiere_flux": "Arts",
    "niveaux": [
     "CE1"
    ],
@@ -11281,38 +11172,13 @@
    "matieres": [
     "Français",
     "Musique",
-    "Fêtes et projets"
+    "Fêtes et projets",
+    "Arts"
    ],
    "source": "Cenicienta",
    "site": "https://cenicienta.fr/",
    "extrait": "Documents – Sorcières ♥ La page de garde ♥ Lecture suivie: CE1 Une soupe 100% sorcière ♥ Rallye lecture : récapitulatif visuel + suivi collectif J’utilise le site Rallye Lecture pour faire les questionnaires en ligne sur tablette en classe. ♥ Rallye copie : 8 cartes + fiche de…",
    "id": "741899f37a6f1fa3",
-   "trouve_le": "2026-11-29"
-  },
-  {
-   "titre": "Les élections municipales – 2026",
-   "lien": "https://maitressedelaforet.fr/les-elections-municipales-2026/",
-   "date": "2026-03-07",
-   "categories": [
-    "Histoire & Géographie",
-    "Mes docs pédagogiques",
-    "elections",
-    "emc",
-    "fiche"
-   ],
-   "niveaux": [],
-   "cycles": [
-    3
-   ],
-   "cycle_estime": true,
-   "matieres": [
-    "Histoire-géographie",
-    "EMC"
-   ],
-   "source": "Maîtresse de la forêt",
-   "site": "https://maitressedelaforet.fr/",
-   "extrait": "Les élections municipales sont un moment citoyen clé. C’est l’occasion pour chaque habitant de choisir ses représentants et de participer à la vie de sa ville ou de son village. Travailler ce thème avec mes élèves leur permettra de comprendre l’importance du vote et de la…",
-   "id": "8c8db2ba177d1922",
    "trouve_le": "2026-11-29"
   },
   {
@@ -11493,6 +11359,7 @@
    "matieres": [
     "Mathématiques",
     "Découvrir le monde",
+    "Arts",
     "Rituels et gestion de classe"
    ],
    "source": "L'école maternelle en Moselle (DSDEN 57)",
@@ -11593,6 +11460,45 @@
    "trouve_le": "2026-11-29"
   },
   {
+   "titre": "Les lettres manquantes du printemps : Atelier de manipulation",
+   "lien": "https://maitressedzecolles.fr/2026/02/les-lettres-manquantes-du-printemps-atelier-de-manipulation.html",
+   "date": "2026-02-28",
+   "categories": [],
+   "niveaux": [],
+   "cycles": [
+    1
+   ],
+   "cycle_estime": true,
+   "matieres": [
+    "Autre"
+   ],
+   "source": "Mes tresses D Zécolles",
+   "site": "https://maitressedzecolles.fr/",
+   "extrait": "Les lettres manquantes du printemps : Atelier de manipulation J'avais envie d'un peu de légèreté avec l'arrivée du printemps... un peu de couleurs sur mes anciennes fiches et surtout de nouvelles compétences alliées à ce jeu. Voici le jeu des lettres...",
+   "id": "15ec5dff237747ac",
+   "trouve_le": "2026-11-30"
+  },
+  {
+   "titre": "Chasse aux oeufs de Pâques : les \"Math'oeufs\"",
+   "lien": "https://maitressedzecolles.fr/2026/04/chasse-aux-oeufs-de-paques-les-math-oeufs.html",
+   "date": "2026-02-27",
+   "categories": [],
+   "niveaux": [],
+   "cycles": [
+    1
+   ],
+   "cycle_estime": true,
+   "matieres": [
+    "Mathématiques",
+    "Fêtes et projets"
+   ],
+   "source": "Mes tresses D Zécolles",
+   "site": "https://maitressedzecolles.fr/",
+   "extrait": "Chasse aux oeufs dans la nature (classe dehors) Aujourd'hui, je vous publie une chasse aux œufs en lien avec les compétences mathématiques à acquérir. Une chasse aux œufs des correspondances de l'écriture chiffrée et la quantité de poussins. J'ai également...",
+   "id": "391dd0c951fe9e04",
+   "trouve_le": "2026-11-30"
+  },
+  {
    "titre": "Dessin – Mytik’s enrichit son vocabulaire !",
    "lien": "https://www.mysticlolly.fr/dessin-mytiks-enrichit-son-vocabulaire/",
    "date": "2026-02-26",
@@ -11669,6 +11575,25 @@
    "extrait": "Pourquoi et comment j’ai choisi de travailler la lecture en ateliers Il y a quelques années encore, je sortais souvent de mes séances de lecture avec un sentiment diffus d’inachevé. Nous avions lu, échangé, répondu à des questions, parfois rempli une fiche. Pourtant, quelque…",
    "id": "f3dbf53cfd69ba1e",
    "trouve_le": "2026-11-29"
+  },
+  {
+   "titre": "Mes projets éditoriaux chez Nathan : Petits détectives et Imagier classe dehors",
+   "lien": "https://maitressedzecolles.fr/2026/02/mes-projets-editoriaux-chez-nathan-petits-detectives-et-imagier-classe-dehors.html",
+   "date": "2026-02-25",
+   "categories": [],
+   "niveaux": [],
+   "cycles": [
+    1
+   ],
+   "cycle_estime": true,
+   "matieres": [
+    "Fêtes et projets"
+   ],
+   "source": "Mes tresses D Zécolles",
+   "site": "https://maitressedzecolles.fr/",
+   "extrait": "Mes projets éditoriaux chez Nathan : Petits détectives et Imagier classe dehors Je vous présente aujourd'hui mes 3 projets éditoriaux chez Nathan. Ces 2 dernières années, j’ai eu la chance de collaborer avec Nathan autour de trois projets éditoriaux qui...",
+   "id": "6e4ea88fca7c064a",
+   "trouve_le": "2026-11-30"
   },
   {
    "titre": "Sciences à vivre : mon indispensable pour enseigner les sciences en maternelle",
@@ -11960,62 +11885,6 @@
    "trouve_le": "2026-11-29"
   },
   {
-   "titre": "Mission ISS avec Sophie Adenot",
-   "lien": "https://maitressedelaforet.fr/mission-iss-avec-sophie-adenot/",
-   "date": "2026-02-16",
-   "categories": [
-    "Lecture",
-    "Mes docs pédagogiques",
-    "Sciences",
-    "ecriture",
-    "emc",
-    "mission spatiale",
-    "projet"
-   ],
-   "niveaux": [],
-   "cycles": [
-    3
-   ],
-   "cycle_estime": true,
-   "matieres": [
-    "Français",
-    "Sciences",
-    "EMC",
-    "Fêtes et projets"
-   ],
-   "source": "Maîtresse de la forêt",
-   "site": "https://maitressedelaforet.fr/",
-   "extrait": "La semaine dernière, j’ai été particulièrement émue en découvrant le parcours de Sophie Adenot et en regardant les images du décollage de la capsule Crew dragon vers la Station spatiale internationale. Sa détermination est une source d’inspiration incroyable et j’ai…",
-   "id": "4cb1ebe3a829512a",
-   "trouve_le": "2026-11-29"
-  },
-  {
-   "titre": "Le calendrier des rituels – les animaux en péril",
-   "lien": "https://maitressedelaforet.fr/le-calendrier-des-rituels-les-animaux-en-peril/",
-   "date": "2026-02-15",
-   "categories": [
-    "Mes docs pédagogiques",
-    "Ressources numériques",
-    "calendrier",
-    "rituel numérique"
-   ],
-   "niveaux": [],
-   "cycles": [
-    3
-   ],
-   "cycle_estime": true,
-   "matieres": [
-    "Sciences",
-    "Rituels et gestion de classe"
-   ],
-   "courte": true,
-   "source": "Maîtresse de la forêt",
-   "site": "https://maitressedelaforet.fr/",
-   "extrait": "Après 7 semaines d’utilisation du premier calendrier des rituels, mes élèves et moi avons été conquis par cette petite activité de mise en route ! De quoi commencer la journée toute en douceur et gagner du temps dans mes préparations ! J’ai donc décidé de leur proposer une…",
-   "id": "40103d79fa4d1493",
-   "trouve_le": "2026-11-29"
-  },
-  {
    "titre": "Des fiches d’exercices sur les fractions en CE2",
    "lien": "https://taniere-de-kyban.fr/2026/des-fiches-dexercices-sur-les-fractions-en-ce2",
    "date": "2026-02-14",
@@ -12038,35 +11907,6 @@
    "site": "https://taniere-de-kyban.fr/",
    "extrait": "Comme pour le CM1, je manque de temps pour détailler ma démarche. N’empêche qu’avec les changements de programmes de 2025, je sais qu’il peut être difficile de trouver des documents d’entrainement pour le cycle 2 sur le thème des fractions. J’ai donc décidé de partager avec vous…",
    "id": "4cbb4277a7087216",
-   "trouve_le": "2026-11-29"
-  },
-  {
-   "titre": "En route pour la dictée – Femmes & Hommes d’exception CM",
-   "lien": "https://maitressedelaforet.fr/en-route-pour-la-dictee-cm/",
-   "date": "2026-02-12",
-   "categories": [
-    "Français",
-    "Mes docs pédagogiques",
-    "dictée",
-    "organisation"
-   ],
-   "niveaux": [
-    "CM1",
-    "CM2"
-   ],
-   "cycles": [
-    3
-   ],
-   "cycle_estime": false,
-   "matieres": [
-    "Français",
-    "Rituels et gestion de classe"
-   ],
-   "courte": true,
-   "source": "Maîtresse de la forêt",
-   "site": "https://maitressedelaforet.fr/",
-   "extrait": "En préparant ma future année scolaire, j’ai pris le temps de découvrir de nouvelles ressources pour enrichir mon fonctionnement en classe multiniveaux. C’est à ce moment-là que je suis tombée sur la méthode « En route pour la dictée ! CM – Femmes et hommes d’exception », publiée…",
-   "id": "fae78bfb06fad760",
    "trouve_le": "2026-11-29"
   },
   {
@@ -12248,6 +12088,7 @@
     "Découvrir le monde",
     "Le corps et les cinq sens"
    ],
+   "matiere_flux": "Arts",
    "niveaux": [
     "GS"
    ],
@@ -12399,6 +12240,25 @@
    "extrait": "Afin de compléter au mieux le carnet de suivi de mes élèves de GS, pour le semestre 1, j’évaluerai les compétences travaillées durant ce premier semestre grâce à mes deux manuels que voici : *« Les…",
    "id": "60bc4207faab30c7",
    "trouve_le": "2026-11-29"
+  },
+  {
+   "titre": "Méthode Plouf : Ductus des chiffres grâce aux ZOOGOTOS !",
+   "lien": "https://maitressedzecolles.fr/2026/01/methode-plouf-ductus-des-chiffres-grace-aux-zoogotos.html",
+   "date": "2026-01-09",
+   "categories": [],
+   "niveaux": [],
+   "cycles": [
+    1
+   ],
+   "cycle_estime": true,
+   "matieres": [
+    "Français"
+   ],
+   "source": "Mes tresses D Zécolles",
+   "site": "https://maitressedzecolles.fr/",
+   "extrait": "Apprendre à écrire les chiffres avec plaisir grâce à la méthode Plouf des Zoogotos Une image support, claire et parlante Chaque chiffre est représenté sous la forme d’un parcours visuel, matérialisé par une ligne directionnelle. Les Zoogotos accompagnent...",
+   "id": "08b36be1cb2c194b",
+   "trouve_le": "2026-11-30"
   },
   {
    "titre": "De Clovis à Charlemagne",
@@ -12637,6 +12497,31 @@
    "trouve_le": "2026-11-29"
   },
   {
+   "titre": "Fichier poinçonnage La galette des rois",
+   "lien": "https://maitressedzecolles.fr/2025/12/fichier-poinconnage-la-galette-des-rois.html",
+   "date": "2025-12-29",
+   "categories": [],
+   "niveaux": [
+    "PS",
+    "MS",
+    "GS"
+   ],
+   "cycles": [
+    1
+   ],
+   "cycle_estime": false,
+   "matieres": [
+    "Histoire-géographie",
+    "Fêtes et projets",
+    "Découvrir le monde"
+   ],
+   "source": "Mes tresses D Zécolles",
+   "site": "https://maitressedzecolles.fr/",
+   "extrait": "✨ L’activité de poinçonnage en maternelle : spécial Galette des Rois 👑🥧 L’activité de poinçonnage est un incontournable en maternelle. Simple à mettre en place, très appréciée des enfants, elle permet de développer de nombreuses compétences essentielles...",
+   "id": "c0a9bdae4f39023d",
+   "trouve_le": "2026-11-30"
+  },
+  {
    "titre": "Chanter en anglais (en classe Émile)",
    "lien": "https://www.charivarialecole.fr/archives/15283?utm_source=rss&utm_medium=rss&utm_campaign=chanter-en-anglais-en-classe-emile",
    "date": "2025-12-28",
@@ -12664,36 +12549,6 @@
    "site": "https://www.charivarialecole.fr/",
    "extrait": "Voici plusieurs années que je fais chanter mes CM1-CM2 en anglais. Cette année, je le fais dans une cadre plus formel de classe Emile. On trouve des ressources partagées par des profs de musique sur le Net. De mon côté, je ne suis ni prof de musique ni prof d’anglais",
    "id": "39c9ef24c263e906",
-   "trouve_le": "2026-11-29"
-  },
-  {
-   "titre": "Boule disco & chapeau festif 2026",
-   "lien": "https://maitressedelaforet.fr/boule-disco-chapeau-festif-2026/",
-   "date": "2025-12-28",
-   "categories": [
-    "Français",
-    "Jeux & Projets",
-    "Mes projets",
-    "bricolage",
-    "nouvelle année",
-    "production ecrit",
-    "projet",
-    "résolutions"
-   ],
-   "niveaux": [],
-   "cycles": [
-    3
-   ],
-   "cycle_estime": true,
-   "matieres": [
-    "Français",
-    "Fêtes et projets"
-   ],
-   "courte": true,
-   "source": "Maîtresse de la forêt",
-   "site": "https://maitressedelaforet.fr/",
-   "extrait": "La nouvelle année est toujours un moment particulier en classe : on se retrouve après les vacances, on fait le bilan, on se projette… et on a souvent envie de marquer le coup avec une activité à la fois créative et motivante ! Cette année, je vous propose une nouvelle activité…",
-   "id": "bb6b4404d5e0b3e2",
    "trouve_le": "2026-11-29"
   },
   {
@@ -12742,65 +12597,6 @@
    "site": "https://unprofdzecoles.com/",
    "extrait": "Je vous partage dans cet article, 4 rallyes copie sur le thème de la mythologie. Il y a la mythologie celte, la mythologie égyptienne, la mythologie japonaise et la mythologie nordique. Les rallyes sont accompagnés de fiches de suivi. Bonne lecture",
    "id": "06eb9d48a5d4d8ac",
-   "trouve_le": "2026-11-29"
-  },
-  {
-   "titre": "Le calendrier des rituels – Les sports d’hiver",
-   "lien": "https://maitressedelaforet.fr/le-calendrier-des-rituels-les-sports-dhiver/",
-   "date": "2025-12-21",
-   "categories": [
-    "Mes docs pédagogiques",
-    "Ressources numériques",
-    "boutique",
-    "calendrier numérique",
-    "rituels",
-    "routine"
-   ],
-   "niveaux": [
-    "CE2",
-    "CM1",
-    "CM2"
-   ],
-   "cycles": [
-    2,
-    3
-   ],
-   "cycle_estime": false,
-   "matieres": [
-    "EPS",
-    "Rituels et gestion de classe"
-   ],
-   "courte": true,
-   "source": "Maîtresse de la forêt",
-   "site": "https://maitressedelaforet.fr/",
-   "extrait": "En classe, je suis de plus en plus convaincue d’une chose : les rituels font toute la différence.C’est dans cet esprit que j’ai créé une nouvelle ressource pédagogique destinée aux élèves de CE2, CM1 et CM2 : un calendrier interactif, clé en main, à utiliser durant 7 semaines…",
-   "id": "8a3c794eac3a78a2",
-   "trouve_le": "2026-11-29"
-  },
-  {
-   "titre": "Le bocal à résolutions – version 2026",
-   "lien": "https://maitressedelaforet.fr/le-bocal-a-resolutions-2026/",
-   "date": "2025-12-20",
-   "categories": [
-    "Français",
-    "Mes docs pédagogiques",
-    "nouvelle année",
-    "production ecrite",
-    "projet"
-   ],
-   "niveaux": [],
-   "cycles": [
-    3
-   ],
-   "cycle_estime": true,
-   "matieres": [
-    "Français",
-    "Fêtes et projets"
-   ],
-   "source": "Maîtresse de la forêt",
-   "site": "https://maitressedelaforet.fr/",
-   "extrait": "Coucou 2025 2026 ! Je commence cette article en vous souhaitant à tous de belles fêtes de fin d’année et une belle année 2025 2026 à venir ! À la rentrée, je proposerai cette année à mes élèves une petite production écrite autour du bocal à résolutions ! L’objectif est (ou peut…",
-   "id": "3d99ac45b9268136",
    "trouve_le": "2026-11-29"
   },
   {
@@ -12949,34 +12745,6 @@
    "site": "https://www.laclassedesophie.fr/",
    "extrait": "Petits rappels… On commence par une petite révision des terminaisons du futur avec cette vidéo Canopé : Et si besoin la carte mentale distribuée en classe se trouve sur le Padlet. Des jeux pour apprendre Ici tu peux vérifier tes connaissances en jouant. Avec le jeu Identifier…",
    "id": "224795ed86201405",
-   "trouve_le": "2026-11-29"
-  },
-  {
-   "titre": "L’étoile de Noël",
-   "lien": "https://maitressedelaforet.fr/letoile-de-noel/",
-   "date": "2025-12-13",
-   "categories": [
-    "Bricolages de classe & DIY",
-    "Mes docs pédagogiques",
-    "bricolage",
-    "diy",
-    "géométrie",
-    "noel",
-    "projet"
-   ],
-   "niveaux": [],
-   "cycles": [
-    3
-   ],
-   "cycle_estime": true,
-   "matieres": [
-    "Mathématiques",
-    "Fêtes et projets"
-   ],
-   "source": "Maîtresse de la forêt",
-   "site": "https://maitressedelaforet.fr/",
-   "extrait": "À l’approche de Noël, j’aime proposer à mes élèves une activité qui mêle créativité, calme et plaisir de faire soi-même. Cette année, je leur ai préparé une étoile de Noël en papier, simple à réaliser qui est parfaite pour décorer notre classe. Le fichier contient 3 patrons…",
-   "id": "5e812fca8ce655c8",
    "trouve_le": "2026-11-29"
   },
   {
@@ -13187,6 +12955,7 @@
     "maternelle",
     "Noël"
    ],
+   "matiere_flux": "Arts",
    "niveaux": [
     "GS"
    ],
@@ -13195,6 +12964,7 @@
    ],
    "cycle_estime": false,
    "matieres": [
+    "Arts",
     "Fêtes et projets"
    ],
    "source": "Le cartable de Séverine",
@@ -13316,34 +13086,6 @@
    "trouve_le": "2026-11-29"
   },
   {
-   "titre": "Cahier journal personnalisable",
-   "lien": "https://maitressedelaforet.fr/cahier-journal-personnalisable/",
-   "date": "2025-11-26",
-   "categories": [
-    "Mes outils",
-    "Teacher planner & Cahier journal",
-    "cahier journal",
-    "outils",
-    "planification",
-    "planner",
-    "prof"
-   ],
-   "niveaux": [],
-   "cycles": [
-    3
-   ],
-   "cycle_estime": true,
-   "matieres": [
-    "Rituels et gestion de classe"
-   ],
-   "republie": true,
-   "source": "Maîtresse de la forêt",
-   "site": "https://maitressedelaforet.fr/",
-   "extrait": "Je vous partage la trame de mon cahier journal gratuite et modifiable. Cette année, j’avais vraiment besoin d’alléger ma charge mentale. Entre les séances à préparer, les réunions, les projets… je me retrouvais souvent à refaire la même mise en page, encore et encore, pour mon…",
-   "id": "86ad3abe37053d9e",
-   "trouve_le": "2026-11-29"
-  },
-  {
    "titre": "Les stéréotypes de genre en littérature jeunesse",
    "lien": "https://taniere-de-kyban.fr/2025/les-stereotypes-de-genre-en-litterature-jeunesse",
    "date": "2025-11-22",
@@ -13459,6 +13201,25 @@
    "extrait": "Voici le petit frère du dossier CM. Il permet de lier la lecture et la production écrite avec notamment le DRAS. Il comprend les mêmes stratégies que le dossier CM mais il s’adresse cette fois aux CE1/CE2. Mon fonctionnement DECLIC/DRAS Lecture, production…",
    "id": "87e66ec518d8aae6",
    "trouve_le": "2026-11-29"
+  },
+  {
+   "titre": "Les contes : cartes à pinces à plusieurs niveaux de difficulté",
+   "lien": "https://maitressedzecolles.fr/2025/11/les-contes-cartes-a-pinces-a-plusieurs-niveaux-de-difficulte.html",
+   "date": "2025-11-16",
+   "categories": [],
+   "niveaux": [],
+   "cycles": [
+    1
+   ],
+   "cycle_estime": true,
+   "matieres": [
+    "Français"
+   ],
+   "source": "Mes tresses D Zécolles",
+   "site": "https://maitressedzecolles.fr/",
+   "extrait": "Aujourd'hui, avec Julie, nous vous présentons nos cartes à pinces sur les contes. Bien entendu, les cartes à pinces sont en lien avec les nouveaux programmes puisqu'ils mêlent différents objets à compter. A vos plastifieuses ! - MZD - Carte dénombrement...",
+   "id": "70fcea6087418f34",
+   "trouve_le": "2026-11-30"
   },
   {
    "titre": "Jeu « Qui est-ce » GS",
@@ -13660,6 +13421,27 @@
    "trouve_le": "2026-11-29"
   },
   {
+   "titre": "Fichier poinçonnage : Hansel et Gretel",
+   "lien": "https://maitressedzecolles.fr/2025/11/fichier-poinconnage-hansel-et-gretel.html",
+   "date": "2025-11-02",
+   "categories": [],
+   "niveaux": [
+    "CP"
+   ],
+   "cycles": [
+    2
+   ],
+   "cycle_estime": false,
+   "matieres": [
+    "Autre"
+   ],
+   "source": "Mes tresses D Zécolles",
+   "site": "https://maitressedzecolles.fr/",
+   "extrait": "Fichier poinçonnage : Hansel et Gretel Voici quelques années maintenant que je propose du poinçonnages à mes élèves, atelier que moi-même je faisais à l'école. Je me souviens d'une banderole faite en CP sur le temps du midi avec ma maitresse. Quoi de...",
+   "id": "4d1ad19608a29176",
+   "trouve_le": "2026-11-30"
+  },
+  {
    "titre": "Calendrier de l’Avent du calcul",
    "lien": "https://www.charivarialecole.fr/archives/12897?utm_source=rss&utm_medium=rss&utm_campaign=calendrier-de-lavent-du-calcul",
    "date": "2025-11-02",
@@ -13777,6 +13559,7 @@
     "poésie",
     "poésies"
    ],
+   "matiere_flux": "Arts",
    "niveaux": [
     "CP",
     "CE1",
@@ -13791,11 +13574,12 @@
    "cycle_estime": false,
    "matieres": [
     "Français",
-    "Fêtes et projets"
+    "Fêtes et projets",
+    "Arts"
    ],
    "source": "Charivari à l'école",
    "site": "https://www.charivarialecole.fr/",
-   "extrait": "Voici une sélection de mes poèmes préférés pour l’école élémentaire, du CE1 au CM2, pour l’hiver et Noël. Dans ce recueil, vous trouverez, pour chaque texte, un lien vers son enregistrement audio (QR code et URL). L’écoute de l’audio aidera certains élèves à mémoriser, mais…",
+   "extrait": "Voici une sélection de mes poèmes préférés pour l’école élémentaire, du CE1 au CM2, pour l’hiver et Noël. Dans ce recueil, vous trouverez, pour chaque texte, un lien vers son enregistrement audio (QR code et …",
    "id": "8deacd9bcd5e6cc7",
    "trouve_le": "2026-11-29"
   },
@@ -14098,36 +13882,6 @@
    "trouve_le": "2026-11-29"
   },
   {
-   "titre": "Calendrier d’avant vacances 2025",
-   "lien": "https://maitressedelaforet.fr/calendrier-davant-vacances-2025/",
-   "date": "2025-10-21",
-   "categories": [
-    "Jeux & Projets",
-    "Mes projets",
-    "avant vacances",
-    "boutique",
-    "calendrier",
-    "noël",
-    "projet",
-    "rituel"
-   ],
-   "niveaux": [],
-   "cycles": [
-    3
-   ],
-   "cycle_estime": true,
-   "matieres": [
-    "Rituels et gestion de classe",
-    "Fêtes et projets"
-   ],
-   "courte": true,
-   "source": "Maîtresse de la forêt",
-   "site": "https://maitressedelaforet.fr/",
-   "extrait": "Chaque année, quand décembre pointe le bout de son nez, on sent quelque chose changer dans la classe. Les yeux brillent un peu plus, l’attention papillonne, et l’énergie devient… disons, un peu différente. C’est une période que j’adore, mais qui peut aussi être un vrai défi à…",
-   "id": "5ebe756bca8b8eeb",
-   "trouve_le": "2026-11-29"
-  },
-  {
    "titre": "Corneille apprendre à lire en s’amusant 3 à 8 ans",
    "lien": "https://www.lecartabledeseverine.fr/corneille-apprendre-a-lire-en-samusant-3-a-8-ans/?utm_source=rss&utm_medium=rss&utm_campaign=corneille-apprendre-a-lire-en-samusant-3-a-8-ans",
    "date": "2025-10-20",
@@ -14273,36 +14027,6 @@
    "site": "https://www.fichesdeprep.fr/",
    "extrait": "Afin de fédérer la classe j'essaye un maximum de proposer des activités individuelles différenciées à partir d'une même activité menée collectivement. La participation aux manipulations de Chaque jour compte est relativement facile à mettre en place en répartissant les tâches…",
    "id": "8b07e770f1d8f81b",
-   "trouve_le": "2026-11-29"
-  },
-  {
-   "titre": "Infolettre de notre classe",
-   "lien": "https://maitressedelaforet.fr/infolettre-de-notre-classe/",
-   "date": "2025-10-15",
-   "categories": [
-    "Français",
-    "Jeux & Projets",
-    "Mes docs pédagogiques",
-    "Mes projets",
-    "bilan",
-    "fiche",
-    "infolettre",
-    "vacances"
-   ],
-   "niveaux": [],
-   "cycles": [
-    3
-   ],
-   "cycle_estime": true,
-   "matieres": [
-    "Français",
-    "Fêtes et projets"
-   ],
-   "courte": true,
-   "source": "Maîtresse de la forêt",
-   "site": "https://maitressedelaforet.fr/",
-   "extrait": "A la veille des vacances, j’ai décidé d’instaurer un nouveau petit rituel dans ma classe : l’infolettre de notre classe. En fin de période, nous remplirons ensemble la fiche bilan qui résume nos projets, nos réussites, nos lectures.. Elle sera collée dans le cahier du jour et…",
-   "id": "792b527937afb211",
    "trouve_le": "2026-11-29"
   },
   {
@@ -14456,6 +14180,7 @@
     "Arts plastiques",
     "Les quatre éléments en maternelle : eau, terre, feu et air"
    ],
+   "matiere_flux": "Arts",
    "niveaux": [
     "MS"
    ],
@@ -14962,33 +14687,6 @@
    "id": "02e9b7e6d30bc565",
    "trouve_le": "2026-11-29",
    "courte": true
-  },
-  {
-   "titre": "Mes petits billets Bilan",
-   "lien": "https://maitressedelaforet.fr/mes-petits-billet-bilan/",
-   "date": "2025-09-14",
-   "categories": [
-    "Évaluations",
-    "Gestion des élèves",
-    "Mon organisation",
-    "bilan",
-    "billet",
-    "comportement",
-    "tenue du cahier"
-   ],
-   "niveaux": [],
-   "cycles": [
-    3
-   ],
-   "cycle_estime": true,
-   "matieres": [
-    "Rituels et gestion de classe"
-   ],
-   "source": "Maîtresse de la forêt",
-   "site": "https://maitressedelaforet.fr/",
-   "extrait": "Vous avez été nombreux à réagir à l’apparition de mes petits billets bilan sur Instagram ! Les voici donc en téléchargement libre en 2 versions (version étoile et version couleur). Le principe Tous les 15 jours, le cahier du jour part à la maison pour que les familles puissent…",
-   "id": "7bee7c10d0a68013",
-   "trouve_le": "2026-11-29"
   },
   {
    "titre": "Albums de jeunesse pour travailler autour de l’égalité filles-garçons",
@@ -15720,6 +15418,7 @@
    "matieres": [
     "Français",
     "Histoire-géographie",
+    "Arts",
     "Découvrir le monde"
    ],
    "courte": true,
@@ -15764,34 +15463,6 @@
    "site": "https://lalaaimesaclasse.fr/",
    "extrait": "Petite récap qui sera enrichie au fur et à mesure du projet MAISON qui sera réalisé sur l’année 2025-26. Le projet rayonne sur plusieurs disciplines : lecture/littérature, production écrite, vocabulaire, dictées HDA, sciences, arts plastiques, poésies/chant et c’est le carnet…",
    "id": "16b80f6333c823c0",
-   "trouve_le": "2026-11-29"
-  },
-  {
-   "titre": "Activité de rentrée : mon portrait",
-   "lien": "https://maitressedelaforet.fr/activite-de-rentree-mon-portrait/",
-   "date": "2025-08-19",
-   "categories": [
-    "Jeux & Projets",
-    "La rentrée des classes",
-    "activité de rentrée",
-    "présentation",
-    "projet",
-    "rentrée"
-   ],
-   "niveaux": [],
-   "cycles": [
-    3
-   ],
-   "cycle_estime": true,
-   "matieres": [
-    "Rituels et gestion de classe",
-    "Fêtes et projets"
-   ],
-   "courte": true,
-   "source": "Maîtresse de la forêt",
-   "site": "https://maitressedelaforet.fr/",
-   "extrait": "Pour cette rentrée, j’avais envie d’une activité toute simple, qui permette à chacun de se présenter et de démarrer l’année en douceur. En flânant sur Instagram, j’ai découvert la professeure américaine @thatteacherspark qui proposait une jolie idée… et je n’ai pas résisté à…",
-   "id": "55ca22182613e173",
    "trouve_le": "2026-11-29"
   },
   {
@@ -16150,35 +15821,6 @@
    "trouve_le": "2026-11-29"
   },
   {
-   "titre": "I love English & Co – Traces écrites interactives et flashcards – Niveau CM1 & CM2",
-   "lien": "https://laclassedemallory.net/2025/08/07/i-love-english-co-traces-ecrites-interactives-et-flashcards-niveau-cm1/",
-   "date": "2025-08-07",
-   "categories": [
-    "anglais",
-    "bons plans et découvertes",
-    "cycle 3",
-    "I love english",
-    "ilesn",
-    "méthode d'anglais"
-   ],
-   "niveaux": [
-    "CM1",
-    "CM2"
-   ],
-   "cycles": [
-    3
-   ],
-   "cycle_estime": false,
-   "matieres": [
-    "Langues vivantes"
-   ],
-   "source": "La classe de Mallory",
-   "site": "https://laclassedemallory.net/",
-   "extrait": "La méthode I love english version numérique autrefois disponible dans les BRNE et qui avait disparu est de nouveau disponible ! Il y a quelques années, j’utilisais en classe avec beaucoup de plaisir, la méthode « I love english school numérique (ILESN) » qui était disponible via…",
-   "id": "d77dc269e6cf302f",
-   "trouve_le": "2026-11-29"
-  },
-  {
    "titre": "Les régularités orthographiques au secours des élèves",
    "lien": "https://maitresseuh.fr/les-regularites-orthographiques-au-secours-des-eleves/?utm_source=rss&utm_medium=rss&utm_campaign=les-regularites-orthographiques-au-secours-des-eleves",
    "date": "2025-08-07",
@@ -16210,6 +15852,35 @@
    "site": "https://maitresseuh.fr/",
    "extrait": "Certains élèves ne parviennent pas à mémoriser l’orthographe des mots… et il faut bien admettre que mémoriser l’orthographe de l’intégralité des mots de la langue française ça a de quoi en décourager plus d’un. Mais avec les régularités orthographiques, tout devient plus simple…",
    "id": "feaaff2d4c84332c",
+   "trouve_le": "2026-11-30"
+  },
+  {
+   "titre": "I love English & Co – Traces écrites interactives et flashcards – Niveau CM1 & CM2",
+   "lien": "https://laclassedemallory.net/2025/08/07/i-love-english-co-traces-ecrites-interactives-et-flashcards-niveau-cm1/",
+   "date": "2025-08-07",
+   "categories": [
+    "anglais",
+    "bons plans et découvertes",
+    "cycle 3",
+    "I love english",
+    "ilesn",
+    "méthode d'anglais"
+   ],
+   "niveaux": [
+    "CM1",
+    "CM2"
+   ],
+   "cycles": [
+    3
+   ],
+   "cycle_estime": false,
+   "matieres": [
+    "Langues vivantes"
+   ],
+   "source": "La classe de Mallory",
+   "site": "https://laclassedemallory.net/",
+   "extrait": "La méthode I love english version numérique autrefois disponible dans les BRNE et qui avait disparu est de nouveau disponible ! Il y a quelques années, j’utilisais en classe avec beaucoup de plaisir, la méthode « I love english school numérique (ILESN) » qui était disponible via…",
+   "id": "d77dc269e6cf302f",
    "trouve_le": "2026-11-29"
   },
   {
@@ -16259,58 +15930,6 @@
    "site": "https://laclassedemallory.net/",
    "extrait": "Je partage avec vous dans cet article un fichier de 97 pages contenant 32 semaines d’un rituel en vocabulaire que je vais mettre en place cette année et dont je vais vous expliquer le fonctionnement ci-dessous. Ce fichier comprend des exercices autour du vocabulaire et plus…",
    "id": "024591ae6a1fd6e2",
-   "trouve_le": "2026-11-29"
-  },
-  {
-   "titre": "Le programme du jour",
-   "lien": "https://maitressedelaforet.fr/le-programme-du-jour/",
-   "date": "2025-07-31",
-   "categories": [
-    "Affichages",
-    "Mon organisation",
-    "affichage",
-    "etiquette",
-    "programme"
-   ],
-   "niveaux": [],
-   "cycles": [
-    3
-   ],
-   "cycle_estime": true,
-   "matieres": [
-    "Rituels et gestion de classe"
-   ],
-   "source": "Maîtresse de la forêt",
-   "site": "https://maitressedelaforet.fr/",
-   "extrait": "Depuis des années, j’utilise en classe un système d’étiquettes illustrées pour présenter le programme quotidien. Je vous partage aujourd’hui mes supports, enrichis de nouvelles étiquettes pour l’année 2025/2026. Chaque matin, j’installe le programme de la journée et je le…",
-   "id": "1d3d5e71a795b3ae",
-   "trouve_le": "2026-11-29"
-  },
-  {
-   "titre": "Marques-pages aide mémoire",
-   "lien": "https://maitressedelaforet.fr/marques-pages-aide-memoire/",
-   "date": "2025-07-31",
-   "categories": [
-    "Autonomie",
-    "Mon organisation",
-    "Non classé",
-    "Supports des élèves",
-    "autonomie",
-    "marque-page",
-    "outil des élèves"
-   ],
-   "niveaux": [],
-   "cycles": [
-    3
-   ],
-   "cycle_estime": true,
-   "matieres": [
-    "Rituels et gestion de classe"
-   ],
-   "source": "Maîtresse de la forêt",
-   "site": "https://maitressedelaforet.fr/",
-   "extrait": "Aujourd’hui, je vous propose deux marque-pages à glisser dans les outils du quotidien de la classe. Deux petits supports simples, pratiques, et visuels… à imprimer, personnaliser, et surtout à utiliser sans modération ! Le marque-page mémo cahier du jour Voici un premier petit…",
-   "id": "c8fe2d63b7782ee7",
    "trouve_le": "2026-11-29"
   },
   {
@@ -16698,6 +16317,7 @@
     "CPS",
     "estime de soi"
    ],
+   "matiere_flux": "Arts",
    "niveaux": [
     "PS",
     "MS",
@@ -16972,7 +16592,8 @@
    "cycle_estime": false,
    "matieres": [
     "Français",
-    "Histoire-géographie"
+    "Histoire-géographie",
+    "Arts"
    ],
    "courte": true,
    "source": "Melimelune",
@@ -17234,33 +16855,6 @@
    "trouve_le": "2026-11-29"
   },
   {
-   "titre": "Production écrite : la boîte spatio-temporelle",
-   "lien": "https://maitressedelaforet.fr/production-ecrite-la-boite-spatio-temporelle/",
-   "date": "2025-06-30",
-   "categories": [
-    "Français",
-    "Jeux & Projets",
-    "La rentrée des classes",
-    "Mes docs pédagogiques"
-   ],
-   "niveaux": [],
-   "cycles": [
-    3
-   ],
-   "cycle_estime": true,
-   "matieres": [
-    "Français",
-    "Rituels et gestion de classe",
-    "Fêtes et projets"
-   ],
-   "courte": true,
-   "source": "Maîtresse de la forêt",
-   "site": "https://maitressedelaforet.fr/",
-   "extrait": "Ecrire une lettre à son soi du futur et construire une boite spatio-temporelle, c’est l’activité de rentrée que je propose chaque année à mes élèves ! Le principe paraît simple: s’écrire une lettre à son soi « du futur », se donner des objectifs, des souhaits pour son année…",
-   "id": "0c561cb63103f6df",
-   "trouve_le": "2026-11-29"
-  },
-  {
    "titre": "Emploi du temps grande section 2025/2026",
    "lien": "https://www.lecartabledeseverine.fr/emploi-du-temps-grande-section/?utm_source=rss&utm_medium=rss&utm_campaign=emploi-du-temps-grande-section",
    "date": "2025-06-29",
@@ -17436,6 +17030,7 @@
     "Activités artistiques",
     "Arts plastiques"
    ],
+   "matiere_flux": "Arts",
    "niveaux": [
     "GS"
    ],
@@ -17801,30 +17396,6 @@
    "site": "https://www.lecartabledeseverine.fr/",
    "extrait": "Voici l’organisation que je prévois pour la prochaine rentrée : *Pour ranger mes fiches exercices photocopiables de mes 2 ouvrages parus sur Amazon « Les apprentis lecteurs : je lis, j’écris, j’entends GS » et « Les p’tits…",
    "id": "d8e3aff14d7d4de4",
-   "trouve_le": "2026-11-29"
-  },
-  {
-   "titre": "Pages de garde 2025-2026",
-   "lien": "https://maitressedelaforet.fr/pages-de-garde-2025-2026/",
-   "date": "2025-06-08",
-   "categories": [
-    "Mon organisation",
-    "Supports des élèves",
-    "page de gardes",
-    "rentrée"
-   ],
-   "niveaux": [],
-   "cycles": [
-    3
-   ],
-   "cycle_estime": true,
-   "matieres": [
-    "Rituels et gestion de classe"
-   ],
-   "source": "Maîtresse de la forêt",
-   "site": "https://maitressedelaforet.fr/",
-   "extrait": "On ne change pas une équipe qui gagne… A défaut de verrouiller mes LSU en cette fin d’année, j’ai déjà la tête dans les préparations de l’année prochaine. Et qui dit préparation, dit petite bidouille.. Mon petit plaisir coupable … Voici donc, comme chaque année, les pages de…",
-   "id": "cb1a7f45b0d42a64",
    "trouve_le": "2026-11-29"
   },
   {
@@ -19644,6 +19215,7 @@
     "poèmes",
     "poésie"
    ],
+   "matiere_flux": "Arts",
    "niveaux": [
     "CP",
     "CE1",
@@ -19657,11 +19229,12 @@
    ],
    "cycle_estime": false,
    "matieres": [
-    "Français"
+    "Français",
+    "Arts"
    ],
    "source": "Charivari à l'école",
    "site": "https://www.charivarialecole.fr/",
-   "extrait": "Voici une sélection de mes poèmes préférés pour le printemps, la fête des mères et l’été. Dans ce recueil, vous trouverez, pour chaque texte, un lien vers son enregistrement audio (QR code et URL). L’écoute de l’audio aidera certains élèves à mémoriser, mais également à ralentir…",
+   "extrait": "Voici une sélection de mes poèmes préférés pour le printemps, la fête des mères et l’été. Dans ce recueil, vous trouverez, pour chaque texte, un lien vers son enregistrement audio (QR code et URL). L’écoute …",
    "id": "ce64e03741080ffd",
    "trouve_le": "2026-11-29"
   },
@@ -19881,31 +19454,6 @@
    "trouve_le": "2026-11-29"
   },
   {
-   "titre": "Gestion des comportements",
-   "lien": "https://maitressedelaforet.fr/gestion-des-comportements/",
-   "date": "2025-01-12",
-   "categories": [
-    "Gestion des élèves",
-    "Mon organisation",
-    "comportement",
-    "sanction",
-    "suivi"
-   ],
-   "niveaux": [],
-   "cycles": [
-    3
-   ],
-   "cycle_estime": true,
-   "matieres": [
-    "Rituels et gestion de classe"
-   ],
-   "source": "Maîtresse de la forêt",
-   "site": "https://maitressedelaforet.fr/",
-   "extrait": "Il y a quelques semaines, nous avons mis en place au sein de mon école un système de gestion des comportements commun à l’ensemble des classes. Je vous ai partagé ma réflexion sur Instagram et vous avez été un grand nombre à me demander plus de précisions ! Je vous partage donc…",
-   "id": "357cff4a5c60cf48",
-   "trouve_le": "2026-11-29"
-  },
-  {
    "titre": "Ateliers : des affiches pour les groupes",
    "lien": "https://taniere-de-kyban.fr/2025/ateliers-des-affiches-pour-les-groupes",
    "date": "2025-01-11",
@@ -20031,6 +19579,7 @@
     "temps",
     "Voyage dans le temps"
    ],
+   "matiere_flux": "Arts",
    "niveaux": [
     "CE1"
    ],
@@ -20043,6 +19592,7 @@
     "Histoire-géographie",
     "Musique",
     "Fêtes et projets",
+    "Arts",
     "Découvrir le monde"
    ],
    "source": "Cenicienta",
@@ -20071,6 +19621,7 @@
     "temps",
     "Voyage dans le temps"
    ],
+   "matiere_flux": "Arts",
    "niveaux": [
     "CE1"
    ],
@@ -20083,6 +19634,7 @@
     "Histoire-géographie",
     "Musique",
     "Fêtes et projets",
+    "Arts",
     "Découvrir le monde"
    ],
    "source": "Cenicienta",
@@ -20188,30 +19740,6 @@
    "site": "https://maitresseaurel.fr/",
    "extrait": "Cette année, j’ai en charge l’enseignement de la motricité en MS et GS, un domaine aussi enrichissant et satisfaisant que complexe. Pour m’aider dans cette mission et répondre ainsi à l’enjeu prioritaire qu’est la motricité fondamentale en maternelle, j’ai choisi d’investir dans…",
    "id": "087ed3500f3685c5",
-   "trouve_le": "2026-11-29"
-  },
-  {
-   "titre": "Mes résolutions 2025 – Production écrite",
-   "lien": "https://maitressedelaforet.fr/mes-resolutions-2020-production-ecrite/",
-   "date": "2024-12-30",
-   "categories": [
-    "Français",
-    "Mes docs pédagogiques",
-    "production écrite",
-    "résolutions"
-   ],
-   "niveaux": [],
-   "cycles": [
-    3
-   ],
-   "cycle_estime": true,
-   "matieres": [
-    "Français"
-   ],
-   "source": "Maîtresse de la forêt",
-   "site": "https://maitressedelaforet.fr/",
-   "extrait": "Mise à jour de l’article : 30/12/2025 Bonjour 2020 (2021) 2025 ! En ces derniers jours de l’année 2020, je vous propose aujourd’hui une petite activité de production écrite très rapide à mener avec vos élèves à la rentrée de janvier. Le but est de faire produire un texte ou…",
-   "id": "f6c81ce4bc767498",
    "trouve_le": "2026-11-29"
   },
   {
@@ -20519,35 +20047,6 @@
    "site": "https://monsieurmathieu.fr/",
    "extrait": "Un super projet ludique, pluridisciplinaire et modulable sur le développement durable En quoi consiste ce projet ? Il s’agit de réaliser des activités autour du développement durable. L’inscription est ouverte à toutes les classes du CP…",
    "id": "cb1f72b260b4066b",
-   "trouve_le": "2026-11-29"
-  },
-  {
-   "titre": "Tandem – Ressources CE1 & CE2",
-   "lien": "https://maitressedelaforet.fr/tandem-ressources-ce1-ce2/",
-   "date": "2024-12-18",
-   "categories": [
-    "Le multi-niveaux",
-    "Mathématiques",
-    "Mes docs pédagogiques",
-    "Mes outils",
-    "Programmations & Méthodes"
-   ],
-   "niveaux": [
-    "CE1",
-    "CE2"
-   ],
-   "cycles": [
-    2
-   ],
-   "cycle_estime": false,
-   "matieres": [
-    "Mathématiques",
-    "Rituels et gestion de classe"
-   ],
-   "source": "Maîtresse de la forêt",
-   "site": "https://maitressedelaforet.fr/",
-   "extrait": "Cette année, je me lance dans la méthode Tandem de chez Nathan. En effet, avec quatre niveaux à gérer, il me fallait une méthode clé en main pour le cycle 2. Après avoir longtemps cherché, j’ai finalement choisi cette méthode, spécialement conçue pour ce double niveau. La…",
-   "id": "0729183419526cf8",
    "trouve_le": "2026-11-29"
   },
   {
@@ -20909,6 +20408,7 @@
     "grande section",
     "Mondrian"
    ],
+   "matiere_flux": "Arts",
    "niveaux": [
     "GS"
    ],
@@ -20917,7 +20417,7 @@
    ],
    "cycle_estime": false,
    "matieres": [
-    "Autre"
+    "Arts"
    ],
    "source": "Le cartable de Séverine",
    "site": "https://www.lecartabledeseverine.fr/",
@@ -20938,6 +20438,7 @@
     "grande section",
     "maternelle"
    ],
+   "matiere_flux": "Arts",
    "niveaux": [
     "GS"
    ],
@@ -20946,6 +20447,7 @@
    ],
    "cycle_estime": false,
    "matieres": [
+    "Arts",
     "Fêtes et projets"
    ],
    "source": "Le cartable de Séverine",
@@ -21632,6 +21134,7 @@
     "temps",
     "Voyage dans le temps"
    ],
+   "matiere_flux": "Arts",
    "niveaux": [
     "CE1"
    ],
@@ -21644,6 +21147,7 @@
     "Histoire-géographie",
     "Musique",
     "Fêtes et projets",
+    "Arts",
     "Découvrir le monde"
    ],
    "source": "Cenicienta",
@@ -21876,6 +21380,7 @@
     "L’automne en maternelle",
     "Saisons"
    ],
+   "matiere_flux": "Arts",
    "niveaux": [
     "PS"
    ],
@@ -22426,29 +21931,6 @@
    "trouve_le": "2026-11-29"
   },
   {
-   "titre": "Les affiches « Position d’élève »",
-   "lien": "https://maitressedelaforet.fr/les-affiches-position-deleve/",
-   "date": "2024-09-22",
-   "categories": [
-    "Affichages",
-    "Le multi-niveaux",
-    "Mon organisation"
-   ],
-   "niveaux": [],
-   "cycles": [
-    3
-   ],
-   "cycle_estime": true,
-   "matieres": [
-    "Rituels et gestion de classe"
-   ],
-   "source": "Maîtresse de la forêt",
-   "site": "https://maitressedelaforet.fr/",
-   "extrait": "Aujourd’hui, je vous partage une petite « bidouille » de dernière minute : les affichages « Position ». Je suis toujours en quête de l’organisation parfaite pour mon multi-niveau : j’adapte, je tente, j’annule, je réajuste… Durant ces 3 premières semaines d’école, je n’ai pas…",
-   "id": "ec6599f44899640f",
-   "trouve_le": "2026-11-29"
-  },
-  {
    "titre": "La phrase négative",
    "lien": "https://www.ecoledecrevette.fr/la-phrase-negative/",
    "date": "2024-09-18",
@@ -22544,6 +22026,7 @@
    "matieres": [
     "Français",
     "Histoire-géographie",
+    "Arts",
     "Découvrir le monde"
    ],
    "courte": true,
@@ -22662,31 +22145,6 @@
    "site": "https://laclassedemallory.net/",
    "extrait": "Dans cet article, vous trouverez ma trame de tableau. En effet, je dispose d’un VPI en classe et cela me permet de préparer en amont mon tableau pour la journée. C’est pour moi un vrai confort et un vrai gain de temps. J‘ai donc créé une trame PowerPoint que j’adapte…",
    "id": "9c8469883684b93e",
-   "trouve_le": "2026-11-29"
-  },
-  {
-   "titre": "Les dessins du mois",
-   "lien": "https://maitressedelaforet.fr/les-dessins-du-mois/",
-   "date": "2024-08-25",
-   "categories": [
-    "Bricolages de classe & DIY",
-    "Mes docs pédagogiques",
-    "Mon organisation",
-    "Supports des élèves"
-   ],
-   "niveaux": [],
-   "cycles": [
-    3
-   ],
-   "cycle_estime": true,
-   "matieres": [
-    "Arts",
-    "Rituels et gestion de classe"
-   ],
-   "source": "Maîtresse de la forêt",
-   "site": "https://maitressedelaforet.fr/",
-   "extrait": "Je vous présente aujourd’hui un petit bricolage pour embellir les cahiers de vos élèves et leur proposer un petit dessin à reproduire sur le thème kawaii. Depuis quelques années, je distribuais en début de mois un petit mandala avec l’inscription du mois. Cette petite activité…",
-   "id": "ad63290ae281e2c6",
    "trouve_le": "2026-11-29"
   },
   {
@@ -23259,65 +22717,6 @@
    "trouve_le": "2026-11-29"
   },
   {
-   "titre": "Activité de rentrée 2024/25",
-   "lien": "https://maitressedelaforet.fr/activite-de-rentree-2024-25/",
-   "date": "2024-08-07",
-   "categories": [
-    "Bricolages de classe & DIY",
-    "Jeux & Projets",
-    "La rentrée des classes",
-    "Mes docs pédagogiques"
-   ],
-   "niveaux": [
-    "CE1",
-    "CE2",
-    "CM1",
-    "CM2"
-   ],
-   "cycles": [
-    2,
-    3
-   ],
-   "cycle_estime": false,
-   "matieres": [
-    "Rituels et gestion de classe",
-    "Fêtes et projets"
-   ],
-   "courte": true,
-   "source": "Maîtresse de la forêt",
-   "site": "https://maitressedelaforet.fr/",
-   "extrait": "Je vous présente aujourd’hui la petite activité de rentrée que je proposerai à mes élèves de CE1-CE2-CM1-CM2 les premiers jours de la rentrée : le pot à crayons de rentrée ! Le pot à crayons L’objectif est double : apprendre à se connaître et décorer la classe pour se…",
-   "id": "6fd94773f90ec63d",
-   "trouve_le": "2026-11-29"
-  },
-  {
-   "titre": "Prix des incorruptibles 2024/2025",
-   "lien": "https://maitressedelaforet.fr/prix-des-incorruptibles-2024-2025/",
-   "date": "2024-08-07",
-   "categories": [
-    "Jeux & Projets",
-    "Lecture",
-    "Mes docs pédagogiques",
-    "Mes projets",
-    "Non classé"
-   ],
-   "niveaux": [],
-   "cycles": [
-    3
-   ],
-   "cycle_estime": true,
-   "matieres": [
-    "Français",
-    "Fêtes et projets"
-   ],
-   "courte": true,
-   "source": "Maîtresse de la forêt",
-   "site": "https://maitressedelaforet.fr/",
-   "extrait": "L’année dernière, nous avions proposé aux élèves de notre école de participer au prix des incorruptibles. Le projet fut très porteur donc nous allons réitérer l’aventure cette année avec la 36ème édition ! Quezako ? Les élèves reçoivent une sélection de 6 livres (albums…",
-   "id": "f47d6d9a4d1f4f94",
-   "trouve_le": "2026-11-29"
-  },
-  {
    "titre": "Travailler la numération avec des équipes dans la classe.",
    "lien": "https://www.charivarialecole.fr/archives/14210?utm_source=rss&utm_medium=rss&utm_campaign=travailler-la-numeration-avec-des-equipes-dans-la-classe",
    "date": "2024-08-03",
@@ -23345,58 +22744,6 @@
    "site": "https://www.charivarialecole.fr/",
    "extrait": "Dans ma classe de CM1-CM2, chaque année, je fais 3 ou 4 équipes qui gagnent des points au fil des jours (le plus souvent en récitant les leçons du jour : j’interroge un élève par équipe, ou avec des dispositifs du type « marcheur mystère«). À la fin de la semaine…",
    "id": "0940a394f1750e34",
-   "trouve_le": "2026-11-29"
-  },
-  {
-   "titre": "Emploi du temps CE/CM",
-   "lien": "https://maitressedelaforet.fr/emploi-du-temps-ce-cm/",
-   "date": "2024-08-02",
-   "categories": [
-    "Le multi-niveaux",
-    "Mes outils",
-    "Mon organisation",
-    "Teacher planner & Cahier journal"
-   ],
-   "niveaux": [
-    "CM1",
-    "CM2"
-   ],
-   "cycles": [
-    3
-   ],
-   "cycle_estime": false,
-   "matieres": [
-    "Rituels et gestion de classe"
-   ],
-   "source": "Maîtresse de la forêt",
-   "site": "https://maitressedelaforet.fr/",
-   "extrait": "La construction de l’emploi du temps est, selon moi, la chose la plus complexe à faire. Alors avec 4 niveaux sur 2 cycles.. je vous laisse imaginer l’ampleur de la tâche.. Je vous présente donc dans cet article mon emploi du temps CE1 CE2 CM1 CM2 de la période 1 de l’année…",
-   "id": "bb42fdecd45c83a5",
-   "trouve_le": "2026-11-29"
-  },
-  {
-   "titre": "Méthodes & Manuels 2024/2025",
-   "lien": "https://maitressedelaforet.fr/methodes-manuels-2024-2025/",
-   "date": "2024-08-02",
-   "categories": [
-    "Mes outils",
-    "Programmations & Méthodes"
-   ],
-   "niveaux": [
-    "CM1",
-    "CM2"
-   ],
-   "cycles": [
-    3
-   ],
-   "cycle_estime": false,
-   "matieres": [
-    "Rituels et gestion de classe"
-   ],
-   "source": "Maîtresse de la forêt",
-   "site": "https://maitressedelaforet.fr/",
-   "extrait": "Je vous partage aujourd’hui les méthodes pédagogiques que j’utiliserai pour mon CE/CM pour l’année scolaire 2024/2025. Comme les années précédentes, je pars sur des méthodes « clé en main » et ultra ritualisées pour ne pas se perdre dans l’organisation du quadruple niveau. En…",
-   "id": "1058f1a925dbd882",
    "trouve_le": "2026-11-29"
   },
   {
@@ -23820,63 +23167,6 @@
    "id": "ab03c6705ad4f4af",
    "trouve_le": "2026-11-29",
    "courte": true
-  },
-  {
-   "titre": "Programmations 2024/2025",
-   "lien": "https://maitressedelaforet.fr/programmations-2024-2025/",
-   "date": "2024-07-24",
-   "categories": [
-    "Mes outils",
-    "Programmations & Méthodes"
-   ],
-   "niveaux": [
-    "CE1",
-    "CE2",
-    "CM1",
-    "CM2"
-   ],
-   "cycles": [
-    2,
-    3
-   ],
-   "cycle_estime": false,
-   "matieres": [
-    "Rituels et gestion de classe"
-   ],
-   "source": "Maîtresse de la forêt",
-   "site": "https://maitressedelaforet.fr/",
-   "extrait": "Et c’est reparti pour un tour ! Je vous propose aujourd’hui mes programmations pour l’année scolaire à venir. Petit changement, j’aurai cette année un quadruple niveau CE1 CE2 CM1 CM2. Nouveau challenge ! Nouvelle aventure ! Vous trouverez donc en téléchargement libre, les…",
-   "id": "a09b196b20aaf847",
-   "trouve_le": "2026-11-29"
-  },
-  {
-   "titre": "Pages de garde – 2024/2025",
-   "lien": "https://maitressedelaforet.fr/pages-de-garde-2024-2025/",
-   "date": "2024-07-24",
-   "categories": [
-    "Jeux & Projets",
-    "La rentrée des classes",
-    "Mon organisation",
-    "Supports des élèves"
-   ],
-   "niveaux": [
-    "CE1",
-    "CE2"
-   ],
-   "cycles": [
-    2
-   ],
-   "cycle_estime": false,
-   "matieres": [
-    "Rituels et gestion de classe",
-    "Fêtes et projets"
-   ],
-   "courte": true,
-   "source": "Maîtresse de la forêt",
-   "site": "https://maitressedelaforet.fr/",
-   "extrait": "Elles sont là, elles sont prêtes.. les pages de garde pour la rentrée scolaire ! Si vous me suivez depuis un moment, vous savez que j’adore bidouiller et préparer avec soin les petits détails qui font que les élèves se repèreront bien dans leurs outils. Cette année, j’aurai un…",
-   "id": "72ee1ba15e9d8111",
-   "trouve_le": "2026-11-29"
   },
   {
    "titre": "Mon emploi du temps",
@@ -24405,6 +23695,7 @@
     "rituel",
     "voyage dans le temps"
    ],
+   "matiere_flux": "Arts",
    "niveaux": [],
    "cycles": [
     3
@@ -24412,14 +23703,15 @@
    "cycle_estime": true,
    "matieres": [
     "Histoire-géographie",
-    "Rituels et gestion de classe"
+    "Rituels et gestion de classe",
+    "Arts"
    ],
+   "courte": true,
    "source": "La classe de Mallory",
    "site": "https://laclassedemallory.net/",
    "extrait": "Cette année, toutes les classes de l’école se sont accordées pour mener un projet commun autour du voyage dans le temps. Chaque période sera donc consacrée à un continent particulier suivant l’ordre ci-dessous : Période 1 : Epoque contemporaine Période 2 : Temps modernes Période…",
    "id": "ec31de0715db2b04",
-   "trouve_le": "2026-11-29",
-   "courte": true
+   "trouve_le": "2026-11-29"
   },
   {
    "titre": "Et si vous profitiez d’un cycle Savoir Rouler à Vélo avec l’aide de Génération vélo ?",
@@ -25258,6 +24550,7 @@
     "printemps",
     "technique"
    ],
+   "matiere_flux": "Arts",
    "niveaux": [
     "PS",
     "MS",
@@ -25509,6 +24802,66 @@
    "extrait": "L’été dernier, j’avais pu découvrir la démarche d’éveil à la diversité linguistique Makoo sur le stand des éditions Nathan au KED23. J’avais été séduite par l’ensemble de la réflexion pédagogique qu’elle cachait et rêvait de pouvoir la tester en classe avec les GS. J’ai eu la…",
    "id": "68038844391de9f1",
    "trouve_le": "2026-11-29"
+  },
+  {
+   "titre": "Le lapin de Pâques en MS",
+   "lien": "https://www.lecartabledeseverine.fr/lapin-de-paques-en-maternelle/?utm_source=rss&utm_medium=rss&utm_campaign=lapin-de-paques-en-maternelle",
+   "date": "2024-03-25",
+   "categories": [
+    "Culture artistique",
+    "La Maternelle",
+    "art",
+    "cycle 1",
+    "lapin de pâques",
+    "maternelle"
+   ],
+   "matiere_flux": "Arts",
+   "niveaux": [
+    "MS"
+   ],
+   "cycles": [
+    1
+   ],
+   "cycle_estime": false,
+   "matieres": [
+    "Arts",
+    "Fêtes et projets"
+   ],
+   "source": "Le cartable de Séverine",
+   "site": "https://www.lecartabledeseverine.fr/",
+   "extrait": "Voici notre lapin de Pâques. Première étape : 4 fentes sur l’assiette en carton (2 en haut et 2 en bas), les replier et agrafer les côtésDeuxième étape : coller les oreilles et le nez, la…",
+   "id": "7578d8fa985812bb",
+   "trouve_le": "2026-11-30"
+  },
+  {
+   "titre": "Les Jeux Olympiques en MS",
+   "lien": "https://www.lecartabledeseverine.fr/art-jeux-olympiques-maternelle/?utm_source=rss&utm_medium=rss&utm_campaign=art-jeux-olympiques-maternelle",
+   "date": "2024-03-25",
+   "categories": [
+    "Culture artistique",
+    "La Maternelle",
+    "art",
+    "jeuxolympiques",
+    "maternelle",
+    "Moyenne section"
+   ],
+   "matiere_flux": "Arts",
+   "niveaux": [
+    "MS"
+   ],
+   "cycles": [
+    1
+   ],
+   "cycle_estime": false,
+   "matieres": [
+    "Arts"
+   ],
+   "courte": true,
+   "source": "Le cartable de Séverine",
+   "site": "https://www.lecartabledeseverine.fr/",
+   "extrait": "Voici notre travail en peinture et en découpage sur le thème des Jeux Olympiques que nous, mes élèves de MS et moi même, allons exposer au musée Verlaine de notre village. Première étape : un…",
+   "id": "a64599d6cc4da8b2",
+   "trouve_le": "2026-11-30"
   },
   {
    "titre": "Tâche complexe : construis ton village olympique !",
@@ -26172,6 +25525,7 @@
     "tour du monde",
     "vaiana"
    ],
+   "matiere_flux": "Arts",
    "niveaux": [
     "CE1",
     "CE2",
@@ -26186,7 +25540,8 @@
     "Français",
     "Découvrir le monde",
     "Musique",
-    "Fêtes et projets"
+    "Fêtes et projets",
+    "Arts"
    ],
    "source": "Cenicienta",
    "site": "https://cenicienta.fr/",
@@ -26283,6 +25638,7 @@
     "Privat",
     "Rémi Saillard"
    ],
+   "matiere_flux": "Arts",
    "niveaux": [],
    "cycles": [
     2
@@ -27039,6 +26395,38 @@
    "trouve_le": "2026-11-29"
   },
   {
+   "titre": "Le Gnome de Noël",
+   "lien": "https://www.lecartabledeseverine.fr/le-gnome-de-noel/?utm_source=rss&utm_medium=rss&utm_campaign=le-gnome-de-noel",
+   "date": "2023-11-28",
+   "categories": [
+    "Culture artistique",
+    "La Maternelle",
+    "artsplastiques",
+    "gnome",
+    "Noël",
+    "sapin"
+   ],
+   "matiere_flux": "Arts",
+   "niveaux": [
+    "PS",
+    "MS",
+    "GS"
+   ],
+   "cycles": [
+    1
+   ],
+   "cycle_estime": false,
+   "matieres": [
+    "Arts",
+    "Fêtes et projets"
+   ],
+   "source": "Le cartable de Séverine",
+   "site": "https://www.lecartabledeseverine.fr/",
+   "extrait": "Matériel : *1 feuille Canson rose 14,8 cm X 21 coupée en deux (14,8 cm X 10,5 cm) pour le visage *1 feuille verte ou rouge Canson A4 (chapeau) *1 assiette en carton coupée en 2…",
+   "id": "2c5b76d7da44936b",
+   "trouve_le": "2026-11-30"
+  },
+  {
    "titre": "Calculer un complément à 100, à la centaine…",
    "lien": "https://lutinbazar.fr/calculer-un-complement-a-100-a-la-centaine/",
    "date": "2023-11-28",
@@ -27458,6 +26846,7 @@
     "Activités artistiques",
     "Arts plastiques"
    ],
+   "matiere_flux": "Arts",
    "niveaux": [
     "PS"
    ],
@@ -27537,6 +26926,7 @@
    "categories": [
     "Pistes de travail en Arts visuels"
    ],
+   "matiere_flux": "Arts",
    "niveaux": [],
    "cycles": [
     2
@@ -27693,6 +27083,7 @@
     "repérage",
     "smart games"
    ],
+   "matiere_flux": "Arts",
    "niveaux": [
     "CP",
     "CE1",
@@ -27704,14 +27095,15 @@
    "cycle_estime": false,
    "matieres": [
     "Mathématiques",
-    "Vivre ensemble et EVAR"
+    "Vivre ensemble et EVAR",
+    "Arts"
    ],
+   "courte": true,
    "source": "Cenicienta",
    "site": "https://cenicienta.fr/",
    "extrait": "Après le succès du kit logique CP puis le kit logique C2 que j’avais reçu de la part de Didacto, j’ai pu à nouveau tester une sélection de 3 produits sur la thématique des arts et des émotions au cycle 2. Je trouvais ça intéressant de découvrir des jeux dans ce domaine car c’est…",
    "id": "94809e42bd607794",
-   "trouve_le": "2026-11-29",
-   "courte": true
+   "trouve_le": "2026-11-29"
   },
   {
    "titre": "La circulation sanguine",
@@ -28442,6 +27834,7 @@
     "patrimoine",
     "reproduction d'oeuvre"
    ],
+   "matiere_flux": "Arts",
    "niveaux": [
     "CP",
     "CE1",
@@ -29241,19 +28634,21 @@
     "JO",
     "JO 2024"
    ],
+   "matiere_flux": "Arts",
    "niveaux": [],
    "cycles": [],
    "cycle_estime": true,
    "matieres": [
-    "Arts",
-    "Fêtes et projets"
+    "Français",
+    "Fêtes et projets",
+    "Arts"
    ],
+   "courte": true,
    "source": "Charivari à l'école",
    "site": "https://www.charivarialecole.fr/",
-   "extrait": "Sur le site de Micetf, j’ai réalisé cet agamographe en trois clics. Je vous le partage mais vous pourrez aussi réaliser les vôtres. C’est sympa aussi pour créer un message secret (jeu, escape game) : on mélange le texte du message avec un dessin et il apparait quand on plie…",
+   "extrait": "Sur le site de Micetf, j’ai réalisé cet agamographe en trois clics. Je vous le partage mais vous pourrez aussi réaliser les vôtres. C’est sympa aussi pour créer un message secret (jeu, escape game) : …",
    "id": "6b158336db52b844",
-   "trouve_le": "2026-11-29",
-   "courte": true
+   "trouve_le": "2026-11-29"
   },
   {
    "titre": "Gammes DRAS HDA thème ARBRE",
@@ -30270,6 +29665,7 @@
     "PS",
     "suivi"
    ],
+   "matiere_flux": "Arts",
    "niveaux": [
     "PS",
     "MS",
@@ -30280,8 +29676,7 @@
    ],
    "cycle_estime": false,
    "matieres": [
-    "Français",
-    "Rituels et gestion de classe"
+    "Arts"
    ],
    "source": "Le blog de Mysticlolly",
    "site": "https://www.mysticlolly.fr/",
@@ -30496,6 +29891,7 @@
     "jeux",
     "jouer pour apprendre"
    ],
+   "matiere_flux": "Arts",
    "niveaux": [
     "CP",
     "CE1",
@@ -30511,12 +29907,12 @@
    "matieres": [
     "Arts"
    ],
+   "courte": true,
    "source": "La tanière de Kyban",
    "site": "https://taniere-de-kyban.fr/",
    "extrait": "En fin d'année ou en fin de période, j'aime bien sortir des jeux de société... pourquoi pas sur le thème des arts ? Découvrez une petite sélection.",
    "id": "aea48e7692ca24ea",
-   "trouve_le": "2026-11-29",
-   "courte": true
+   "trouve_le": "2026-11-29"
   },
   {
    "titre": "Problème de téléchargement",
@@ -31030,6 +30426,7 @@
     "tolérance",
     "vivre ensemble"
    ],
+   "matiere_flux": "Arts",
    "niveaux": [
     "CP",
     "CE1",
@@ -31652,6 +31049,7 @@
     "samba",
     "tour du monde"
    ],
+   "matiere_flux": "Arts",
    "niveaux": [
     "CE1",
     "CE2"
@@ -31664,7 +31062,8 @@
     "Français",
     "Découvrir le monde",
     "Musique",
-    "Fêtes et projets"
+    "Fêtes et projets",
+    "Arts"
    ],
    "source": "Cenicienta",
    "site": "https://cenicienta.fr/",
@@ -31692,6 +31091,7 @@
     "projet",
     "tour du monde"
    ],
+   "matiere_flux": "Arts",
    "niveaux": [
     "CE1",
     "CE2"
@@ -31703,7 +31103,8 @@
    "matieres": [
     "Français",
     "Découvrir le monde",
-    "Fêtes et projets"
+    "Fêtes et projets",
+    "Arts"
    ],
    "source": "Cenicienta",
    "site": "https://cenicienta.fr/",
@@ -32824,6 +32225,53 @@
    "trouve_le": "2026-11-29"
   },
   {
+   "titre": "Fond océan en volume",
+   "lien": "https://www.lecartabledeseverine.fr/fond-ocean-en-volume/?utm_source=rss&utm_medium=rss&utm_campaign=fond-ocean-en-volume",
+   "date": "2023-02-08",
+   "categories": [
+    "Culture artistique",
+    "océan"
+   ],
+   "matiere_flux": "Arts",
+   "niveaux": [],
+   "cycles": [
+    2
+   ],
+   "cycle_estime": true,
+   "matieres": [
+    "Arts"
+   ],
+   "source": "Le cartable de Séverine",
+   "site": "https://www.lecartabledeseverine.fr/",
+   "extrait": "Ma stagiaire Zoé nous a proposé vendredi 3 février de réaliser un objet en volume sur un thème écologique « Le respect des fonds marins ». Les enfants devaient rapporter des boîtes à chaussures et moi je…",
+   "id": "3623aa2bdbb2f2b9",
+   "trouve_le": "2026-11-30"
+  },
+  {
+   "titre": "Harry Potter version Mondrian",
+   "lien": "https://www.lecartabledeseverine.fr/harry-potter-version-mondrian/?utm_source=rss&utm_medium=rss&utm_campaign=harry-potter-version-mondrian",
+   "date": "2023-02-08",
+   "categories": [
+    "Culture artistique",
+    "harry potter",
+    "Mondrian"
+   ],
+   "matiere_flux": "Arts",
+   "niveaux": [],
+   "cycles": [
+    2
+   ],
+   "cycle_estime": true,
+   "matieres": [
+    "Arts"
+   ],
+   "source": "Le cartable de Séverine",
+   "site": "https://www.lecartabledeseverine.fr/",
+   "extrait": "A la manière de Mondrian mais de façon détournée, j’ai proposé à mes élèves une silhouette noire avec les personnages d’Harry Potter sur une feuille à dessin blanche qu’il devait « remplir » à la manière des…",
+   "id": "9d3ce96183c013c0",
+   "trouve_le": "2026-11-30"
+  },
+  {
    "titre": "Modeler et sculpter avec du papier aluminium PS-MS",
    "lien": "https://dessinemoiunehistoire.net/modeler-sculpter-papier-aluminium-ps-ms/",
    "date": "2023-02-08",
@@ -32831,6 +32279,7 @@
     "Activités artistiques",
     "Arts plastiques"
    ],
+   "matiere_flux": "Arts",
    "niveaux": [
     "PS",
     "MS"
@@ -33912,7 +33361,8 @@
    "matieres": [
     "Mathématiques",
     "Découvrir le monde",
-    "Histoire-géographie"
+    "Histoire-géographie",
+    "Arts"
    ],
    "courte": true,
    "source": "Monsieur Mathieu",
@@ -33983,6 +33433,7 @@
     "marché de Noël",
     "Noël"
    ],
+   "matiere_flux": "Arts",
    "niveaux": [
     "PS",
     "MS",
@@ -34118,6 +33569,7 @@
     "loisirs créatifs",
     "marché de Noël"
    ],
+   "matiere_flux": "Arts",
    "niveaux": [
     "CP",
     "CE1",
@@ -34417,7 +33869,8 @@
    "matieres": [
     "Français",
     "Découvrir le monde",
-    "Histoire-géographie"
+    "Histoire-géographie",
+    "Arts"
    ],
    "courte": true,
    "source": "Melimelune",
@@ -34666,8 +34119,7 @@
    "cycles": [],
    "cycle_estime": true,
    "matieres": [
-    "Arts",
-    "Rituels et gestion de classe"
+    "Arts"
    ],
    "source": "La classe de Sophie",
    "site": "https://www.laclassedesophie.fr/",
@@ -35776,6 +35228,7 @@
     "rentrée",
     "t-shirt"
    ],
+   "matiere_flux": "Arts",
    "niveaux": [],
    "cycles": [
     2
@@ -36022,7 +35475,8 @@
    ],
    "cycle_estime": true,
    "matieres": [
-    "Français"
+    "Français",
+    "Arts"
    ],
    "source": "maitresseaurel.fr",
    "site": "https://maitresseaurel.fr/",
@@ -36050,6 +35504,7 @@
     "projet",
     "tour du monde"
    ],
+   "matiere_flux": "Arts",
    "niveaux": [
     "CE1",
     "CE2"
@@ -36062,7 +35517,8 @@
     "Français",
     "Découvrir le monde",
     "Musique",
-    "Fêtes et projets"
+    "Fêtes et projets",
+    "Arts"
    ],
    "source": "Cenicienta",
    "site": "https://cenicienta.fr/",
@@ -37264,36 +36720,6 @@
    "trouve_le": "2026-11-29"
   },
   {
-   "titre": "Mon organisation Prof-directrice-Formatrice 2022/2023",
-   "lien": "https://maitressedelaforet.fr/mon-organisation-prof-directrice-formatrice-2022-2023/",
-   "date": "2022-07-22",
-   "categories": [
-    "La direction",
-    "Le CRPE & CAFIPEMF",
-    "Mes outils",
-    "Teacher planner & Cahier journal",
-    "cahier de bord",
-    "ipad",
-    "outils",
-    "planner",
-    "preptaclasse",
-    "rentrée"
-   ],
-   "niveaux": [],
-   "cycles": [
-    3
-   ],
-   "cycle_estime": true,
-   "matieres": [
-    "Rituels et gestion de classe"
-   ],
-   "source": "Maîtresse de la forêt",
-   "site": "https://maitressedelaforet.fr/",
-   "extrait": "Aujourd’hui, je vous présente les outils qui vont m’accompagner à la rentrée prochaine ! En effet, cette année, je vais ajouter une casquette supplémentaire à mes 2 déjà occupées les années précédentes : je deviens officiellement PEMF (Professeur des écoles maitre formateur). Le…",
-   "id": "fdb39726c27d97f1",
-   "trouve_le": "2026-11-29"
-  },
-  {
    "titre": "Séquence de littérature : Les aventures de Tintin – Le secret de la Licorne",
    "lien": "https://laclassedesophie.fr/sequence-de-litterature-les-aventures-de-tintin-le-secret-de-la-licorne/",
    "date": "2022-07-21",
@@ -37685,6 +37111,7 @@
     "Français CM1",
     "Français CM2"
    ],
+   "matiere_flux": "Arts",
    "niveaux": [
     "CM1",
     "CM2"
@@ -37695,7 +37122,8 @@
    "cycle_estime": false,
    "matieres": [
     "Français",
-    "Histoire-géographie"
+    "Histoire-géographie",
+    "Arts"
    ],
    "courte": true,
    "source": "Orphéecole",
@@ -37895,6 +37323,7 @@
     "pratique musicale",
     "rentrée en musique"
    ],
+   "matiere_flux": "Arts",
    "niveaux": [
     "PS",
     "MS",
@@ -37913,11 +37342,12 @@
    "cycle_estime": false,
    "matieres": [
     "Musique",
-    "Rituels et gestion de classe"
+    "Rituels et gestion de classe",
+    "Arts"
    ],
    "source": "La tanière de Kyban",
    "site": "https://taniere-de-kyban.fr/",
-   "extrait": "L'art - et donc la musique - adoucit les mœurs, mais ce n'est pas son seul intérêt à l'école. Voici quelques pistes pour développer la musique à l'école, même en dehors des séances de musique. Chant au quotidien, écoutes, improvisation : où ? quand ? comment ?…",
+   "extrait": "L'art - et donc la musique - adoucit les mœurs, mais ce n'est pas son seul intérêt à l'école. Voici quelques pistes pour développer la musique à l'école, même en dehors des séances de musique. Chant au quotidien, écoutes, improvisation : où ? quand ? comment ?",
    "id": "ef46a9b890cb4e99",
    "trouve_le": "2026-11-29"
   },
@@ -38190,31 +37620,6 @@
    "trouve_le": "2026-11-29"
   },
   {
-   "titre": "Pages de garde – 2022/2023",
-   "lien": "https://maitressedelaforet.fr/pages-de-garde-2022-2023/",
-   "date": "2022-07-03",
-   "categories": [
-    "Mon organisation",
-    "Supports des élèves",
-    "organisation",
-    "page de garde",
-    "rentrée"
-   ],
-   "niveaux": [],
-   "cycles": [
-    3
-   ],
-   "cycle_estime": true,
-   "matieres": [
-    "Rituels et gestion de classe"
-   ],
-   "source": "Maîtresse de la forêt",
-   "site": "https://maitressedelaforet.fr/",
-   "extrait": "Vous avez été très nombreux à réagir lorsque je vous ai montré un petit bout de mes pages de garde 2022/2023. Elles sont toutes belles, toutes prêtes pour garnir les cahiers & classeurs de mes futurs élèves. Disclaimer Encore une fois (et comme chaque année), je ne partage pas…",
-   "id": "83b19905f846750f",
-   "trouve_le": "2026-11-29"
-  },
-  {
    "titre": "[Mutualisation] Votre petit truc qui marche",
    "lien": "https://monecole.fr/fonctionnement-de-classe/mutualisation-votre-petit-truc-qui-marche",
    "date": "2022-06-28",
@@ -38406,6 +37811,7 @@
     "cahiers",
     "frise"
    ],
+   "matiere_flux": "Arts",
    "niveaux": [
     "CP",
     "CE1",
@@ -38420,11 +37826,12 @@
    "cycle_estime": false,
    "matieres": [
     "Mathématiques",
-    "Histoire-géographie"
+    "Histoire-géographie",
+    "Arts"
    ],
    "source": "Charivari à l'école",
    "site": "https://www.charivarialecole.fr/",
-   "extrait": "Quand j’étais enfant, nous tracions de jolies frises dans nos cahiers du jour. Il y a quelques semaines (automne 2020), Lutin Bazar avait publié sur Instagram une jolie frise de champignons qu’elle avait fait réaliser par ses élèves, sur leur cahier du jour. J’ai eu un coup de…",
+   "extrait": "Quand j’étais enfant, nous tracions de jolies frises dans nos cahiers du jour. Il y a quelques semaines (automne 2020), Lutin Bazar avait publié sur Instagram une jolie frise de champignons qu’elle avait fait réaliser …",
    "id": "9196ed508d5cb6e9",
    "trouve_le": "2026-11-29"
   },
@@ -38970,6 +38377,7 @@
     "plastique dingue",
     "plastique fou"
    ],
+   "matiere_flux": "Arts",
    "niveaux": [
     "CP",
     "CE1",
@@ -39175,6 +38583,7 @@
     "stick",
     "tutoriel"
    ],
+   "matiere_flux": "Arts",
    "niveaux": [],
    "cycles": [
     2
@@ -39784,6 +39193,7 @@
     "peinture",
     "symétrie"
    ],
+   "matiere_flux": "Arts",
    "niveaux": [],
    "cycles": [],
    "cycle_estime": true,
@@ -40272,6 +39682,7 @@
     "ma classe chanson",
     "musique"
    ],
+   "matiere_flux": "Arts",
    "niveaux": [
     "CM1",
     "CM2"
@@ -40281,11 +39692,12 @@
    ],
    "cycle_estime": false,
    "matieres": [
-    "Musique"
+    "Musique",
+    "Arts"
    ],
    "source": "Charivari à l'école",
    "site": "https://www.charivarialecole.fr/",
-   "extrait": "Depuis 2007, le festival des Francofolies permet à des artistes d’intervenir dans les écoles pour créer des chansons avec les élèves. C’est le projet « Ma classe chanson » : une classe de découverte, comme une classe de mer ou une classe de neige, mais pour créer de la musique…",
+   "extrait": "Depuis 2007, le festival des Francofolies permet à des artistes d’intervenir dans les écoles pour créer des chansons avec les élèves. C’est le projet « Ma classe chanson » : une classe de découverte, comme une classe …",
    "id": "8fc1df93876d5575",
    "trouve_le": "2026-11-29"
   },
@@ -41491,6 +40903,7 @@
     "dictées",
     "histoire des arts"
    ],
+   "matiere_flux": "Arts",
    "niveaux": [
     "CM1",
     "CM2"
@@ -41501,14 +40914,15 @@
    "cycle_estime": false,
    "matieres": [
     "Français",
-    "Histoire-géographie"
+    "Histoire-géographie",
+    "Arts"
    ],
+   "courte": true,
    "source": "Orphéecole",
    "site": "https://www.orpheecole.com/",
    "extrait": "Depuis leur parution, j’utilise les super manuels, que l’on ne présente plus, Dictées et Histoire des arts, écrits par Mélimélune. Cette année, je suis le tome 2, à savoir “Dictées Histoire des arts – Autour du monde“. Note : A cette page, vous trouverez toutes mes ressources…",
    "id": "0b7070b42ad10b61",
-   "trouve_le": "2026-11-29",
-   "courte": true
+   "trouve_le": "2026-11-29"
   },
   {
    "titre": "Les solides",
@@ -41871,6 +41285,7 @@
     "L’hiver en maternelle",
     "Saisons"
    ],
+   "matiere_flux": "Arts",
    "niveaux": [
     "PS",
     "MS",
@@ -41882,15 +41297,16 @@
    "cycle_estime": false,
    "matieres": [
     "Découvrir le monde",
+    "Arts",
     "Musique",
     "Rituels et gestion de classe"
    ],
+   "courte": true,
    "source": "Dessine-moi une histoire",
    "site": "https://dessinemoiunehistoire.net/",
    "extrait": "En début d'après-midi, j'ai pour habitude de proposer un petit rituel d'écoute musicale à mes élèves. Pour préparer ce moment de retour au calme, j'ai condensé ici quelques œuvres sur l'hiver et les pays nordiques. Le sujet étant très vaste j'ai axé l'écoute sur 4 thèmes…",
    "id": "2554b46e57d75628",
-   "trouve_le": "2026-11-29",
-   "courte": true
+   "trouve_le": "2026-11-29"
   },
   {
    "titre": "Les compléments à un nombre",
@@ -42439,6 +41855,7 @@
     "dictée HDA",
     "lalaaimesaclasse"
    ],
+   "matiere_flux": "Arts",
    "niveaux": [
     "CM1"
    ],
@@ -42447,7 +41864,8 @@
    ],
    "cycle_estime": false,
    "matieres": [
-    "Français"
+    "Français",
+    "Arts"
    ],
    "courte": true,
    "source": "Lala aime sa classe",
@@ -42692,70 +42110,6 @@
    "extrait": "#Tricember : un Noël écoresponsable avec Club Citeo ! À l’approche du réveillon, l’heure est aux préparatifs de ce grand moment de retrouvailles et d’enchantement pour petits et grands. Mais les fêtes de fin d’année ne sont…",
    "id": "451481a4943e91b2",
    "trouve_le": "2026-11-29"
-  },
-  {
-   "titre": "Numération CE2: différencier Chiffre et nombre",
-   "lien": "https://monsieurmathieu.fr/2021/11/30/numeration-ce2-differencier-chiffre-et-nombre/",
-   "date": "2021-11-30",
-   "categories": [
-    "Mathématiques CE2",
-    "chiffre de",
-    "décomposition",
-    "exercices de maths",
-    "leçon numération",
-    "nombre de",
-    "numération CE2",
-    "vidéo de maths"
-   ],
-   "niveaux": [
-    "CE2"
-   ],
-   "cycles": [
-    2
-   ],
-   "cycle_estime": false,
-   "matieres": [
-    "Mathématiques"
-   ],
-   "source": "Monsieur Mathieu",
-   "site": "https://monsieurmathieu.fr/",
-   "extrait": "Bonsoir à tous, Voici une leçon pour le niveau CE2 sur les notions de chiffre de et de nombre de dans les nombres entiers. Mes anciens élèves avaient chaque année beaucoup de mal avec cette…",
-   "id": "3a813b2120d9819b",
-   "trouve_le": "2026-11-29"
-  },
-  {
-   "titre": "Des Mains de relecture pour aider vos élèves à s’auto-corriger CE1 CE2 CM1 CM2",
-   "lien": "https://monsieurmathieu.fr/2021/11/30/des-mains-de-relecture-pour-aider-vos-eleves-a-sauto-corriger-ce1-ce2-cm1-cm2/",
-   "date": "2021-11-30",
-   "categories": [
-    "Maîtrise de la langue CE1",
-    "Orthographe Sons et Production d'écrit",
-    "autocorrection CE1 CE2 CM1 CM2",
-    "classe de Monsieur Mathieu",
-    "grille de relecture CE1",
-    "outil de monsieur Mathieu",
-    "se corriger soi même"
-   ],
-   "niveaux": [
-    "CE1",
-    "CE2",
-    "CM1",
-    "CM2"
-   ],
-   "cycles": [
-    2,
-    3
-   ],
-   "cycle_estime": false,
-   "matieres": [
-    "Français",
-    "Mathématiques"
-   ],
-   "source": "Monsieur Mathieu",
-   "site": "https://monsieurmathieu.fr/",
-   "extrait": "Bonsoir à tous, Petit partage d’une idée qui m’est venue en début de semaine pour aider mes élèves à corriger leur production d’écrit. En effet depuis plusieurs années j’utilise des grilles de relecture mais les…",
-   "id": "89fb2358c8b08a14",
-   "trouve_le": "2026-11-29"
   }
  ],
  "sites_auto": [
@@ -42774,17 +42128,6 @@
    "nom": "Clic ! Ma Classe",
    "site": "https://clicmaclasse.fr/",
    "flux": "https://clicmaclasse.fr/feed/",
-   "cycles": [
-    1,
-    2,
-    3
-   ],
-   "ajoute_le": "2026-11-29"
-  },
-  {
-   "nom": "La tanière de Kyban",
-   "site": "https://taniere-de-kyban.fr/",
-   "flux": "https://taniere-de-kyban.fr/feed",
    "cycles": [
     1,
     2,
@@ -42865,7 +42208,26 @@
   "Monsieur Mathieu": "2026-11-29",
   "Melimelune": "2026-11-29",
   "Un prof d'z'écoles": "2026-11-29",
-  "Maîtresse de la forêt": "2026-11-29"
+  "Maîtresse de la forêt": "2026-11-29",
+  "Lutin Bazar | https://lutinbazar.fr/category/multi-niveaux/arts-visuels/feed/": "2026-11-30",
+  "Lutin Bazar | https://lutinbazar.fr/category/multi-niveaux/histoire-des-arts/feed/": "2026-11-30",
+  "Charivari à l'école | https://www.charivarialecole.fr/archives/category/arts/feed": "2026-11-30",
+  "La classe de Mallory | https://laclassedemallory.net/category/art-visuel/feed/": "2026-11-30",
+  "La classe de Mallory | https://laclassedemallory.net/category/rituel-arts/feed/": "2026-11-30",
+  "Orphéecole | https://orpheecole.com/category/cp/arts-cp/feed/": "2026-11-30",
+  "Orphéecole | https://orpheecole.com/category/ce1/arts-ce1/feed/": "2026-11-30",
+  "Orphéecole | https://orpheecole.com/category/cm1/arts-cm1/feed/": "2026-11-30",
+  "Orphéecole | https://orpheecole.com/category/cm2/arts-cm2/feed/": "2026-11-30",
+  "Cenicienta | https://cenicienta.fr/category/ce1-ce2/arts/feed/": "2026-11-30",
+  "Cenicienta | https://cenicienta.fr/category/cm1-cm2/arts-cm1-cm2/feed/": "2026-11-30",
+  "L'école de Crevette | https://www.ecoledecrevette.fr/category/pistes-de-travail-en-arts-visuels/feed/": "2026-11-30",
+  "Le cartable de Séverine | https://www.lecartabledeseverine.fr/category/art/feed/": "2026-11-30",
+  "Dessine-moi une histoire | https://dessinemoiunehistoire.net/category/arts-visuels/feed/": "2026-11-30",
+  "Dessine-moi une histoire | https://dessinemoiunehistoire.net/category/activites-artistiques/feed/": "2026-11-30",
+  "Le blog de Mysticlolly | https://www.mysticlolly.fr/category/cycle-1/activites-artistiques/feed/": "2026-11-30",
+  "Lala aime sa classe | https://lalaaimesaclasse.fr/category/art/feed": "2026-11-30",
+  "Mes tresses D Zécolles": "2026-11-30",
+  "La tanière de Kyban | https://taniere-de-kyban.fr/category/disciplines/arts/feed": "2026-11-30"
  },
  "rejetes": {
   "ekladata.com": {
@@ -43135,6 +42497,188 @@
   "pass-education.ca": {
    "le": "2026-11-29",
    "raison": "site surtout pour le secondaire"
+  },
+  "mely.futuremaitresse.over-blog.com": {
+   "le": "2026-11-30",
+   "raison": "aucun flux RSS trouvé"
+  },
+  "image.jimcdn.com": {
+   "le": "2026-11-30",
+   "raison": "aucun flux RSS trouvé"
+  },
+  "ecole-etc.com": {
+   "le": "2026-11-30",
+   "raison": "aucun flux RSS trouvé"
+  },
+  "over-blog.com": {
+   "le": "2026-11-30",
+   "raison": "aucun flux RSS trouvé"
+  },
+  "eklablog.com": {
+   "le": "2026-11-30",
+   "raison": "aucun flux RSS trouvé"
+  },
+  "s571543096.onlinehome.fr": {
+   "le": "2026-11-30",
+   "raison": "aucun flux RSS trouvé"
+  },
+  "laetialecole.eklablog.com": {
+   "le": "2026-11-30",
+   "raison": "pas d'article depuis un an"
+  },
+  "lesenfantastiques.fr": {
+   "le": "2026-11-30",
+   "raison": "aucun flux RSS trouvé"
+  },
+  "lewebpedagogique.com": {
+   "le": "2026-11-30",
+   "raison": "aucun flux RSS trouvé"
+  },
+  "maitresseaurel.eklablog.com": {
+   "le": "2026-11-30",
+   "raison": "pas d'article depuis un an"
+  },
+  "lacoursebleue.fr": {
+   "le": "2026-11-30",
+   "raison": "aucun flux RSS trouvé"
+  },
+  "cyberprofs.forumactif.org": {
+   "le": "2026-11-30",
+   "raison": "pas d'article depuis un an"
+  },
+  "fondationpourlecole.org": {
+   "le": "2026-11-30",
+   "raison": "peu d'articles pédagogiques pour l'école"
+  },
+  "jeuxdecole.net": {
+   "le": "2026-11-30",
+   "raison": "aucun flux RSS trouvé"
+  },
+  "maliluno.eklablog.com": {
+   "le": "2026-11-30",
+   "raison": "peu d'articles pédagogiques pour l'école"
+  },
+  "mamaitressedecm1.fr": {
+   "le": "2026-11-30",
+   "raison": "aucun flux RSS trouvé"
+  },
+  "1172884.preview.over-blog.com": {
+   "le": "2026-11-30",
+   "raison": "aucun flux RSS trouvé"
+  },
+  "enseignants.hachette-education.com": {
+   "le": "2026-11-30",
+   "raison": "aucun flux RSS trouvé"
+  },
+  "ledefi.eco": {
+   "le": "2026-11-30",
+   "raison": "aucun flux RSS trouvé"
+  },
+  "addtoany.com": {
+   "le": "2026-11-30",
+   "raison": "aucun flux RSS trouvé"
+  },
+  "craiehative.eklablog.com": {
+   "le": "2026-11-30",
+   "raison": "pas d'article depuis un an"
+  },
+  "maitresseaurel.grouik.fr": {
+   "le": "2026-11-30",
+   "raison": "aucun flux RSS trouvé"
+  },
+  "mypetshub.fr": {
+   "le": "2026-11-30",
+   "raison": "aucun flux RSS trouvé"
+  },
+  "admin.over-blog.com": {
+   "le": "2026-11-30",
+   "raison": "aucun flux RSS trouvé"
+  },
+  "3623c398.delivery.rocketcdn.me": {
+   "le": "2026-11-30",
+   "raison": "copie d'un site déjà suivi"
   }
- }
+ },
+ "recherche_directe": [
+  {
+   "nom": "Cenicienta",
+   "site": "https://cenicienta.fr/"
+  },
+  {
+   "nom": "Charivari à l'école",
+   "site": "https://www.charivarialecole.fr/"
+  },
+  {
+   "nom": "Clic ! Ma Classe",
+   "site": "https://clicmaclasse.fr/"
+  },
+  {
+   "nom": "Dessine-moi une histoire",
+   "site": "https://dessinemoiunehistoire.net/"
+  },
+  {
+   "nom": "L'école de Crevette",
+   "site": "https://ecoledecrevette.fr/"
+  },
+  {
+   "nom": "L'école maternelle en Moselle (DSDEN 57)",
+   "site": "https://sites.ac-nancy-metz.fr/maternelle57/"
+  },
+  {
+   "nom": "La classe de Mallory",
+   "site": "https://laclassedemallory.net/"
+  },
+  {
+   "nom": "La classe de Sophie",
+   "site": "https://www.laclassedesophie.fr/"
+  },
+  {
+   "nom": "La tanière de Kyban",
+   "site": "https://taniere-de-kyban.fr/"
+  },
+  {
+   "nom": "laclassededefine.fr",
+   "site": "https://laclassededefine.fr/"
+  },
+  {
+   "nom": "Lala aime sa classe",
+   "site": "https://lalaaimesaclasse.fr/"
+  },
+  {
+   "nom": "Le blog de Mysticlolly",
+   "site": "https://www.mysticlolly.fr/"
+  },
+  {
+   "nom": "Le cartable de Séverine",
+   "site": "https://www.lecartabledeseverine.fr/"
+  },
+  {
+   "nom": "Lutin Bazar",
+   "site": "https://lutinbazar.fr/"
+  },
+  {
+   "nom": "Mais que fait la maîtresse ?",
+   "site": "https://maisquefaitlamaitresse.com/"
+  },
+  {
+   "nom": "Maîtresse de la forêt",
+   "site": "https://maitressedelaforet.fr/"
+  },
+  {
+   "nom": "Melimelune",
+   "site": "https://melimelune.com/"
+  },
+  {
+   "nom": "Monsieur Mathieu",
+   "site": "https://monsieurmathieu.fr/"
+  },
+  {
+   "nom": "Orphéecole",
+   "site": "https://www.orpheecole.com/"
+  },
+  {
+   "nom": "Pass Education",
+   "site": "https://www.pass-education.fr/"
+  }
+ ]
 }

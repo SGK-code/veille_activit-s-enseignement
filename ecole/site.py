@@ -351,6 +351,7 @@ ACT_JS = """
   var nivSel=document.getElementById('niv');
   var CYC={1:'Cycle 1',2:'Cycle 2',3:'Cycle 3'};
   function e(s){ return String(s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#x27;'}[c];}); }
+  function sa(t){ return String(t).toLowerCase().normalize('NFD').replace(/[\\u0300-\\u036f]/g,''); }
   function tg(t,c){ return "<span class='tag "+(c||'')+"'>"+e(t)+"</span>"; }
   function ln(u,t){ return "<a href='"+e(u)+"' rel='noopener' target='_blank'>"+e(t)+" <span aria-hidden='true'>\\u2197</span><span class='sr-only'> (nouvel onglet)</span></a>"; }
   function card(c){
@@ -369,7 +370,7 @@ ACT_JS = """
     return (cyc==='all'||(cyc==='0'?!c.c.length:c.c.indexOf(+cyc)>=0))
       &&(!niv||c.n.indexOf(niv)>=0||(!c.n.length&&c.c.indexOf(+nc)>=0))
       &&(!mat||c.m.indexOf(mat)>=0)&&(!src||c.s===src)&&(!nouv||c.nw)&&(!court||c.k)
-      &&(!q||(c.t+' '+c.x+' '+c.s+' '+c.m.join(' ')).toLowerCase().indexOf(q)>=0);
+      &&(!q||q.split(/\\s+/).every(function(w){ return sa(c.t+' '+c.x+' '+c.s+' '+c.m.join(' ')+' '+c.n.join(' ')).indexOf(w)>=0; }));
   }
   function apply(reset){
     if(!data) return;
@@ -395,7 +396,7 @@ ACT_JS = """
   sel('src', function(el){ src=el.value; });
   var n=document.getElementById('nouv'); if(n) n.addEventListener('change',function(){ nouv=n.checked; apply(true); });
   if(kb) kb.addEventListener('change',function(){ court=kb.checked; apply(true); });
-  var s=document.getElementById('q'); if(s) s.addEventListener('input',function(){ q=s.value.trim().toLowerCase(); apply(true); });
+  var s=document.getElementById('q'); if(s) s.addEventListener('input',function(){ q=sa(s.value.trim()); apply(true); });
   plus.addEventListener('click',function(){ shown+=PAGE; apply(false); });
   fetch('activites.json').then(function(r){ return r.json(); }).then(function(d){ data=d; apply(true); })
     .catch(function(){ plus.hidden=true; });
@@ -426,9 +427,12 @@ DIRECT_JS = """
     return "<article class='card web'><div class='tags'><span class='tag pop'>En direct</span>"+tags+"</div><h3>"+ln(r.u,r.t)
       +"</h3><p class='muted'>Par "+ln(r.w,r.s)+' \\u00b7 '+e(dl(r.d))+'</p>'+(r.x?'<p>'+e(r.x)+'</p>':'')+'</article>';
   }
+  // pertinence : les mots de la demande trouvés dans le titre comptent double
+  function sa(t){ return t.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,''); }
+  function score(t,x,mots){ var T=sa(t), X=sa(x), n=0; mots.forEach(function(m){ if(T.indexOf(m)>=0) n+=2; else if(X.indexOf(m)>=0) n+=1; }); return n; }
   function chercher(q){
     q=q.trim(); if(q.length<2){ st.textContent='Tape au moins deux lettres.'; return; }
-    var moi=++tour, res=[], fini=0, parSite=[];
+    var moi=++tour, res=[], fini=0, parSite=[], mots=sa(q).split(/[^a-z0-9]+/).filter(function(m){ return m.length>2&&['les','des','une','pour','avec','dans','sur','aux','manière','maniere'].indexOf(m)<0; });
     out.innerHTML=''; top.innerHTML='';
     web.hidden=false;
     web.querySelector('a').href='https://duckduckgo.com/?q='+encodeURIComponent(q+' \\u00e9cole primaire activit\\u00e9 blog enseignant');
@@ -447,14 +451,14 @@ DIRECT_JS = """
           var t=txt(p.title&&p.title.rendered);
           if(!t||/^(prot\\u00e9g\\u00e9|priv\\u00e9)\\s*:/i.test(t)) return;
           var x=court(txt(p.excerpt&&p.excerpt.rendered),220);
-          res.push({t:t,u:p.link,d:p.date,x:x,s:s.nom,w:s.site,n:niveaux(t+' '+x)});
+          res.push({t:t,u:p.link,d:p.date,x:x,s:s.nom,w:s.site,n:niveaux(t+' '+x),sc:score(t,x,mots)});
         });
         if(j.length) parSite.push([s.nom,a[1]||j.length]);
       }).catch(function(){}).then(function(){
         clearTimeout(to);
         if(moi!==tour) return;
         fini++;
-        res.sort(function(a,b){ return a.d<b.d?1:-1; });
+        res.sort(function(a,b){ return b.sc-a.sc||(a.d<b.d?1:-1); });
         out.innerHTML=res.map(card).join('');
         parSite.sort(function(a,b){ return b[1]-a[1]; });
         top.innerHTML=parSite.length?'Sites qui en parlent le plus : '+parSite.slice(0,8).map(function(x){return e(x[0])+' ('+x[1]+')';}).join(' \\u00b7 '):'';
