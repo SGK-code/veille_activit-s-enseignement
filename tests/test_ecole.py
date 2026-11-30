@@ -368,3 +368,49 @@ def test_activites_courtes():
           "trouve_le": TODAY, "extrait": ""}
     carte = cartes([it], TODAY)[0]
     assert carte["k"] == 1 and "Activité courte" in carte_html(carte)
+
+
+# --------------------------------------------------------------------------- arts visuels et recherche en direct
+def test_rubrique_thematique_arts(tmp_path):
+    """Un flux de rubrique (« Arts visuels ») est lu en plus du flux principal ; ses articles sont rangés en Arts,
+    même quand le flux principal les relit ensuite sans cette rubrique."""
+    principal = rss([("Les fractions au CE1", "https://ex.fr/f", "Mon, 23 Nov 2026 10:00:00 +0000"),
+                     ("Mes cerisiers en fleurs CP", "https://ex.fr/c", "Mon, 16 Nov 2026 10:00:00 +0000")])
+    arts = rss([("Mes cerisiers en fleurs CP", "https://ex.fr/c", "Mon, 16 Nov 2026 10:00:00 +0000"),
+                ("Bonhomme à l'encre GS", "https://ex.fr/b", "Mon, 10 Mar 2025 10:00:00 +0000")])
+    p = tmp_path / "sources.toml"
+    p.write_text('[[source]]\nnom = "Blog"\nsite = "https://ex.fr/"\nflux = "https://ex.fr/feed/"\ncycles = [2]\n'
+                 'flux_extra = [{ flux = "https://ex.fr/arts/feed/", matiere = "Arts" }]\n', encoding="utf-8")
+    store = tmp_path / "w.json"
+    web = {"https://ex.fr/feed/": principal, "https://ex.fr/arts/feed/": arts}
+    quiet = {"log": lambda *a: None, "sleep": lambda s: None, "chercher_sites": False}
+    r = dec.run(TODAY, store_path=store, sources_path=p, fetcher=fake_web(web), **quiet)
+    assert r["total"] == 3 and r["sources"]["Blog"]["ok"]
+    items = {i["lien"]: i for i in json.loads(store.read_text(encoding="utf-8"))["items"]}
+    assert items["https://ex.fr/c"]["matieres"] == ["Arts"] and items["https://ex.fr/b"]["matieres"] == ["Arts"]
+    assert "Arts" not in items["https://ex.fr/f"]["matieres"]
+    # semaine suivante : la rubrique est en panne, le flux principal relit l'article : il reste en Arts
+    dec.run("2026-12-07", store_path=store, sources_path=p, fetcher=fake_web({"https://ex.fr/feed/": principal}), **quiet)
+    items = {i["lien"]: i for i in json.loads(store.read_text(encoding="utf-8"))["items"]}
+    assert items["https://ex.fr/c"]["matieres"] == ["Arts"]
+    assert "Arts" in dec.matieres_de("À la manière de Kandinsky") and "Arts" not in dec.matieres_de("Le miroir CE1")
+
+
+def test_recherche_en_direct(tmp_path):
+    sources = [{"nom": "Blog", "site": "https://ex.fr/"}, {"nom": "Autre", "site": "https://autre.fr/"},
+               {"nom": "Panne", "site": "https://panne.fr/"}]
+    status = {"Blog": {"ok": True}, "Autre": {"ok": True}, "Panne": {"ok": False}}
+    ok = dec.sites_recherche(sources, status, tester=lambda site: site != "https://autre.fr/", sleep=lambda s: None)
+    assert ok == [{"nom": "Blog", "site": "https://ex.fr/"}]
+    web = tmp_path / "web.json"
+    web.write_text(json.dumps({"maj": TODAY, "sources": {"Blog": {"ok": True}}, "recherche_directe": ok, "items": [
+        {"id": "a", "titre": "Les fractions au CE1", "lien": "https://ex.fr/f", "source": "Blog",
+         "site": "https://ex.fr", "date": "2026-11-25", "trouve_le": TODAY, "niveaux": ["CE1"],
+         "cycles": [2], "matieres": ["Mathématiques"], "extrait": "Une séquence."}]}), encoding="utf-8")
+    docs = tmp_path / "docs"
+    build(docs, TODAY, web_path=web)
+    act = (docs / "activites.html").read_text(encoding="utf-8")
+    assert "Chercher en direct" in act and "id='direct-sites'" in act and '"site": "https://ex.fr/"' in act
+    assert "wp-json/wp/v2/posts" in act
+    home = (docs / "index.html").read_text(encoding="utf-8")
+    assert "action='activites.html'" in home and "name='direct' value='1'" in home

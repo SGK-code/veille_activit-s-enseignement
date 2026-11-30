@@ -90,8 +90,12 @@ MATIERES: dict[str, list[str]] = {
     "EMC": ["emc", "citoyen", "laicite", "republique", "debat", "philo", "esprit critique", "morale civique",
             "harcelement", "regles de vie", "civique"],
     "Langues vivantes": ["anglais", "english", "allemand", "espagnol", "langue vivante", "lve", "lver", "italien"],
-    "Arts": ["arts plastiques", "arts visuels", "peinture", "dessin", "oeuvre", "artiste", "histoire de l'art",
-             "monet", "art du jour"],
+    "Arts": ["arts plastiques", "arts visuels", "art visuel", "peinture", "dessin", "oeuvre", "artiste",
+             "histoire de l'art", "histoire des arts", "art du jour", "a la maniere d", "activites artistiques",
+             "culture artistique", "land art", "pop art", "collage", "aquarelle", "pastel", "modelage", "pate a modeler",
+             "monet", "kandinsky", "matisse", "joan miro", "klee", "mondrian", "picasso", "van gogh", "warhol",
+             "keith haring", "kusama", "calder", "klimt", "dubuffet", "hundertwasser", "vasarely", "arcimboldo",
+             "niki de saint phalle", "seurat", "chagall", "magritte", "basquiat", "delaunay", "herbin"],
     "Musique": ["musique", "musical", "chant", "chanson", "comptine", "ecoute musicale", "rythme"],
     "EPS": ["eps", "sport", "motricite", "jeux collectifs", "natation", "danse", "gymnastique", "athletisme"],
     "Vivre ensemble et EVAR": ["emotion", "evar", "vivre ensemble", "egalite filles", "competences psychosociales",
@@ -303,6 +307,9 @@ def classer(item: dict, source: dict) -> dict | None:
     src_cycles = list(source.get("cycles") or [])
     cycles = sorted({CYCLE_DE[n] for n in niveaux}) or (src_cycles if len(src_cycles) == 1 else [])
     matieres = matieres_de(head) or matieres_de(full) or ["Autre"]
+    # article lu dans une rubrique thématique du blog (« Arts visuels »…) : sa matière est connue
+    if item.get("matiere_flux") and item["matiere_flux"] not in matieres:
+        matieres = [m for m in matieres if m != "Autre"] + [item["matiere_flux"]]
     # en cycles 1 et 2, les sciences et l'histoire-géographie relèvent de « Découvrir le monde »
     if (cycles and set(cycles) <= {1, 2} and DDM not in matieres
             and {"Sciences", "Histoire-géographie"} & set(matieres)):
@@ -340,6 +347,14 @@ def merge(store: dict, found: list[dict], today: str) -> int:
         iid = hashlib.sha1(it["lien"].encode()).hexdigest()[:16]
         if iid in by_id:
             old = by_id[iid]  # mise à jour du titre, du classement… mais on garde la date de découverte
+            it = dict(it)
+            # article déjà lu dans une rubrique thématique (« Arts visuels ») puis relu dans le flux principal :
+            # on garde la matière de la rubrique
+            m = old.get("matiere_flux")
+            if m and not it.get("matiere_flux"):
+                it["matiere_flux"] = m
+                if m not in it.get("matieres", []):
+                    it["matieres"] = [x for x in it.get("matieres", []) if x != "Autre"] + [m]
             by_id[iid] = {**it, "id": iid, "trouve_le": old.get("trouve_le", today)}
         else:
             by_id[iid] = {**it, "id": iid, "trouve_le": today}
@@ -390,6 +405,17 @@ def lire_source(s: dict, pages: int, fetcher=fetch, sleep=time.sleep) -> list[di
     return items
 
 
+def _flux_de(s: dict) -> list[tuple[str, str | None, str]]:
+    """Flux à lire pour un site : (adresse, matière imposée, clé d'historique). Le flux principal d'abord, puis
+    les flux thématiques (`flux_extra`, par exemple la rubrique « Arts visuels » du blog) : ils remontent les
+    anciennes activités d'une matière que le flux principal, limité aux derniers articles, ne montre plus."""
+    out = [(s["flux"], None, s["nom"])]
+    for e in s.get("flux_extra", []):
+        e = {"flux": e} if isinstance(e, str) else e
+        out.append((e["flux"], e.get("matiere"), f"{s['nom']} | {e['flux']}"))
+    return out
+
+
 def collect(sources: list[dict], today: str, fetcher=fetch, log=print, historique: dict | None = None,
             sleep=time.sleep) -> tuple[list[dict], dict, list[str]]:
     """Lit tous les flux. Un site en panne n'empêche pas de lire les autres.
@@ -398,30 +424,40 @@ def collect(sources: list[dict], today: str, fetcher=fetch, log=print, historiqu
     limit = (date.fromisoformat(today) - timedelta(days=MAX_AGE_DAYS)).isoformat()
     found, status, links = [], {}, []
     for s in sources:
-        first = s["nom"] not in historique
-        try:
-            items = lire_source(s, PAGES_HISTORIQUE if first else PAGES_SEMAINE, fetcher, sleep)
-        except Exception as exc:  # noqa: BLE001 — on note l'erreur et on passe au site suivant
-            status[s["nom"]] = {"ok": False, "erreur": f"{type(exc).__name__}: {str(exc)[:160]}", "verifie": today}
-            log(f"  x {s['nom']} : {status[s['nom']]['erreur']}")
-            continue
-        historique.setdefault(s["nom"], today)
-        kept = 0
-        for it in items:
-            links += it.get("liens", [])
-            if (it.get("date") or today) < limit:
+        kept, lus, premier = 0, 0, False
+        for n, (flux, matiere, cle) in enumerate(_flux_de(s)):
+            first = cle not in historique
+            try:
+                items = lire_source({**s, "flux": flux}, PAGES_HISTORIQUE if first else PAGES_SEMAINE, fetcher, sleep)
+            except Exception as exc:  # noqa: BLE001 — on note l'erreur et on passe au site suivant
+                if n == 0:
+                    status[s["nom"]] = {"ok": False, "erreur": f"{type(exc).__name__}: {str(exc)[:160]}",
+                                        "verifie": today}
+                    log(f"  x {s['nom']} : {status[s['nom']]['erreur']}")
+                    break
+                log(f"  x {s['nom']} (flux {flux}) : {type(exc).__name__}")  # flux thématique : on continue
                 continue
-            c = classer(it, s)
-            if c is None:
-                continue
-            c.update(source=s["nom"], site=s["site"], extrait=extrait(it.get("resume", ""), titre=it["titre"]))
-            for k in ("resume", "liens"):
-                c.pop(k, None)
-            found.append(c)
-            kept += 1
-        status[s["nom"]] = {"ok": True, "articles": kept, "verifie": today}
-        log(f"  ok {s['nom']} : {kept} activité(s) retenue(s) sur {len(items)} article(s)"
-            f"{' (historique)' if first else ''}")
+            historique.setdefault(cle, today)
+            premier = premier or first
+            lus += len(items)
+            for it in items:
+                links += it.get("liens", [])
+                if (it.get("date") or today) < limit:
+                    continue
+                if matiere:
+                    it["matiere_flux"] = matiere
+                c = classer(it, s)
+                if c is None:
+                    continue
+                c.update(source=s["nom"], site=s["site"], extrait=extrait(it.get("resume", ""), titre=it["titre"]))
+                for k in ("resume", "liens"):
+                    c.pop(k, None)
+                found.append(c)
+                kept += 1
+        else:
+            status[s["nom"]] = {"ok": True, "articles": kept, "verifie": today}
+            log(f"  ok {s['nom']} : {kept} activité(s) retenue(s) sur {lus} article(s)"
+                f"{' (historique)' if premier else ''}")
     return found, status, links
 
 
@@ -551,6 +587,37 @@ def decouvrir(store: dict, sources: list[dict], links: list[str], today: str, ex
     return ajoutes
 
 
+# --------------------------------------------------------------------------- recherche en direct
+# La page « Activités » peut interroger en direct le moteur de recherche des sites WordPress suivis, depuis le
+# navigateur de l'enseignant. Chaque semaine, on note les sites qui l'acceptent (réponse JSON et en-tête CORS).
+ORIGINE_SITE = "https://sgk-code.github.io"
+
+
+def api_ouverte(site: str, timeout: int = 15) -> bool:
+    """Le site répond-il à la recherche WordPress depuis une autre page web (CORS) ?"""
+    import requests
+
+    try:
+        r = requests.get(site.rstrip("/") + "/wp-json/wp/v2/posts",
+                         params={"search": "classe", "per_page": 1, "_fields": "link"},
+                         headers={"User-Agent": USER_AGENT, "Origin": ORIGINE_SITE}, timeout=timeout)
+        acao = r.headers.get("Access-Control-Allow-Origin", "")
+        return (r.ok and r.headers.get("Content-Type", "").startswith("application/json")
+                and acao in ("*", ORIGINE_SITE) and isinstance(r.json(), list))
+    except Exception:  # noqa: BLE001
+        return False
+
+
+def sites_recherche(sources: list[dict], status: dict, tester=api_ouverte, sleep=time.sleep) -> list[dict]:
+    """Sites suivis qui acceptent la recherche en direct (lus avec succès cette semaine)."""
+    out = []
+    for s in sources:
+        if status.get(s["nom"], {}).get("ok") and tester(s["site"]):
+            out.append({"nom": s["nom"], "site": s["site"]})
+        sleep(0.1)
+    return sorted(out, key=lambda x: x["nom"].lower())
+
+
 # --------------------------------------------------------------------------- passage complet
 def load_exclusions(path: Path = SOURCES) -> set[str]:
     with path.open("rb") as f:
@@ -559,7 +626,7 @@ def load_exclusions(path: Path = SOURCES) -> set[str]:
 
 
 def run(today: str | None = None, save: bool = True, store_path: Path = STORE, sources_path: Path = SOURCES,
-        fetcher=fetch, log=print, sleep=time.sleep, chercher_sites: bool = True) -> dict:
+        fetcher=fetch, log=print, sleep=time.sleep, chercher_sites: bool = True, tester_api=None) -> dict:
     today = today or date.today().isoformat()
     store = load_store(store_path)
     exclus = load_exclusions(sources_path)
@@ -595,6 +662,12 @@ def run(today: str | None = None, save: bool = True, store_path: Path = STORE, s
     store["items"] = kept
     new = merge(store, found, today)
     store["sources"] = status
+    # sites interrogeables en direct depuis la page « Activités » (test réel seulement avec le vrai réseau)
+    tester_api = tester_api or (api_ouverte if fetcher is fetch else None)
+    if tester_api is not None:
+        log("Test de la recherche en direct sur les sites suivis…")
+        store["recherche_directe"] = sites_recherche(seeds + store.get("sites_auto", []), status, tester_api, sleep)
+        log(f"  {len(store['recherche_directe'])} site(s) interrogeable(s) en direct.")
     if save:
         store_path.parent.mkdir(parents=True, exist_ok=True)
         store_path.write_text(json.dumps(store, ensure_ascii=False, indent=1), encoding="utf-8")

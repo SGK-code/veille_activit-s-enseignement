@@ -404,6 +404,79 @@ ACT_JS = """
 """
 
 
+DIRECT_JS = """
+<script>
+(function(){
+  // Recherche en direct : le navigateur interroge le moteur de recherche (WordPress) de chaque site suivi.
+  var SITES=JSON.parse(document.getElementById('direct-sites').textContent||'[]');
+  var form=document.getElementById('direct'), inp=document.getElementById('dq'), out=document.getElementById('dres'),
+      st=document.getElementById('dstat'), top=document.getElementById('dsites'), web=document.getElementById('dweb');
+  if(!form) return;
+  var NIV=[['PS',/\\b(ps|petite section|tps)\\b/],['MS',/\\b(ms|moyenne section)\\b/],['GS',/\\b(gs|grande section)\\b/],
+           ['CP',/\\bcp\\b/],['CE1',/\\bce1\\b/],['CE2',/\\bce2\\b/],['CM1',/\\bcm1\\b/],['CM2',/\\bcm2\\b/]];
+  var tour=0;
+  function e(s){ return String(s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#x27;'}[c];}); }
+  function txt(h){ var d=new DOMParser().parseFromString('<body>'+(h||'')+'</body>','text/html'); return (d.body.textContent||'').replace(/\\s+/g,' ').trim(); }
+  function court(t,n){ t=t.replace(/\\s*(Lire la suite|Continue reading|L.article .{0,200}est apparu en premier sur).*$/i,''); return t.length>n?t.slice(0,n).replace(/\\s+\\S*$/,'')+'\\u2026':t; }
+  function niveaux(t){ var l=t.toLowerCase(); return NIV.filter(function(x){return x[1].test(l);}).map(function(x){return x[0];}); }
+  function dl(d){ try{ return new Date(d).toLocaleDateString('fr-FR',{day:'numeric',month:'long',year:'numeric'}); }catch(err){ return ''; } }
+  function ln(u,t){ return "<a href='"+e(u)+"' rel='noopener' target='_blank'>"+e(t)+" <span aria-hidden='true'>\\u2197</span><span class='sr-only'> (nouvel onglet)</span></a>"; }
+  function card(r){
+    var tags=r.n.map(function(n){return "<span class='tag date'>"+n+"</span>";}).join('')||"<span class='tag'>Niveau non pr\\u00e9cis\\u00e9</span>";
+    return "<article class='card web'><div class='tags'><span class='tag pop'>En direct</span>"+tags+"</div><h3>"+ln(r.u,r.t)
+      +"</h3><p class='muted'>Par "+ln(r.w,r.s)+' \\u00b7 '+e(dl(r.d))+'</p>'+(r.x?'<p>'+e(r.x)+'</p>':'')+'</article>';
+  }
+  function chercher(q){
+    q=q.trim(); if(q.length<2){ st.textContent='Tape au moins deux lettres.'; return; }
+    var moi=++tour, res=[], fini=0, parSite=[];
+    out.innerHTML=''; top.innerHTML='';
+    web.hidden=false;
+    web.querySelector('a').href='https://duckduckgo.com/?q='+encodeURIComponent(q+' \\u00e9cole primaire activit\\u00e9 blog enseignant');
+    st.textContent='Recherche de \\u00ab '+q+' \\u00bb sur '+SITES.length+' sites d\\u2019enseignants\\u2026';
+    try{ history.replaceState(null,'','?q='+encodeURIComponent(q)+'&direct=1'+location.hash); }catch(err){}
+    SITES.forEach(function(s){
+      var ctl=window.AbortController?new AbortController():null, to=setTimeout(function(){ if(ctl) ctl.abort(); },12000);
+      var url=s.site.replace(/\\/$/,'')+'/wp-json/wp/v2/posts?per_page=8&orderby=relevance&_fields=link,title,date,excerpt&search='+encodeURIComponent(q);
+      fetch(url,ctl?{signal:ctl.signal}:{}).then(function(r){
+        var tot=+(r.headers.get('X-WP-Total')||0);
+        return r.ok?r.json().then(function(j){ return [j,tot]; }):[[],0];
+      }).then(function(a){
+        if(moi!==tour) return;
+        var j=Array.isArray(a[0])?a[0]:[];
+        j.forEach(function(p){
+          var t=txt(p.title&&p.title.rendered);
+          if(!t||/^(prot\\u00e9g\\u00e9|priv\\u00e9)\\s*:/i.test(t)) return;
+          var x=court(txt(p.excerpt&&p.excerpt.rendered),220);
+          res.push({t:t,u:p.link,d:p.date,x:x,s:s.nom,w:s.site,n:niveaux(t+' '+x)});
+        });
+        if(j.length) parSite.push([s.nom,a[1]||j.length]);
+      }).catch(function(){}).then(function(){
+        clearTimeout(to);
+        if(moi!==tour) return;
+        fini++;
+        res.sort(function(a,b){ return a.d<b.d?1:-1; });
+        out.innerHTML=res.map(card).join('');
+        parSite.sort(function(a,b){ return b[1]-a[1]; });
+        top.innerHTML=parSite.length?'Sites qui en parlent le plus : '+parSite.slice(0,8).map(function(x){return e(x[0])+' ('+x[1]+')';}).join(' \\u00b7 '):'';
+        st.textContent=(fini<SITES.length?'Recherche en cours ('+fini+'/'+SITES.length+' sites)\\u2026 ':'Recherche termin\\u00e9e : ')
+          +res.length+' r\\u00e9sultat'+(res.length>1?'s':'')+(fini<SITES.length?'':' sur '+parSite.length+' site'+(parSite.length>1?'s':''))+'.'
+          +(fini===SITES.length&&!res.length?' Essaie un autre mot, ou cherche sur tout le web ci-dessous.':'');
+      });
+    });
+  }
+  form.addEventListener('submit',function(ev){ ev.preventDefault(); chercher(inp.value); });
+  // ce qui est tapé dans « Rechercher » (filtre des activités ci-dessous) est repris ici, tant qu'on n'a rien tapé
+  var ql=document.getElementById('q');
+  inp.addEventListener('input',function(){ inp.dataset.tape='1'; });
+  if(ql) ql.addEventListener('input',function(){ if(!inp.dataset.tape) inp.value=ql.value; });
+  var p=new URLSearchParams(location.search), q0=p.get('q');
+  if(q0){ inp.value=q0; var qs=document.getElementById('q'); if(qs){ qs.value=q0; qs.dispatchEvent(new Event('input')); }
+          if(p.get('direct')==='1') chercher(q0); }
+})();
+</script>
+"""
+
+
 def _couverture(cs: list[dict]) -> str:
     """Tableau matières × cycles : combien d'activités ont été trouvées, pour repérer les manques."""
     mats = sorted({m for c in cs for m in c["m"]}, key=lambda m: (m == "Autre", m))
@@ -427,6 +500,34 @@ def par_cycle(cs: list[dict]) -> dict:
     out = {c: sum(1 for x in cs if c in x["c"]) for c in CYCLES}
     out[0] = sum(1 for x in cs if not x["c"])
     return out
+
+
+def _bloc_direct(store: dict) -> str:
+    """Formulaire de recherche en direct sur les sites d'enseignants (moteur de recherche de chaque site)."""
+    sites = store.get("recherche_directe") or []
+    if not sites:
+        return ""
+    data = json.dumps([{"nom": s["nom"], "site": s["site"]} for s in sites], ensure_ascii=False).replace("</", "<\\/")
+    return (
+        section("Chercher en direct sur les sites d'enseignants")
+        + "<div class='card direct'><p class='muted'>Tu ne trouves pas ce qu'il te faut ci-dessous ? Pose ta question : le "
+          f"site interroge tout de suite le moteur de recherche de {len(sites)} sites d'enseignants et te montre leurs "
+          "articles, même anciens. Ces résultats ne sont pas triés par le site : vérifie le niveau sur la page de "
+          "l'auteur.</p>"
+        + "<form id='direct' class='tools' role='search'>"
+          "<label class='sr-only' for='dq'>Activité à chercher en direct</label>"
+          "<input id='dq' type='search' placeholder='Par exemple : à la manière de Kandinsky, fractions CM1, hiver maternelle' "
+          "autocomplete='off' required minlength='2'>"
+          "<button type='submit' class='on'>Chercher en direct</button></form>"
+        + "<p id='dstat' class='muted' role='status' aria-live='polite'></p>"
+        + "<p id='dsites' class='muted'></p>"
+        + "<p id='dweb' class='muted' hidden>Pas assez de résultats ? <a href='https://duckduckgo.com/' rel='noopener' "
+          "target='_blank'>Chercher d'autres sites d'enseignants sur tout le web <span aria-hidden='true'>↗</span>"
+          "<span class='sr-only'> (nouvel onglet)</span></a></p>"
+        + "<div id='dres'></div>"
+        + "<noscript><p class='muted'>La recherche en direct demande JavaScript.</p></noscript></div>"
+        + f"<script id='direct-sites' type='application/json'>{data}</script>"
+    )
 
 
 def page_activites(store: dict, cs: list[dict], today: str) -> str:
@@ -463,6 +564,7 @@ def page_activites(store: dict, cs: list[dict], today: str) -> str:
             + "<label class='muted'><input id='nouv' type='checkbox'> Publiées ces 7 derniers jours</label>"
             + "<input id='q' type='search' placeholder='Rechercher : fluence, Noël, fractions…' aria-label='Rechercher'>"
             + f"<span id='count' class='muted' role='status' aria-live='polite'>{len(cs)} activités</span></div>")
+        body.append(_bloc_direct(store))
         body.append(section("Les activités", None)
                     + f"<div id='liste'>{''.join(carte_html(c) for c in cs[:PAGE_ACT])}</div>"
                     + f"<button type='button' id='plus' class='btn ghost plus'>Voir plus d'activités "
@@ -497,7 +599,8 @@ def page_activites(store: dict, cs: list[dict], today: str) -> str:
     body.append("<p class='warn'>Ces activités appartiennent à leurs auteurs : le site n'en affiche qu'un court extrait et "
                 "renvoie vers leur page. Respecte les conditions d'utilisation de chaque site (usage en classe, "
                 "pas de rediffusion).</p>")
-    return page("Activités d'enseignants — Classe clé en main", "\n".join(body) + ACT_JS % PAGE_ACT,
+    js = ACT_JS % PAGE_ACT + (DIRECT_JS if store.get("recherche_directe") else "")
+    return page("Activités d'enseignants — Classe clé en main", "\n".join(body) + js,
                 top=topbar("", "act"), chemin="activites.html",
                 description=f"{len(cs)} activités publiées par des enseignants sur {len(sites)} sites, classées par cycle, "
                             "niveau et matière, avec un lien vers chaque auteur.")
@@ -795,6 +898,11 @@ def page_accueil(progs, textes, kit: dict, today: str, web: dict, cs: list[dict]
                (st_t.count("bientot"), "bientôt obsolètes"), (st_t.count("a-venir"), "textes à venir")]) + "</div>",
         section("Choisis ton cycle", None, "<a class='more' href='activites.html'>Toutes les activités →</a>"),
         "<div class='grid3'>" + "".join(tiles) + "</div>",
+        "<form class='tools' action='activites.html' method='get' role='search'>"
+        "<label class='sr-only' for='hq'>Chercher une activité</label>"
+        "<input id='hq' name='q' type='search' placeholder='Chercher une activité : arts visuels Noël, fractions CM1…' "
+        "required minlength='2'><input type='hidden' name='direct' value='1'>"
+        "<button type='submit' class='on'>Chercher</button></form>",
         f"<p><a class='btn' href='activites.html#courtes'>Remplacement court : {sum(c.get('k', 0) for c in cs)} activités "
         "courtes (rituels, jeux, énigmes, calcul mental, dictées)</a></p>",
         "<p class='muted'>Une activité peut viser plusieurs cycles : elle compte alors dans chacun d'eux. Les activités "

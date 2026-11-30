@@ -10,7 +10,13 @@
 #
 # Pour écarter un site (ajouté automatiquement ou non), ajoute son adresse dans exclure_sites, par exemple :
 #   exclure_sites = ["https://www.exemple.fr/"]
-# Tous les flux ci-dessous ont été vérifiés le 29 novembre 2026.
+# Tous les flux ci-dessous ont été vérifiés le 29 novembre 2026 (rubriques d'arts et nouveaux sites d'arts
+# visuels : le 30 novembre 2026).
+#
+# flux_extra (facultatif) : rubriques thématiques d'un site, lues en plus de son flux principal. Elles remontent
+# les anciennes activités d'une matière que le flux principal (les derniers articles seulement) ne montre plus.
+# Chaque article d'une rubrique reçoit la matière indiquée, par exemple :
+#   flux_extra = [{ flux = "https://www.exemple.fr/category/arts-visuels/feed/", matiere = "Arts" }]
 
 exclure_sites = []
 
@@ -19,36 +25,60 @@ nom = "Lutin Bazar"
 site = "https://lutinbazar.fr/"
 flux = "https://lutinbazar.fr/feed/"
 cycles = [2]
+flux_extra = [
+  { flux = "https://lutinbazar.fr/category/multi-niveaux/arts-visuels/feed/", matiere = "Arts" },
+  { flux = "https://lutinbazar.fr/category/multi-niveaux/histoire-des-arts/feed/", matiere = "Arts" },
+]
 
 [[source]]
 nom = "Charivari à l'école"
 site = "https://www.charivarialecole.fr/"
 flux = "https://www.charivarialecole.fr/feed"
 cycles = [2, 3]
+flux_extra = [
+  { flux = "https://www.charivarialecole.fr/archives/category/arts/feed", matiere = "Arts" },
+]
 
 [[source]]
 nom = "La classe de Mallory"
 site = "https://laclassedemallory.net/"
 flux = "https://laclassedemallory.net/feed/"
 cycles = [3]
+flux_extra = [
+  { flux = "https://laclassedemallory.net/category/art-visuel/feed/", matiere = "Arts" },
+  { flux = "https://laclassedemallory.net/category/rituel-arts/feed/", matiere = "Arts" },
+]
 
 [[source]]
 nom = "Orphéecole"
 site = "https://www.orpheecole.com/"
 flux = "https://www.orpheecole.com/feed/"
 cycles = [3]
+flux_extra = [
+  { flux = "https://orpheecole.com/category/cp/arts-cp/feed/", matiere = "Arts" },
+  { flux = "https://orpheecole.com/category/ce1/arts-ce1/feed/", matiere = "Arts" },
+  { flux = "https://orpheecole.com/category/cm1/arts-cm1/feed/", matiere = "Arts" },
+  { flux = "https://orpheecole.com/category/cm2/arts-cm2/feed/", matiere = "Arts" },
+]
 
 [[source]]
 nom = "Cenicienta"
 site = "https://cenicienta.fr/"
 flux = "https://cenicienta.fr/feed/"
 cycles = [2]
+flux_extra = [
+  { flux = "https://cenicienta.fr/category/ce1-ce2/arts/feed/", matiere = "Arts" },
+  { flux = "https://cenicienta.fr/category/cm1-cm2/arts-cm1-cm2/feed/", matiere = "Arts" },
+]
 
 [[source]]
 nom = "L'école de Crevette"
 site = "https://ecoledecrevette.fr/"
 flux = "https://ecoledecrevette.fr/feed/"
 cycles = [2]
+flux_extra = [
+  { flux = "https://www.ecoledecrevette.fr/category/pistes-de-travail-en-arts-visuels/feed/", matiere = "Arts" },
+]
 
 [[source]]
 nom = "Le cartable de Séverine"
@@ -56,6 +86,9 @@ site = "https://www.lecartabledeseverine.fr/"
 flux = "https://www.lecartabledeseverine.fr/feed/"
 cycles = [2]
 exclure = ["bons plans"]
+flux_extra = [
+  { flux = "https://www.lecartabledeseverine.fr/category/art/feed/", matiere = "Arts" },
+]
 
 [[source]]
 nom = "Récréatisse"
@@ -105,6 +138,10 @@ nom = "Dessine-moi une histoire"
 site = "https://dessinemoiunehistoire.net/"
 flux = "https://dessinemoiunehistoire.net/feed/"
 cycles = [1]
+flux_extra = [
+  { flux = "https://dessinemoiunehistoire.net/category/arts-visuels/feed/", matiere = "Arts" },
+  { flux = "https://dessinemoiunehistoire.net/category/activites-artistiques/feed/", matiere = "Arts" },
+]
 
 # --------------------------------------------------------------------------- activités courtes (remplacements courts)
 # Sites riches en rituels, jeux, dictées, calcul mental et ateliers rapides, ajoutés le 29 novembre 2026
@@ -127,6 +164,9 @@ nom = "Le blog de Mysticlolly"
 site = "https://www.mysticlolly.fr/"
 flux = "https://www.mysticlolly.fr/feed/"
 cycles = [2, 3]
+flux_extra = [
+  { flux = "https://www.mysticlolly.fr/category/cycle-1/activites-artistiques/feed/", matiere = "Arts" },
+]
 
 [[source]]
 nom = "Lala aime sa classe"
@@ -134,6 +174,9 @@ site = "https://lalaaimesaclasse.fr/"
 flux = "https://lalaaimesaclasse.fr/feed"
 cycles = [2, 3]
 exclure = ["mypetshub", "jouets interactifs"]
+flux_extra = [
+  { flux = "https://lalaaimesaclasse.fr/category/art/feed", matiere = "Arts" },
+]
 
 [[source]]
 nom = "Mais que fait la maîtresse ?"
@@ -161,3 +204,23 @@ nom = "Un prof d'z'écoles"
 site = "https://unprofdzecoles.com/"
 flux = "https://unprofdzecoles.com/feed/"
 cycles = [3]
+
+# --------------------------------------------------------------------------- arts visuels
+# Blogs riches en arts visuels et arts plastiques (« à la manière de », techniques, fiches d'artistes), ajoutés le
+# 30 novembre 2026 (flux vérifiés ce jour-là). Les rubriques d'arts des sites ci-dessus sont dans leurs flux_extra.
+
+[[source]]
+nom = "Mes tresses D Zécolles"
+site = "https://maitressedzecolles.fr/"
+flux = "https://maitressedzecolles.fr/rss"
+cycles = [1]
+
+# découvert automatiquement le 29 novembre 2026, gardé ici pour lire aussi sa rubrique « Arts »
+[[source]]
+nom = "La tanière de Kyban"
+site = "https://taniere-de-kyban.fr/"
+flux = "https://taniere-de-kyban.fr/feed"
+cycles = [1, 2, 3]
+flux_extra = [
+  { flux = "https://taniere-de-kyban.fr/category/disciplines/arts/feed", matiere = "Arts" },
+]
