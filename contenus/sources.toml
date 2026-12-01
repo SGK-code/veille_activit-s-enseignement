@@ -225,6 +225,21 @@ flux_extra = [
   { flux = "https://taniere-de-kyban.fr/category/disciplines/arts/feed", matiere = "Arts" },
 ]
 
+# --------------------------------------------------------------------------- blogs demandés (1er décembre 2026)
+
+[[source]]
+nom = "La classe de Luccia"
+site = "https://laclassedeluccia.eklablog.com/"
+flux = "https://laclassedeluccia.eklablog.com/rss"
+cycles = [1, 2]
+
+# découvert automatiquement le 29 novembre 2026, gardé ici (nom lisible)
+[[source]]
+nom = "La classe de Define"
+site = "https://laclassededefine.fr/"
+flux = "https://laclassededefine.fr/feed/"
+cycles = [1, 2, 3]
+
 # --------------------------------------------------------------------------- Edumoov
 # Fiches de préparation (séquences et séances) que les enseignants partagent publiquement sur Edumoov, avec leur
 # niveau, leur domaine et le nom de l'auteur. Edumoov n'a pas de flux RSS : on lit ses pages de liste par cycle

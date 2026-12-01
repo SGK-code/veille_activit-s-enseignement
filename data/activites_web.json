@@ -1,168 +1,244 @@
 {
- "maj": "2026-11-30",
+ "maj": "2026-12-01",
  "sources": {
   "Lutin Bazar": {
    "ok": true,
    "articles": 27,
-   "verifie": "2026-11-30"
+   "verifie": "2026-12-01"
   },
   "Charivari à l'école": {
    "ok": true,
    "articles": 30,
-   "verifie": "2026-11-30"
+   "verifie": "2026-12-01"
   },
   "La classe de Mallory": {
    "ok": true,
    "articles": 22,
-   "verifie": "2026-11-30"
+   "verifie": "2026-12-01"
   },
   "Orphéecole": {
    "ok": true,
    "articles": 24,
-   "verifie": "2026-11-30"
+   "verifie": "2026-12-01"
   },
   "Cenicienta": {
    "ok": true,
    "articles": 36,
-   "verifie": "2026-11-30"
+   "verifie": "2026-12-01"
   },
   "L'école de Crevette": {
    "ok": true,
    "articles": 31,
-   "verifie": "2026-11-30"
+   "verifie": "2026-12-01"
   },
   "Le cartable de Séverine": {
    "ok": true,
    "articles": 19,
-   "verifie": "2026-11-30"
+   "verifie": "2026-12-01"
   },
   "Récréatisse": {
    "ok": true,
    "articles": 10,
-   "verifie": "2026-11-30"
+   "verifie": "2026-12-01"
   },
   "La classe de Sophie": {
    "ok": true,
    "articles": 20,
-   "verifie": "2026-11-30"
+   "verifie": "2026-12-01"
   },
   "Maitresseuh": {
    "ok": true,
    "articles": 5,
-   "verifie": "2026-11-30"
+   "verifie": "2026-12-01"
   },
   "Mon école": {
    "ok": true,
    "articles": 4,
-   "verifie": "2026-11-30"
+   "verifie": "2026-12-01"
   },
   "L'école maternelle en Moselle (DSDEN 57)": {
    "ok": true,
    "articles": 20,
-   "verifie": "2026-11-30"
+   "verifie": "2026-12-01"
   },
   "Prim à bord (Éduscol, numérique au primaire)": {
-   "ok": true,
-   "articles": 10,
-   "verifie": "2026-11-30"
+   "ok": false,
+   "erreur": "ConnectionError: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))",
+   "verifie": "2026-12-01"
   },
   "Pass Education": {
    "ok": true,
    "articles": 5,
-   "verifie": "2026-11-30"
+   "verifie": "2026-12-01"
   },
   "Dessine-moi une histoire": {
    "ok": true,
    "articles": 29,
-   "verifie": "2026-11-30"
+   "verifie": "2026-12-01"
   },
   "Maîtresse de la forêt": {
    "ok": true,
    "articles": 19,
-   "verifie": "2026-11-30"
+   "verifie": "2026-12-01"
   },
   "Fiches de prep": {
    "ok": true,
    "articles": 18,
-   "verifie": "2026-11-30"
+   "verifie": "2026-12-01"
   },
   "Le blog de Mysticlolly": {
    "ok": true,
    "articles": 18,
-   "verifie": "2026-11-30"
+   "verifie": "2026-12-01"
   },
   "Lala aime sa classe": {
    "ok": true,
    "articles": 19,
-   "verifie": "2026-11-30"
+   "verifie": "2026-12-01"
   },
   "Mais que fait la maîtresse ?": {
    "ok": true,
    "articles": 18,
-   "verifie": "2026-11-30"
+   "verifie": "2026-12-01"
   },
   "Monsieur Mathieu": {
    "ok": true,
    "articles": 15,
-   "verifie": "2026-11-30"
+   "verifie": "2026-12-01"
   },
   "Melimelune": {
    "ok": true,
    "articles": 13,
-   "verifie": "2026-11-30"
+   "verifie": "2026-12-01"
   },
   "Un prof d'z'écoles": {
    "ok": true,
    "articles": 35,
-   "verifie": "2026-11-30"
+   "verifie": "2026-12-01"
   },
   "Mes tresses D Zécolles": {
-   "ok": false,
-   "erreur": "ConnectTimeout: HTTPSConnectionPool(host='maitressedzecolles.fr', port=443): Max retries exceeded with url: /rss (Caused by ConnectTimeoutError(<HTTPSConnection(host='maitresse",
-   "verifie": "2026-11-30"
+   "ok": true,
+   "articles": 23,
+   "verifie": "2026-12-01"
   },
   "La tanière de Kyban": {
    "ok": true,
    "articles": 25,
-   "verifie": "2026-11-30"
+   "verifie": "2026-12-01"
+  },
+  "La classe de Luccia": {
+   "ok": true,
+   "articles": 25,
+   "verifie": "2026-12-01"
+  },
+  "La classe de Define": {
+   "ok": true,
+   "articles": 20,
+   "verifie": "2026-12-01"
   },
   "Edumoov (fiches partagées par des enseignants)": {
    "ok": true,
    "articles": 81,
-   "verifie": "2026-11-30"
+   "verifie": "2026-12-01"
   },
   "Rallye lecture en ligne": {
    "ok": true,
    "articles": 10,
-   "verifie": "2026-11-30"
+   "verifie": "2026-12-01"
   },
   "Clic ! Ma Classe": {
    "ok": true,
    "articles": 9,
-   "verifie": "2026-11-30"
+   "verifie": "2026-12-01"
   },
   "Mon école (montablo.fr)": {
    "ok": true,
    "articles": 6,
-   "verifie": "2026-11-30"
+   "verifie": "2026-12-01"
   },
   "Corneille": {
    "ok": true,
    "articles": 6,
-   "verifie": "2026-11-30"
-  },
-  "laclassededefine.fr": {
-   "ok": true,
-   "articles": 20,
-   "verifie": "2026-11-30"
+   "verifie": "2026-12-01"
   },
   "maitresseaurel.fr": {
    "ok": true,
    "articles": 20,
-   "verifie": "2026-11-30"
+   "verifie": "2026-12-01"
   }
  },
  "items": [
+  {
+   "titre": "Noël : Calendrier de l'Avent 2026",
+   "lien": "https://maitressedzecolles.fr/2026/11/noel-calendrier-de-l-avent-2026.html",
+   "date": "2026-11-30",
+   "categories": [],
+   "niveaux": [
+    "MS",
+    "GS"
+   ],
+   "cycles": [
+    1
+   ],
+   "cycle_estime": false,
+   "matieres": [
+    "Fêtes et projets"
+   ],
+   "source": "Mes tresses D Zécolles",
+   "site": "https://maitressedzecolles.fr/",
+   "extrait": "Et si, cette année, on attendait Noël autrement ? Je vous propose un calendrier de l'Avent un peu particulier…que je vais utiliser avec mes MS et GS Chaque jour, je vous donne rendez-vous pour une petite surprise : une énigme à résoudre, un problème pour...",
+   "id": "6b6399ce8b9de98e",
+   "trouve_le": "2026-12-01"
+  },
+  {
+   "titre": "l'imparfait",
+   "lien": "https://www.edumoov.com/documents_sequences/view/488456",
+   "date": "2026-11-30",
+   "categories": [
+    "CM2",
+    "Grammaire et orthographe"
+   ],
+   "niveaux": [
+    "CM2"
+   ],
+   "cycles": [
+    3
+   ],
+   "cycle_estime": false,
+   "matieres": [
+    "Français"
+   ],
+   "source": "Edumoov (fiches partagées par des enseignants)",
+   "site": "https://www.edumoov.com/",
+   "extrait": "Niveau : Cycle 3 CM2 Domaine : Français ;Conjugaison Durée : 6 séances de 40 à 50 minutes Séquence de 6 séances partagée par C. De la Fayolle.",
+   "id": "4827ae83c6b739f7",
+   "trouve_le": "2026-12-01"
+  },
+  {
+   "titre": "Les châteaux forts",
+   "lien": "https://www.edumoov.com/documents_sequences/view/488453",
+   "date": "2026-11-30",
+   "categories": [
+    "CM1 - CM2",
+    "Histoire"
+   ],
+   "niveaux": [
+    "CM1",
+    "CM2"
+   ],
+   "cycles": [
+    3
+   ],
+   "cycle_estime": false,
+   "matieres": [
+    "Histoire-géographie"
+   ],
+   "source": "Edumoov (fiches partagées par des enseignants)",
+   "site": "https://www.edumoov.com/",
+   "extrait": "Objectifs de la séquence • Situer dans le temps : repérer l'essor des châteaux forts au Moyen Âge (à partir du Xe–XIe siècle). • Comprendre les fonctions : protéger, montrer la puissance du seigneur et servir de résidence/refuge. • Identifier l'évolution et les éléments : passer…",
+   "id": "ce35f98822dcc96a",
+   "trouve_le": "2026-12-01"
+  },
   {
    "titre": "IA et formation des enseignants",
    "lien": "https://primabord.eduscol.education.fr/ia-et-formation-des-enseignants",
@@ -179,6 +255,32 @@
    "extrait": "Ce podcast propose un accompagnement à la fois pédagogique, éthique et concret autour des enjeux de l'intelligence artificielle dans le monde scolaire. - Académie de Grenoble / intelligence artificielle, Se former, S'inspirer",
    "id": "0c5c25fa6aa8f2a1",
    "trouve_le": "2026-11-30"
+  },
+  {
+   "titre": "Ombres",
+   "lien": "https://www.edumoov.com/documents_sequences/view/488424",
+   "date": "2026-11-29",
+   "categories": [
+    "CE1",
+    "Arts plastiques",
+    "séance unique"
+   ],
+   "niveaux": [
+    "CE1"
+   ],
+   "cycles": [
+    2
+   ],
+   "cycle_estime": false,
+   "matieres": [
+    "Arts"
+   ],
+   "courte": true,
+   "source": "Edumoov (fiches partagées par des enseignants)",
+   "site": "https://www.edumoov.com/",
+   "extrait": "Séquence de 1 séance partagée par C. Guidez.",
+   "id": "355c24f59142be9f",
+   "trouve_le": "2026-12-01"
   },
   {
    "titre": "Nouvelles frises pour cahier d’écriture",
@@ -1466,7 +1568,7 @@
    "matieres": [
     "Français"
    ],
-   "source": "laclassededefine.fr",
+   "source": "La classe de Define",
    "site": "https://laclassededefine.fr/",
    "extrait": "Pour cette nouvelle série d’affiches, j’avais envie de mettre à l’honneur la bienveillance, l’écoute, le partage et le plaisir de grandir ensemble. Des petites phrases simples, pensées pour rappeler aux enfants que chacun a sa place, que nos différences sont une richesse et…",
    "id": "a649b7df6efa3c60",
@@ -2041,7 +2143,7 @@
    "matieres": [
     "Autre"
    ],
-   "source": "laclassededefine.fr",
+   "source": "La classe de Define",
    "site": "https://laclassededefine.fr/",
    "extrait": "L’arrivée de l’intelligence artificielle dans nos pratiques professionnelles soulève autant d’enthousiasme que de questions. Face aux idées reçues, disposer d’un cadre commun aide à avancer avec confiance. L’objectif n’est pas d’utiliser l’IA partout, mais de comprendre quand…",
    "id": "8bbf720c333fd78a",
@@ -2460,7 +2562,7 @@
    "matieres": [
     "EPS"
    ],
-   "source": "laclassededefine.fr",
+   "source": "La classe de Define",
    "site": "https://laclassededefine.fr/",
    "extrait": "Les écrans ne sont pas l’ennemi : le véritable enjeu est l’équilibre. En près de dix ans d’enseignement en classe de CP, j’ai observé combien certains enfants arrivent à l’école avec des difficultés pour tenir leur crayon, découper ou manipuler du petit matériel. Ces difficultés…",
    "id": "4c50fb3792d2ba82",
@@ -3692,7 +3794,7 @@
    "matieres": [
     "Autre"
    ],
-   "source": "laclassededefine.fr",
+   "source": "La classe de Define",
    "site": "https://laclassededefine.fr/",
    "extrait": "Votre enfant est victime de cyberharcèlement ?Savoir réagir rapidement et efficacement est essentiel pour le protéger et le soutenir. Découvrez dans ce carrousel les étapes clés pour identifier les signes et agir de manière adaptée. 💡 Ressources utiles : ◾️Numéro 3018 : Appel…",
    "id": "f32f2747144e6755",
@@ -5304,11 +5406,36 @@
    "matieres": [
     "Français"
    ],
-   "source": "laclassededefine.fr",
+   "source": "La classe de Define",
    "site": "https://laclassededefine.fr/",
    "extrait": "Dans un monde où les contenus circulent à toute vitesse, savoir reconnaître une véritable information est devenu essentiel.Décrypter les médias, c’est apprendre à vérifier les sources, garder un regard critique et éviter les pièges de la désinformation. Parents, enseignants…",
    "id": "a7a9e1ae77a09dbd",
    "trouve_le": "2026-11-29"
+  },
+  {
+   "titre": "nouveaux ouvrages pour ma rentrée 2026 !",
+   "lien": "https://laclassedeluccia.eklablog.com/2026/09/nouveaux-ouvrages-pour-ma-rentree-2026.html",
+   "date": "2026-09-26",
+   "categories": [],
+   "niveaux": [
+    "PS",
+    "MS",
+    "GS",
+    "CP"
+   ],
+   "cycles": [
+    1,
+    2
+   ],
+   "cycle_estime": false,
+   "matieres": [
+    "Rituels et gestion de classe"
+   ],
+   "source": "La classe de Luccia",
+   "site": "https://laclassedeluccia.eklablog.com/",
+   "extrait": "Quand on débute un nouveau niveau dans une nouvelle école, il faut souvent se munir de nouveaux ouvrages. J'ai trouvé mon bonheur dans 3 enfin 4 ouvrages. Etant en GS/CP, à cheval sur la maternelle et l'élémentaire, je n'avais jamais pu choisir l'organiseur...",
+   "id": "434cd916c7fb76fa",
+   "trouve_le": "2026-12-01"
   },
   {
    "titre": "Cromignon",
@@ -7420,7 +7547,7 @@
    "matieres": [
     "Autre"
    ],
-   "source": "laclassededefine.fr",
+   "source": "La classe de Define",
    "site": "https://laclassededefine.fr/",
    "extrait": "Il n’y a pas que Lorie qui a la positive attitude. Nanmeho. Voici un petit jeu d’affiches pour motiver vos troupes. Vous y retrouverez quelques mots avec la police cursive Marelle. À imprimer au format A4 ou bien en 2 feuilles par page pour du A5. ➡️ Par ici pour télécharger…",
    "id": "7d44eaab0199f3fd",
@@ -7802,7 +7929,7 @@
    "matieres": [
     "Rituels et gestion de classe"
    ],
-   "source": "laclassededefine.fr",
+   "source": "La classe de Define",
    "site": "https://laclassededefine.fr/",
    "extrait": "Dans un environnement numérique qui accélère, simplifie et parfois déforme notre rapport au réel, l’École a un rôle essentiel : aider les élèves à comprendre, analyser, vérifier, questionner. Les extraits de la circulaire 2026‑2027 que j’ai choisis rappellent que l’EMI et le…",
    "id": "0025b9873c5102b0",
@@ -8136,7 +8263,7 @@
    "matieres": [
     "Rituels et gestion de classe"
    ],
-   "source": "laclassededefine.fr",
+   "source": "La classe de Define",
    "site": "https://laclassededefine.fr/",
    "extrait": "La rentrée est souvent synonyme de nouveaux projets… mais aussi d’une longue liste de tâches à anticiper. Pour vous faire gagner du temps, j’ai réuni dans ce carrousel cinq ressources publiées cette année : organisation, accessibilité, recherches sur Internet, outils pour la…",
    "id": "e48baf8a44ead2be",
@@ -8935,7 +9062,7 @@
    "matieres": [
     "Autre"
    ],
-   "source": "laclassededefine.fr",
+   "source": "La classe de Define",
    "site": "https://laclassededefine.fr/",
    "extrait": "Une école plus inclusive ne se construit pas uniquement avec des dispositifs spécifiques. Elle se construit aussi dans nos gestes professionnels, nos supports, notre regard sur les élèves et la manière dont nous accompagnons leurs apprentissages. J’ai rassemblé dans ce carrousel…",
    "id": "378fbe95db4b4eae",
@@ -9056,7 +9183,7 @@
    "matieres": [
     "Français"
    ],
-   "source": "laclassededefine.fr",
+   "source": "La classe de Define",
    "site": "https://laclassededefine.fr/",
    "extrait": "Albums, documentaires, application pour encourager le plaisir de lire… La lecture prend aujourd’hui des formes multiples. J’ai réuni dans cette sélection plusieurs ressources pour donner envie de lire, en classe comme à la maison, et accompagner les élèves dans la découverte des…",
    "id": "4b36198f9653b836",
@@ -9419,7 +9546,7 @@
     "Français",
     "EMC"
    ],
-   "source": "laclassededefine.fr",
+   "source": "La classe de Define",
    "site": "https://laclassededefine.fr/",
    "extrait": "Se former, nourrir sa réflexion ou découvrir de nouvelles ressources… les podcasts sont devenus des compagnons précieux. Voici une sélection de ceux que j’ai eu plaisir à découvrir et à partager cette année, autour de l’éducation aux médias, de l’esprit critique et des contes et…",
    "id": "73013150502d6518",
@@ -9809,7 +9936,7 @@
    "matieres": [
     "Français"
    ],
-   "source": "laclassededefine.fr",
+   "source": "La classe de Define",
    "site": "https://laclassededefine.fr/",
    "extrait": "Proposée par le Ministère de l’Éducation Nationale, créée par une team de 4 enseignants et 3 designers dont je fais partie, la police Marelle s’impose progressivement comme une référence pour l’apprentissage de l’écriture. Ce carrousel rassemble les publications que je lui ai…",
    "id": "3f769e460db36401",
@@ -10097,7 +10224,7 @@
    "matieres": [
     "Autre"
    ],
-   "source": "laclassededefine.fr",
+   "source": "La classe de Define",
    "site": "https://laclassededefine.fr/",
    "extrait": "La Forge des Communs Numériques Éducatifs propose des applications gratuites, développées pour répondre aux besoins des enseignants. Dans ce carrousel, je rassemble quatre outils faciles à prendre en main, que je recommande pour leur simplicité et leur efficacité…",
    "id": "f042354cf7c7933c",
@@ -10397,7 +10524,7 @@
     "Français",
     "Rituels et gestion de classe"
    ],
-   "source": "laclassededefine.fr",
+   "source": "La classe de Define",
    "site": "https://laclassededefine.fr/",
    "extrait": "Le numérique peut faire gagner un temps précieux… à condition de choisir les bons outils. Dans cette sélection, je vous propose plusieurs ressources publiées cette année pour faciliter votre quotidien : préparation de classe, organisation, lecture, certification ou création de…",
    "id": "c4f8e18ade39f65d",
@@ -10713,7 +10840,7 @@
    "matieres": [
     "Autre"
    ],
-   "source": "laclassededefine.fr",
+   "source": "La classe de Define",
    "site": "https://laclassededefine.fr/",
    "extrait": "L’intelligence artificielle suscite autant d’enthousiasme que de questions. Avant de l’utiliser en classe ou au quotidien, il est utile d’en comprendre les possibilités, mais aussi les limites. Dans ce carrousel, je rassemble cinq ressources pour découvrir l’IA, explorer des…",
    "id": "5d3cec15fcc9a335",
@@ -10808,7 +10935,7 @@
    "matieres": [
     "Autre"
    ],
-   "source": "laclassededefine.fr",
+   "source": "La classe de Define",
    "site": "https://laclassededefine.fr/",
    "extrait": "Les enfants grandissent dans un monde numérique.Notre rôle n’est pas seulement de fixer des règles, mais aussi de leur donner des repères pour comprendre, choisir et agir avec discernement. Cette sélection de on compte instagram rassemble plusieurs publications consacrées aux…",
    "id": "fa007c7a847d19bf",
@@ -10918,7 +11045,7 @@
    "matieres": [
     "EMC"
    ],
-   "source": "laclassededefine.fr",
+   "source": "La classe de Define",
    "site": "https://laclassededefine.fr/",
    "extrait": "L’esprit critique ne se résume pas à repérer une fausse information.Il se construit au quotidien, en apprenant à questionner, vérifier, confronter et argumenter. J’ai rassemblé dans ce carrousel cinq publications de mon compte Instagram qui abordent cette compétence sous…",
    "id": "0372e4b7f74a9d70",
@@ -11131,6 +11258,23 @@
    "extrait": "Bonjour à tous Après 3 années en maternelle, MS puis GS, je retourne en CP/CE1. Dans les prochaines semaines, vous pourrez donc retrouver tous les documents liés à ces niveaux : choix des manuels et…",
    "id": "2d3a479a0e5f20e6",
    "trouve_le": "2026-11-29"
+  },
+  {
+   "titre": "Calendrier 2026/2027",
+   "lien": "https://laclassedeluccia.eklablog.com/2026/07/calendrier-2026/2027.html",
+   "date": "2026-07-10",
+   "categories": [],
+   "niveaux": [],
+   "cycles": [],
+   "cycle_estime": true,
+   "matieres": [
+    "Autre"
+   ],
+   "source": "La classe de Luccia",
+   "site": "https://laclassedeluccia.eklablog.com/",
+   "extrait": "Voici pour le moment mon calendrier pour les 4 mois de 2026. Calendrier 2026 - 4 mois 2026 (optimisé).pdf",
+   "id": "08f3ef9856f8723a",
+   "trouve_le": "2026-12-01"
   },
   {
    "titre": "[Documentaire] Les frères Lumières",
@@ -11725,7 +11869,7 @@
    "matieres": [
     "Français"
    ],
-   "source": "laclassededefine.fr",
+   "source": "La classe de Define",
    "site": "https://laclassededefine.fr/",
    "extrait": "On crée souvent des fiches ou des documents en pensant bien faire, mais sans s’en rendre compte, certains choix visuels ou de mise en page créent de véritables barrières pour les élèves DYS, allophones ou en difficulté de lecture. Pas besoin de passer des heures à faire 4…",
    "id": "6f33a8e13dc3d638",
@@ -13361,7 +13505,7 @@
    "matieres": [
     "Français"
    ],
-   "source": "laclassededefine.fr",
+   "source": "La classe de Define",
    "site": "https://laclassededefine.fr/",
    "extrait": "🤩 Quelle joie de vous présenter Marelle, une nouvelle police cursive libre et gratuite, pensée pour accompagner l’apprentissage de l’écriture à l’école primaire ! Conçue par des enseignants et des designers, soutenue par la Direction du Numérique pour l’Éducation, elle propose…",
    "id": "42b83dc5eced556b",
@@ -16397,6 +16541,27 @@
    "trouve_le": "2026-11-29"
   },
   {
+   "titre": "Nouveaux Planning 2026 !",
+   "lien": "https://laclassedeluccia.eklablog.com/nouveaux-planning-2024-a213628911",
+   "date": "2025-12-31",
+   "categories": [],
+   "niveaux": [
+    "GS"
+   ],
+   "cycles": [
+    1
+   ],
+   "cycle_estime": false,
+   "matieres": [
+    "Français"
+   ],
+   "source": "La classe de Luccia",
+   "site": "https://laclassedeluccia.eklablog.com/",
+   "extrait": "Pour cette reprise 2026, voici mes nouveaux planning ajustés avec les méthodes que j'utilise. Les GS, après tout le travail amorcé, vont commencer à écrire dans leur nouveau cahier ! C'est toujours un moment très attendu dont ils sont très fiers ! Etant...",
+   "id": "ed01aa30006ad2ee",
+   "trouve_le": "2026-12-01"
+  },
+  {
    "titre": "L'électricité statique : ça attire !",
    "lien": "https://www.edumoov.com/documents_sequences/view/472012",
    "date": "2025-12-30",
@@ -18090,6 +18255,23 @@
    "extrait": "Suite à mes stories Instagram portant sur la préparation de la P2, vous avez été nombreux et nombreuses à me questionner sur mon organisation. Vous pourrez retrouver la présentation orale de mon organisation en cliquant sur le lien ci-dessous. De plus, comme promis, je vous…",
    "id": "f5aa93d4c33ea0b8",
    "trouve_le": "2026-11-29"
+  },
+  {
+   "titre": "De nouveaux ouvrages pour dynamiser notre pratique",
+   "lien": "https://laclassedeluccia.eklablog.com/2025/10/de-nouveaux-ouvrages-pour-dynamiser-notre-pratique.html",
+   "date": "2025-10-27",
+   "categories": [],
+   "niveaux": [],
+   "cycles": [],
+   "cycle_estime": true,
+   "matieres": [
+    "Français"
+   ],
+   "source": "La classe de Luccia",
+   "site": "https://laclassedeluccia.eklablog.com/",
+   "extrait": "Je voulais faire un petit article sur les ouvrages relativement récents qui m'ont permis de dynamiser ma pratique. Je pensais qu'en PHONOLOGIE, j'avais vraiment fait le tour et je ne voulais pas me procurer une énième méthode. Cependant, SIMEON me faisait...",
+   "id": "9d6800acea0442d1",
+   "trouve_le": "2026-12-01"
   },
   {
    "titre": "La littérature au service des compétences psychosociales",
@@ -19898,6 +20080,29 @@
    "trouve_le": "2026-11-29"
   },
   {
+   "titre": "Etiquette porte-manteau Arbre Nature",
+   "lien": "https://laclassedeluccia.eklablog.com/2025/09/etiquette-porte-manteau-arbre-nature.html",
+   "date": "2025-09-06",
+   "categories": [],
+   "niveaux": [
+    "GS",
+    "CP"
+   ],
+   "cycles": [
+    1,
+    2
+   ],
+   "cycle_estime": false,
+   "matieres": [
+    "Fêtes et projets"
+   ],
+   "source": "La classe de Luccia",
+   "site": "https://laclassedeluccia.eklablog.com/",
+   "extrait": "Notre projet d'année portant sur la classe du dehors, je souhaitais une étiquette porte-manteau en lien avec la nature, l'arbre. J'ai trouvé chez Chat d'Ecole, le fond parfait ! Au coton-tige, et avec beaucoup de patience, mes élèves de GS/CP ont tamponné...",
+   "id": "da5fe901e3bb63a8",
+   "trouve_le": "2026-12-01"
+  },
+  {
    "titre": "Comment le sucre rend-il les dents malades ?",
    "lien": "https://www.edumoov.com/documents_sequences/view/463182",
    "date": "2025-09-03",
@@ -19986,6 +20191,23 @@
    "extrait": "Organisation de ma journée de rentrée en CE2/CM1 : mise en place du cadre, des rituels, mise au travail progressive et un escape game numérique et papier.",
    "id": "b7ffbe799d5706d2",
    "trouve_le": "2026-11-29"
+  },
+  {
+   "titre": "LA RENTREE et la 1ère période",
+   "lien": "https://laclassedeluccia.eklablog.com/la-rentree-et-la-1ere-periode-a167398356",
+   "date": "2025-08-30",
+   "categories": [],
+   "niveaux": [],
+   "cycles": [],
+   "cycle_estime": true,
+   "matieres": [
+    "Rituels et gestion de classe"
+   ],
+   "source": "La classe de Luccia",
+   "site": "https://laclassedeluccia.eklablog.com/",
+   "extrait": "affiche de la rentrée à la Toussaint La rentrée est une période un peu particulière, à la fois stressante et excitante. On sait que bcp de choses se jouent dans les 1ers jours alors autant bien les mettre en place. Dans cet article, je vais regrouper...",
+   "id": "917e3d69ec596682",
+   "trouve_le": "2026-12-01"
   },
   {
    "titre": "Faire tracer la carte de France",
@@ -20624,6 +20846,27 @@
    "trouve_le": "2026-11-29"
   },
   {
+   "titre": "Nouveaux Programme Math CP COMPLET !",
+   "lien": "https://laclassedeluccia.eklablog.com/2025/08/nouveaux-programme-math-cp-complet.html",
+   "date": "2025-08-19",
+   "categories": [],
+   "niveaux": [
+    "CP"
+   ],
+   "cycles": [
+    2
+   ],
+   "cycle_estime": false,
+   "matieres": [
+    "Mathématiques"
+   ],
+   "source": "La classe de Luccia",
+   "site": "https://laclassedeluccia.eklablog.com/",
+   "extrait": "Voilà, j'ai enfin fini de remettre en page le nouveau programme de math pour le CP pour cette rentrée 2025. Il y a dans un premier temps, les grands principes. Puis évidemment, mes petits tableaux :D Ce programme s'articule autour de 4 grandes compétences...",
+   "id": "b845c3264be755c9",
+   "trouve_le": "2026-12-01"
+  },
+  {
    "titre": "Le vocabulaire en géométrie",
    "lien": "https://www.edumoov.com/documents_sequences/view/461690",
    "date": "2025-08-19",
@@ -20684,6 +20927,75 @@
    "extrait": "Petite récap qui sera enrichie au fur et à mesure du projet MAISON qui sera réalisé sur l’année 2025-26. Le projet rayonne sur plusieurs disciplines : lecture/littérature, production écrite, vocabulaire, dictées HDA, sciences, arts plastiques, poésies/chant et c’est le carnet…",
    "id": "16b80f6333c823c0",
    "trouve_le": "2026-11-29"
+  },
+  {
+   "titre": "NOUVEAUX programmes Math Cycle 1 : COMPLET",
+   "lien": "https://laclassedeluccia.eklablog.com/2025/08/nouveaux-programmes-math-cycle-1-complet.html",
+   "date": "2025-08-18",
+   "categories": [],
+   "niveaux": [
+    "PS",
+    "MS",
+    "GS"
+   ],
+   "cycles": [
+    1
+   ],
+   "cycle_estime": false,
+   "matieres": [
+    "Mathématiques"
+   ],
+   "source": "La classe de Luccia",
+   "site": "https://laclassedeluccia.eklablog.com/",
+   "extrait": "Pour mieux s'y retrouver, voici dans un seul document, la partie explicative des 5 catégories des nouveaux programmes : 1a/ Découvrir les nombres : exprimer une quantité par un nombre 1b/Découvrir les nombres : exprimer un rang ou une position par un...",
+   "id": "7383258573f108eb",
+   "trouve_le": "2026-12-01"
+  },
+  {
+   "titre": "NVX prog math cycle 1 : les motifs organisés",
+   "lien": "https://laclassedeluccia.eklablog.com/2025/08/nvx-prog-math-cycle-1-les-motifs-organises.html",
+   "date": "2025-08-18",
+   "categories": [],
+   "niveaux": [
+    "PS",
+    "MS",
+    "GS"
+   ],
+   "cycles": [
+    1
+   ],
+   "cycle_estime": false,
+   "matieres": [
+    "Mathématiques"
+   ],
+   "source": "La classe de Luccia",
+   "site": "https://laclassedeluccia.eklablog.com/",
+   "extrait": "Et voici la 5ème et dernière partie : les motifs organisés. - Programme Les motifs organis&s.pdf - tableaux motifs organisés.pdf",
+   "id": "5dc1252a36c99d01",
+   "trouve_le": "2026-12-01"
+  },
+  {
+   "titre": "NVX Prog math cycle 1 : grandeur longueur et masse",
+   "lien": "https://laclassedeluccia.eklablog.com/2025/08/nvx-prog-math-cycle-1-grandeur-longueur-et-masse.html",
+   "date": "2025-08-18",
+   "categories": [],
+   "niveaux": [
+    "PS",
+    "MS",
+    "GS"
+   ],
+   "cycles": [
+    1
+   ],
+   "cycle_estime": false,
+   "matieres": [
+    "Mathématiques"
+   ],
+   "source": "La classe de Luccia",
+   "site": "https://laclassedeluccia.eklablog.com/",
+   "extrait": "Voici la partie 4 du nouveau programme de math cycle 1 : longueur et masse. Merci à Mysticlolly pour ses illustrations toulours apporpriées. - Programme de lingueur masse.pdf - longeur et masse tablx.pdf",
+   "id": "e73727b13b7e7735",
+   "trouve_le": "2026-12-01"
   },
   {
    "titre": "Anga fils du feu",
@@ -20820,6 +21132,47 @@
    "trouve_le": "2026-11-29"
   },
   {
+   "titre": "EVAR Cycle 2",
+   "lien": "https://laclassedeluccia.eklablog.com/2025/08/evar-cycle-2.html",
+   "date": "2025-08-14",
+   "categories": [],
+   "niveaux": [
+    "CP",
+    "CE1",
+    "CE2"
+   ],
+   "cycles": [
+    2
+   ],
+   "cycle_estime": false,
+   "matieres": [
+    "Vivre ensemble et EVAR"
+   ],
+   "source": "La classe de Luccia",
+   "site": "https://laclassedeluccia.eklablog.com/",
+   "extrait": "Après EVAR cycle 1, c'est parti pour EVAR cycle 2 ! Toujours avec les 3 mêmes compétences : • se connaître, vivre et grandir avec son corps ; • rencontrer les autres et construire avec eux des relations, s’y épanouir ; • trouver sa place dans la société,...",
+   "id": "785da348ab718cd6",
+   "trouve_le": "2026-12-01"
+  },
+  {
+   "titre": "Programmation graphisme/écriture PERIODE 1",
+   "lien": "https://laclassedeluccia.eklablog.com/programmation-graphisme-ecriture-periode-1-a126452456",
+   "date": "2025-08-14",
+   "categories": [],
+   "niveaux": [],
+   "cycles": [],
+   "cycle_estime": true,
+   "matieres": [
+    "Français",
+    "Rituels et gestion de classe"
+   ],
+   "source": "La classe de Luccia",
+   "site": "https://laclassedeluccia.eklablog.com/",
+   "extrait": "Comme je l'avais fait pour la période 2, voici ma programmation en graphisme/écriture pour la période 1. Pour les activités manuelles, je me sers de l'excellent ouvrage qu'on ne présente plus \"Ateliers graphiques\" de chez Retz. J'utilise aussi des oeuvres...",
+   "id": "e92cc094860f4e15",
+   "trouve_le": "2026-12-01"
+  },
+  {
    "titre": "Fractions simples et droites graduées",
    "lien": "https://www.edumoov.com/documents_sequences/view/430512",
    "date": "2025-08-14",
@@ -20916,7 +21269,7 @@
    "matieres": [
     "Français"
    ],
-   "source": "laclassededefine.fr",
+   "source": "La classe de Define",
    "site": "https://laclassededefine.fr/",
    "extrait": "Notre petit bébé de papier a vu le jour en octobre 2023 ! Comprenant un guide pédagogique et un bloc ressources (soit 380 pages de joyeux labeur 🤪), l’ouvrage se destine à l’enseignement explicite de la compréhension au CP via une démarche spiralaire structurée en 5 modules…",
    "id": "c3a204d1c7423876",
@@ -20940,7 +21293,7 @@
    "matieres": [
     "Autre"
    ],
-   "source": "laclassededefine.fr",
+   "source": "La classe de Define",
    "site": "https://laclassededefine.fr/",
    "extrait": "Nouveau #sketchnote au sujet de l’information ! J’espère qu’il vous sera utile pour clarifier les choses. Pour ma part, il intègrera les formations en Éducation aux Médias et à l’Information (EMI) que j’aurai à mener. (Vous pouvez d’ailleurs retrouver sur mon compte insta le…",
    "id": "b12a8f6e61f867f8",
@@ -20972,7 +21325,7 @@
     "Sciences",
     "Rituels et gestion de classe"
    ],
-   "source": "laclassededefine.fr",
+   "source": "La classe de Define",
    "site": "https://laclassededefine.fr/",
    "extrait": "Une chouette découverte grâce à des collègues du groupe numérique qui ont pu assister à une démonstration à la DANE (délégation académique du numérique éducatif). @scottiegogames (sur instagram) est un jeu qui permet de travailler le codage et la programmation, en manipulant…",
    "id": "81e55854b531c9be",
@@ -20997,7 +21350,7 @@
    "matieres": [
     "Autre"
    ],
-   "source": "laclassededefine.fr",
+   "source": "La classe de Define",
    "site": "https://laclassededefine.fr/",
    "extrait": "Cela fait un moment que je prépare ces diapos au sujet du LSU et de sa version numérique. Mieux vaut tard que jamais, les voici !En espérant que cela puisse vous aider. EDIT: petit ajout pour savoir si les parents ont vu / signé le livret. Dans la saisie individuelle/recherche…",
    "id": "b6c55935ac97b8ca",
@@ -21020,7 +21373,7 @@
    "matieres": [
     "Autre"
    ],
-   "source": "laclassededefine.fr",
+   "source": "La classe de Define",
    "site": "https://laclassededefine.fr/",
    "extrait": "Je vous avoue que je n’aurais pas pu dire grand chose de l’EMI il y a encore un an…Mais mes nouvelles missions m’ont appris à ouvrir les yeux sur ce domaine important qu’est l’Education aux Médias et à l’Information. Certes, les enfants qui naissent aujourd’hui baignent dans les…",
    "id": "95c68120abb507ec",
@@ -21046,7 +21399,7 @@
    "matieres": [
     "Autre"
    ],
-   "source": "laclassededefine.fr",
+   "source": "La classe de Define",
    "site": "https://laclassededefine.fr/",
    "extrait": "Ce n’est pas vraiment un comité d’entreprise, mais ça y ressemble ! Préau est une association méritant d’être connue et qui commence à devenir intéressante pour nos petits budgets ! ⭐️ Rendez-vous sur leur site : https://www.preau.éducation.fr",
    "id": "f49c76b9503a7e1e",
@@ -21070,7 +21423,7 @@
    "matieres": [
     "Autre"
    ],
-   "source": "laclassededefine.fr",
+   "source": "La classe de Define",
    "site": "https://laclassededefine.fr/",
    "extrait": "🧰 Nouvelles missions = découvertes de nouveaux outils! Et j’avoue qu’il y a finalement pas mal de choses qui peuvent faciliter la tâche des enseignants et que je ne connaissais pas… Ma doctrine étant de partager ses connaissances, j’ai eu envie de vous faire découvrir…",
    "id": "1db4605b5e86b1ed",
@@ -21104,6 +21457,29 @@
    "id": "2ffadadb8a3d1cb3",
    "trouve_le": "2026-11-29",
    "courte": true
+  },
+  {
+   "titre": "EVAR : programme d'éducation à la vie affective et relationnelle à l'école maternelle",
+   "lien": "https://laclassedeluccia.eklablog.com/2025/08/evar-programme-d-education-a-la-vie-affective-et-relationnelle-a-l-ecole-maternelle.html",
+   "date": "2025-08-08",
+   "categories": [],
+   "niveaux": [
+    "PS",
+    "MS",
+    "GS"
+   ],
+   "cycles": [
+    1
+   ],
+   "cycle_estime": false,
+   "matieres": [
+    "Vivre ensemble et EVAR"
+   ],
+   "source": "La classe de Luccia",
+   "site": "https://laclassedeluccia.eklablog.com/",
+   "extrait": "Petite nouveauté des programmes 2025 : le programme EVAR. Voici le programme pour l'école maternelle. Pour tous les niveaux, il s'articule autour de 3 grandes compétences : • se connaître, vivre et grandir avec son corps ; • rencontrer les autres et construire...",
+   "id": "8423ed12b3f7501e",
+   "trouve_le": "2026-12-01"
   },
   {
    "titre": "Thème ARBRE",
@@ -21173,7 +21549,7 @@
    "site": "https://maitresseuh.fr/",
    "extrait": "Certains élèves ne parviennent pas à mémoriser l’orthographe des mots… et il faut bien admettre que mémoriser l’orthographe de l’intégralité des mots de la langue française ça a de quoi en décourager plus d’un. Mais avec les régularités orthographiques, tout devient plus simple…",
    "id": "feaaff2d4c84332c",
-   "trouve_le": "2026-11-30"
+   "trouve_le": "2026-12-01"
   },
   {
    "titre": "I love English & Co – Traces écrites interactives et flashcards – Niveau CM1 & CM2",
@@ -21252,6 +21628,29 @@
    "extrait": "Je partage avec vous dans cet article un fichier de 97 pages contenant 32 semaines d’un rituel en vocabulaire que je vais mettre en place cette année et dont je vais vous expliquer le fonctionnement ci-dessous. Ce fichier comprend des exercices autour du vocabulaire et plus…",
    "id": "024591ae6a1fd6e2",
    "trouve_le": "2026-11-29"
+  },
+  {
+   "titre": "Nvx prog math cycle & : explorer les soides et les formes planes",
+   "lien": "https://laclassedeluccia.eklablog.com/2025/07/nvx-prog-math-cycle-explorer-les-soides-et-les-formes-planes.html",
+   "date": "2025-07-29",
+   "categories": [],
+   "niveaux": [
+    "PS",
+    "MS",
+    "GS"
+   ],
+   "cycles": [
+    1
+   ],
+   "cycle_estime": false,
+   "matieres": [
+    "Mathématiques"
+   ],
+   "source": "La classe de Luccia",
+   "site": "https://laclassedeluccia.eklablog.com/",
+   "extrait": "Voici le programme et le tableau de la 3ème compétence des nouveaux programmes de math au cycle 1 : explorer des solides et des formes planes. - explorer solides et formes.pdf - tablx formes et solides.pdf",
+   "id": "c77b4a343a62311b",
+   "trouve_le": "2026-12-01"
   },
   {
    "titre": "Classe • Affichages • Numéros routines du matin",
@@ -21617,6 +22016,50 @@
    "trouve_le": "2026-11-29"
   },
   {
+   "titre": "Nvx Prog Math Cycle 1 : Utiliser des nombres pour résoudre des problèmes",
+   "lien": "https://laclassedeluccia.eklablog.com/2025/07/nvx-prog-mzth-cycle-1-utiliser-des-nombres-pour-resoudre-des-problemes.html",
+   "date": "2025-07-22",
+   "categories": [],
+   "niveaux": [
+    "PS",
+    "MS",
+    "GS"
+   ],
+   "cycles": [
+    1
+   ],
+   "cycle_estime": false,
+   "matieres": [
+    "Mathématiques"
+   ],
+   "source": "La classe de Luccia",
+   "site": "https://laclassedeluccia.eklablog.com/",
+   "extrait": "Voici le volet n°2 du nouveau programme 2025 de math Cycle 1 : Utiliser des nombres pour résoudre des problèmes. - utiliser des nombres pour résoudre des problèmes.pdf Et voici le tableau ! - tablx utiliser les nombres pour résoudre des problèmes.pdf Vous...",
+   "id": "8d0925afa7298aa3",
+   "trouve_le": "2026-12-01"
+  },
+  {
+   "titre": "Des problèmes de mathématiques GS",
+   "lien": "https://laclassedeluccia.eklablog.com/des-problemes-de-mathematiques-gs-a184102212",
+   "date": "2025-07-22",
+   "categories": [],
+   "niveaux": [
+    "GS"
+   ],
+   "cycles": [
+    1
+   ],
+   "cycle_estime": false,
+   "matieres": [
+    "Mathématiques"
+   ],
+   "source": "La classe de Luccia",
+   "site": "https://laclassedeluccia.eklablog.com/",
+   "extrait": "La résolution de problèmes, l'une des compétences qui posent le plus de problème à nos élèves ! Voici différents fichiers pour travailler les différentes compétences. Il y a différents types de problèmes : Résolution de problème GS résolution de pb...",
+   "id": "d00bd3fe45e7f1ec",
+   "trouve_le": "2026-12-01"
+  },
+  {
    "titre": "Dénombrer la quantité 5",
    "lien": "https://www.edumoov.com/documents_sequences/view/460132",
    "date": "2025-07-22",
@@ -21890,6 +22333,29 @@
    "trouve_le": "2026-11-29"
   },
   {
+   "titre": "Nvx Prog Math Cycle 1 : exprimer un rang ou une position par un nombre",
+   "lien": "https://laclassedeluccia.eklablog.com/2025/07/nvx-prog-math-cycle-1-exprimer-un-rang-ou-une-position-par-un-nombre.html",
+   "date": "2025-07-17",
+   "categories": [],
+   "niveaux": [
+    "PS",
+    "MS",
+    "GS"
+   ],
+   "cycles": [
+    1
+   ],
+   "cycle_estime": false,
+   "matieres": [
+    "Mathématiques"
+   ],
+   "source": "La classe de Luccia",
+   "site": "https://laclassedeluccia.eklablog.com/",
+   "extrait": "Voici la sous-partie n°2 de la compétence : DECOUVRIR LES NOMBRES : exprimer un rang ou une position par un nombre. - Dec les nomres rang et position.pdf - Decouvrir les nombres - exprimer un rang ou une position.pdf",
+   "id": "fad9987ddb95cfa9",
+   "trouve_le": "2026-12-01"
+  },
+  {
    "titre": "Classe • Affichages • Étiquette portemanteau",
    "lien": "https://cenicienta.fr/classe-affichages-etiquette-portemanteau/",
    "date": "2025-07-14",
@@ -21966,6 +22432,27 @@
    "trouve_le": "2026-11-29"
   },
   {
+   "titre": "Les étiquettes des différentes périodes GS",
+   "lien": "https://laclassedeluccia.eklablog.com/les-etiquettes-des-differentes-periodes-gs-a177664334",
+   "date": "2025-07-12",
+   "categories": [],
+   "niveaux": [
+    "GS"
+   ],
+   "cycles": [
+    1
+   ],
+   "cycle_estime": false,
+   "matieres": [
+    "Autre"
+   ],
+   "source": "La classe de Luccia",
+   "site": "https://laclassedeluccia.eklablog.com/",
+   "extrait": "LES ETIQUETTES SE TROUVENT EN BAS DE L'ARTICLE ! En lien avec mon ouvrage \"250 ateliers autonomes en GS\" que vous pouvez trouver ici, je vous propose sur mon blog des ressources supplémentaires qu'il n'était pas possible d'inclure dans le DVD par manque...",
+   "id": "d0f0af9c8265ac5c",
+   "trouve_le": "2026-12-01"
+  },
+  {
    "titre": "Dictées et histoire des arts Voyage dans le temps",
    "lien": "https://melimelune.com/edl/dictees-hda/dictees-et-histoire-des-arts-voyage-dans-le-temps/",
    "date": "2025-07-12",
@@ -22000,6 +22487,29 @@
    "extrait": "Le voici, le voilà, le nouvel opus de Dictées et histoire des arts ! Cette fois, les dictées nous proposent un voyage dans le temps ! J’espère que ce voyage…",
    "id": "d4480cfad5dd5533",
    "trouve_le": "2026-11-29"
+  },
+  {
+   "titre": "Nouveaux Programmes Cycle 1 Math",
+   "lien": "https://laclassedeluccia.eklablog.com/2025/07/nouveaux-programmes-cycle-1-math.html",
+   "date": "2025-07-10",
+   "categories": [],
+   "niveaux": [
+    "PS",
+    "MS",
+    "GS"
+   ],
+   "cycles": [
+    1
+   ],
+   "cycle_estime": false,
+   "matieres": [
+    "Mathématiques"
+   ],
+   "source": "La classe de Luccia",
+   "site": "https://laclassedeluccia.eklablog.com/",
+   "extrait": "Après le français cycle 1, voici la 1ère des 5 parties du programme de math cycle 1 : DECOUVRIR LES NOMBRES : Exprimer une quantité par un nombre. (il y a aussi en sous-partie n°2 Exprimer un rang ou une position par un nombre, ça arrive). Vous trouverez...",
+   "id": "df720b8f86ded9e0",
+   "trouve_le": "2026-12-01"
   },
   {
    "titre": "Livret de calcul mental – CM1/CM2",
@@ -22875,6 +23385,27 @@
    "extrait": "Une sélection d’albums jeunesse et de documentaires pour explorer le monde des abeilles en maternelle. Des lectures douces et pédagogiques pour parler de nature, d’écologie et de fabrication du miel avec les enfants.",
    "id": "5e2019cd72d849df",
    "trouve_le": "2026-11-29"
+  },
+  {
+   "titre": "Mes outils GS 2025/2026",
+   "lien": "https://laclassedeluccia.eklablog.com/mes-outils-gs-2024-2025-a130394672",
+   "date": "2025-06-08",
+   "categories": [],
+   "niveaux": [
+    "GS"
+   ],
+   "cycles": [
+    1
+   ],
+   "cycle_estime": false,
+   "matieres": [
+    "Rituels et gestion de classe"
+   ],
+   "source": "La classe de Luccia",
+   "site": "https://laclassedeluccia.eklablog.com/",
+   "extrait": "Voici un petit résumé des outils que j'utilise avec ma classe de GS : LES OUVRAGES PEDAGOGIQUES Mon livre 250 ateliers autonomes en GS !!!! Un livre d'ateliers individuels de manipulation en lien avec mes progressions. Pour tous les moments où ils sont...",
+   "id": "fdf2cf8efeafd149",
+   "trouve_le": "2026-12-01"
   },
   {
    "titre": "Pages de garde année scolaire 2025/2026",
@@ -24049,6 +24580,29 @@
    "trouve_le": "2026-11-29"
   },
   {
+   "titre": "Période 5",
+   "lien": "https://laclassedeluccia.eklablog.com/2025/04/periode-5.html",
+   "date": "2025-04-21",
+   "categories": [],
+   "niveaux": [
+    "GS"
+   ],
+   "cycles": [
+    1
+   ],
+   "cycle_estime": false,
+   "matieres": [
+    "Français",
+    "Mathématiques",
+    "Rituels et gestion de classe"
+   ],
+   "source": "La classe de Luccia",
+   "site": "https://laclassedeluccia.eklablog.com/",
+   "extrait": "Voici différents documents pour bien préparer sa période 5, la dernière et la plus longue ! - Programmation langage oral/écrit - Planning des activités dirigées - Planning des activités autour de l'écrit - Prog math GS - Rituels math GS P5 - Prog écriture...",
+   "id": "dfcf1bb076cf79c4",
+   "trouve_le": "2026-12-01"
+  },
+  {
    "titre": "SOS j’ai 15 minutes pour préparer ma séance d’Histoire",
    "lien": "https://www.charivarialecole.fr/archives/14589?utm_source=rss&utm_medium=rss&utm_campaign=sos-jai-15-minutes-pour-preparer-ma-seance-dhistoire",
    "date": "2025-04-20",
@@ -24695,6 +25249,27 @@
    "trouve_le": "2026-11-29"
   },
   {
+   "titre": "Lapin en graphisme",
+   "lien": "https://laclassedeluccia.eklablog.com/2025/03/lapin-en-graphisme.html",
+   "date": "2025-03-19",
+   "categories": [],
+   "niveaux": [
+    "GS"
+   ],
+   "cycles": [
+    1
+   ],
+   "cycle_estime": false,
+   "matieres": [
+    "Autre"
+   ],
+   "source": "La classe de Luccia",
+   "site": "https://laclassedeluccia.eklablog.com/",
+   "extrait": "Ces petits lapins ont beaucoup de succès sur le net ! Mais ils sont vraiment trop mignons et le rendu en graphisme décoratif est vraiment chouette ! Parfait pour des GS ! L'occasion de travailler la tenue du crayon, la précision du geste et le découpage...",
+   "id": "917398250848fb41",
+   "trouve_le": "2026-12-01"
+  },
+  {
    "titre": "Ecoute, compréhension, et débat",
    "lien": "https://www.edumoov.com/documents_sequences/view/238818",
    "date": "2025-03-18",
@@ -24778,6 +25353,29 @@
    "extrait": "Cette semaine nous avons réalisé avec mes CP un petit projet de printemps avec les beaux jours qui arrivent: nos Jonquilles de printemps en 3D. J’avais partagé un petit REEL sur insta et vous avez…",
    "id": "0da3a0c25b7f072b",
    "trouve_le": "2026-11-29"
+  },
+  {
+   "titre": "Les programmes 2025 de français pour le cycle 1 COMPLET",
+   "lien": "https://laclassedeluccia.eklablog.com/2025/03/les-programmes-2025-de-francais-pour-le-cycle-1-complet.html",
+   "date": "2025-03-10",
+   "categories": [],
+   "niveaux": [
+    "PS",
+    "MS",
+    "GS"
+   ],
+   "cycles": [
+    1
+   ],
+   "cycle_estime": false,
+   "matieres": [
+    "Français"
+   ],
+   "source": "La classe de Luccia",
+   "site": "https://laclassedeluccia.eklablog.com/",
+   "extrait": "- 1Acquérir le langage oralCOMPLET.pdf - 2passer de l'oral à l'écrit apprendre à lire copie.pdf - 3passer de l'oral à l'écrit apprendre à écrire COMPLET.pdf - 1Tableaux acquérir langage oralCOMPLET.pdf - 2tableau Apprendre à LIRE complet...",
+   "id": "49fe6b39fc970759",
+   "trouve_le": "2026-12-01"
   },
   {
    "titre": "J’ai testé l’Escape game cycle 2 de GMF sur les risques domestiques",
@@ -24869,6 +25467,50 @@
    "id": "c3c0f00fbb633dd0",
    "trouve_le": "2026-11-29",
    "courte": true
+  },
+  {
+   "titre": "Pour préparer la période 4",
+   "lien": "https://laclassedeluccia.eklablog.com/pour-preparer-la-periode-4-a182272998",
+   "date": "2025-03-08",
+   "categories": [],
+   "niveaux": [
+    "GS"
+   ],
+   "cycles": [
+    1
+   ],
+   "cycle_estime": false,
+   "matieres": [
+    "Français",
+    "Mathématiques",
+    "Rituels et gestion de classe"
+   ],
+   "source": "La classe de Luccia",
+   "site": "https://laclassedeluccia.eklablog.com/",
+   "extrait": "Je vais répertorier dans cet article tout ce qu'il faut pour bien préparer la période 4. POUR LES GS - Progression écriture cursive P4 - Progression Math Mix 3 méthodes - Progression math avec la MHM - Progression Phono P4 - Progression Langage oral/écrit...",
+   "id": "0759be363ba7f5a4",
+   "trouve_le": "2026-12-01"
+  },
+  {
+   "titre": "Marge à coller dans le cahier d'écriture GS 3mm",
+   "lien": "https://laclassedeluccia.eklablog.com/marge-a-coller-dans-le-cahier-d-ecriture-gs-3mm-a203931032",
+   "date": "2025-03-05",
+   "categories": [],
+   "niveaux": [
+    "GS"
+   ],
+   "cycles": [
+    1
+   ],
+   "cycle_estime": false,
+   "matieres": [
+    "Français"
+   ],
+   "source": "La classe de Luccia",
+   "site": "https://laclassedeluccia.eklablog.com/",
+   "extrait": "Je suis en train de revoir un peu la conception de mon cahier d'écriture GS que je commence en janvier. Pour rappeler la tenue du crayon, entre la pulpe du pouce et le côté de la phalange supérieure du majeur, pour rappeler que le crayon doit bien être...",
+   "id": "7d1a413dae190b29",
+   "trouve_le": "2026-12-01"
   },
   {
    "titre": "Apprentissage graphème \"eau\" et \"au\"",
@@ -26507,7 +27149,7 @@
     "Musique",
     "Fêtes et projets"
    ],
-   "source": "laclassededefine.fr",
+   "source": "La classe de Define",
    "site": "https://laclassededefine.fr/",
    "extrait": "Je vous avais parlé il y a deux ans : nous avions réalisé un projet “Comédie Musicale” avec ma super collègue de CE1, Nathalie. Vous le savez peut-être : les comédies musicales à l’école : j’adore ça !! Après avoir monté de toutes pièces “Grandes vacances en France” en 2020…",
    "id": "fea6f340c7d59fc6",
@@ -33005,7 +33647,7 @@
    "matieres": [
     "Découvrir le monde"
    ],
-   "source": "laclassededefine.fr",
+   "source": "La classe de Define",
    "site": "https://laclassededefine.fr/",
    "extrait": "L’idée qui a germé dans ma tête a séduit un grand nombre d’abonnés sur mon compte instagram, et j’en suis plus que ravie ! Cela faisait un bon moment que je me questionnais sur de nouvelles sorties à faire avec mes élèves, et qui collaient avec mes projets de l’année. Voici donc…",
    "id": "e7f32b41e23da110",
@@ -35679,7 +36321,7 @@
    "matieres": [
     "Autre"
    ],
-   "source": "laclassededefine.fr",
+   "source": "La classe de Define",
    "site": "https://laclassededefine.fr/",
    "extrait": "Je n’invente pas l’eau chaude : c’est ma copine @corelie76 qui m’a suggéré ces deux applis lorsque j’ai pris mon poste d’ERUN. Étant donné que je n’allais presque jamais sur ma boîte mail académique, j’avais fait une redirection vers mon compte gmail. (Pas bien ?) Mais comme…",
    "id": "a327ce77804e9dbd",
@@ -35704,7 +36346,7 @@
    "matieres": [
     "Autre"
    ],
-   "source": "laclassededefine.fr",
+   "source": "La classe de Define",
    "site": "https://laclassededefine.fr/",
    "extrait": "Nouvelle capsule vidéo ! Ça faisait longtemps… Je vous présente une application qui permet de faire choisir un créneau aux parents, en vue d’un rendez-vous de livrets par exemple, ou bien de proposer plusieurs choix à valider par le destinataire (un goûter collaboratif, un…",
    "id": "b985b0aeaf754830",
@@ -35725,7 +36367,7 @@
    "matieres": [
     "Autre"
    ],
-   "source": "laclassededefine.fr",
+   "source": "La classe de Define",
    "site": "https://laclassededefine.fr/",
    "extrait": "En quelques images, venez découvrir mes nouvelles missions… Je suis à 100% ERUN cette année, ce qui signifie que je n’ai plus de classe à charge! 3 jours en circonscription, 1 jour au groupe numérique et le mercredi matin en télétravail ou en formation d’adultes.",
    "id": "4ee28e88373d61c0",
@@ -41142,7 +41784,7 @@
    "matieres": [
     "Français"
    ],
-   "source": "laclassededefine.fr",
+   "source": "La classe de Define",
    "site": "https://laclassededefine.fr/",
    "extrait": "Nouvelle fonctionnalité chez Creadoc, qui me faisait de l’oeil depuis plusieurs jours: la création de jeux de plateaux! Alors me voici lancée avec un premier jeu, qui mêle décodage, compréhension et orthographe ! Je me suis appuyée sur la progression de Codéo (Editions Mdi) de…",
    "id": "dfd3643796429517",
@@ -43393,7 +44035,7 @@
    "matieres": [
     "Français"
    ],
-   "source": "laclassededefine.fr",
+   "source": "La classe de Define",
    "site": "https://laclassededefine.fr/",
    "extrait": "Comme nous sommes allés en forêt avant les vacances, j’ai réalisé une fiche de production écrite en lien. J’ai choisi de griser les lettres muettes et de souligner quelques sons complexes que les élèves pourront essentiellement retrouver sur l’arc-en-ciel des sons de ma…",
    "id": "e0728b19754a6720",
@@ -43423,7 +44065,7 @@
    "matieres": [
     "Français"
    ],
-   "source": "laclassededefine.fr",
+   "source": "La classe de Define",
    "site": "https://laclassededefine.fr/",
    "extrait": "Comme je venais de confectionner l’atelier de cartes à pinces sur le nom, je me suis dit qu’il fallait en profiter pour conserver les phrases décodables et réaliser rapidement ce petit jeu de lecture… Basées sur la progression de Codéo (Mdi), les phrases sont décodables en fin…",
    "id": "863adff6e8d9c893",
@@ -43665,7 +44307,7 @@
    "matieres": [
     "Mathématiques"
    ],
-   "source": "laclassededefine.fr",
+   "source": "La classe de Define",
    "site": "https://laclassededefine.fr/",
    "extrait": "Une fois n’est pas coutume ces derniers jours, @Creadoc me donne plein d’idées! Voici donc 10 puzzles (à découper sur chaque pointillé) à reconstituer en respectant la suite numérique entre 4 et 22, sur le thème de l’automne. Toutes les images sont issues du site Freepik.com…",
    "id": "51eab616cc9d7184",
@@ -43759,7 +44401,7 @@
     "Français",
     "Fêtes et projets"
    ],
-   "source": "laclassededefine.fr",
+   "source": "La classe de Define",
    "site": "https://laclassededefine.fr/",
    "extrait": "Toujours pour m’entraîner à utiliser Creadoc, voici une fiche de production d’écrits qui devrait plaire à mes petits CP… Pour les plus en difficultés, j’adapterai le travail: Les images sont issues de Freepik. Le lignage et la mise en forme font partie de l’application Creadoc…",
    "id": "f4ba4e4a612a36e7",
@@ -43791,7 +44433,7 @@
    "matieres": [
     "Mathématiques"
    ],
-   "source": "laclassededefine.fr",
+   "source": "La classe de Define",
    "site": "https://laclassededefine.fr/",
    "extrait": "Je m’exerce sur la super application Creadoc, et voici une première fiche toute simple, mais qui pourra vous être utile! Creadoc est une application qui mélange en quelques sortes Office et Canva: le but est de nous faciliter la tâche de création de documents. Et je confirme…",
    "id": "d67e2a28fe8a790a",
@@ -44388,7 +45030,7 @@
    "matieres": [
     "Français"
    ],
-   "source": "laclassededefine.fr",
+   "source": "La classe de Define",
    "site": "https://laclassededefine.fr/",
    "extrait": "EDIT du 11/10: Ajout d’une seconde fiche avec de nouveaux mots. Les élèves doivent penser à utiliser les déterminants qu’ils doivent maintenant connaître (un, une, le, la) pour écrire correctemennt leur phrase. J’ai volontairement écrit “l’allée”, qui est un mot pouvant les…",
    "id": "27ffe3dc3c53e736",
@@ -44608,7 +45250,7 @@
     "Musique",
     "Rituels et gestion de classe"
    ],
-   "source": "laclassededefine.fr",
+   "source": "La classe de Define",
    "site": "https://laclassededefine.fr/",
    "extrait": "Chaque jour à l’école, nous avons des petits moments de coupure qui nous permettent de souffler entre les différents apprentissages: les récréations ou les pauses méridiennes sont des incontournables. Mais je trouve aussi sympa d’en créer d’autres au sein de la journée…",
    "id": "3f5dfd823065f76c",
@@ -48296,7 +48938,7 @@
    "matieres": [
     "Autre"
    ],
-   "source": "laclassededefine.fr",
+   "source": "La classe de Define",
    "site": "https://laclassededefine.fr/",
    "extrait": "Nouvelle année aux côtés de l’entreprise BIC, et, pour la première fois sur le blog, introduction d’une activité qui concerne la petite et la moyenne section! Etrange, me direz-vous, car, vous qui me suivez, vous savez que j’ai un CP cette année encore… :Whistling: Eh oui, mais…",
    "id": "f4cbfebb823bc3c0",
@@ -51772,17 +52414,6 @@
    "ajoute_le": "2026-11-29"
   },
   {
-   "nom": "laclassededefine.fr",
-   "site": "https://laclassededefine.fr/",
-   "flux": "https://laclassededefine.fr/feed/",
-   "cycles": [
-    1,
-    2,
-    3
-   ],
-   "ajoute_le": "2026-11-29"
-  },
-  {
    "nom": "maitresseaurel.fr",
    "site": "https://maitresseaurel.fr/",
    "flux": "https://maitresseaurel.fr/index.php/feed/",
@@ -51814,7 +52445,6 @@
   "Mon école (montablo.fr)": "2026-11-29",
   "Corneille": "2026-11-29",
   "Dessine-moi une histoire": "2026-11-29",
-  "laclassededefine.fr": "2026-11-29",
   "maitresseaurel.fr": "2026-11-29",
   "Fiches de prep": "2026-11-29",
   "Le blog de Mysticlolly": "2026-11-29",
@@ -51845,7 +52475,9 @@
   "La tanière de Kyban | https://taniere-de-kyban.fr/category/disciplines/arts/feed": "2026-11-30",
   "Edumoov (fiches partagées par des enseignants)": "2026-11-30",
   "Edumoov (fiches partagées par des enseignants) | https://www.edumoov.com/fiches-de-preparation-sequences/cycle2/Cycle-II/2": "2026-11-30",
-  "Edumoov (fiches partagées par des enseignants) | https://www.edumoov.com/fiches-de-preparation-sequences/cycle3/Cycle-III/76": "2026-11-30"
+  "Edumoov (fiches partagées par des enseignants) | https://www.edumoov.com/fiches-de-preparation-sequences/cycle3/Cycle-III/76": "2026-11-30",
+  "La classe de Define": "2026-11-29",
+  "La classe de Luccia": "2026-12-01"
  },
  "rejetes": {
   "ekladata.com": {
@@ -52343,6 +52975,10 @@
    "site": "https://sites.ac-nancy-metz.fr/maternelle57/"
   },
   {
+   "nom": "La classe de Define",
+   "site": "https://laclassededefine.fr/"
+  },
+  {
    "nom": "La classe de Mallory",
    "site": "https://laclassedemallory.net/"
   },
@@ -52353,10 +52989,6 @@
   {
    "nom": "La tanière de Kyban",
    "site": "https://taniere-de-kyban.fr/"
-  },
-  {
-   "nom": "laclassededefine.fr",
-   "site": "https://laclassededefine.fr/"
   },
   {
    "nom": "Lala aime sa classe",
@@ -52377,10 +53009,6 @@
   {
    "nom": "Mais que fait la maîtresse ?",
    "site": "https://maisquefaitlamaitresse.com/"
-  },
-  {
-   "nom": "Maitresseuh",
-   "site": "https://maitresseuh.fr/"
   },
   {
    "nom": "Maîtresse de la forêt",
