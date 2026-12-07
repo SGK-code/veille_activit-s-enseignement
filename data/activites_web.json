@@ -1,168 +1,373 @@
 {
- "maj": "2026-11-30",
+ "maj": "2026-12-07",
  "sources": {
   "Lutin Bazar": {
    "ok": true,
    "articles": 27,
-   "verifie": "2026-11-30"
+   "verifie": "2026-12-07"
   },
   "Charivari à l'école": {
    "ok": true,
    "articles": 30,
-   "verifie": "2026-11-30"
+   "verifie": "2026-12-07"
   },
   "La classe de Mallory": {
    "ok": true,
    "articles": 22,
-   "verifie": "2026-11-30"
+   "verifie": "2026-12-07"
   },
   "Orphéecole": {
    "ok": true,
    "articles": 24,
-   "verifie": "2026-11-30"
+   "verifie": "2026-12-07"
   },
   "Cenicienta": {
    "ok": true,
    "articles": 36,
-   "verifie": "2026-11-30"
+   "verifie": "2026-12-07"
   },
   "L'école de Crevette": {
    "ok": true,
-   "articles": 31,
-   "verifie": "2026-11-30"
+   "articles": 30,
+   "verifie": "2026-12-07"
   },
   "Le cartable de Séverine": {
    "ok": true,
    "articles": 19,
-   "verifie": "2026-11-30"
+   "verifie": "2026-12-07"
   },
   "Récréatisse": {
    "ok": true,
    "articles": 10,
-   "verifie": "2026-11-30"
+   "verifie": "2026-12-07"
   },
   "La classe de Sophie": {
    "ok": true,
    "articles": 20,
-   "verifie": "2026-11-30"
+   "verifie": "2026-12-07"
   },
   "Maitresseuh": {
    "ok": true,
    "articles": 5,
-   "verifie": "2026-11-30"
+   "verifie": "2026-12-07"
   },
   "Mon école": {
    "ok": true,
    "articles": 4,
-   "verifie": "2026-11-30"
+   "verifie": "2026-12-07"
   },
   "L'école maternelle en Moselle (DSDEN 57)": {
    "ok": true,
    "articles": 20,
-   "verifie": "2026-11-30"
+   "verifie": "2026-12-07"
   },
   "Prim à bord (Éduscol, numérique au primaire)": {
    "ok": true,
    "articles": 10,
-   "verifie": "2026-11-30"
+   "verifie": "2026-12-07"
   },
   "Pass Education": {
    "ok": true,
    "articles": 5,
-   "verifie": "2026-11-30"
+   "verifie": "2026-12-07"
   },
   "Dessine-moi une histoire": {
    "ok": true,
    "articles": 29,
-   "verifie": "2026-11-30"
+   "verifie": "2026-12-07"
   },
   "Maîtresse de la forêt": {
    "ok": true,
    "articles": 19,
-   "verifie": "2026-11-30"
+   "verifie": "2026-12-07"
   },
   "Fiches de prep": {
    "ok": true,
    "articles": 18,
-   "verifie": "2026-11-30"
+   "verifie": "2026-12-07"
   },
   "Le blog de Mysticlolly": {
    "ok": true,
    "articles": 18,
-   "verifie": "2026-11-30"
+   "verifie": "2026-12-07"
   },
   "Lala aime sa classe": {
    "ok": true,
    "articles": 19,
-   "verifie": "2026-11-30"
+   "verifie": "2026-12-07"
   },
   "Mais que fait la maîtresse ?": {
    "ok": true,
    "articles": 18,
-   "verifie": "2026-11-30"
+   "verifie": "2026-12-07"
   },
   "Monsieur Mathieu": {
    "ok": true,
    "articles": 15,
-   "verifie": "2026-11-30"
+   "verifie": "2026-12-07"
   },
   "Melimelune": {
    "ok": true,
    "articles": 13,
-   "verifie": "2026-11-30"
+   "verifie": "2026-12-07"
   },
   "Un prof d'z'écoles": {
    "ok": true,
    "articles": 35,
-   "verifie": "2026-11-30"
+   "verifie": "2026-12-07"
   },
   "Mes tresses D Zécolles": {
    "ok": false,
    "erreur": "ConnectTimeout: HTTPSConnectionPool(host='maitressedzecolles.fr', port=443): Max retries exceeded with url: /rss (Caused by ConnectTimeoutError(<HTTPSConnection(host='maitresse",
-   "verifie": "2026-11-30"
+   "verifie": "2026-12-07"
   },
   "La tanière de Kyban": {
    "ok": true,
    "articles": 25,
-   "verifie": "2026-11-30"
+   "verifie": "2026-12-07"
   },
   "Edumoov (fiches partagées par des enseignants)": {
    "ok": true,
-   "articles": 81,
-   "verifie": "2026-11-30"
+   "articles": 79,
+   "verifie": "2026-12-07"
   },
   "Rallye lecture en ligne": {
    "ok": true,
    "articles": 10,
-   "verifie": "2026-11-30"
+   "verifie": "2026-12-07"
   },
   "Clic ! Ma Classe": {
    "ok": true,
    "articles": 9,
-   "verifie": "2026-11-30"
+   "verifie": "2026-12-07"
   },
   "Mon école (montablo.fr)": {
    "ok": true,
    "articles": 6,
-   "verifie": "2026-11-30"
+   "verifie": "2026-12-07"
   },
   "Corneille": {
    "ok": true,
    "articles": 6,
-   "verifie": "2026-11-30"
+   "verifie": "2026-12-07"
   },
   "laclassededefine.fr": {
    "ok": true,
    "articles": 20,
-   "verifie": "2026-11-30"
+   "verifie": "2026-12-07"
   },
   "maitresseaurel.fr": {
    "ok": true,
    "articles": 20,
-   "verifie": "2026-11-30"
+   "verifie": "2026-12-07"
+  },
+  "calcul@TICE": {
+   "ok": true,
+   "articles": 88,
+   "verifie": "2026-12-07"
   }
  },
  "items": [
+  {
+   "titre": "J’ai testé la Toybox 4 : l’imprimante 3D facile à utiliser avec les élèves !",
+   "lien": "https://laclassedemallory.net/2026/12/06/jai-teste-la-toybox-4-limprimante-3d-facile-a-utiliser-avec-les-eleves/",
+   "date": "2026-12-06",
+   "categories": [
+    "bons plans et découvertes",
+    "sciences"
+   ],
+   "niveaux": [],
+   "cycles": [
+    3
+   ],
+   "cycle_estime": true,
+   "matieres": [
+    "Sciences"
+   ],
+   "source": "La classe de Mallory",
+   "site": "https://laclassedemallory.net/",
+   "extrait": "L’impression 3D m’a toujours paru quelque chose de fascinant. Voir un objet prendre forme petit à petit, couche après couche, à partir d’un simple fichier numérique, reste une expérience assez incroyable. Mais soyons honnêtes : les imprimantes 3D traditionnelles peuvent parfois…",
+   "id": "d8d789463a817f24",
+   "trouve_le": "2026-12-07"
+  },
+  {
+   "titre": "L'IA en éducation",
+   "lien": "https://primabord.eduscol.education.fr/l-ia-en-education",
+   "date": "2026-12-06",
+   "categories": [],
+   "niveaux": [],
+   "cycles": [],
+   "cycle_estime": true,
+   "matieres": [
+    "Français"
+   ],
+   "source": "Prim à bord (Éduscol, numérique au primaire)",
+   "site": "https://primabord.eduscol.education.fr/",
+   "extrait": "Le développement rapide de l'IA interroge le monde éducatif. Pour en encadrer l'usage à l'école, un cadre éthique et juridique est proposé à la communauté éducative. - Références institutionnelles / création de contenu, information/données, protection/sécurité, environnement…",
+   "id": "f71209c0fb691ff5",
+   "trouve_le": "2026-12-07"
+  },
+  {
+   "titre": "La vie au Moyen-Âge",
+   "lien": "https://laclassedesophie.fr/la-vie-au-moyen-age/",
+   "date": "2026-12-06",
+   "categories": [
+    "Histoire",
+    "Non classé"
+   ],
+   "niveaux": [],
+   "cycles": [],
+   "cycle_estime": true,
+   "matieres": [
+    "Histoire-géographie"
+   ],
+   "source": "La classe de Sophie",
+   "site": "https://www.laclassedesophie.fr/",
+   "extrait": "Comment vivait-on au Moyen-Âge ? C’est la question à laquelle nous allons tenter de répondre dans ce chapitre. Le château fort Regarde ce diaporama et tente d’identifier les différents éléments du château fort. Clique sur les différentes parties pour vérifier tes réponses au fur…",
+   "id": "9a7f6490418daf27",
+   "trouve_le": "2026-11-29"
+  },
+  {
+   "titre": "Coloriage : la couronne de Noël",
+   "lien": "https://maitressedelaforet.fr/coloriage-la-couronne-de-noel/",
+   "date": "2026-12-05",
+   "categories": [
+    "Bricolages de classe & DIY",
+    "Jeux & Projets",
+    "Mes docs pédagogiques",
+    "Mes projets",
+    "bricolage",
+    "coloriage",
+    "couronne",
+    "noel"
+   ],
+   "niveaux": [],
+   "cycles": [
+    3
+   ],
+   "cycle_estime": true,
+   "matieres": [
+    "Fêtes et projets"
+   ],
+   "courte": true,
+   "source": "Maîtresse de la forêt",
+   "site": "https://maitressedelaforet.fr/",
+   "extrait": "Le mois de décembre est déjà là ! Et si vous me suivez depuis quelque temps, vous savez à quel point j’aime cette période de l’année en classe. Entre les petits projets de fin d’année, les rituels d’hiver et l’excitation grandissante des élèves à l’approche des vacances, j’aime…",
+   "id": "43431ceb96996e81",
+   "trouve_le": "2026-12-07"
+  },
+  {
+   "titre": "CE1 • Culture religieuse • Avent, Noel, Saint Nicolas",
+   "lien": "https://cenicienta.fr/ce1-culture-religieuse-avent-noel-saint-nicolas/",
+   "date": "2026-12-02",
+   "categories": [
+    "Culture religieuse",
+    "avent",
+    "culture religieuse",
+    "monde",
+    "Noël",
+    "religion",
+    "saint nicolas"
+   ],
+   "niveaux": [
+    "CE1"
+   ],
+   "cycles": [
+    2
+   ],
+   "cycle_estime": false,
+   "matieres": [
+    "Fêtes et projets"
+   ],
+   "source": "Cenicienta",
+   "site": "https://cenicienta.fr/",
+   "extrait": "🎄 La période de l’Avent, Saint-Nicolas et Noël – Culture religieuse CE1 À l’approche des fêtes de fin d’année, j’ai préparé de nouvelles fiches de culture religieuse pour mes élèves de CE1 afin de découvrir les traditions de l’Avent, de la Saint-Nicolas et de Noël. L’objectif…",
+   "id": "6330c2f352138b3a",
+   "trouve_le": "2026-12-07"
+  },
+  {
+   "titre": "les animaux de la ferme",
+   "lien": "https://www.edumoov.com/documents_sequences/view/24612",
+   "date": "2026-12-02",
+   "categories": [
+    "PS",
+    "Découvrir le monde du vivant, de la matière et des objets"
+   ],
+   "niveaux": [
+    "PS"
+   ],
+   "cycles": [
+    1
+   ],
+   "cycle_estime": false,
+   "matieres": [
+    "Sciences",
+    "Découvrir le monde"
+   ],
+   "source": "Edumoov (fiches partagées par des enseignants)",
+   "site": "https://www.edumoov.com/",
+   "extrait": "Pendant trois semaines, nous allons découvrir en classe les animaux de la ferme: leur nom, leur cri, leur petit, leur gîte, leur régime alimentaire... Séquence de 3 séances partagée par C. Gautier.",
+   "id": "07b8ff409ed115a7",
+   "trouve_le": "2026-12-07"
+  },
+  {
+   "titre": "l'imparfait",
+   "lien": "https://www.edumoov.com/documents_sequences/view/488456",
+   "date": "2026-12-02",
+   "categories": [
+    "CM2",
+    "Grammaire et orthographe"
+   ],
+   "niveaux": [
+    "CM2"
+   ],
+   "cycles": [
+    3
+   ],
+   "cycle_estime": false,
+   "matieres": [
+    "Français"
+   ],
+   "source": "Edumoov (fiches partagées par des enseignants)",
+   "site": "https://www.edumoov.com/",
+   "extrait": "Niveau : Cycle 3 CM2 Domaine : Français ;Conjugaison Durée : 6 séances de 40 à 50 minutes Séquence de 6 séances partagée par C. De la Fayolle.",
+   "id": "4827ae83c6b739f7",
+   "trouve_le": "2026-12-07"
+  },
+  {
+   "titre": "IA et évaluation",
+   "lien": "https://primabord.eduscol.education.fr/ia-et-evaluation",
+   "date": "2026-11-30",
+   "categories": [],
+   "niveaux": [],
+   "cycles": [],
+   "cycle_estime": true,
+   "matieres": [
+    "Autre"
+   ],
+   "source": "Prim à bord (Éduscol, numérique au primaire)",
+   "site": "https://primabord.eduscol.education.fr/",
+   "extrait": "Dans cet épisode du Café IAlpes, nous explorons une question qui traverse aujourd'hui toute l'École : comment évaluer à l'ère de l'intelligence artificielle ? - Académie de Grenoble / Se former, S'inspirer",
+   "id": "938d5c5aad10cac8",
+   "trouve_le": "2026-12-07"
+  },
+  {
+   "titre": "IA et edtech",
+   "lien": "https://primabord.eduscol.education.fr/ia-et-edtech",
+   "date": "2026-11-30",
+   "categories": [],
+   "niveaux": [],
+   "cycles": [],
+   "cycle_estime": true,
+   "matieres": [
+    "Autre"
+   ],
+   "source": "Prim à bord (Éduscol, numérique au primaire)",
+   "site": "https://primabord.eduscol.education.fr/",
+   "extrait": "IA, EdTech, enseignants-concepteurs : une nouvelle donne pour l'École ? - Académie de Grenoble / intelligence artificielle, Se former, S'inspirer",
+   "id": "5fcad223f134a787",
+   "trouve_le": "2026-12-07"
+  },
   {
    "titre": "IA et formation des enseignants",
    "lien": "https://primabord.eduscol.education.fr/ia-et-formation-des-enseignants",
@@ -179,6 +384,32 @@
    "extrait": "Ce podcast propose un accompagnement à la fois pédagogique, éthique et concret autour des enjeux de l'intelligence artificielle dans le monde scolaire. - Académie de Grenoble / intelligence artificielle, Se former, S'inspirer",
    "id": "0c5c25fa6aa8f2a1",
    "trouve_le": "2026-11-30"
+  },
+  {
+   "titre": "Ombres",
+   "lien": "https://www.edumoov.com/documents_sequences/view/488424",
+   "date": "2026-11-29",
+   "categories": [
+    "CE1",
+    "Arts plastiques",
+    "séance unique"
+   ],
+   "niveaux": [
+    "CE1"
+   ],
+   "cycles": [
+    2
+   ],
+   "cycle_estime": false,
+   "matieres": [
+    "Arts"
+   ],
+   "courte": true,
+   "source": "Edumoov (fiches partagées par des enseignants)",
+   "site": "https://www.edumoov.com/",
+   "extrait": "Séquence de 1 séance partagée par C. Guidez.",
+   "id": "355c24f59142be9f",
+   "trouve_le": "2026-12-07"
   },
   {
    "titre": "Nouvelles frises pour cahier d’écriture",
@@ -479,6 +710,25 @@
    "extrait": "Séquence de 4 séances partagée par D. Hidri.",
    "id": "e22f3664c6444409",
    "trouve_le": "2026-11-30"
+  },
+  {
+   "titre": "[Album] Pili Pili!",
+   "lien": "https://rallye-lecture.fr/album-pili-pili/",
+   "date": "2026-11-23",
+   "categories": [
+    "Album"
+   ],
+   "niveaux": [],
+   "cycles": [],
+   "cycle_estime": true,
+   "matieres": [
+    "Français"
+   ],
+   "source": "Rallye lecture en ligne",
+   "site": "https://rallye-lecture.fr/",
+   "extrait": "",
+   "id": "7a99689e671a9049",
+   "trouve_le": "2026-12-07"
   },
   {
    "titre": "CAZ, pour créer des BD et des dessins animés",
@@ -1159,6 +1409,25 @@
    "trouve_le": "2026-11-30"
   },
   {
+   "titre": "[Album] Les Bébés des Galápagos",
+   "lien": "https://rallye-lecture.fr/album-les-bebes-des-galapagos/",
+   "date": "2026-11-08",
+   "categories": [
+    "Album"
+   ],
+   "niveaux": [],
+   "cycles": [],
+   "cycle_estime": true,
+   "matieres": [
+    "Français"
+   ],
+   "source": "Rallye lecture en ligne",
+   "site": "https://rallye-lecture.fr/",
+   "extrait": "",
+   "id": "64dc525629ff2118",
+   "trouve_le": "2026-12-07"
+  },
+  {
    "titre": "Basket ball",
    "lien": "https://www.edumoov.com/documents_sequences/view/487067",
    "date": "2026-11-08",
@@ -1272,6 +1541,29 @@
    "trouve_le": "2026-11-29"
   },
   {
+   "titre": "Dates et présentation des rallyes 2027",
+   "lien": "https://calculatice.ac-lille.fr/dates-et-presentation-des-rallyes-2027/",
+   "date": "2026-11-05",
+   "categories": [
+    "Actualités"
+   ],
+   "niveaux": [
+    "CM2"
+   ],
+   "cycles": [
+    3
+   ],
+   "cycle_estime": false,
+   "matieres": [
+    "Français"
+   ],
+   "source": "calcul@TICE",
+   "site": "https://calculatice.ac-lille.fr/",
+   "extrait": "En 2007, avait lieu le premier rallye calcul@TICE, pensé pour faciliter la liaison école-collège, regroupant des élèves de CM2 en binôme avec des élèves de 6ème. 20 ans après, notre offre s’est considérablement étoffée. Si vous aussi, vous souhaitez faire partie de l’aventure…",
+   "id": "d5a03ea99c072516",
+   "trouve_le": "2026-12-07"
+  },
+  {
    "titre": "Jeux à courir, relai",
    "lien": "https://www.edumoov.com/documents_sequences/view/486914",
    "date": "2026-11-04",
@@ -1298,6 +1590,25 @@
    "extrait": "Échauffement : Tabata Situation 1 : Passer au-dessus des obstacles Les enfants sont assis sur un banc, placés les uns derrière les autres, par groupes de 6 à 7 élèves. Le premier enfant se tient dans un cerceau situé devant le banc. Au signal de départ, l'enfant court jusqu'au…",
    "id": "8b5e8da533b6b16f",
    "trouve_le": "2026-11-30"
+  },
+  {
+   "titre": "[Roman] Mauvais sort pour Aliénor",
+   "lien": "https://rallye-lecture.fr/roman-mauvais-sort-pour-alienor/",
+   "date": "2026-11-03",
+   "categories": [
+    "Roman"
+   ],
+   "niveaux": [],
+   "cycles": [],
+   "cycle_estime": true,
+   "matieres": [
+    "Français"
+   ],
+   "source": "Rallye lecture en ligne",
+   "site": "https://rallye-lecture.fr/",
+   "extrait": "",
+   "id": "4714c1abc53074f5",
+   "trouve_le": "2026-12-07"
   },
   {
    "titre": "Les fractions",
@@ -2070,6 +2381,44 @@
    "extrait": "Cette séquence vise à amener progressivement les élèves à repérer et à reconnaître l’initiale de leur prénom à travers différentes activités de manipulation et de création plastique. Séquence de 4 séances partagée par C. Wascheul.",
    "id": "eb533719ecb7b354",
    "trouve_le": "2026-11-30"
+  },
+  {
+   "titre": "[Roman] Sortilèges et potions magiques",
+   "lien": "https://rallye-lecture.fr/roman-sortileges-et-potions-magiques/",
+   "date": "2026-10-19",
+   "categories": [
+    "Roman"
+   ],
+   "niveaux": [],
+   "cycles": [],
+   "cycle_estime": true,
+   "matieres": [
+    "Français"
+   ],
+   "source": "Rallye lecture en ligne",
+   "site": "https://rallye-lecture.fr/",
+   "extrait": "",
+   "id": "5126405a42347db5",
+   "trouve_le": "2026-12-07"
+  },
+  {
+   "titre": "[Roman] Dame Hiver en fuite",
+   "lien": "https://rallye-lecture.fr/roman-dame-hiver-en-fuite/",
+   "date": "2026-10-19",
+   "categories": [
+    "Roman"
+   ],
+   "niveaux": [],
+   "cycles": [],
+   "cycle_estime": true,
+   "matieres": [
+    "Français"
+   ],
+   "source": "Rallye lecture en ligne",
+   "site": "https://rallye-lecture.fr/",
+   "extrait": "",
+   "id": "41ec33f0a530fad4",
+   "trouve_le": "2026-12-07"
   },
   {
    "titre": "EVAR",
@@ -8094,7 +8443,7 @@
    "cycles": [],
    "cycle_estime": true,
    "matieres": [
-    "Français"
+    "Autre"
    ],
    "source": "La classe de Sophie",
    "site": "https://www.laclassedesophie.fr/",
@@ -12187,6 +12536,25 @@
    "trouve_le": "2026-11-30"
   },
   {
+   "titre": "Cérémonie des « classes méritantes » des rallyes 2026",
+   "lien": "https://calculatice.ac-lille.fr/ceremonie-des-classes-meritantes-des-rallyes-2026/",
+   "date": "2026-05-29",
+   "categories": [
+    "Actualités"
+   ],
+   "niveaux": [],
+   "cycles": [],
+   "cycle_estime": true,
+   "matieres": [
+    "Français"
+   ],
+   "source": "calcul@TICE",
+   "site": "https://calculatice.ac-lille.fr/",
+   "extrait": "Les mardi 26 et jeudi 28 mai se sont tenues les cérémonies des classes méritantes des rallyes 2026 de calcul@TICE. Chaque année, ces rallyes proposent à près de 150 000 élèves et à leurs enseignants une série d’exercices de calcul mental à réaliser en ligne. Ces exercices se…",
+   "id": "2c4cdcb1882b34f2",
+   "trouve_le": "2026-12-07"
+  },
+  {
    "titre": "Comment on fait un livre ?",
    "lien": "https://lutinbazar.fr/comment-on-fait-un-livre/",
    "date": "2026-05-26",
@@ -12324,6 +12692,31 @@
    "extrait": "Découvrez nos ressources ludo-pédagogiques sur les 3R (Réduire, Réemployer, Recycler) pour les cycles 2, 3 et 4 ! Fiches enseignants, quiz, infographies, BD. Nos ressources ont été co-construites avec le réseau Profs en Transition et sont…",
    "id": "8d2328d69119c2f2",
    "trouve_le": "2026-11-29"
+  },
+  {
+   "titre": "Présentation des rallyes calcul@TICE édition 2026 – Rallyes 1, 2, 6 et 7",
+   "lien": "https://calculatice.ac-lille.fr/presentation-des-rallyes-calcultice-edition-2026-rallyes-1-2-6-et-7/",
+   "date": "2026-05-17",
+   "categories": [
+    "Actualités"
+   ],
+   "niveaux": [
+    "CP",
+    "CE1"
+   ],
+   "cycles": [
+    2
+   ],
+   "cycle_estime": false,
+   "matieres": [
+    "Français",
+    "Mathématiques"
+   ],
+   "source": "calcul@TICE",
+   "site": "https://calculatice.ac-lille.fr/",
+   "extrait": "Les rallyes des classes de CP (rallye 1), CE1 (rallye 2), 5ème (rallye 6) et 4ème (rallye 7) démarrent ce lundi 18 mai, et se terminent le 5 juin. Les résultats seront donc accessibles dès le 6 juin, en vous rendant dans l’application en ligne, version enseignant …",
+   "id": "841956186662c208",
+   "trouve_le": "2026-12-07"
   },
   {
    "titre": "Défis fin CE1",
@@ -13763,6 +14156,32 @@
    "trouve_le": "2026-11-29"
   },
   {
+   "titre": "Présentation des rallyes calcul@TICE édition 2026 – Rallyes 3 et 4",
+   "lien": "https://calculatice.ac-lille.fr/presentation-des-rallyes-calcultice-edition-2026-rallyes-3-et-4/",
+   "date": "2026-03-22",
+   "categories": [
+    "Actualités"
+   ],
+   "niveaux": [
+    "CE2",
+    "CM1"
+   ],
+   "cycles": [
+    2,
+    3
+   ],
+   "cycle_estime": false,
+   "matieres": [
+    "Français",
+    "Mathématiques"
+   ],
+   "source": "calcul@TICE",
+   "site": "https://calculatice.ac-lille.fr/",
+   "extrait": "Alors que nous sommes en pleine semaine des maths (se termine mercredi) et que les rallyes 5 et 8 battent leur plein, l’heure est venue pour les élèves de CE2 et de CM1 de se frotter aux épreuves que nous leur avons concoctées.Vous trouverez ci-dessous la présentation des…",
+   "id": "fa371b324ad68dff",
+   "trouve_le": "2026-12-07"
+  },
+  {
    "titre": "CE1 • Littérature • Projet fantastique – Les dragons",
    "lien": "https://cenicienta.fr/ce1-litterature-projet-fantastique-les-dragons/",
    "date": "2026-03-22",
@@ -14148,6 +14567,26 @@
    "extrait": "Séance 1 : Les élections municipales (à venir en mars) Cette semaine, nous avons commencé à comprendre ce qu’étaient les élections. Mais avant de voir les étapes du vote, nous nous sommes penchés sur le rôle du maire. Le lien de la vidéo sur la fonction du maire : D’autres…",
    "id": "cdb2ead2571a182e",
    "trouve_le": "2026-11-29"
+  },
+  {
+   "titre": "Présentation des rallyes calcul@TICE édition 2026 – Rallyes 5 et 8",
+   "lien": "https://calculatice.ac-lille.fr/presentation-des-rallyes-calcultice-edition-2026-rallyes-5-et-8/",
+   "date": "2026-03-08",
+   "categories": [
+    "Actualités"
+   ],
+   "niveaux": [],
+   "cycles": [],
+   "cycle_estime": true,
+   "matieres": [
+    "Français",
+    "Mathématiques"
+   ],
+   "source": "calcul@TICE",
+   "site": "https://calculatice.ac-lille.fr/",
+   "extrait": "Vous trouverez ci-dessous la présentation des rallyes 5 et 8 des rallyes calcul@TICE 2026. Ces rallyes auront lieu du 9 au 27 mars 2026. Les résultats seront accessibles dès le 28 mars dans la rubrique « Mes rallyes » de l’application en ligne…",
+   "id": "1ed2f773c591d6c1",
+   "trouve_le": "2026-12-07"
   },
   {
    "titre": "Petite Salamandre : Les revues parfaites pour la classe dehors",
@@ -16728,6 +17167,29 @@
    "extrait": "Des cartes de yoga de Noël à imprimer pour les enfants : 14 postures inspirées du yoga traditionnel, avec le Père Noël et la Mère Noël, pour bouger, se recentrer et s’amuser.",
    "id": "4066218ab87fe420",
    "trouve_le": "2026-11-29"
+  },
+  {
+   "titre": "Présentation des rallyes 2026",
+   "lien": "https://calculatice.ac-lille.fr/presentation-des-rallyes-2026/",
+   "date": "2025-12-15",
+   "categories": [
+    "Actualités"
+   ],
+   "niveaux": [
+    "CP"
+   ],
+   "cycles": [
+    2
+   ],
+   "cycle_estime": false,
+   "matieres": [
+    "Français"
+   ],
+   "source": "calcul@TICE",
+   "site": "https://calculatice.ac-lille.fr/",
+   "extrait": "Comme chaque année depuis 2007, voici la présentation des rallyes calcul@TICE pour l’année 2026. Forts de notre succès croissant, nos 8 rallyes couvrent désormais l’ensemble des niveaux scolaires, du CP à la 3ème. Les inscriptions seront possibles via l’onglet « Mes rallyes » de…",
+   "id": "13fe787cf3569a28",
+   "trouve_le": "2026-12-07"
   },
   {
    "titre": "Espace à scénario : Le village de Noël",
@@ -19800,6 +20262,30 @@
    "trouve_le": "2026-11-29"
   },
   {
+   "titre": "Cérémonies des classes méritantes 2025",
+   "lien": "https://calculatice.ac-lille.fr/ceremonies-des-classes-meritantes-2025/",
+   "date": "2025-09-08",
+   "categories": [
+    "Actualités"
+   ],
+   "niveaux": [
+    "CM2"
+   ],
+   "cycles": [
+    3
+   ],
+   "cycle_estime": false,
+   "matieres": [
+    "Français",
+    "Mathématiques"
+   ],
+   "source": "calcul@TICE",
+   "site": "https://calculatice.ac-lille.fr/",
+   "extrait": "Pour l’année scolaire 2024-2025, 3 établissements ont été mis à l’honneur pour leurs résultats remarquables obtenus durant les rallyes calcul@TICE. La classe de CM2 de l’école Méresse de Cartignies et l’une des 6ème du collège Renaud Barrault d’Avesnelles ont obtenu 78.2% de…",
+   "id": "d2f910588ff654ef",
+   "trouve_le": "2026-12-07"
+  },
+  {
    "titre": "Utiliser l’IA pour enseigner l’Histoire",
    "lien": "https://www.charivarialecole.fr/archives/15126?utm_source=rss&utm_medium=rss&utm_campaign=utiliser-lia-pour-enseigner-lhistoire",
    "date": "2025-09-07",
@@ -21173,7 +21659,7 @@
    "site": "https://maitresseuh.fr/",
    "extrait": "Certains élèves ne parviennent pas à mémoriser l’orthographe des mots… et il faut bien admettre que mémoriser l’orthographe de l’intégralité des mots de la langue française ça a de quoi en décourager plus d’un. Mais avec les régularités orthographiques, tout devient plus simple…",
    "id": "feaaff2d4c84332c",
-   "trouve_le": "2026-11-30"
+   "trouve_le": "2026-12-07"
   },
   {
    "titre": "I love English & Co – Traces écrites interactives et flashcards – Niveau CM1 & CM2",
@@ -23309,6 +23795,26 @@
    "trouve_le": "2026-11-29"
   },
   {
+   "titre": "Présentation des rallyes calcul@TICE édition 2025 – Rallyes 1, 2, 6 et 7",
+   "lien": "https://calculatice.ac-lille.fr/presentation-des-rallyes-calcultice-edition-2025-rallyes-1-2-6-et-7/",
+   "date": "2025-05-16",
+   "categories": [
+    "Actualités"
+   ],
+   "niveaux": [],
+   "cycles": [],
+   "cycle_estime": true,
+   "matieres": [
+    "Français",
+    "Mathématiques"
+   ],
+   "source": "calcul@TICE",
+   "site": "https://calculatice.ac-lille.fr/",
+   "extrait": "Vous trouverez ci-dessous la présentation des rallyes 1, 2, 6 et 7 des rallyes calcul@TICE 2025. Ces rallyes auront lieu du 19 mai au 6 juin 2025. Les résultats seront accessibles dès le 7 juin dans la rubrique « Mes rallyes » de l’application en ligne…",
+   "id": "cd2b98d4eb278b6e",
+   "trouve_le": "2026-12-07"
+  },
+  {
    "titre": "La chocolaterie",
    "lien": "https://www.edumoov.com/documents_sequences/view/443525",
    "date": "2025-05-14",
@@ -24649,6 +25155,26 @@
    "courte": true
   },
   {
+   "titre": "Présentation des rallyes calcul@TICE édition 2025 – Rallyes 3 et 4",
+   "lien": "https://calculatice.ac-lille.fr/presentation-des-rallyes-calcultice-edition-2025-rallyes-3-et-4/",
+   "date": "2025-03-21",
+   "categories": [
+    "Actualités"
+   ],
+   "niveaux": [],
+   "cycles": [],
+   "cycle_estime": true,
+   "matieres": [
+    "Français",
+    "Mathématiques"
+   ],
+   "source": "calcul@TICE",
+   "site": "https://calculatice.ac-lille.fr/",
+   "extrait": "Vous trouverez ci-dessous la présentation des rallyes 3 et 4 des rallyes calcul@TICE 2025. Ces rallyes auront lieu du 24 mars au 4 avril 2025. Les résultats seront accessibles dès le 5 avril dans la rubrique « Mes rallyes » de l’application en ligne…",
+   "id": "855a0b411e615bd4",
+   "trouve_le": "2026-12-07"
+  },
+  {
    "titre": "Lancer",
    "lien": "https://www.edumoov.com/documents_sequences/view/455702",
    "date": "2025-03-21",
@@ -24723,6 +25249,25 @@
    "extrait": "La séquence à pour but de travailler la compréhension de la chanson \"Dommage\" de Big flo et Oli. L'étude de cette chanson pourra déboucher sur un débat philosophique sur le(s) regret(s). Cette séquence à pour finalité d'évoluer avec l'ajout d'autres musiques. Il s'agit vraiment…",
    "id": "0967d480786670c1",
    "trouve_le": "2026-11-30"
+  },
+  {
+   "titre": "Une nouvelle application mobile",
+   "lien": "https://calculatice.ac-lille.fr/une-nouvelle-application-mobile/",
+   "date": "2025-03-17",
+   "categories": [
+    "Actualités"
+   ],
+   "niveaux": [],
+   "cycles": [],
+   "cycle_estime": true,
+   "matieres": [
+    "Autre"
+   ],
+   "source": "calcul@TICE",
+   "site": "https://calculatice.ac-lille.fr/",
+   "extrait": "Après plusieurs mois de travail, ça y est, notre nouvelle application tablette mobile est en ligne ! Voici quelques nouveautés : Les URL’s de téléchargement n’ont pas changé : N’hésitez pas à nous faire part de vos retours !",
+   "id": "376ff6c3ae3733a9",
+   "trouve_le": "2026-12-07"
   },
   {
    "titre": "Grande nouvelle : Sortie de mon Bullet Agenda et Planner le 5 mai !",
@@ -24869,6 +25414,26 @@
    "id": "c3c0f00fbb633dd0",
    "trouve_le": "2026-11-29",
    "courte": true
+  },
+  {
+   "titre": "Présentation des rallyes calcul@TICE édition 2025 – Rallyes 5 et 8",
+   "lien": "https://calculatice.ac-lille.fr/presentation-des-rallyes-calcultice-edition-2025-rallyes-5-et-8/",
+   "date": "2025-03-07",
+   "categories": [
+    "Actualités"
+   ],
+   "niveaux": [],
+   "cycles": [],
+   "cycle_estime": true,
+   "matieres": [
+    "Français",
+    "Mathématiques"
+   ],
+   "source": "calcul@TICE",
+   "site": "https://calculatice.ac-lille.fr/",
+   "extrait": "Vous trouverez ci-dessous la présentation des rallyes 5 et 8 des rallyes calcul@TICE 2025. Ces rallyes auront lieu du 10 au 29 mars 2025. Les résultats seront accessibles dès le 29 mars dans la rubrique « Mes rallyes » de l’application en ligne…",
+   "id": "02bc5a909a6ab420",
+   "trouve_le": "2026-12-07"
   },
   {
    "titre": "Apprentissage graphème \"eau\" et \"au\"",
@@ -25072,6 +25637,175 @@
    "courte": true
   },
   {
+   "titre": "La potion d’Artifix",
+   "lien": "https://calculatice.ac-lille.fr/la-potion-dartifix-2/",
+   "date": "2025-02-24",
+   "categories": [
+    "Rallye 2025",
+    "Rallye 4 - 2025",
+    "Restreint"
+   ],
+   "niveaux": [],
+   "cycles": [],
+   "cycle_estime": true,
+   "matieres": [
+    "Français"
+   ],
+   "source": "calcul@TICE",
+   "site": "https://calculatice.ac-lille.fr/",
+   "extrait": "",
+   "id": "1ce5f2bbcdb82b0e",
+   "trouve_le": "2026-12-07"
+  },
+  {
+   "titre": "La potion d’Artifix",
+   "lien": "https://calculatice.ac-lille.fr/la-potion-dartifix/",
+   "date": "2025-02-24",
+   "categories": [
+    "Non classé",
+    "Rallye 2025",
+    "Rallye 6 - 2025",
+    "Restreint"
+   ],
+   "niveaux": [],
+   "cycles": [],
+   "cycle_estime": true,
+   "matieres": [
+    "Français"
+   ],
+   "source": "calcul@TICE",
+   "site": "https://calculatice.ac-lille.fr/",
+   "extrait": "",
+   "id": "ac3dfd59f7f76a9a",
+   "trouve_le": "2026-12-07"
+  },
+  {
+   "titre": "Réservoirs",
+   "lien": "https://calculatice.ac-lille.fr/reservoirs-3/",
+   "date": "2025-02-23",
+   "categories": [
+    "Rallye 2025",
+    "Rallye 8 - 2025",
+    "Restreint"
+   ],
+   "niveaux": [],
+   "cycles": [],
+   "cycle_estime": true,
+   "matieres": [
+    "Français"
+   ],
+   "source": "calcul@TICE",
+   "site": "https://calculatice.ac-lille.fr/",
+   "extrait": "",
+   "id": "4648d44fa50a8c81",
+   "trouve_le": "2026-12-07"
+  },
+  {
+   "titre": "Réservoirs",
+   "lien": "https://calculatice.ac-lille.fr/reservoirs-2/",
+   "date": "2025-02-23",
+   "categories": [
+    "Rallye 2025",
+    "Rallye 7 - 2025",
+    "Restreint"
+   ],
+   "niveaux": [],
+   "cycles": [],
+   "cycle_estime": true,
+   "matieres": [
+    "Français"
+   ],
+   "source": "calcul@TICE",
+   "site": "https://calculatice.ac-lille.fr/",
+   "extrait": "",
+   "id": "fe11aef37c7dc503",
+   "trouve_le": "2026-12-07"
+  },
+  {
+   "titre": "Réservoirs",
+   "lien": "https://calculatice.ac-lille.fr/reservoirs/",
+   "date": "2025-02-23",
+   "categories": [
+    "Rallye 2025",
+    "Rallye 6 - 2025",
+    "Restreint"
+   ],
+   "niveaux": [],
+   "cycles": [],
+   "cycle_estime": true,
+   "matieres": [
+    "Français"
+   ],
+   "source": "calcul@TICE",
+   "site": "https://calculatice.ac-lille.fr/",
+   "extrait": "",
+   "id": "c5f931a092af7379",
+   "trouve_le": "2026-12-07"
+  },
+  {
+   "titre": "Goldbach",
+   "lien": "https://calculatice.ac-lille.fr/goldbach-3/",
+   "date": "2025-02-23",
+   "categories": [
+    "Rallye 2025",
+    "Rallye 8 - 2025",
+    "Restreint"
+   ],
+   "niveaux": [],
+   "cycles": [],
+   "cycle_estime": true,
+   "matieres": [
+    "Français"
+   ],
+   "source": "calcul@TICE",
+   "site": "https://calculatice.ac-lille.fr/",
+   "extrait": "",
+   "id": "0990b4bcdf79e7b3",
+   "trouve_le": "2026-12-07"
+  },
+  {
+   "titre": "Goldbach",
+   "lien": "https://calculatice.ac-lille.fr/goldbach-2/",
+   "date": "2025-02-23",
+   "categories": [
+    "Rallye 2025",
+    "Rallye 7 - 2025",
+    "Restreint"
+   ],
+   "niveaux": [],
+   "cycles": [],
+   "cycle_estime": true,
+   "matieres": [
+    "Français"
+   ],
+   "source": "calcul@TICE",
+   "site": "https://calculatice.ac-lille.fr/",
+   "extrait": "",
+   "id": "52c9c3f9101504ee",
+   "trouve_le": "2026-12-07"
+  },
+  {
+   "titre": "Goldbach",
+   "lien": "https://calculatice.ac-lille.fr/goldbach/",
+   "date": "2025-02-23",
+   "categories": [
+    "Rallye 2025",
+    "Rallye 6 - 2025",
+    "Restreint"
+   ],
+   "niveaux": [],
+   "cycles": [],
+   "cycle_estime": true,
+   "matieres": [
+    "Français"
+   ],
+   "source": "calcul@TICE",
+   "site": "https://calculatice.ac-lille.fr/",
+   "extrait": "",
+   "id": "4e10b506a28c0e49",
+   "trouve_le": "2026-12-07"
+  },
+  {
    "titre": "Apprentissage d'un chant",
    "lien": "https://www.edumoov.com/documents_sequences/view/420017",
    "date": "2025-02-22",
@@ -25099,6 +25833,240 @@
    "trouve_le": "2026-11-30"
   },
   {
+   "titre": "La sirène",
+   "lien": "https://calculatice.ac-lille.fr/la-sirene/",
+   "date": "2025-02-20",
+   "categories": [
+    "Rallye 2025",
+    "Rallye 5 - 2025",
+    "Restreint"
+   ],
+   "niveaux": [],
+   "cycles": [],
+   "cycle_estime": true,
+   "matieres": [
+    "Français"
+   ],
+   "source": "calcul@TICE",
+   "site": "https://calculatice.ac-lille.fr/",
+   "extrait": "",
+   "id": "3cab02653cdd9d85",
+   "trouve_le": "2026-12-07"
+  },
+  {
+   "titre": "Les nombres rectangles",
+   "lien": "https://calculatice.ac-lille.fr/les-nombres-rectangles/",
+   "date": "2025-02-20",
+   "categories": [
+    "Rallye 2025",
+    "Rallye 5 - 2025",
+    "Restreint"
+   ],
+   "niveaux": [],
+   "cycles": [],
+   "cycle_estime": true,
+   "matieres": [
+    "Français",
+    "Mathématiques"
+   ],
+   "source": "calcul@TICE",
+   "site": "https://calculatice.ac-lille.fr/",
+   "extrait": "",
+   "id": "3eda19d0e7fccfb9",
+   "trouve_le": "2026-12-07"
+  },
+  {
+   "titre": "La mare au chat",
+   "lien": "https://calculatice.ac-lille.fr/la-mare-au-chat/",
+   "date": "2025-02-20",
+   "categories": [
+    "Rallye 2025",
+    "Rallye 5 - 2025",
+    "Restreint"
+   ],
+   "niveaux": [],
+   "cycles": [],
+   "cycle_estime": true,
+   "matieres": [
+    "Français"
+   ],
+   "source": "calcul@TICE",
+   "site": "https://calculatice.ac-lille.fr/",
+   "extrait": "",
+   "id": "2b07e6647521ee7e",
+   "trouve_le": "2026-12-07"
+  },
+  {
+   "titre": "Algo Fantôme",
+   "lien": "https://calculatice.ac-lille.fr/algo-fantome/",
+   "date": "2025-02-20",
+   "categories": [
+    "Rallye 2025",
+    "Rallye 5 - 2025",
+    "Restreint"
+   ],
+   "niveaux": [],
+   "cycles": [],
+   "cycle_estime": true,
+   "matieres": [
+    "Français"
+   ],
+   "source": "calcul@TICE",
+   "site": "https://calculatice.ac-lille.fr/",
+   "extrait": "",
+   "id": "ed0047e502ff2c82",
+   "trouve_le": "2026-12-07"
+  },
+  {
+   "titre": "La calculatrice cassée",
+   "lien": "https://calculatice.ac-lille.fr/la-calculatrice-cassee-2/",
+   "date": "2025-02-20",
+   "categories": [
+    "Rallye 2025",
+    "Rallye 5 - 2025",
+    "Restreint"
+   ],
+   "niveaux": [],
+   "cycles": [],
+   "cycle_estime": true,
+   "matieres": [
+    "Français",
+    "Mathématiques"
+   ],
+   "source": "calcul@TICE",
+   "site": "https://calculatice.ac-lille.fr/",
+   "extrait": "",
+   "id": "3144d19360d2045c",
+   "trouve_le": "2026-12-07"
+  },
+  {
+   "titre": "Mosaïque",
+   "lien": "https://calculatice.ac-lille.fr/mosaique-2/",
+   "date": "2025-02-20",
+   "categories": [
+    "Rallye 2025",
+    "Rallye 5 - 2025",
+    "Restreint"
+   ],
+   "niveaux": [],
+   "cycles": [],
+   "cycle_estime": true,
+   "matieres": [
+    "Français"
+   ],
+   "source": "calcul@TICE",
+   "site": "https://calculatice.ac-lille.fr/",
+   "extrait": "",
+   "id": "78c2456dd10c165b",
+   "trouve_le": "2026-12-07"
+  },
+  {
+   "titre": "Le livreur de pâtisseries",
+   "lien": "https://calculatice.ac-lille.fr/le-livreur-de-patisseries-2/",
+   "date": "2025-02-20",
+   "categories": [
+    "Rallye 2025",
+    "Rallye 5 - 2025",
+    "Restreint"
+   ],
+   "niveaux": [],
+   "cycles": [],
+   "cycle_estime": true,
+   "matieres": [
+    "Français"
+   ],
+   "source": "calcul@TICE",
+   "site": "https://calculatice.ac-lille.fr/",
+   "extrait": "",
+   "id": "20d2408994ac36ea",
+   "trouve_le": "2026-12-07"
+  },
+  {
+   "titre": "La calculatrice cassée",
+   "lien": "https://calculatice.ac-lille.fr/la-calculatrice-cassee/",
+   "date": "2025-02-20",
+   "categories": [
+    "Rallye 2025",
+    "Rallye 8 - 2025",
+    "Restreint"
+   ],
+   "niveaux": [],
+   "cycles": [],
+   "cycle_estime": true,
+   "matieres": [
+    "Français",
+    "Mathématiques"
+   ],
+   "source": "calcul@TICE",
+   "site": "https://calculatice.ac-lille.fr/",
+   "extrait": "",
+   "id": "6ab08b2600f5738d",
+   "trouve_le": "2026-12-07"
+  },
+  {
+   "titre": "Mosaïque",
+   "lien": "https://calculatice.ac-lille.fr/mosaique/",
+   "date": "2025-02-20",
+   "categories": [
+    "Rallye 2025",
+    "Rallye 8 - 2025",
+    "Restreint"
+   ],
+   "niveaux": [],
+   "cycles": [],
+   "cycle_estime": true,
+   "matieres": [
+    "Français"
+   ],
+   "source": "calcul@TICE",
+   "site": "https://calculatice.ac-lille.fr/",
+   "extrait": "",
+   "id": "4c5b6a56651114e1",
+   "trouve_le": "2026-12-07"
+  },
+  {
+   "titre": "Le livreur de pâtisseries",
+   "lien": "https://calculatice.ac-lille.fr/le-livreur-de-patisseries/",
+   "date": "2025-02-20",
+   "categories": [
+    "Rallye 2025",
+    "Rallye 8 - 2025",
+    "Restreint"
+   ],
+   "niveaux": [],
+   "cycles": [],
+   "cycle_estime": true,
+   "matieres": [
+    "Français"
+   ],
+   "source": "calcul@TICE",
+   "site": "https://calculatice.ac-lille.fr/",
+   "extrait": "",
+   "id": "b9af6aa8ac98ce73",
+   "trouve_le": "2026-12-07"
+  },
+  {
+   "titre": "La pelouse et la piscine",
+   "lien": "https://calculatice.ac-lille.fr/la-pelouse-et-la-piscine/",
+   "date": "2025-02-20",
+   "categories": [
+    "Rallye 2025",
+    "Rallye 8 - 2025",
+    "Restreint"
+   ],
+   "niveaux": [],
+   "cycles": [],
+   "cycle_estime": true,
+   "matieres": [
+    "Français"
+   ],
+   "source": "calcul@TICE",
+   "site": "https://calculatice.ac-lille.fr/",
+   "extrait": "",
+   "id": "221725af10c79363",
+   "trouve_le": "2026-12-07"
+  },
+  {
    "titre": "Les ponts (graphisme)",
    "lien": "https://www.edumoov.com/documents_sequences/view/453417",
    "date": "2025-02-20",
@@ -25121,6 +26089,26 @@
    "extrait": "Séquence de 5 séances partagée par A. ETNA.",
    "id": "a58b31c7ac059149",
    "trouve_le": "2026-11-30"
+  },
+  {
+   "titre": "Algo Lapin",
+   "lien": "https://calculatice.ac-lille.fr/algo-lapin/",
+   "date": "2025-02-18",
+   "categories": [
+    "Rallye 3 - 2025",
+    "Restreint"
+   ],
+   "niveaux": [],
+   "cycles": [],
+   "cycle_estime": true,
+   "matieres": [
+    "Français"
+   ],
+   "source": "calcul@TICE",
+   "site": "https://calculatice.ac-lille.fr/",
+   "extrait": "",
+   "id": "ec51ec8ff1399b72",
+   "trouve_le": "2026-12-07"
   },
   {
    "titre": "Autour des masques",
@@ -25504,6 +26492,510 @@
    "trouve_le": "2026-11-30"
   },
   {
+   "titre": "Orbitron",
+   "lien": "https://calculatice.ac-lille.fr/orbitron-8/",
+   "date": "2025-02-10",
+   "categories": [
+    "Rallye 1 - 2025",
+    "Rallye 2025",
+    "Restreint"
+   ],
+   "niveaux": [],
+   "cycles": [],
+   "cycle_estime": true,
+   "matieres": [
+    "Français"
+   ],
+   "source": "calcul@TICE",
+   "site": "https://calculatice.ac-lille.fr/",
+   "extrait": "",
+   "id": "84eb44b5f897dca4",
+   "trouve_le": "2026-12-07"
+  },
+  {
+   "titre": "Orbitron",
+   "lien": "https://calculatice.ac-lille.fr/orbitron-7/",
+   "date": "2025-02-10",
+   "categories": [
+    "Rallye 2 - 2025",
+    "Rallye 2025",
+    "Restreint"
+   ],
+   "niveaux": [],
+   "cycles": [],
+   "cycle_estime": true,
+   "matieres": [
+    "Français"
+   ],
+   "source": "calcul@TICE",
+   "site": "https://calculatice.ac-lille.fr/",
+   "extrait": "",
+   "id": "518891204e5790d5",
+   "trouve_le": "2026-12-07"
+  },
+  {
+   "titre": "Orbitron",
+   "lien": "https://calculatice.ac-lille.fr/orbitron-6/",
+   "date": "2025-02-10",
+   "categories": [
+    "Rallye 2025",
+    "Rallye 3 - 2025",
+    "Restreint"
+   ],
+   "niveaux": [],
+   "cycles": [],
+   "cycle_estime": true,
+   "matieres": [
+    "Français"
+   ],
+   "source": "calcul@TICE",
+   "site": "https://calculatice.ac-lille.fr/",
+   "extrait": "",
+   "id": "2a9402fef818b826",
+   "trouve_le": "2026-12-07"
+  },
+  {
+   "titre": "Coffre-fort",
+   "lien": "https://calculatice.ac-lille.fr/coffre-fort-4/",
+   "date": "2025-02-10",
+   "categories": [
+    "Rallye 2025",
+    "Rallye 3 - 2025",
+    "Restreint"
+   ],
+   "niveaux": [],
+   "cycles": [],
+   "cycle_estime": true,
+   "matieres": [
+    "Français"
+   ],
+   "source": "calcul@TICE",
+   "site": "https://calculatice.ac-lille.fr/",
+   "extrait": "",
+   "id": "bf12116ebc5cc9c5",
+   "trouve_le": "2026-12-07"
+  },
+  {
+   "titre": "Speed Car",
+   "lien": "https://calculatice.ac-lille.fr/speed-car-5/",
+   "date": "2025-02-10",
+   "categories": [
+    "Rallye 2025",
+    "Rallye 4 - 2025",
+    "Restreint"
+   ],
+   "niveaux": [],
+   "cycles": [],
+   "cycle_estime": true,
+   "matieres": [
+    "Français"
+   ],
+   "source": "calcul@TICE",
+   "site": "https://calculatice.ac-lille.fr/",
+   "extrait": "",
+   "id": "aadd859855640e3d",
+   "trouve_le": "2026-12-07"
+  },
+  {
+   "titre": "Orbitron",
+   "lien": "https://calculatice.ac-lille.fr/orbitron-5/",
+   "date": "2025-02-10",
+   "categories": [
+    "Rallye 2025",
+    "Rallye 4 - 2025",
+    "Restreint"
+   ],
+   "niveaux": [],
+   "cycles": [],
+   "cycle_estime": true,
+   "matieres": [
+    "Français"
+   ],
+   "source": "calcul@TICE",
+   "site": "https://calculatice.ac-lille.fr/",
+   "extrait": "",
+   "id": "ab201f945ce814a5",
+   "trouve_le": "2026-12-07"
+  },
+  {
+   "titre": "Coffre-fort",
+   "lien": "https://calculatice.ac-lille.fr/coffre-fort-3/",
+   "date": "2025-02-10",
+   "categories": [
+    "Rallye 2025",
+    "Rallye 4 - 2025",
+    "Restreint"
+   ],
+   "niveaux": [],
+   "cycles": [],
+   "cycle_estime": true,
+   "matieres": [
+    "Français"
+   ],
+   "source": "calcul@TICE",
+   "site": "https://calculatice.ac-lille.fr/",
+   "extrait": "",
+   "id": "2094ead7f285fa52",
+   "trouve_le": "2026-12-07"
+  },
+  {
+   "titre": "Speed Car",
+   "lien": "https://calculatice.ac-lille.fr/speed-car-4/",
+   "date": "2025-02-10",
+   "categories": [
+    "Rallye 2025",
+    "Rallye 5 - 2025",
+    "Restreint"
+   ],
+   "niveaux": [],
+   "cycles": [],
+   "cycle_estime": true,
+   "matieres": [
+    "Français"
+   ],
+   "source": "calcul@TICE",
+   "site": "https://calculatice.ac-lille.fr/",
+   "extrait": "",
+   "id": "db4cf0c131741e15",
+   "trouve_le": "2026-12-07"
+  },
+  {
+   "titre": "Orbitron",
+   "lien": "https://calculatice.ac-lille.fr/orbitron-4/",
+   "date": "2025-02-10",
+   "categories": [
+    "Rallye 2025",
+    "Rallye 5 - 2025",
+    "Restreint"
+   ],
+   "niveaux": [],
+   "cycles": [],
+   "cycle_estime": true,
+   "matieres": [
+    "Français"
+   ],
+   "source": "calcul@TICE",
+   "site": "https://calculatice.ac-lille.fr/",
+   "extrait": "",
+   "id": "af4f16a848414d32",
+   "trouve_le": "2026-12-07"
+  },
+  {
+   "titre": "Coffre-fort",
+   "lien": "https://calculatice.ac-lille.fr/coffre-fort-2/",
+   "date": "2025-02-10",
+   "categories": [
+    "Rallye 2025",
+    "Rallye 5 - 2025",
+    "Restreint"
+   ],
+   "niveaux": [],
+   "cycles": [],
+   "cycle_estime": true,
+   "matieres": [
+    "Français"
+   ],
+   "source": "calcul@TICE",
+   "site": "https://calculatice.ac-lille.fr/",
+   "extrait": "",
+   "id": "e630aba2b5f3055b",
+   "trouve_le": "2026-12-07"
+  },
+  {
+   "titre": "Speed Car",
+   "lien": "https://calculatice.ac-lille.fr/speed-car-3/",
+   "date": "2025-02-10",
+   "categories": [
+    "Rallye 2025",
+    "Rallye 6 - 2025",
+    "Restreint"
+   ],
+   "niveaux": [],
+   "cycles": [],
+   "cycle_estime": true,
+   "matieres": [
+    "Français"
+   ],
+   "source": "calcul@TICE",
+   "site": "https://calculatice.ac-lille.fr/",
+   "extrait": "",
+   "id": "3f2e7d130a6574fc",
+   "trouve_le": "2026-12-07"
+  },
+  {
+   "titre": "Orbitron",
+   "lien": "https://calculatice.ac-lille.fr/orbitron-3/",
+   "date": "2025-02-10",
+   "categories": [
+    "Rallye 2025",
+    "Rallye 6 - 2025",
+    "Restreint"
+   ],
+   "niveaux": [],
+   "cycles": [],
+   "cycle_estime": true,
+   "matieres": [
+    "Français"
+   ],
+   "source": "calcul@TICE",
+   "site": "https://calculatice.ac-lille.fr/",
+   "extrait": "",
+   "id": "7502800d35a1ea59",
+   "trouve_le": "2026-12-07"
+  },
+  {
+   "titre": "Hélicoptère des relatifs",
+   "lien": "https://calculatice.ac-lille.fr/helicoptere-des-relatifs-3/",
+   "date": "2025-02-10",
+   "categories": [
+    "Rallye 2025",
+    "Rallye 6 - 2025",
+    "Restreint"
+   ],
+   "niveaux": [],
+   "cycles": [],
+   "cycle_estime": true,
+   "matieres": [
+    "Français"
+   ],
+   "source": "calcul@TICE",
+   "site": "https://calculatice.ac-lille.fr/",
+   "extrait": "",
+   "id": "6a45840c6fd1d801",
+   "trouve_le": "2026-12-07"
+  },
+  {
+   "titre": "Coffre-fort",
+   "lien": "https://calculatice.ac-lille.fr/coffre-fort/",
+   "date": "2025-02-10",
+   "categories": [
+    "Rallye 2025",
+    "Rallye 6 - 2025",
+    "Restreint"
+   ],
+   "niveaux": [],
+   "cycles": [],
+   "cycle_estime": true,
+   "matieres": [
+    "Français"
+   ],
+   "source": "calcul@TICE",
+   "site": "https://calculatice.ac-lille.fr/",
+   "extrait": "",
+   "id": "8ae799ffc6e97d3d",
+   "trouve_le": "2026-12-07"
+  },
+  {
+   "titre": "Speed Car",
+   "lien": "https://calculatice.ac-lille.fr/speed-car-2/",
+   "date": "2025-02-10",
+   "categories": [
+    "Rallye 2025",
+    "Rallye 7 - 2025",
+    "Restreint"
+   ],
+   "niveaux": [],
+   "cycles": [],
+   "cycle_estime": true,
+   "matieres": [
+    "Français"
+   ],
+   "source": "calcul@TICE",
+   "site": "https://calculatice.ac-lille.fr/",
+   "extrait": "",
+   "id": "2867916ce0792423",
+   "trouve_le": "2026-12-07"
+  },
+  {
+   "titre": "Orbitron",
+   "lien": "https://calculatice.ac-lille.fr/orbitron-2/",
+   "date": "2025-02-10",
+   "categories": [
+    "Rallye 2025",
+    "Rallye 7 - 2025",
+    "Restreint"
+   ],
+   "niveaux": [],
+   "cycles": [],
+   "cycle_estime": true,
+   "matieres": [
+    "Français"
+   ],
+   "source": "calcul@TICE",
+   "site": "https://calculatice.ac-lille.fr/",
+   "extrait": "",
+   "id": "057a013c425f74d7",
+   "trouve_le": "2026-12-07"
+  },
+  {
+   "titre": "Hélicoptère des relatifs",
+   "lien": "https://calculatice.ac-lille.fr/helicoptere-des-relatifs-2/",
+   "date": "2025-02-10",
+   "categories": [
+    "Rallye 2025",
+    "Rallye 7 - 2025",
+    "Restreint"
+   ],
+   "niveaux": [],
+   "cycles": [],
+   "cycle_estime": true,
+   "matieres": [
+    "Français"
+   ],
+   "source": "calcul@TICE",
+   "site": "https://calculatice.ac-lille.fr/",
+   "extrait": "",
+   "id": "fb7bf5305536061c",
+   "trouve_le": "2026-12-07"
+  },
+  {
+   "titre": "Gardien",
+   "lien": "https://calculatice.ac-lille.fr/gardien-2/",
+   "date": "2025-02-10",
+   "categories": [
+    "Rallye 2025",
+    "Rallye 7 - 2025",
+    "Restreint"
+   ],
+   "niveaux": [],
+   "cycles": [],
+   "cycle_estime": true,
+   "matieres": [
+    "Français"
+   ],
+   "source": "calcul@TICE",
+   "site": "https://calculatice.ac-lille.fr/",
+   "extrait": "",
+   "id": "73e38c6b91f40a9e",
+   "trouve_le": "2026-12-07"
+  },
+  {
+   "titre": "Equa Clés",
+   "lien": "https://calculatice.ac-lille.fr/equa-cles-2/",
+   "date": "2025-02-10",
+   "categories": [
+    "Rallye 2025",
+    "Rallye 7 - 2025",
+    "Restreint"
+   ],
+   "niveaux": [],
+   "cycles": [],
+   "cycle_estime": true,
+   "matieres": [
+    "Français"
+   ],
+   "source": "calcul@TICE",
+   "site": "https://calculatice.ac-lille.fr/",
+   "extrait": "exercice chemin=/2025/7/ exo=equakey]",
+   "id": "1962410f7a2a63c1",
+   "trouve_le": "2026-12-07"
+  },
+  {
+   "titre": "Speed Car",
+   "lien": "https://calculatice.ac-lille.fr/speed-car/",
+   "date": "2025-02-10",
+   "categories": [
+    "Rallye 2025",
+    "Rallye 8 - 2025",
+    "Restreint"
+   ],
+   "niveaux": [],
+   "cycles": [],
+   "cycle_estime": true,
+   "matieres": [
+    "Français"
+   ],
+   "source": "calcul@TICE",
+   "site": "https://calculatice.ac-lille.fr/",
+   "extrait": "",
+   "id": "c2eade3fb323e0bc",
+   "trouve_le": "2026-12-07"
+  },
+  {
+   "titre": "Orbitron",
+   "lien": "https://calculatice.ac-lille.fr/orbitron/",
+   "date": "2025-02-10",
+   "categories": [
+    "Rallye 2025",
+    "Rallye 8 - 2025",
+    "Restreint"
+   ],
+   "niveaux": [],
+   "cycles": [],
+   "cycle_estime": true,
+   "matieres": [
+    "Français"
+   ],
+   "source": "calcul@TICE",
+   "site": "https://calculatice.ac-lille.fr/",
+   "extrait": "",
+   "id": "3e74eb015a136ee3",
+   "trouve_le": "2026-12-07"
+  },
+  {
+   "titre": "Hélicoptère des relatifs",
+   "lien": "https://calculatice.ac-lille.fr/helicoptere-des-relatifs/",
+   "date": "2025-02-10",
+   "categories": [
+    "Rallye 2025",
+    "Rallye 8 - 2025",
+    "Restreint"
+   ],
+   "niveaux": [],
+   "cycles": [],
+   "cycle_estime": true,
+   "matieres": [
+    "Français"
+   ],
+   "source": "calcul@TICE",
+   "site": "https://calculatice.ac-lille.fr/",
+   "extrait": "",
+   "id": "b3963c6550d43c5e",
+   "trouve_le": "2026-12-07"
+  },
+  {
+   "titre": "Gardien",
+   "lien": "https://calculatice.ac-lille.fr/gardien/",
+   "date": "2025-02-10",
+   "categories": [
+    "Rallye 2025",
+    "Rallye 8 - 2025",
+    "Restreint"
+   ],
+   "niveaux": [],
+   "cycles": [],
+   "cycle_estime": true,
+   "matieres": [
+    "Français"
+   ],
+   "source": "calcul@TICE",
+   "site": "https://calculatice.ac-lille.fr/",
+   "extrait": "",
+   "id": "501dfc30f1cdcc29",
+   "trouve_le": "2026-12-07"
+  },
+  {
+   "titre": "Equa-Clés",
+   "lien": "https://calculatice.ac-lille.fr/equa-cles/",
+   "date": "2025-02-10",
+   "categories": [
+    "Rallye 2025",
+    "Rallye 8 - 2025",
+    "Restreint"
+   ],
+   "niveaux": [],
+   "cycles": [],
+   "cycle_estime": true,
+   "matieres": [
+    "Français"
+   ],
+   "source": "calcul@TICE",
+   "site": "https://calculatice.ac-lille.fr/",
+   "extrait": "",
+   "id": "5f1e68cc62516852",
+   "trouve_le": "2026-12-07"
+  },
+  {
    "titre": "Créer à la façon de Mondrian",
    "lien": "https://www.edumoov.com/documents_sequences/view/452386",
    "date": "2025-02-10",
@@ -25564,6 +27056,258 @@
    "extrait": "Voici une sélection de mes poèmes préférés pour le printemps, la fête des mères et l’été. Dans ce recueil, vous trouverez, pour chaque texte, un lien vers son enregistrement audio (QR code et URL). L’écoute …",
    "id": "ce64e03741080ffd",
    "trouve_le": "2026-11-29"
+  },
+  {
+   "titre": "Le corbeau et le renard",
+   "lien": "https://calculatice.ac-lille.fr/le-corbeau-et-le-renard-4/",
+   "date": "2025-02-08",
+   "categories": [
+    "Rallye 2025",
+    "Rallye 6 - 2025",
+    "Restreint"
+   ],
+   "niveaux": [],
+   "cycles": [],
+   "cycle_estime": true,
+   "matieres": [
+    "Français"
+   ],
+   "source": "calcul@TICE",
+   "site": "https://calculatice.ac-lille.fr/",
+   "extrait": "",
+   "id": "48c8d3047149ea50",
+   "trouve_le": "2026-12-07"
+  },
+  {
+   "titre": "Le corbeau et le renard",
+   "lien": "https://calculatice.ac-lille.fr/le-corbeau-et-le-renard-3/",
+   "date": "2025-02-08",
+   "categories": [
+    "Rallye 2025",
+    "Rallye 5 - 2025",
+    "Restreint"
+   ],
+   "niveaux": [],
+   "cycles": [],
+   "cycle_estime": true,
+   "matieres": [
+    "Français"
+   ],
+   "source": "calcul@TICE",
+   "site": "https://calculatice.ac-lille.fr/",
+   "extrait": "",
+   "id": "02de1d518595c259",
+   "trouve_le": "2026-12-07"
+  },
+  {
+   "titre": "Algorimath",
+   "lien": "https://calculatice.ac-lille.fr/algorimath-4/",
+   "date": "2025-02-06",
+   "categories": [
+    "Rallye 2025",
+    "Rallye 8 - 2025",
+    "Restreint"
+   ],
+   "niveaux": [],
+   "cycles": [],
+   "cycle_estime": true,
+   "matieres": [
+    "Français"
+   ],
+   "source": "calcul@TICE",
+   "site": "https://calculatice.ac-lille.fr/",
+   "extrait": "",
+   "id": "993b5dff45525d97",
+   "trouve_le": "2026-12-07"
+  },
+  {
+   "titre": "Algorimath",
+   "lien": "https://calculatice.ac-lille.fr/algorimath-3/",
+   "date": "2025-02-06",
+   "categories": [
+    "Rallye 2025",
+    "Rallye 7 - 2025",
+    "Restreint"
+   ],
+   "niveaux": [],
+   "cycles": [],
+   "cycle_estime": true,
+   "matieres": [
+    "Français"
+   ],
+   "source": "calcul@TICE",
+   "site": "https://calculatice.ac-lille.fr/",
+   "extrait": "",
+   "id": "529a1119a8751d46",
+   "trouve_le": "2026-12-07"
+  },
+  {
+   "titre": "Algorimath",
+   "lien": "https://calculatice.ac-lille.fr/algorimath-2/",
+   "date": "2025-02-06",
+   "categories": [
+    "Rallye 2025",
+    "Rallye 6 - 2025",
+    "Restreint"
+   ],
+   "niveaux": [],
+   "cycles": [],
+   "cycle_estime": true,
+   "matieres": [
+    "Français"
+   ],
+   "source": "calcul@TICE",
+   "site": "https://calculatice.ac-lille.fr/",
+   "extrait": "",
+   "id": "20f837b9da3a20db",
+   "trouve_le": "2026-12-07"
+  },
+  {
+   "titre": "Algorimath",
+   "lien": "https://calculatice.ac-lille.fr/algorimath/",
+   "date": "2025-02-06",
+   "categories": [
+    "Rallye 2025",
+    "Rallye 5 - 2025",
+    "Restreint"
+   ],
+   "niveaux": [],
+   "cycles": [],
+   "cycle_estime": true,
+   "matieres": [
+    "Français"
+   ],
+   "source": "calcul@TICE",
+   "site": "https://calculatice.ac-lille.fr/",
+   "extrait": "",
+   "id": "bc761e578a798e29",
+   "trouve_le": "2026-12-07"
+  },
+  {
+   "titre": "Mulchapo",
+   "lien": "https://calculatice.ac-lille.fr/mulchapo-2/",
+   "date": "2025-02-06",
+   "categories": [
+    "Rallye 2025",
+    "Rallye 5 - 2025",
+    "Restreint"
+   ],
+   "niveaux": [],
+   "cycles": [],
+   "cycle_estime": true,
+   "matieres": [
+    "Français"
+   ],
+   "source": "calcul@TICE",
+   "site": "https://calculatice.ac-lille.fr/",
+   "extrait": "",
+   "id": "d06d0b3426a26802",
+   "trouve_le": "2026-12-07"
+  },
+  {
+   "titre": "Chemins",
+   "lien": "https://calculatice.ac-lille.fr/chemins-2/",
+   "date": "2025-02-06",
+   "categories": [
+    "Rallye 2025",
+    "Rallye 5 - 2025",
+    "Restreint"
+   ],
+   "niveaux": [],
+   "cycles": [],
+   "cycle_estime": true,
+   "matieres": [
+    "Français"
+   ],
+   "source": "calcul@TICE",
+   "site": "https://calculatice.ac-lille.fr/",
+   "extrait": "",
+   "id": "1a31886a66e5b9e3",
+   "trouve_le": "2026-12-07"
+  },
+  {
+   "titre": "Mulchapo",
+   "lien": "https://calculatice.ac-lille.fr/mulchapo/",
+   "date": "2025-02-06",
+   "categories": [
+    "Rallye 2025",
+    "Rallye 4 - 2025",
+    "Restreint"
+   ],
+   "niveaux": [],
+   "cycles": [],
+   "cycle_estime": true,
+   "matieres": [
+    "Français"
+   ],
+   "source": "calcul@TICE",
+   "site": "https://calculatice.ac-lille.fr/",
+   "extrait": "",
+   "id": "7f699212d15570d7",
+   "trouve_le": "2026-12-07"
+  },
+  {
+   "titre": "Chemins",
+   "lien": "https://calculatice.ac-lille.fr/chemins/",
+   "date": "2025-02-06",
+   "categories": [
+    "Rallye 2025",
+    "Rallye 4 - 2025",
+    "Restreint"
+   ],
+   "niveaux": [],
+   "cycles": [],
+   "cycle_estime": true,
+   "matieres": [
+    "Français"
+   ],
+   "source": "calcul@TICE",
+   "site": "https://calculatice.ac-lille.fr/",
+   "extrait": "",
+   "id": "3026c0dfd71b897d",
+   "trouve_le": "2026-12-07"
+  },
+  {
+   "titre": "Le corbeau et le renard",
+   "lien": "https://calculatice.ac-lille.fr/le-corbeau-et-le-renard-2/",
+   "date": "2025-02-06",
+   "categories": [
+    "Rallye 2 - 2025",
+    "Rallye 2025",
+    "Restreint"
+   ],
+   "niveaux": [],
+   "cycles": [],
+   "cycle_estime": true,
+   "matieres": [
+    "Français"
+   ],
+   "source": "calcul@TICE",
+   "site": "https://calculatice.ac-lille.fr/",
+   "extrait": "",
+   "id": "96b525a82528f5a6",
+   "trouve_le": "2026-12-07"
+  },
+  {
+   "titre": "Le corbeau et le renard",
+   "lien": "https://calculatice.ac-lille.fr/le-corbeau-et-le-renard/",
+   "date": "2025-02-06",
+   "categories": [
+    "Rallye 1 - 2025",
+    "Rallye 2025",
+    "Restreint"
+   ],
+   "niveaux": [],
+   "cycles": [],
+   "cycle_estime": true,
+   "matieres": [
+    "Français"
+   ],
+   "source": "calcul@TICE",
+   "site": "https://calculatice.ac-lille.fr/",
+   "extrait": "",
+   "id": "7bed14567ee7c3bc",
+   "trouve_le": "2026-12-07"
   },
   {
    "titre": "Le tangram",
@@ -25664,6 +27408,48 @@
    "id": "497d26e750e96ef2",
    "trouve_le": "2026-11-29",
    "courte": true
+  },
+  {
+   "titre": "Fleur",
+   "lien": "https://calculatice.ac-lille.fr/fleur/",
+   "date": "2025-01-31",
+   "categories": [
+    "Rallye 2025",
+    "Rallye 5 - 2025",
+    "Restreint"
+   ],
+   "niveaux": [],
+   "cycles": [],
+   "cycle_estime": true,
+   "matieres": [
+    "Français"
+   ],
+   "source": "calcul@TICE",
+   "site": "https://calculatice.ac-lille.fr/",
+   "extrait": "",
+   "id": "5595eaa01106b806",
+   "trouve_le": "2026-12-07"
+  },
+  {
+   "titre": "Godzdiv",
+   "lien": "https://calculatice.ac-lille.fr/godzdiv/",
+   "date": "2025-01-31",
+   "categories": [
+    "Rallye 2025",
+    "Rallye 5 - 2025",
+    "Restreint"
+   ],
+   "niveaux": [],
+   "cycles": [],
+   "cycle_estime": true,
+   "matieres": [
+    "Français"
+   ],
+   "source": "calcul@TICE",
+   "site": "https://calculatice.ac-lille.fr/",
+   "extrait": "",
+   "id": "7cdefb0f49f1c6da",
+   "trouve_le": "2026-12-07"
   },
   {
    "titre": "Résoudre un problème à plusieurs étapes",
@@ -26062,25 +27848,6 @@
    "extrait": "Séquence qui permettra aux élèves de découvrir les percussions corporelles, de mémoriser, créer et se coordonner sur des phrases rythmiques avec et sans support musical et chant. Séquence de 8 séances partagée par E. Aurélie.",
    "id": "f9d72f7f86e46545",
    "trouve_le": "2026-11-30"
-  },
-  {
-   "titre": "La vie au Moyen-Âge",
-   "lien": "https://laclassedesophie.fr/la-vie-au-moyen-age/",
-   "date": "2025-01-13",
-   "categories": [
-    "Non classé"
-   ],
-   "niveaux": [],
-   "cycles": [],
-   "cycle_estime": true,
-   "matieres": [
-    "Histoire-géographie"
-   ],
-   "source": "La classe de Sophie",
-   "site": "https://www.laclassedesophie.fr/",
-   "extrait": "Comment vivait-on au Moyen-Âge ? C’est la question à laquelle nous allons tenter de répondre dans ce chapitre. Le château fort Regarde ce diaporama et tente d’identifier les différents éléments du château fort. Clique sur les différentes parties pour vérifier tes réponses au fur…",
-   "id": "9a7f6490418daf27",
-   "trouve_le": "2026-11-29"
   },
   {
    "titre": "Fête de l'hiver et danse islandaise",
@@ -28095,6 +29862,29 @@
    "extrait": "Bonjour à tous, Hier en enseignement civique et moral nous avons parlé hier du 11 novembre mais peut-être le ferait vous demain dans votre classe? (en lien aussi avec le domaine du temps/ Questionner le…",
    "id": "f70c74d4db37de6d",
    "trouve_le": "2026-11-29"
+  },
+  {
+   "titre": "Présentation des rallyes 2025",
+   "lien": "https://calculatice.ac-lille.fr/presentation-des-rallyes-2025/",
+   "date": "2024-11-07",
+   "categories": [
+    "Actualités"
+   ],
+   "niveaux": [
+    "CP"
+   ],
+   "cycles": [
+    2
+   ],
+   "cycle_estime": false,
+   "matieres": [
+    "Français"
+   ],
+   "source": "calcul@TICE",
+   "site": "https://calculatice.ac-lille.fr/",
+   "extrait": "C’est avec un grand plaisir que nous vous annonçons une grande nouveauté : nos rallyes couvrent maintenant l’ensemble des niveaux scolaires du CP à la 3ème. En effet, nous sommes ravis de vous annoncer la création des deux rallyes qui manquaient, jusqu’à présent : ceux dédiés…",
+   "id": "35da46b4c9094bbe",
+   "trouve_le": "2026-12-07"
   },
   {
    "titre": "Reconnaître des figures dans un assemblage complexe.",
@@ -32113,6 +33903,25 @@
    "trouve_le": "2026-11-29"
   },
   {
+   "titre": "Classes méritantes 2024",
+   "lien": "https://calculatice.ac-lille.fr/classes-meritantes-2024/",
+   "date": "2024-06-28",
+   "categories": [
+    "Actualités"
+   ],
+   "niveaux": [],
+   "cycles": [],
+   "cycle_estime": true,
+   "matieres": [
+    "Français"
+   ],
+   "source": "calcul@TICE",
+   "site": "https://calculatice.ac-lille.fr/",
+   "extrait": "Pour cette édition 2024, la première cérémonie des classes méritantes a eu lieu ce lundi 24 juin matin, à la salle André Kerkhove de Leers. Pour leurs excellents résultats obtenus au rallye 5, deux établissements de la commune de Leers ont été mis à l’honneur. Il s’agit de…",
+   "id": "8569e6b688e12b9a",
+   "trouve_le": "2026-12-07"
+  },
+  {
    "titre": "Albums et documentaires sur le thème de l’espace, de la lune, des étoiles et de la conquête spatiale",
    "lien": "https://dessinemoiunehistoire.net/albums-livres-enfant-espace-lune-etoile/",
    "date": "2024-06-27",
@@ -32584,6 +34393,31 @@
    "extrait": "Bonjour tout le monde ! Aujourd’hui, je vous propose de découvrir plus en détail mon nouveau Planner-Journal de Prof d’école 2024-2025 paru aux Éditions Hachette le 2 mai dernier ! Cette année, nous avons décidé de ne vous proposer qu’un seul outil contrairement aux autres…",
    "id": "0dfcb36550fe16aa",
    "trouve_le": "2026-11-29"
+  },
+  {
+   "titre": "Présentation des rallyes calcul@TICE de l’année 2024 – Rallyes 1 et 2",
+   "lien": "https://calculatice.ac-lille.fr/presentation-des-rallyes-calcultice-de-lannee-2024-rallyes-1-et-2/",
+   "date": "2024-05-20",
+   "categories": [
+    "Actualités"
+   ],
+   "niveaux": [
+    "CP",
+    "CE1"
+   ],
+   "cycles": [
+    2
+   ],
+   "cycle_estime": false,
+   "matieres": [
+    "Français",
+    "Mathématiques"
+   ],
+   "source": "calcul@TICE",
+   "site": "https://calculatice.ac-lille.fr/",
+   "extrait": "Vous trouverez ci-dessous la présentation des rallyes 1 et 2 des rallyes calcul@TICE 2024, dédiés aux élèves de CP et de CE1. Ces rallyes auront lieu du 21 mai au 08 juin 2024. Les résultats seront accessibles dès le 08 juin dans la rubrique « Mes rallyes » de l’application en…",
+   "id": "8b357da06d9322d6",
+   "trouve_le": "2026-12-07"
   },
   {
    "titre": "Le portrait : fiches de lexique",
@@ -33065,6 +34899,69 @@
    "trouve_le": "2026-11-29"
   },
   {
+   "titre": "Pêche",
+   "lien": "https://calculatice.ac-lille.fr/peche-4/",
+   "date": "2024-04-20",
+   "categories": [
+    "Rallye 1",
+    "Rallye 2024",
+    "Restreint"
+   ],
+   "niveaux": [],
+   "cycles": [],
+   "cycle_estime": true,
+   "matieres": [
+    "Français"
+   ],
+   "source": "calcul@TICE",
+   "site": "https://calculatice.ac-lille.fr/",
+   "extrait": "",
+   "id": "af73b73fb4f14f74",
+   "trouve_le": "2026-12-07"
+  },
+  {
+   "titre": "Quilles",
+   "lien": "https://calculatice.ac-lille.fr/quilles/",
+   "date": "2024-04-20",
+   "categories": [
+    "Rallye 2",
+    "Rallye 2024",
+    "Restreint"
+   ],
+   "niveaux": [],
+   "cycles": [],
+   "cycle_estime": true,
+   "matieres": [
+    "Français"
+   ],
+   "source": "calcul@TICE",
+   "site": "https://calculatice.ac-lille.fr/",
+   "extrait": "",
+   "id": "66e29a5fa89a773f",
+   "trouve_le": "2026-12-07"
+  },
+  {
+   "titre": "Pêche",
+   "lien": "https://calculatice.ac-lille.fr/peche-3/",
+   "date": "2024-04-20",
+   "categories": [
+    "Rallye 2",
+    "Rallye 2024",
+    "Restreint"
+   ],
+   "niveaux": [],
+   "cycles": [],
+   "cycle_estime": true,
+   "matieres": [
+    "Français"
+   ],
+   "source": "calcul@TICE",
+   "site": "https://calculatice.ac-lille.fr/",
+   "extrait": "",
+   "id": "c0cec9321779fba6",
+   "trouve_le": "2026-12-07"
+  },
+  {
    "titre": "Alva et l’éclat des souvenirs",
    "lien": "https://lutinbazar.fr/alva-et-leclat-des-souvenirs/",
    "date": "2024-04-20",
@@ -33098,6 +34995,90 @@
    "extrait": "Alva et l’éclat des souvenirs Un livre écrit par Alexandra Helmig et illustré par Valéria Doca…",
    "id": "2b1c44ad53321d82",
    "trouve_le": "2026-11-29"
+  },
+  {
+   "titre": "Cibles 1",
+   "lien": "https://calculatice.ac-lille.fr/cibles-1/",
+   "date": "2024-04-18",
+   "categories": [
+    "Rallye 1",
+    "Rallye 2024",
+    "Restreint"
+   ],
+   "niveaux": [],
+   "cycles": [],
+   "cycle_estime": true,
+   "matieres": [
+    "Français"
+   ],
+   "source": "calcul@TICE",
+   "site": "https://calculatice.ac-lille.fr/",
+   "extrait": "",
+   "id": "0c5fd28efa279141",
+   "trouve_le": "2026-12-07"
+  },
+  {
+   "titre": "Abordage 1",
+   "lien": "https://calculatice.ac-lille.fr/abordage-1/",
+   "date": "2024-04-18",
+   "categories": [
+    "Rallye 1",
+    "Rallye 2024",
+    "Restreint"
+   ],
+   "niveaux": [],
+   "cycles": [],
+   "cycle_estime": true,
+   "matieres": [
+    "Français"
+   ],
+   "source": "calcul@TICE",
+   "site": "https://calculatice.ac-lille.fr/",
+   "extrait": "",
+   "id": "2188058077abd0b7",
+   "trouve_le": "2026-12-07"
+  },
+  {
+   "titre": "Cibles 2",
+   "lien": "https://calculatice.ac-lille.fr/cibles-2/",
+   "date": "2024-04-18",
+   "categories": [
+    "Rallye 2",
+    "Rallye 2024",
+    "Restreint"
+   ],
+   "niveaux": [],
+   "cycles": [],
+   "cycle_estime": true,
+   "matieres": [
+    "Français"
+   ],
+   "source": "calcul@TICE",
+   "site": "https://calculatice.ac-lille.fr/",
+   "extrait": "",
+   "id": "d4105365c720f244",
+   "trouve_le": "2026-12-07"
+  },
+  {
+   "titre": "Abordages 2",
+   "lien": "https://calculatice.ac-lille.fr/abordages-2/",
+   "date": "2024-04-18",
+   "categories": [
+    "Rallye 2",
+    "Rallye 2024",
+    "Restreint"
+   ],
+   "niveaux": [],
+   "cycles": [],
+   "cycle_estime": true,
+   "matieres": [
+    "Français"
+   ],
+   "source": "calcul@TICE",
+   "site": "https://calculatice.ac-lille.fr/",
+   "extrait": "Avec les tables 2 à 5",
+   "id": "b1b6c4ea7d8dc8aa",
+   "trouve_le": "2026-12-07"
   },
   {
    "titre": "L’atelier marchande bilingue",
@@ -33178,6 +35159,153 @@
    "extrait": "Comme je vous le montrais sur Instagram, nous avons réalisé des décorations pour le marché de printe…",
    "id": "ba2cb144c57e7116",
    "trouve_le": "2026-11-29"
+  },
+  {
+   "titre": "Startmonster",
+   "lien": "https://calculatice.ac-lille.fr/startmonster-2/",
+   "date": "2024-04-15",
+   "categories": [
+    "Rallye 2",
+    "Rallye 2024",
+    "Restreint"
+   ],
+   "niveaux": [],
+   "cycles": [],
+   "cycle_estime": true,
+   "matieres": [
+    "Français"
+   ],
+   "source": "calcul@TICE",
+   "site": "https://calculatice.ac-lille.fr/",
+   "extrait": "",
+   "id": "c5681233205b158a",
+   "trouve_le": "2026-12-07"
+  },
+  {
+   "titre": "Le ruban",
+   "lien": "https://calculatice.ac-lille.fr/le-ruban/",
+   "date": "2024-04-15",
+   "categories": [
+    "Rallye 2",
+    "Rallye 2024",
+    "Restreint"
+   ],
+   "niveaux": [],
+   "cycles": [],
+   "cycle_estime": true,
+   "matieres": [
+    "Français"
+   ],
+   "source": "calcul@TICE",
+   "site": "https://calculatice.ac-lille.fr/",
+   "extrait": "",
+   "id": "b01fbdfbc45c231f",
+   "trouve_le": "2026-12-07"
+  },
+  {
+   "titre": "La pince",
+   "lien": "https://calculatice.ac-lille.fr/la-pince/",
+   "date": "2024-04-15",
+   "categories": [
+    "Rallye 2",
+    "Rallye 2024",
+    "Restreint"
+   ],
+   "niveaux": [],
+   "cycles": [],
+   "cycle_estime": true,
+   "matieres": [
+    "Français"
+   ],
+   "source": "calcul@TICE",
+   "site": "https://calculatice.ac-lille.fr/",
+   "extrait": "",
+   "id": "324bb74bf74c6381",
+   "trouve_le": "2026-12-07"
+  },
+  {
+   "titre": "Startmonster",
+   "lien": "https://calculatice.ac-lille.fr/startmonster/",
+   "date": "2024-04-15",
+   "categories": [
+    "Rallye 1",
+    "Rallye 2024",
+    "Restreint"
+   ],
+   "niveaux": [],
+   "cycles": [],
+   "cycle_estime": true,
+   "matieres": [
+    "Français"
+   ],
+   "source": "calcul@TICE",
+   "site": "https://calculatice.ac-lille.fr/",
+   "extrait": "",
+   "id": "66facc323f19e789",
+   "trouve_le": "2026-12-07"
+  },
+  {
+   "titre": "Pèche",
+   "lien": "https://calculatice.ac-lille.fr/peche/",
+   "date": "2024-04-15",
+   "categories": [
+    "Rallye 1",
+    "Rallye 2024",
+    "Restreint"
+   ],
+   "niveaux": [],
+   "cycles": [],
+   "cycle_estime": true,
+   "matieres": [
+    "Français"
+   ],
+   "source": "calcul@TICE",
+   "site": "https://calculatice.ac-lille.fr/",
+   "extrait": "",
+   "id": "067f063bf257733f",
+   "trouve_le": "2026-12-07"
+  },
+  {
+   "titre": "Monstrochaussette",
+   "lien": "https://calculatice.ac-lille.fr/monstrochaussette/",
+   "date": "2024-04-15",
+   "categories": [
+    "Rallye 1",
+    "Rallye 2024",
+    "Restreint"
+   ],
+   "niveaux": [],
+   "cycles": [],
+   "cycle_estime": true,
+   "matieres": [
+    "Français"
+   ],
+   "source": "calcul@TICE",
+   "site": "https://calculatice.ac-lille.fr/",
+   "extrait": "",
+   "id": "43e250f7c19648c5",
+   "trouve_le": "2026-12-07"
+  },
+  {
+   "titre": "Lanceur de poids",
+   "lien": "https://calculatice.ac-lille.fr/lanceur-de-poids/",
+   "date": "2024-04-15",
+   "categories": [
+    "Rallye 1",
+    "Rallye 2024",
+    "Restreint"
+   ],
+   "niveaux": [],
+   "cycles": [],
+   "cycle_estime": true,
+   "matieres": [
+    "Français"
+   ],
+   "source": "calcul@TICE",
+   "site": "https://calculatice.ac-lille.fr/",
+   "extrait": "",
+   "id": "50e9189274254abf",
+   "trouve_le": "2026-12-07"
   },
   {
    "titre": "Cherche et trouve : Au cœur des Jeux",
@@ -33587,6 +35715,26 @@
    "extrait": "Séquence de 1 séance partagée par L. Maalem.",
    "id": "1bcc270f867cc6ae",
    "trouve_le": "2026-11-30"
+  },
+  {
+   "titre": "Présentation des rallyes calcul@TICE de l’année 2024 – Rallyes 3 et 4",
+   "lien": "https://calculatice.ac-lille.fr/presentation-des-rallyes-calcultice-de-lannee-2024-rallyes-3-et-4/",
+   "date": "2024-03-25",
+   "categories": [
+    "Actualités"
+   ],
+   "niveaux": [],
+   "cycles": [],
+   "cycle_estime": true,
+   "matieres": [
+    "Français",
+    "Mathématiques"
+   ],
+   "source": "calcul@TICE",
+   "site": "https://calculatice.ac-lille.fr/",
+   "extrait": "Vous trouverez ci-dessous la présentation des rallyes 3 et 4 des rallyes calcul@TICE 2024. Ces rallyes auront lieu du 25 mars au 06 avril 2024. Les résultats seront accessibles dès le 06 avril dans la rubrique « Mes rallyes » de l’application en ligne…",
+   "id": "279e0f22eb675422",
+   "trouve_le": "2026-12-07"
   },
   {
    "titre": "Le lapin de Pâques en MS",
@@ -34114,6 +36262,26 @@
    "id": "4738fa14653e206b",
    "trouve_le": "2026-11-29",
    "courte": true
+  },
+  {
+   "titre": "Présentation des rallyes calcul@TICE de l’année 2024 – Rallyes 5 et 8",
+   "lien": "https://calculatice.ac-lille.fr/presentation-des-rallyes-calcultice-de-lannee-2024-rallyes-5-et-8/",
+   "date": "2024-03-10",
+   "categories": [
+    "Actualités"
+   ],
+   "niveaux": [],
+   "cycles": [],
+   "cycle_estime": true,
+   "matieres": [
+    "Français",
+    "Mathématiques"
+   ],
+   "source": "calcul@TICE",
+   "site": "https://calculatice.ac-lille.fr/",
+   "extrait": "Vous trouverez ci-dessous la présentation des rallyes 5 et 8 des rallyes calcul@TICE 2024. Ces rallyes auront lieu du 11 au 30 mars 2024. Les résultats seront accessibles dès le 30 mars dans la rubrique « Mes rallyes » de l’application en ligne…",
+   "id": "db9c6e17c61365d6",
+   "trouve_le": "2026-12-07"
   },
   {
    "titre": "Ma pochette atelier CM1 : La pochette",
@@ -51790,6 +53958,17 @@
     1
    ],
    "ajoute_le": "2026-11-29"
+  },
+  {
+   "nom": "calcul@TICE",
+   "site": "https://calculatice.ac-lille.fr/",
+   "flux": "https://calculatice.ac-lille.fr/feed/",
+   "cycles": [
+    1,
+    2,
+    3
+   ],
+   "ajoute_le": "2026-12-07"
   }
  ],
  "historique": {
@@ -51845,7 +54024,8 @@
   "La tanière de Kyban | https://taniere-de-kyban.fr/category/disciplines/arts/feed": "2026-11-30",
   "Edumoov (fiches partagées par des enseignants)": "2026-11-30",
   "Edumoov (fiches partagées par des enseignants) | https://www.edumoov.com/fiches-de-preparation-sequences/cycle2/Cycle-II/2": "2026-11-30",
-  "Edumoov (fiches partagées par des enseignants) | https://www.edumoov.com/fiches-de-preparation-sequences/cycle3/Cycle-III/76": "2026-11-30"
+  "Edumoov (fiches partagées par des enseignants) | https://www.edumoov.com/fiches-de-preparation-sequences/cycle3/Cycle-III/76": "2026-11-30",
+  "calcul@TICE": "2026-12-07"
  },
  "rejetes": {
   "ekladata.com": {
@@ -52315,9 +54495,109 @@
   "paroles.net": {
    "le": "2026-11-30",
    "raison": "aucun flux RSS trouvé"
+  },
+  "poissons-coquillages-crustaces.fr": {
+   "le": "2026-12-07",
+   "raison": "aucun flux RSS trouvé"
+  },
+  "saperlipopette.eklablog.com": {
+   "le": "2026-12-07",
+   "raison": "aucun flux RSS trouvé"
+  },
+  "sniaa.org": {
+   "le": "2026-12-07",
+   "raison": "peu d'articles pédagogiques pour l'école"
+  },
+  "storytelling2.canalblog.com": {
+   "le": "2026-12-07",
+   "raison": "aucun flux RSS trouvé"
+  },
+  "tidd.ly": {
+   "le": "2026-12-07",
+   "raison": "aucun flux RSS trouvé"
+  },
+  "validees.eklablog.com": {
+   "le": "2026-12-07",
+   "raison": "aucun flux RSS trouvé"
+  },
+  "ziletcompagnie.fr": {
+   "le": "2026-12-07",
+   "raison": "aucun flux RSS trouvé"
+  },
+  "2surset.fr": {
+   "le": "2026-12-07",
+   "raison": "aucun flux RSS trouvé"
+  },
+  "4joursetdemi.eklablog.com": {
+   "le": "2026-12-07",
+   "raison": "aucun flux RSS trouvé"
+  },
+  "a-cartable-ouvert.eklablog.fr": {
+   "le": "2026-12-07",
+   "raison": "aucun flux RSS trouvé"
+  },
+  "abludis.com": {
+   "le": "2026-12-07",
+   "raison": "aucun flux RSS trouvé"
+  },
+  "ac-grenoble.fr": {
+   "le": "2026-12-07",
+   "raison": "aucun flux RSS trouvé"
+  },
+  "acces-editions.com": {
+   "le": "2026-12-07",
+   "raison": "aucun flux RSS trouvé"
+  },
+  "alexalecole.com": {
+   "le": "2026-12-07",
+   "raison": "aucun flux RSS trouvé"
+  },
+  "anyssa.org": {
+   "le": "2026-12-07",
+   "raison": "aucun flux RSS trouvé"
+  },
+  "aroma-zone.com": {
+   "le": "2026-12-07",
+   "raison": "aucun flux RSS trouvé"
+  },
+  "artprojectsforkids.org": {
+   "le": "2026-12-07",
+   "raison": "site non francophone"
+  },
+  "biblio.nathan.fr": {
+   "le": "2026-12-07",
+   "raison": "aucun flux RSS trouvé"
+  },
+  "blog.edumoov.com": {
+   "le": "2026-12-07",
+   "raison": "peu d'articles pédagogiques pour l'école"
+  },
+  "bsky.app": {
+   "le": "2026-12-07",
+   "raison": "aucun flux RSS trouvé"
+  },
+  "castorama.fr": {
+   "le": "2026-12-07",
+   "raison": "aucun flux RSS trouvé"
+  },
+  "cfa.org.br": {
+   "le": "2026-12-07",
+   "raison": "peu d'articles pédagogiques pour l'école"
+  },
+  "chenapan.eklablog.fr": {
+   "le": "2026-12-07",
+   "raison": "aucun flux RSS trouvé"
+  },
+  "cliscachart.eklablog.com": {
+   "le": "2026-12-07",
+   "raison": "aucun flux RSS trouvé"
   }
  },
  "recherche_directe": [
+  {
+   "nom": "calcul@TICE",
+   "site": "https://calculatice.ac-lille.fr/"
+  },
   {
    "nom": "Cenicienta",
    "site": "https://cenicienta.fr/"
