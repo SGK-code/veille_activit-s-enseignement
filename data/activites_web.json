@@ -1,173 +1,553 @@
 {
- "maj": "2026-12-07",
+ "maj": "2026-12-15",
  "sources": {
   "Lutin Bazar": {
    "ok": true,
    "articles": 27,
-   "verifie": "2026-12-07"
+   "verifie": "2026-12-15"
   },
   "Charivari à l'école": {
    "ok": true,
    "articles": 30,
-   "verifie": "2026-12-07"
+   "verifie": "2026-12-15"
   },
   "La classe de Mallory": {
    "ok": true,
    "articles": 22,
-   "verifie": "2026-12-07"
+   "verifie": "2026-12-15"
   },
   "Orphéecole": {
    "ok": true,
    "articles": 24,
-   "verifie": "2026-12-07"
+   "verifie": "2026-12-15"
   },
   "Cenicienta": {
    "ok": true,
-   "articles": 36,
-   "verifie": "2026-12-07"
+   "articles": 37,
+   "verifie": "2026-12-15"
   },
   "L'école de Crevette": {
    "ok": true,
    "articles": 30,
-   "verifie": "2026-12-07"
+   "verifie": "2026-12-15"
   },
   "Le cartable de Séverine": {
    "ok": true,
    "articles": 19,
-   "verifie": "2026-12-07"
+   "verifie": "2026-12-15"
   },
   "Récréatisse": {
    "ok": true,
    "articles": 10,
-   "verifie": "2026-12-07"
+   "verifie": "2026-12-15"
   },
   "La classe de Sophie": {
    "ok": true,
    "articles": 20,
-   "verifie": "2026-12-07"
+   "verifie": "2026-12-15"
   },
   "Maitresseuh": {
    "ok": true,
    "articles": 5,
-   "verifie": "2026-12-07"
+   "verifie": "2026-12-15"
   },
   "Mon école": {
    "ok": true,
    "articles": 4,
-   "verifie": "2026-12-07"
+   "verifie": "2026-12-15"
   },
   "L'école maternelle en Moselle (DSDEN 57)": {
-   "ok": true,
-   "articles": 20,
-   "verifie": "2026-12-07"
+   "ok": false,
+   "erreur": "ConnectTimeout: HTTPSConnectionPool(host='sites.ac-nancy-metz.fr', port=443): Max retries exceeded with url: /maternelle57/feed/ (Caused by ConnectTimeoutError(<HTTPSConnection",
+   "verifie": "2026-12-15"
   },
   "Prim à bord (Éduscol, numérique au primaire)": {
    "ok": true,
-   "articles": 10,
-   "verifie": "2026-12-07"
+   "articles": 9,
+   "verifie": "2026-12-15"
   },
   "Pass Education": {
    "ok": true,
    "articles": 5,
-   "verifie": "2026-12-07"
+   "verifie": "2026-12-15"
   },
   "Dessine-moi une histoire": {
    "ok": true,
    "articles": 29,
-   "verifie": "2026-12-07"
+   "verifie": "2026-12-15"
   },
   "Maîtresse de la forêt": {
    "ok": true,
    "articles": 19,
-   "verifie": "2026-12-07"
+   "verifie": "2026-12-15"
   },
   "Fiches de prep": {
    "ok": true,
    "articles": 18,
-   "verifie": "2026-12-07"
+   "verifie": "2026-12-15"
   },
   "Le blog de Mysticlolly": {
    "ok": true,
    "articles": 18,
-   "verifie": "2026-12-07"
+   "verifie": "2026-12-15"
   },
   "Lala aime sa classe": {
    "ok": true,
    "articles": 19,
-   "verifie": "2026-12-07"
+   "verifie": "2026-12-15"
   },
   "Mais que fait la maîtresse ?": {
    "ok": true,
    "articles": 18,
-   "verifie": "2026-12-07"
+   "verifie": "2026-12-15"
   },
   "Monsieur Mathieu": {
    "ok": true,
    "articles": 15,
-   "verifie": "2026-12-07"
+   "verifie": "2026-12-15"
   },
   "Melimelune": {
    "ok": true,
    "articles": 13,
-   "verifie": "2026-12-07"
+   "verifie": "2026-12-15"
   },
   "Un prof d'z'écoles": {
    "ok": true,
    "articles": 35,
-   "verifie": "2026-12-07"
+   "verifie": "2026-12-15"
   },
   "Mes tresses D Zécolles": {
    "ok": false,
-   "erreur": "ConnectTimeout: HTTPSConnectionPool(host='maitressedzecolles.fr', port=443): Max retries exceeded with url: /rss (Caused by ConnectTimeoutError(<HTTPSConnection(host='maitresse",
-   "verifie": "2026-12-07"
+   "erreur": "HTTPError: 429 Client Error: Too many requests for url: https://maitressedzecolles.fr/rss",
+   "verifie": "2026-12-15"
   },
   "La tanière de Kyban": {
    "ok": true,
    "articles": 25,
-   "verifie": "2026-12-07"
+   "verifie": "2026-12-15"
   },
   "Edumoov (fiches partagées par des enseignants)": {
    "ok": true,
-   "articles": 79,
-   "verifie": "2026-12-07"
+   "articles": 78,
+   "verifie": "2026-12-15"
   },
   "Rallye lecture en ligne": {
    "ok": true,
    "articles": 10,
-   "verifie": "2026-12-07"
+   "verifie": "2026-12-15"
   },
   "Clic ! Ma Classe": {
    "ok": true,
    "articles": 9,
-   "verifie": "2026-12-07"
+   "verifie": "2026-12-15"
   },
   "Mon école (montablo.fr)": {
    "ok": true,
    "articles": 6,
-   "verifie": "2026-12-07"
+   "verifie": "2026-12-15"
   },
   "Corneille": {
    "ok": true,
    "articles": 6,
-   "verifie": "2026-12-07"
+   "verifie": "2026-12-15"
   },
   "laclassededefine.fr": {
-   "ok": true,
-   "articles": 20,
-   "verifie": "2026-12-07"
+   "ok": false,
+   "erreur": "ConnectionError: HTTPSConnectionPool(host='laclassededefine.fr', port=443): Max retries exceeded with url: /feed/ (Caused by NewConnectionError(\"HTTPSConnection(host='laclassede",
+   "verifie": "2026-12-15"
   },
   "maitresseaurel.fr": {
    "ok": true,
    "articles": 20,
-   "verifie": "2026-12-07"
+   "verifie": "2026-12-15"
   },
   "calcul@TICE": {
    "ok": true,
-   "articles": 88,
-   "verifie": "2026-12-07"
+   "articles": 12,
+   "verifie": "2026-12-15"
+  },
+  "desyeuxdansledos": {
+   "ok": true,
+   "articles": 66,
+   "verifie": "2026-12-15"
   }
  },
  "items": [
+  {
+   "titre": "Escape game – Le mystère du bal de Noël",
+   "lien": "https://laclassedemallory.net/2026/12/14/escape-game-le-mystere-du-bal-de-noel/",
+   "date": "2026-12-14",
+   "categories": [
+    "classe Harry Potter",
+    "escape game",
+    "Escape Games"
+   ],
+   "niveaux": [],
+   "cycles": [
+    3
+   ],
+   "cycle_estime": true,
+   "matieres": [
+    "Fêtes et projets"
+   ],
+   "source": "La classe de Mallory",
+   "site": "https://laclassedemallory.net/",
+   "extrait": "Je partage avec vous dans cet article, la version 2026 réactualisée de l’escape game sur le bal de Noël à Poudlard, renommé pour l’occasion : le mystère du bal de Noël. Il s’agit d’un jeu d’évasion virtuel créé sous Genially Le pitch est le suivant : C’est le soir du bal de Noël…",
+   "id": "0e34415191a6955e",
+   "trouve_le": "2026-12-15"
+  },
+  {
+   "titre": "La plateforme Pixies",
+   "lien": "https://primabord.eduscol.education.fr/la-plateforme-pixies",
+   "date": "2026-12-14",
+   "categories": [],
+   "niveaux": [],
+   "cycles": [],
+   "cycle_estime": true,
+   "matieres": [
+    "Français",
+    "Sciences",
+    "Rituels et gestion de classe"
+   ],
+   "source": "Prim à bord (Éduscol, numérique au primaire)",
+   "site": "https://primabord.eduscol.education.fr/",
+   "extrait": "Un portail de ressources proposé par l'Inria qui met à disposition des enseignants des activités pédagogiques, des formations et des ressources pour initier les élèves à l'algorithmique, à la programmation et à la culture numérique. - Au national / codage/programmation …",
+   "id": "7530e78068548da6",
+   "trouve_le": "2026-12-15"
+  },
+  {
+   "titre": "La mort des siens, la mort des autres",
+   "lien": "https://primabord.eduscol.education.fr/la-mort-des-siens-la-mort-des-autres",
+   "date": "2026-12-14",
+   "categories": [],
+   "niveaux": [
+    "CM1",
+    "CM2"
+   ],
+   "cycles": [
+    3
+   ],
+   "cycle_estime": false,
+   "matieres": [
+    "Histoire-géographie"
+   ],
+   "source": "Prim à bord (Éduscol, numérique au primaire)",
+   "site": "https://primabord.eduscol.education.fr/",
+   "extrait": "Des sources historiques pour comprendre la guerre et confronter les points de vue - Académie de Poitiers / cycle 3, histoire, histoire et géographie, Enseigner",
+   "id": "246c5a0824b7180c",
+   "trouve_le": "2026-12-15"
+  },
+  {
+   "titre": "Différencier et personnaliser avec le numérique",
+   "lien": "https://primabord.eduscol.education.fr/differencier-et-personnaliser-avec-le-numerique-3318",
+   "date": "2026-12-14",
+   "categories": [],
+   "niveaux": [
+    "CP",
+    "CE1",
+    "CE2",
+    "CM1",
+    "CM2"
+   ],
+   "cycles": [
+    2,
+    3
+   ],
+   "cycle_estime": false,
+   "matieres": [
+    "Autre"
+   ],
+   "source": "Prim à bord (Éduscol, numérique au primaire)",
+   "site": "https://primabord.eduscol.education.fr/",
+   "extrait": "L'IA comme outil d'étayage, pas comme substitut à l'enseignant. - Académie de Nantes / cycle 2, cycle 3, inclusion, différenciation, intelligence artificielle, S'inspirer",
+   "id": "e574a662e0489e1e",
+   "trouve_le": "2026-12-15"
+  },
+  {
+   "titre": "Lecture-compréhension",
+   "lien": "https://www.edumoov.com/documents_sequences/view/488968",
+   "date": "2026-12-12",
+   "categories": [
+    "CE1",
+    "Lecture",
+    "séance unique"
+   ],
+   "niveaux": [
+    "CE1"
+   ],
+   "cycles": [
+    2
+   ],
+   "cycle_estime": false,
+   "matieres": [
+    "Français"
+   ],
+   "courte": true,
+   "source": "Edumoov (fiches partagées par des enseignants)",
+   "site": "https://www.edumoov.com/",
+   "extrait": "Séquence de 1 séance partagée par L. Denhez.",
+   "id": "ab9992be3649649b",
+   "trouve_le": "2026-12-15"
+  },
+  {
+   "titre": "Minitel'IA",
+   "lien": "https://primabord.eduscol.education.fr/minitel-ia-presente-a-educ-tech",
+   "date": "2026-12-11",
+   "categories": [],
+   "niveaux": [
+    "CM1",
+    "CM2"
+   ],
+   "cycles": [
+    3
+   ],
+   "cycle_estime": false,
+   "matieres": [
+    "Français",
+    "Mathématiques",
+    "Sciences",
+    "Découvrir le monde"
+   ],
+   "source": "Prim à bord (Éduscol, numérique au primaire)",
+   "site": "https://primabord.eduscol.education.fr/",
+   "extrait": "Allier E3D et numérique afin de faire découvrir le principe d'une IA à vos élèves et ses limites. - Académie de Lille / cycle 3, écriture, français, sciences et technologie, mathématiques, jeu numérique, information/données, intelligence artificielle, S'inspirer …",
+   "id": "83e7868ec8884d31",
+   "trouve_le": "2026-12-15"
+  },
+  {
+   "titre": "Quidditch et robotique en CM1",
+   "lien": "https://primabord.eduscol.education.fr/quidditch-et-robotique-en-cm1",
+   "date": "2026-12-11",
+   "categories": [],
+   "niveaux": [
+    "CM1"
+   ],
+   "cycles": [
+    3
+   ],
+   "cycle_estime": false,
+   "matieres": [
+    "Sciences"
+   ],
+   "source": "Prim à bord (Éduscol, numérique au primaire)",
+   "site": "https://primabord.eduscol.education.fr/",
+   "extrait": "À l'école élémentaire Bouvet de Coignières, les élèves de CM1 de la classe de Mme Faisant ont récemment vécu une séance d'initiation à la programmation mêlant l'univers d'Harry Potter et robotique. L'intervention était animée par Yannick Marc, de Sophiae, à l'occasion de la Code…",
+   "id": "c62f012cbb8e6d37",
+   "trouve_le": "2026-12-15"
+  },
+  {
+   "titre": "Je reconnais et je trace des points alignés",
+   "lien": "https://www.edumoov.com/documents_sequences/view/488936",
+   "date": "2026-12-11",
+   "categories": [
+    "CE1",
+    "Espace et géométrie"
+   ],
+   "niveaux": [
+    "CE1"
+   ],
+   "cycles": [
+    2
+   ],
+   "cycle_estime": false,
+   "matieres": [
+    "Mathématiques"
+   ],
+   "source": "Edumoov (fiches partagées par des enseignants)",
+   "site": "https://www.edumoov.com/",
+   "extrait": "Séquence de 4 séances de 60 min (créneau Espace et géométrie du vendredi), construite sur la trame du guide pédagogique : Manipulons (fiche fermée puis en autonomie), J'observe et j'apprends, Je m'entraîne, Points de vigilance, Que doit-on retenir ? Séance 1 : Je reconnais des…",
+   "id": "8560fc5587bedcc3",
+   "trouve_le": "2026-12-15"
+  },
+  {
+   "titre": "Apprendre à utiliser les réseaux sociaux de manière responsable",
+   "lien": "https://primabord.eduscol.education.fr/e-primo-apprendre-a-utiliser-les-reseaux-sociaux-de-maniere-responsable",
+   "date": "2026-12-10",
+   "categories": [],
+   "niveaux": [
+    "CP",
+    "CE1",
+    "CE2",
+    "CM1",
+    "CM2"
+   ],
+   "cycles": [
+    2,
+    3
+   ],
+   "cycle_estime": false,
+   "matieres": [
+    "Français",
+    "EMC"
+   ],
+   "source": "Prim à bord (Éduscol, numérique au primaire)",
+   "site": "https://primabord.eduscol.education.fr/",
+   "extrait": "Ce scénario pédagogique propose de s'appuyer sur l'ENT e-primo pour aborder concrètement les enjeux de l'identité numérique et de la communication en ligne. - Académie de Nantes / cycle 2, cycle 3, enseignement moral et civique, éducation aux médias et à l'information, ENT …",
+   "id": "b2e6d4cb219418a2",
+   "trouve_le": "2026-12-15"
+  },
+  {
+   "titre": "Trophées des classes 2027",
+   "lien": "https://primabord.eduscol.education.fr/trophees-des-classes",
+   "date": "2026-12-10",
+   "categories": [],
+   "niveaux": [
+    "CM1",
+    "CM2"
+   ],
+   "cycles": [
+    3
+   ],
+   "cycle_estime": false,
+   "matieres": [
+    "Français",
+    "EMC",
+    "Fêtes et projets"
+   ],
+   "source": "Prim à bord (Éduscol, numérique au primaire)",
+   "site": "https://primabord.eduscol.education.fr/",
+   "extrait": "Promouvoir une culture citoyenne des usages du numérique - Au national / cycle 3, enseignement moral et civique, éducation aux médias et à l'information, défi/rallye/concours, création de contenu, protection/sécurité, Enseigner, inter-degré",
+   "id": "26194344949d9b32",
+   "trouve_le": "2026-12-15"
+  },
+  {
+   "titre": "CE1 • Art • Pulls de Noel",
+   "lien": "https://cenicienta.fr/ce1-art-pulls-de-noel/",
+   "date": "2026-12-09",
+   "categories": [
+    "Uncategorized",
+    "art",
+    "coloriage",
+    "cycle 2",
+    "cycle 3",
+    "Noël",
+    "pull"
+   ],
+   "niveaux": [
+    "CE1"
+   ],
+   "cycles": [
+    2
+   ],
+   "cycle_estime": false,
+   "matieres": [
+    "Fêtes et projets"
+   ],
+   "source": "Cenicienta",
+   "site": "https://cenicienta.fr/",
+   "extrait": "🎄 Des pulls de Noël pour décorer la classe ! Pour mettre un peu de magie de Noël dans la classe, j’ai proposé à mes élèves une petite activité de coloriage autour des pulls de Noël. Au programme : des pulls aux motifs variés avec de petits animaux de Noël, des sapins, des…",
+   "id": "af4a6d47ac48545a",
+   "trouve_le": "2026-12-15"
+  },
+  {
+   "titre": "La frise chronologique de langage",
+   "lien": "https://primabord.eduscol.education.fr/la-frise-chronologique-de-langage",
+   "date": "2026-12-08",
+   "categories": [],
+   "niveaux": [
+    "PS",
+    "MS",
+    "GS"
+   ],
+   "cycles": [
+    1
+   ],
+   "cycle_estime": false,
+   "matieres": [
+    "Français",
+    "Histoire-géographie",
+    "Découvrir le monde"
+   ],
+   "source": "Prim à bord (Éduscol, numérique au primaire)",
+   "site": "https://primabord.eduscol.education.fr/",
+   "extrait": "Comment développer efficacement les compétences langagières des élèves de maternelle ? Comment faire progresser tous les élèves en leur faisant prendre conscience des progrès à réaliser ? - Académie de Rennes / cycle 1, français, ENT, création de contenu, S'inspirer …",
+   "id": "ef498c476ad59331",
+   "trouve_le": "2026-12-15"
+  },
+  {
+   "titre": "Les semaines de la presse et des médias à l'école",
+   "lien": "https://primabord.eduscol.education.fr/la-semaine-de-la-presse-et-des-medias-a-l-ecole",
+   "date": "2026-12-08",
+   "categories": [],
+   "niveaux": [
+    "PS",
+    "MS",
+    "GS",
+    "CP",
+    "CE1",
+    "CE2",
+    "CM1",
+    "CM2"
+   ],
+   "cycles": [
+    1,
+    2,
+    3
+   ],
+   "cycle_estime": false,
+   "matieres": [
+    "Français",
+    "EMC",
+    "Fêtes et projets"
+   ],
+   "source": "Prim à bord (Éduscol, numérique au primaire)",
+   "site": "https://primabord.eduscol.education.fr/",
+   "extrait": "Sensibiliser les élèves, dès la maternelle, au rôle des médias dans la société, développer leur esprit critique et les initier à l'EMI. - Au national / cycle 1, cycle 2, cycle 3, écriture, français, éducation aux médias et à l'information, défi/rallye/concours, création…",
+   "id": "cba59d44a3642eb1",
+   "trouve_le": "2026-12-15"
+  },
+  {
+   "titre": "Les fractions",
+   "lien": "https://www.edumoov.com/documents_sequences/view/488670",
+   "date": "2026-12-08",
+   "categories": [
+    "CE1",
+    "Nombres, calcul et résolution de problèmes",
+    "séance unique"
+   ],
+   "niveaux": [
+    "CE1"
+   ],
+   "cycles": [
+    2
+   ],
+   "cycle_estime": false,
+   "matieres": [
+    "Mathématiques"
+   ],
+   "courte": true,
+   "source": "Edumoov (fiches partagées par des enseignants)",
+   "site": "https://www.edumoov.com/",
+   "extrait": "Savoir reconnaître et calculer des fractions entre elles. Séquence de 1 séance partagée par M. Salatko.",
+   "id": "8f922b2805c04b58",
+   "trouve_le": "2026-12-15"
+  },
+  {
+   "titre": "Réagir à un signal pour courir en relais",
+   "lien": "https://www.edumoov.com/documents_sequences/view/488708",
+   "date": "2026-12-06",
+   "categories": [
+    "CE1",
+    "Éducation physique et sportive",
+    "séance unique"
+   ],
+   "niveaux": [
+    "CE1"
+   ],
+   "cycles": [
+    2
+   ],
+   "cycle_estime": false,
+   "matieres": [
+    "EPS"
+   ],
+   "courte": true,
+   "source": "Edumoov (fiches partagées par des enseignants)",
+   "site": "https://www.edumoov.com/",
+   "extrait": "Séquence de 1 séance partagée par C. Guidez.",
+   "id": "5990e4fdeb1210b8",
+   "trouve_le": "2026-12-15"
+  },
   {
    "titre": "J’ai testé la Toybox 4 : l’imprimante 3D facile à utiliser avec les élèves !",
    "lien": "https://laclassedemallory.net/2026/12/06/jai-teste-la-toybox-4-limprimante-3d-facile-a-utiliser-avec-les-eleves/",
@@ -972,6 +1352,26 @@
    "trouve_le": "2026-11-29"
   },
   {
+   "titre": "[Roman] Les voleurs de Noël",
+   "lien": "https://rallye-lecture.fr/roman-les-voleurs-de-noel/",
+   "date": "2026-11-20",
+   "categories": [
+    "Roman"
+   ],
+   "niveaux": [],
+   "cycles": [],
+   "cycle_estime": true,
+   "matieres": [
+    "Français",
+    "Fêtes et projets"
+   ],
+   "source": "Rallye lecture en ligne",
+   "site": "https://rallye-lecture.fr/",
+   "extrait": "",
+   "id": "4f5cd5ff1c9e9d60",
+   "trouve_le": "2026-12-15"
+  },
+  {
    "titre": "Le nom",
    "lien": "https://www.edumoov.com/documents_sequences/view/487799",
    "date": "2026-11-20",
@@ -1590,6 +1990,25 @@
    "extrait": "Échauffement : Tabata Situation 1 : Passer au-dessus des obstacles Les enfants sont assis sur un banc, placés les uns derrière les autres, par groupes de 6 à 7 élèves. Le premier enfant se tient dans un cerceau situé devant le banc. Au signal de départ, l'enfant court jusqu'au…",
    "id": "8b5e8da533b6b16f",
    "trouve_le": "2026-11-30"
+  },
+  {
+   "titre": "[BD] Brume – Tome 5 – La cité d’Ys",
+   "lien": "https://rallye-lecture.fr/bd-brume-tome-5-la-cite-dys/",
+   "date": "2026-11-03",
+   "categories": [
+    "BD"
+   ],
+   "niveaux": [],
+   "cycles": [],
+   "cycle_estime": true,
+   "matieres": [
+    "Autre"
+   ],
+   "source": "Rallye lecture en ligne",
+   "site": "https://rallye-lecture.fr/",
+   "extrait": "",
+   "id": "ef6434b17b1029ae",
+   "trouve_le": "2026-12-15"
   },
   {
    "titre": "[Roman] Mauvais sort pour Aliénor",
@@ -2488,6 +2907,72 @@
    "extrait": "Explication Voici mes nouvelles cartes de copie CE1. Je reprends ma formule de cartes à copier cette année en lien avec mon projet “créatures fantastiques”. (Vous pouvez retrouver la version “voyage dans le temps” ou “tour du monde” dans les articles dédiés.) Thèmes à venir…",
    "id": "d54d4b81e0a72348",
    "trouve_le": "2026-11-29"
+  },
+  {
+   "titre": "[Roman] Appo et les pirates du grenier",
+   "lien": "https://rallye-lecture.fr/roman-appo-et-les-pirates-du-grenier/",
+   "date": "2026-10-18",
+   "categories": [
+    "Roman"
+   ],
+   "niveaux": [],
+   "cycles": [],
+   "cycle_estime": true,
+   "matieres": [
+    "Français"
+   ],
+   "source": "Rallye lecture en ligne",
+   "site": "https://rallye-lecture.fr/",
+   "extrait": "",
+   "id": "98b5c0c24eb611dc",
+   "trouve_le": "2026-12-15"
+  },
+  {
+   "titre": "Oscar et Albert – Chris Naylor-Ballesteros",
+   "lien": "https://desyeuxdansledos.fr/oscar-et-albert-chris-naylor-ballesteros/",
+   "date": "2026-10-18",
+   "categories": [
+    "Littérature jeunesse",
+    "Maths C1",
+    "Maths C2",
+    "RASED",
+    "albums",
+    "amitié",
+    "Chris Naylor-Ballesteros",
+    "littérature",
+    "numération"
+   ],
+   "niveaux": [],
+   "cycles": [],
+   "cycle_estime": true,
+   "matieres": [
+    "Français",
+    "Mathématiques"
+   ],
+   "source": "desyeuxdansledos",
+   "site": "https://desyeuxdansledos.fr/",
+   "extrait": "Quand j’ai acheté, pour ma petite dernière (4 ans), Oscar et Albert, de Chris Naylor-Ballesteros, je savais déjà que j’allais retrouver un univers que j’apprécie beaucoup. J’aime particulièrement les ouvrages de cet auteur (notamment La valise qui est un pur chef-d’œuvre !) et…",
+   "id": "412e26805b99a0ef",
+   "trouve_le": "2026-12-15"
+  },
+  {
+   "titre": "[BD] Elles-4-intemporelle(s)",
+   "lien": "https://rallye-lecture.fr/bd-elles-4-intemporelles/",
+   "date": "2026-10-17",
+   "categories": [
+    "BD"
+   ],
+   "niveaux": [],
+   "cycles": [],
+   "cycle_estime": true,
+   "matieres": [
+    "Autre"
+   ],
+   "source": "Rallye lecture en ligne",
+   "site": "https://rallye-lecture.fr/",
+   "extrait": "",
+   "id": "4fdc5554c37074d2",
+   "trouve_le": "2026-12-15"
   },
   {
    "titre": "Le portrait",
@@ -6933,6 +7418,36 @@
    "extrait": "",
    "id": "972aac2735e2c0b8",
    "trouve_le": "2026-11-29"
+  },
+  {
+   "titre": "Chiffre ou nombre ? – CM1",
+   "lien": "https://desyeuxdansledos.fr/chiffre-ou-nombre-cm1/",
+   "date": "2026-09-14",
+   "categories": [
+    "Maths C3",
+    "chiffre",
+    "CUA",
+    "enseignement explicite",
+    "nombre",
+    "numération",
+    "numéro",
+    "stella baruk"
+   ],
+   "niveaux": [
+    "CM1"
+   ],
+   "cycles": [
+    3
+   ],
+   "cycle_estime": false,
+   "matieres": [
+    "Mathématiques"
+   ],
+   "source": "desyeuxdansledos",
+   "site": "https://desyeuxdansledos.fr/",
+   "extrait": "Qu’est-ce qu’un nombre ? Qu’est-ce qu’un chiffre ? Le langage mathématique est bien souvent méconnu et les confusions entre nombre, chiffre voire numéro sont bien ancrées en société. Stella Baruk éclaire ces différentes notions dans le Volume 1 de Comptes pour petits et grands …",
+   "id": "d17517780078d945",
+   "trouve_le": "2026-12-15"
   },
   {
    "titre": "Fichier d’Histoire Géographie Cycle 2",
@@ -12616,6 +13131,35 @@
    "trouve_le": "2026-11-29"
   },
   {
+   "titre": "Portraits géométriques – CP/CE1",
+   "lien": "https://desyeuxdansledos.fr/portraits-geometriques-cp-ce1/",
+   "date": "2026-05-25",
+   "categories": [
+    "Arts C2",
+    "formes",
+    "gabarit",
+    "géométrie",
+    "portrait",
+    "tracés à la règle"
+   ],
+   "niveaux": [
+    "CP",
+    "CE1"
+   ],
+   "cycles": [
+    2
+   ],
+   "cycle_estime": false,
+   "matieres": [
+    "Mathématiques"
+   ],
+   "source": "desyeuxdansledos",
+   "site": "https://desyeuxdansledos.fr/",
+   "extrait": "Quelques portraits géométriques tracés à partir de gabarit de formes planes avec des élèves de CP et CE1 :",
+   "id": "7d58314ffd28d3ee",
+   "trouve_le": "2026-12-15"
+  },
+  {
    "titre": "La division",
    "lien": "https://www.edumoov.com/documents_sequences/view/478504",
    "date": "2026-05-20",
@@ -15870,6 +16414,45 @@
    "extrait": "Séquence de 1 séance partagée par M. Poretti.",
    "id": "2ccda252e8918cc4",
    "trouve_le": "2026-11-30"
+  },
+  {
+   "titre": "Séquence de littérature : Il neige ! – GS",
+   "lien": "https://desyeuxdansledos.fr/il-neige-gs/",
+   "date": "2026-01-27",
+   "categories": [
+    "Langage",
+    "Littérature jeunesse",
+    "Spécial Hiver",
+    "albums",
+    "animaux",
+    "cadeau",
+    "correspondance des trois écritures",
+    "états de l'eau",
+    "forêt",
+    "hibernation",
+    "hivernation",
+    "lexique",
+    "migration",
+    "neige",
+    "ours"
+   ],
+   "niveaux": [
+    "GS"
+   ],
+   "cycles": [
+    1
+   ],
+   "cycle_estime": false,
+   "matieres": [
+    "Français",
+    "Sciences",
+    "Découvrir le monde"
+   ],
+   "source": "desyeuxdansledos",
+   "site": "https://desyeuxdansledos.fr/",
+   "extrait": "Dans cet article, vous trouverez une séquence complète de 4 séances en littérature jeunesse / langage pour des élèves de GS de maternelle à partir de l’album Il neige ! de Hyejin GO Mais voici tout d’abord une courte présentation de ce magnifique album : Un album de saison dans…",
+   "id": "ff511b367906f968",
+   "trouve_le": "2026-12-15"
   },
   {
    "titre": "les émotions en MS-GS",
@@ -20524,6 +21107,41 @@
    "courte": true
   },
   {
+   "titre": "Bande numérique puis tableau des nombres à fabriquer – CP & CE1",
+   "lien": "https://desyeuxdansledos.fr/bande-numerique-puis-tableau-des-nombres-a-fabriquer-cp-ce1/",
+   "date": "2025-08-28",
+   "categories": [
+    "Maths C2",
+    "RASED",
+    "bande numérique",
+    "comparaison de nombres",
+    "construction du nombre",
+    "mathématiques",
+    "nombres",
+    "numération",
+    "repérage dans l'espace",
+    "suite numérique",
+    "tableau à double entrée",
+    "tableau des nombres"
+   ],
+   "niveaux": [
+    "CP",
+    "CE1"
+   ],
+   "cycles": [
+    2
+   ],
+   "cycle_estime": false,
+   "matieres": [
+    "Mathématiques"
+   ],
+   "source": "desyeuxdansledos",
+   "site": "https://desyeuxdansledos.fr/",
+   "extrait": "Pour construire le nombre en CP/CE1 ou pour consolider la compréhension de la numération, le passage par la fabrication d’une bande numérique découpée puis reconstituée en tableau des nombres a fait ses preuves. Le souci est que, bien souvent, les tableaux des nombres commencent…",
+   "id": "d21c0951f07a7aa4",
+   "trouve_le": "2026-12-15"
+  },
+  {
    "titre": "Num7 Les fractions simples & situations de partage et mesure",
    "lien": "https://www.edumoov.com/documents_sequences/view/430478",
    "date": "2025-08-28",
@@ -21200,6 +21818,43 @@
    "trouve_le": "2026-11-30"
   },
   {
+   "titre": "Jeu – Pickomino chez Gigamic à partir de 8 ans",
+   "lien": "https://desyeuxdansledos.fr/jeu-pickomino-chez-gigamic-a-partir-de-8-ans/",
+   "date": "2025-08-16",
+   "categories": [
+    "Jeux",
+    "Maths C2",
+    "Maths C3",
+    "RASED",
+    "addition",
+    "anticipation",
+    "calcul",
+    "calcul mental",
+    "jeu",
+    "jeu de société",
+    "mathématiques",
+    "prise de risque",
+    "probabilité",
+    "table de multiplication"
+   ],
+   "niveaux": [
+    "CE1"
+   ],
+   "cycles": [
+    2
+   ],
+   "cycle_estime": false,
+   "matieres": [
+    "Mathématiques"
+   ],
+   "courte": true,
+   "source": "desyeuxdansledos",
+   "site": "https://desyeuxdansledos.fr/",
+   "extrait": "Niveau : à partir de 8 ans (CE1) Nombre de joueurs : 2 à 7 joueurs Temps de la mise en place : 2 minutes (très rapide) Durée d’une partie : environ 30 minutes But du jeu : Un jeu de dés pour dindons arnaqueurs, le but est de becqueter du ver ! Mais encore ?…",
+   "id": "f918018af1eca0cd",
+   "trouve_le": "2026-12-15"
+  },
+  {
    "titre": "Ceintures d’homophones",
    "lien": "https://www.charivarialecole.fr/archives/14966?utm_source=rss&utm_medium=rss&utm_campaign=ceintures-dhomophones",
    "date": "2025-08-16",
@@ -21226,6 +21881,44 @@
    "id": "d6d19cdf190e4535",
    "trouve_le": "2026-11-29",
    "courte": true
+  },
+  {
+   "titre": "Jeu – Filou & Co chez Haba à partir de 3 ans",
+   "lien": "https://desyeuxdansledos.fr/jeu-filou-co-chez-haba-a-partir-de-3-ans/",
+   "date": "2025-08-15",
+   "categories": [
+    "Jeux",
+    "Maths C1",
+    "comparaison de nombres",
+    "couleurs",
+    "dénombrement",
+    "jeu",
+    "jeu de société",
+    "maternelle",
+    "mathématiques",
+    "nombres",
+    "numération",
+    "saute-mouton",
+    "stratégie"
+   ],
+   "niveaux": [
+    "PS",
+    "MS",
+    "GS"
+   ],
+   "cycles": [
+    1
+   ],
+   "cycle_estime": false,
+   "matieres": [
+    "Mathématiques"
+   ],
+   "courte": true,
+   "source": "desyeuxdansledos",
+   "site": "https://desyeuxdansledos.fr/",
+   "extrait": "Niveau : Cycle 1 (dès la Petite Section !) Nombre de joueurs : 2 à 4 joueurs Temps de la mise en place : 2 minutes (très rapide) Durée d’une partie : environ 10 minutes But du jeu C’est un saute-mouton ! Le but du jeu est de sauter par-dessus l’un des animaux pour récupérer un…",
+   "id": "425b1e9146e588a3",
+   "trouve_le": "2026-12-15"
   },
   {
    "titre": "Un fil rouge mythologique au CM1 et au CM2",
@@ -21659,7 +22352,7 @@
    "site": "https://maitresseuh.fr/",
    "extrait": "Certains élèves ne parviennent pas à mémoriser l’orthographe des mots… et il faut bien admettre que mémoriser l’orthographe de l’intégralité des mots de la langue française ça a de quoi en décourager plus d’un. Mais avec les régularités orthographiques, tout devient plus simple…",
    "id": "feaaff2d4c84332c",
-   "trouve_le": "2026-12-07"
+   "trouve_le": "2026-12-15"
   },
   {
    "titre": "I love English & Co – Traces écrites interactives et flashcards – Niveau CM1 & CM2",
@@ -28531,6 +29224,84 @@
    "trouve_le": "2026-11-29"
   },
   {
+   "titre": "Jeu – 6 qui prend chez Gigamic à partir de 8 ans",
+   "lien": "https://desyeuxdansledos.fr/jeu-6-qui-prend-chez-gigamic/",
+   "date": "2024-12-27",
+   "categories": [
+    "Jeux",
+    "Maths C2",
+    "Maths C3",
+    "RASED",
+    "anticipation",
+    "chance",
+    "comparaison de nombres",
+    "hasard",
+    "jeu",
+    "jeu de société",
+    "mathématiques",
+    "nombres",
+    "numération",
+    "ordre croissant",
+    "stratégie"
+   ],
+   "niveaux": [
+    "CE1"
+   ],
+   "cycles": [
+    2
+   ],
+   "cycle_estime": false,
+   "matieres": [
+    "Mathématiques"
+   ],
+   "courte": true,
+   "source": "desyeuxdansledos",
+   "site": "https://desyeuxdansledos.fr/",
+   "extrait": "Niveau : à partir de 8 ans (CE1) pour les élèves qui maîtrisent les nombres jusqu’à 100 Nombre de joueurs : 2 à 10 joueurs Temps de la mise en place : 2 minutes (très rapide) Durée d’une partie : environ 30 à 45 minutes But du jeu : Totaliser le moins de têtes de taureaux en…",
+   "id": "fd7d7806e3cdbb44",
+   "trouve_le": "2026-12-15"
+  },
+  {
+   "titre": "Jeu – La petite sorcière du tonnerre chez Haba à partir de 5 ans",
+   "lien": "https://desyeuxdansledos.fr/jeu-la-petite-sorciere-du-tonnerre-chez-haba/",
+   "date": "2024-12-27",
+   "categories": [
+    "Cycle 1",
+    "Cycle 2",
+    "Jeux",
+    "RASED",
+    "attention",
+    "jeu",
+    "jeu de société",
+    "mémoire",
+    "memory",
+    "observation",
+    "sorcière"
+   ],
+   "niveaux": [
+    "PS",
+    "MS",
+    "GS",
+    "CP",
+    "CE1",
+    "CE2"
+   ],
+   "cycles": [
+    1,
+    2
+   ],
+   "cycle_estime": false,
+   "matieres": [
+    "Mathématiques"
+   ],
+   "courte": true,
+   "source": "desyeuxdansledos",
+   "site": "https://desyeuxdansledos.fr/",
+   "extrait": "Niveau : à partir de 5 ans (GS) Nombre de joueurs : 2 à 4 joueurs Temps de la mise en place : 2 minutes (très rapide) Durée d’une partie : environ 15 minutes But du jeu : Avoir la meilleure mémoire et arriver en premier au sommet de la montagne ! Mais encore ? Voici…",
+   "id": "6c21a4622d916568",
+   "trouve_le": "2026-12-15"
+  },
+  {
    "titre": "Lancelot et les chevaliers de la Table ronde",
    "lien": "https://lalaaimesaclasse.fr/lancelot-et-les-chevaliers-de-la-table-ronde",
    "date": "2024-12-25",
@@ -30322,6 +31093,39 @@
    "trouve_le": "2026-11-29"
   },
   {
+   "titre": "Les sons complexes en couleur",
+   "lien": "https://desyeuxdansledos.fr/les-sons-complexes-en-couleur/",
+   "date": "2024-10-29",
+   "categories": [
+    "Français C2",
+    "RASED",
+    "aide à dominante pédagogique",
+    "chromophones",
+    "déchiffrage",
+    "décodage",
+    "digrammes",
+    "digraphes",
+    "enseignement spécialisé",
+    "lecture",
+    "porte-clé",
+    "porte-clef",
+    "sons complexes",
+    "trigrammes",
+    "trigraphes"
+   ],
+   "niveaux": [],
+   "cycles": [],
+   "cycle_estime": true,
+   "matieres": [
+    "Français"
+   ],
+   "source": "desyeuxdansledos",
+   "site": "https://desyeuxdansledos.fr/",
+   "extrait": "Voici un petit répertoire d’outils dont la plupart ont été créés : soit par des enseignants spécialisés soit par des enseignants qui voulaient aider plus particulièrement un de leurs élèves se trouvant en difficulté de lecture Mais, parce que ce qui est créé pour un élève en…",
+   "id": "f42646059d2b81ee",
+   "trouve_le": "2026-12-15"
+  },
+  {
    "titre": "Danse",
    "lien": "https://www.edumoov.com/documents_sequences/view/442720",
    "date": "2024-10-29",
@@ -31086,6 +31890,40 @@
    "extrait": "Séquence de 4 séances partagée par J. Leplomb.",
    "id": "6aa3fc1b881d6878",
    "trouve_le": "2026-11-30"
+  },
+  {
+   "titre": "Journée nationale de lutte contre le harcèlement à l’école",
+   "lien": "https://desyeuxdansledos.fr/journee-nationale-de-lutte-contre-le-harcelement-a-lecole/",
+   "date": "2024-10-11",
+   "categories": [
+    "EVAR C2",
+    "EVAR C3",
+    "RASED",
+    "Spécial Automne",
+    "cible",
+    "cyberharcèlement",
+    "entretien",
+    "harcèlement",
+    "intimidateur",
+    "Jean-Pierre Bellon",
+    "Marie Quartier",
+    "MPP",
+    "phARe",
+    "préoccupation partagée",
+    "protocole"
+   ],
+   "niveaux": [],
+   "cycles": [],
+   "cycle_estime": true,
+   "matieres": [
+    "EMC",
+    "Vivre ensemble et EVAR"
+   ],
+   "source": "desyeuxdansledos",
+   "site": "https://desyeuxdansledos.fr/",
+   "extrait": "Dans le cadre de la lutte contre le harcèlement à l’école, la méthode de la préoccupation partagée (MPP) – Conférence de Jean-Pierre BELLON La journée nationale de lutte contre le harcèlement à l’école est toujours le premier jeudi qui suit les vacances d’automne. En 2024, ce…",
+   "id": "df4ff74ddf0868ff",
+   "trouve_le": "2026-12-15"
   },
   {
    "titre": "Apprendre l'oral",
@@ -33834,6 +34672,44 @@
    "trouve_le": "2026-11-29"
   },
   {
+   "titre": "Rallye lecture CE1, CE1/CE2, CE2 et CM – Avec corrections",
+   "lien": "https://desyeuxdansledos.fr/rallye-lecture-cm-fiches-questionnaires-et-corrections/",
+   "date": "2024-07-14",
+   "categories": [
+    "Français C2",
+    "Français C3",
+    "Lecture et culture littéraire C3",
+    "Littérature jeunesse",
+    "audren",
+    "littérature",
+    "marie-sabine roger",
+    "michael morpurgo",
+    "rallye lecture",
+    "roald dahl",
+    "romans",
+    "vaudescal"
+   ],
+   "niveaux": [
+    "CE1",
+    "CE2",
+    "CM1",
+    "CM2"
+   ],
+   "cycles": [
+    2,
+    3
+   ],
+   "cycle_estime": false,
+   "matieres": [
+    "Français"
+   ],
+   "source": "desyeuxdansledos",
+   "site": "https://desyeuxdansledos.fr/",
+   "extrait": "Voici des fiches rallye-lecture pour des élèves de niveau CE1 à CM2. J’ai tout regroupé dans un seul et unique article. RALLYE-LECTURE CE1 Voici des fiches de rallye-lecture pour un niveau CE1. Fiches questionnaires CE1 Corrections Rallye Lecture CE1 13 romans pour ce rallye …",
+   "id": "e6f8c83f08a1405c",
+   "trouve_le": "2026-12-15"
+  },
+  {
    "titre": "élèves en difficulté (CE1)",
    "lien": "https://www.fichesdeprep.fr/2024/07/14/%C3%A9l%C3%A8ves-en-difficult%C3%A9-ce1/",
    "date": "2024-07-14",
@@ -33986,6 +34862,28 @@
    "extrait": "Je n’ai jamais vraiment parlé « dictionnaire » ici. Il est temps…Je sais que certain…",
    "id": "42af1369fabd3503",
    "trouve_le": "2026-11-29"
+  },
+  {
+   "titre": "Poésie – Si tu savais – Robert Gélis",
+   "lien": "https://desyeuxdansledos.fr/si-tu-savais-robert-gelis/",
+   "date": "2024-06-19",
+   "categories": [
+    "Poésies",
+    "poème",
+    "poésie",
+    "robert gélis"
+   ],
+   "niveaux": [],
+   "cycles": [],
+   "cycle_estime": true,
+   "matieres": [
+    "Français"
+   ],
+   "source": "desyeuxdansledos",
+   "site": "https://desyeuxdansledos.fr/",
+   "extrait": "Télécharger le poème au format PDF : Si tu savais – Robert Gélis",
+   "id": "9853fc12cc05e373",
+   "trouve_le": "2026-12-15"
   },
   {
    "titre": "Les voyageurs du temps – Rituel histoire et énigmes",
@@ -34395,6 +35293,37 @@
    "trouve_le": "2026-11-29"
   },
   {
+   "titre": "Recensement de répertoires lexicaux",
+   "lien": "https://desyeuxdansledos.fr/repertoires-lexicaux/",
+   "date": "2024-05-21",
+   "categories": [
+    "Français C2",
+    "UPE2A",
+    "allophones",
+    "carnet",
+    "eana",
+    "écriture",
+    "lexique",
+    "mots",
+    "orthographe",
+    "référentiel",
+    "répertoire",
+    "upe2a",
+    "vocabulaire"
+   ],
+   "niveaux": [],
+   "cycles": [],
+   "cycle_estime": true,
+   "matieres": [
+    "Français"
+   ],
+   "source": "desyeuxdansledos",
+   "site": "https://desyeuxdansledos.fr/",
+   "extrait": "Très rapidement après leur arrivée, les élèves allophones ont besoin de répertoires lexicaux, carnets de mots, référentiels divers pour pouvoir chercher de façon autonome le lexique écrit dont ils ont besoin dans le quotidien de la classe. Ils peuvent assez vite s’y référer…",
+   "id": "47ef27b106456ee5",
+   "trouve_le": "2026-12-15"
+  },
+  {
    "titre": "Présentation des rallyes calcul@TICE de l’année 2024 – Rallyes 1 et 2",
    "lien": "https://calculatice.ac-lille.fr/presentation-des-rallyes-calcultice-de-lannee-2024-rallyes-1-et-2/",
    "date": "2024-05-20",
@@ -34780,6 +35709,36 @@
    "trouve_le": "2026-11-29"
   },
   {
+   "titre": "Bande de l’alphabet avec distinction voyelles et consonnes",
+   "lien": "https://desyeuxdansledos.fr/bande-de-lalphabet-avec-distinction-voyelles-et-consonnes/",
+   "date": "2024-04-28",
+   "categories": [
+    "Français C2",
+    "Langage",
+    "RASED",
+    "Spécial Rentrée des classes",
+    "UPE2A",
+    "alphabet",
+    "capitales",
+    "consonnes",
+    "cursives",
+    "scriptes",
+    "voyelles"
+   ],
+   "niveaux": [],
+   "cycles": [],
+   "cycle_estime": true,
+   "matieres": [
+    "Français",
+    "Rituels et gestion de classe"
+   ],
+   "source": "desyeuxdansledos",
+   "site": "https://desyeuxdansledos.fr/",
+   "extrait": "Voici un modèle personnel de bande de l’alphabet. Rien de révolutionnaire mais bien utile. Distinction voyelles/consonnes intégrée ainsi que les 4 écritures utiles : capitales d’imprimerie scriptes cursives minuscules cursives majuscules 3 bandes par page Télécharger le PDF …",
+   "id": "22209d3d3f9c81e6",
+   "trouve_le": "2026-12-15"
+  },
+  {
    "titre": "C’est quoi l’amour ?",
    "lien": "https://lutinbazar.fr/cest-quoi-lamour/",
    "date": "2024-04-28",
@@ -34894,7 +35853,7 @@
    "courte": true,
    "source": "Melimelune",
    "site": "https://melimelune.com/",
-   "extrait": "Cette année, je travaille à mi-temps et je cours après. (Le temps) J’ai modifié ma façon de travailler en grammaire afin de gagner en temps mais aussi en efficacité. Convaincue…",
+   "extrait": "À l’origine de ce projet Cette année, je travaille à mi-temps et je cours après. (Le temps) J’ai modifié ma façon de travailler en grammaire afin de gagner en temps…",
    "id": "77ee48b420d3675b",
    "trouve_le": "2026-11-29"
   },
@@ -35614,6 +36573,35 @@
    "trouve_le": "2026-11-30"
   },
   {
+   "titre": "Images séquentielles",
+   "lien": "https://desyeuxdansledos.fr/images-sequentielles/",
+   "date": "2024-04-02",
+   "categories": [
+    "Français C2",
+    "Langage",
+    "images séquentielles",
+    "phrases à rédiger",
+    "production d'écrits",
+    "repérage spatio-temporel"
+   ],
+   "niveaux": [
+    "CP",
+    "CE1"
+   ],
+   "cycles": [
+    2
+   ],
+   "cycle_estime": false,
+   "matieres": [
+    "Français"
+   ],
+   "source": "desyeuxdansledos",
+   "site": "https://desyeuxdansledos.fr/",
+   "extrait": "Je vous propose aujourd’hui un fichier avec 5 nouvelles séries d’images séquentielles à remettre dans l’ordre. Chaque série compte de 3 à 5 images. Les thèmes sont les suivants : le pommier le gâteau d’anniversaire le bateau le zoo la luge On peut utiliser ces images pour de la…",
+   "id": "272965243f85e716",
+   "trouve_le": "2026-12-15"
+  },
+  {
    "titre": "Période 4 - Semaine 4: Enquête au château fort (1) - Autour d'un récit:",
    "lien": "https://www.edumoov.com/documents_sequences/view/382377",
    "date": "2024-03-31",
@@ -35689,6 +36677,43 @@
    "extrait": "L’été dernier, j’avais pu découvrir la démarche d’éveil à la diversité linguistique Makoo sur le stand des éditions Nathan au KED23. J’avais été séduite par l’ensemble de la réflexion pédagogique qu’elle cachait et rêvait de pouvoir la tester en classe avec les GS. J’ai eu la…",
    "id": "68038844391de9f1",
    "trouve_le": "2026-11-29"
+  },
+  {
+   "titre": "Étiquettes pour rituels – Jours de la semaine et mois de l’année",
+   "lien": "https://desyeuxdansledos.fr/etiquettes-pour-rituels-jours-de-la-semaine-et-mois-de-lannee/",
+   "date": "2024-03-27",
+   "categories": [
+    "ELM",
+    "Langage",
+    "QLM",
+    "RASED",
+    "Spécial Rentrée des classes",
+    "UPE2A",
+    "allophones",
+    "date",
+    "étiquettes",
+    "immeuble",
+    "jours de la semaine",
+    "maison",
+    "mois",
+    "rentrée",
+    "rituels",
+    "upe2a"
+   ],
+   "niveaux": [],
+   "cycles": [],
+   "cycle_estime": true,
+   "matieres": [
+    "Français",
+    "Découvrir le monde",
+    "Rituels et gestion de classe"
+   ],
+   "courte": true,
+   "source": "desyeuxdansledos",
+   "site": "https://desyeuxdansledos.fr/",
+   "extrait": "Pourquoi donc refaire des étiquettes pour le rituel de la date ??!! C’est vrai quoi ! Il y en a déjà à foison sur les blogs et drives de profs ! Oui mais. Il se trouve que, cette année, c’est un public assez particulier qui fréquente ma classe puisqu’aucun d’entre eux ne possède…",
+   "id": "2f772b5414943b29",
+   "trouve_le": "2026-12-15"
   },
   {
    "titre": "Lutte",
@@ -36348,6 +37373,33 @@
    "extrait": "Corneille une méthode de lecture innovante, ludique et interactive avec une application riche et personnalisable à 100%",
    "id": "aff6432a85857cf2",
    "trouve_le": "2026-11-29"
+  },
+  {
+   "titre": "St Patrick’s Day – Fêter la St Patrick à l’école",
+   "lien": "https://desyeuxdansledos.fr/st-patricks-day-feter-la-st-patrick-a-lecole/",
+   "date": "2024-03-07",
+   "categories": [
+    "Anglais C2",
+    "Anglais C3",
+    "Spécial Saint-Patrick",
+    "anglais",
+    "chicago",
+    "civilisation",
+    "fête",
+    "îles",
+    "vert"
+   ],
+   "niveaux": [],
+   "cycles": [],
+   "cycle_estime": true,
+   "matieres": [
+    "Langues vivantes"
+   ],
+   "source": "desyeuxdansledos",
+   "site": "https://desyeuxdansledos.fr/",
+   "extrait": "Dans quelques jours, la Saint Patrick ! L’occasion de sortir la classe du quotidien et d’organiser une journée spéciale à l’école pour prendre un bon bol de vert ! D’ailleurs, j’ai proposé à mes élèves de venir vêtus de vert pour l’occasion. Pour travailler un peu en «…",
+   "id": "394cc85f957b2c64",
+   "trouve_le": "2026-12-15"
   },
   {
    "titre": "Salon LIBSCO, salon de la liberté scolaire",
@@ -38046,6 +39098,34 @@
    "courte": true
   },
   {
+   "titre": "Se présenter : dire qui on est et d’où on vient",
+   "lien": "https://desyeuxdansledos.fr/se-presenter/",
+   "date": "2023-11-21",
+   "categories": [
+    "Français C2",
+    "Spécial Rentrée des classes",
+    "UPE2A",
+    "allophones",
+    "bilinguisme",
+    "origine",
+    "plurilinguisme",
+    "se présenter",
+    "upe2a"
+   ],
+   "niveaux": [],
+   "cycles": [],
+   "cycle_estime": true,
+   "matieres": [
+    "Français",
+    "Rituels et gestion de classe"
+   ],
+   "source": "desyeuxdansledos",
+   "site": "https://desyeuxdansledos.fr/",
+   "extrait": "Savoir se présenter, dire comment on s’appelle, quel âge on a, définir ses origines, son sexe, dire où on habite. La base ! Voici ci-dessous un document en 4 pages dans 3 versions pour permettre à mes élèves d’UPE2A de se présenter. Il est bien évidemment transposable en classe…",
+   "id": "d9fff55dc950d1d8",
+   "trouve_le": "2026-12-15"
+  },
+  {
    "titre": "séance de remplacement Samba Lélé",
    "lien": "https://www.edumoov.com/documents_sequences/view/415309",
    "date": "2023-11-19",
@@ -38658,6 +39738,37 @@
    "trouve_le": "2026-11-29"
   },
   {
+   "titre": "Repérage dans l’espace – Prépositions spatiales",
+   "lien": "https://desyeuxdansledos.fr/reperage-dans-lespace-prepositions-spatiales/",
+   "date": "2023-10-06",
+   "categories": [
+    "Français C2",
+    "Langage",
+    "UPE2A",
+    "lexique",
+    "prépositions spatiales",
+    "repérage dans l'espace",
+    "repérage spatial",
+    "topologie",
+    "vocabulaire"
+   ],
+   "niveaux": [
+    "CP"
+   ],
+   "cycles": [
+    2
+   ],
+   "cycle_estime": false,
+   "matieres": [
+    "Français"
+   ],
+   "source": "desyeuxdansledos",
+   "site": "https://desyeuxdansledos.fr/",
+   "extrait": "Petit bricolage d’une affiche pour mes CP d’UPE2A avec lesquels je travaille ce vocabulaire en ce moment. Mais j’espère bien que cela pourra servir pour d’autres ! C’est un format de cartes donc on peut également les découper pour les manipuler librement. 3 formats sont proposés…",
+   "id": "242df00ed9b9d568",
+   "trouve_le": "2026-12-15"
+  },
+  {
    "titre": "Les élections de délégués",
    "lien": "https://lutinbazar.fr/les-elections-de-delegues/",
    "date": "2023-10-05",
@@ -39031,6 +40142,35 @@
    "trouve_le": "2026-11-29"
   },
   {
+   "titre": "Lettres capitales et scriptes – MS",
+   "lien": "https://desyeuxdansledos.fr/lettres-capitales-et-scriptes-ms/",
+   "date": "2023-09-16",
+   "categories": [
+    "Langage",
+    "Spécial Rentrée des classes",
+    "capitales",
+    "découvrir l'écrit",
+    "maternelle",
+    "scriptes"
+   ],
+   "niveaux": [
+    "MS"
+   ],
+   "cycles": [
+    1
+   ],
+   "cycle_estime": false,
+   "matieres": [
+    "Français",
+    "Rituels et gestion de classe"
+   ],
+   "source": "desyeuxdansledos",
+   "site": "https://desyeuxdansledos.fr/",
+   "extrait": "Sur le groupe Facebook PE Maternelle, Julie a partagé ses fichiers sur le travail des lettres capitales et scriptes pour les MS. Je lui ai proposé de réunir tous ses fichiers et de les partager via des liens uniques ici qui lui éviteront d’envoyer plein de fichiers à plein de…",
+   "id": "7de0ada278ea3609",
+   "trouve_le": "2026-12-15"
+  },
+  {
    "titre": "Focus sur la compréhension de récits de fiction",
    "lien": "https://sites.ac-nancy-metz.fr/maternelle57/2023/09/14/focus-sur-la-comprehension-de-recits-de-fiction/",
    "date": "2023-09-14",
@@ -39102,6 +40242,96 @@
    "extrait": "Pour commencer, voici le schéma des poumons et du diaphragme : Ici tu trouveras l’expérience vue en classe sur la respiration : Voici également la vidéo qui montre le diaphragme en action. En bonus, je vous rajoute la vidéo du C’est pas sorcier sur la respiration tant demandé en…",
    "id": "ae449f93df4a9d88",
    "trouve_le": "2026-11-29"
+  },
+  {
+   "titre": "Se présenter à l’école – Fiches de présentation",
+   "lien": "https://desyeuxdansledos.fr/se-presenter-a-lecole-fiches-de-presentation/",
+   "date": "2023-09-02",
+   "categories": [
+    "Français C2",
+    "Spécial Rentrée des classes",
+    "connaissance de soi",
+    "empathie",
+    "goûts",
+    "loisirs",
+    "préférences",
+    "présentation",
+    "rentrée",
+    "snoopy"
+   ],
+   "niveaux": [
+    "GS",
+    "CP"
+   ],
+   "cycles": [
+    1,
+    2
+   ],
+   "cycle_estime": false,
+   "matieres": [
+    "Français",
+    "Rituels et gestion de classe"
+   ],
+   "source": "desyeuxdansledos",
+   "site": "https://desyeuxdansledos.fr/",
+   "extrait": "J’ai travaillé cette année sur une fiche de présentation d’élèves dans le cadre d’un projet de correspondance épistolaire. Cette fiche a été créée pour des GS/CP qui devaient la remplir avec leurs parents. Elle présente des cadres, sans lignage, permettant d’être complétée à…",
+   "id": "6c3478e07447b23a",
+   "trouve_le": "2026-12-15"
+  },
+  {
+   "titre": "Rentrée 2023 – étiquettes porte-manteaux et page de garde cahier",
+   "lien": "https://desyeuxdansledos.fr/rentree-2023-etiquettes-porte-manteaux-et-page-de-garde-cahier/",
+   "date": "2023-08-31",
+   "categories": [
+    "Spécial Rentrée des classes",
+    "étiquettes",
+    "rentrée"
+   ],
+   "niveaux": [],
+   "cycles": [],
+   "cycle_estime": true,
+   "matieres": [
+    "Rituels et gestion de classe"
+   ],
+   "source": "desyeuxdansledos",
+   "site": "https://desyeuxdansledos.fr/",
+   "extrait": "Collaboration mère-fille pour les tests d’étiquettes porte-manteaux et page de garde de cette rentrée 2023. Ci-contre la page de garde sur un papier kraft au format A4. Simplissime mais efficace : photocopies des mains, découpage, collage tri des lettres du prénom, découpage…",
+   "id": "6a880ad59950562f",
+   "trouve_le": "2026-12-15"
+  },
+  {
+   "titre": "Epopia – Une aventure pour écrire à l’école aussi !",
+   "lien": "https://desyeuxdansledos.fr/epopia-une-aventure-pour-ecrire-a-lecole-aussi/",
+   "date": "2023-08-30",
+   "categories": [
+    "Langage",
+    "Partenariat",
+    "bouclier",
+    "chevalier",
+    "courrier",
+    "epopia",
+    "lettres",
+    "production d'écrits",
+    "royaume"
+   ],
+   "niveaux": [
+    "GS",
+    "CP"
+   ],
+   "cycles": [
+    1,
+    2
+   ],
+   "cycle_estime": false,
+   "matieres": [
+    "Français",
+    "Fêtes et projets"
+   ],
+   "source": "desyeuxdansledos",
+   "site": "https://desyeuxdansledos.fr/",
+   "extrait": "Contactée il y a quelques mois par l’équipe d’Epopia, j’ai pu tester leur aventure « Mon royaume » dans une classe de GS/CP entre mars et juin 2023. Voici un petit compte-rendu ! Le concept a été créé pour un usage familial puis adapté pour les écoles : » Imaginez qu’un matin…",
+   "id": "23eb0a61957d6de9",
+   "trouve_le": "2026-12-15"
   },
   {
    "titre": "Une mascotte au cycle 2",
@@ -42030,6 +43260,31 @@
    "trouve_le": "2026-11-29"
   },
   {
+   "titre": "Ressource supplémentaire – Mini-Maths GS",
+   "lien": "https://desyeuxdansledos.fr/ressource-supplementaire-mini-maths-gs/",
+   "date": "2023-05-12",
+   "categories": [
+    "Maths C1",
+    "mathématiques",
+    "numération"
+   ],
+   "niveaux": [
+    "GS"
+   ],
+   "cycles": [
+    1
+   ],
+   "cycle_estime": false,
+   "matieres": [
+    "Mathématiques"
+   ],
+   "source": "desyeuxdansledos",
+   "site": "https://desyeuxdansledos.fr/",
+   "extrait": "J’utilise pour la première année Mini-Maths GS avec mes élèves. Pour la séquence 18, j’étais un peu frustrée de m’arrêter à 15 au niveau des cartes véhicules car j’ai beaucoup d’élèves à qui je propose d’aller bien plus loin à ce stade de l’année et pour l’ensemble, j’aime assez…",
+   "id": "9db67edf772553fe",
+   "trouve_le": "2026-12-15"
+  },
+  {
    "titre": "Mettre en place un plan de travail",
    "lien": "https://taniere-de-kyban.fr/2023/mettre-en-place-un-plan-de-travail",
    "date": "2023-05-12",
@@ -42163,6 +43418,32 @@
    "extrait": "Bonjour tout le monde ! Depuis le 3 mai 2023, les dernières éditions de « Mon agenda de prof d’école » et de « Mon Planner Journal de prof d’école » sont disponibles dans toutes les bonnes librairies ! Plutôt qu’un long article, je vous propose deux vidéos de feuilletage pour…",
    "id": "652b26bd6c2056b2",
    "trouve_le": "2026-11-29"
+  },
+  {
+   "titre": "Chant – La tendresse – Bourvil / Giraud / Roux",
+   "lien": "https://desyeuxdansledos.fr/la-tendresse-bourvil-giraud-roux/",
+   "date": "2023-05-10",
+   "categories": [
+    "Chants",
+    "bonheur",
+    "chant",
+    "émotions",
+    "musique",
+    "sentiments",
+    "tendresse"
+   ],
+   "niveaux": [],
+   "cycles": [],
+   "cycle_estime": true,
+   "matieres": [
+    "Musique",
+    "Vivre ensemble et EVAR"
+   ],
+   "source": "desyeuxdansledos",
+   "site": "https://desyeuxdansledos.fr/",
+   "extrait": "J’ai redécouvert cette chanson il y a peu de temps et moi qui cherche souvent des chants sur les émotions / sentiments positifs, voilà une belle trouvaille ! Mise en page habituelle en 2 par page. Télécharger le PDF : La tendresse Et pour l’écouter, c’est facile…",
+   "id": "5afd5086193d8646",
+   "trouve_le": "2026-12-15"
   },
   {
    "titre": "La multiplication posée au CE2 (mais pas que)",
@@ -42696,6 +43977,37 @@
    "trouve_le": "2026-11-29"
   },
   {
+   "titre": "Chant – Le bonheur – Les Ogres de Barback & Eskelina",
+   "lien": "https://desyeuxdansledos.fr/le-bonheur-eskelina-les-ogres/",
+   "date": "2023-04-19",
+   "categories": [
+    "Chants",
+    "UPE2A",
+    "bilinguisme",
+    "bonheur",
+    "chanson",
+    "chant",
+    "émotions",
+    "été",
+    "ogres de barback",
+    "printemps",
+    "sentiments",
+    "suède"
+   ],
+   "niveaux": [],
+   "cycles": [],
+   "cycle_estime": true,
+   "matieres": [
+    "Musique",
+    "Vivre ensemble et EVAR"
+   ],
+   "source": "desyeuxdansledos",
+   "site": "https://desyeuxdansledos.fr/",
+   "extrait": "Le bonheur, aussi simple que ça et pourtant si sauvage, il ne s’attrape pas. Si tu veux, si tu ne connais pas, viens, on se le partage. Pour la belle saison qui s’amorce, rien de tel que la douceur de cette mélodie franco-suédoise. Eskelina & Les Ogres de Barback sur le dernier…",
+   "id": "a23693a4af855523",
+   "trouve_le": "2026-12-15"
+  },
+  {
    "titre": "Commandes classes 2023",
    "lien": "https://maisquefaitlamaitresse.com/commandes-classes-2023/",
    "date": "2023-04-19",
@@ -42776,6 +44088,40 @@
    "trouve_le": "2026-11-29"
   },
   {
+   "titre": "Les mots du printemps – Correspondance 3 écritures – GS",
+   "lien": "https://desyeuxdansledos.fr/le-printemps-langage-ecrit-gs/",
+   "date": "2023-04-13",
+   "categories": [
+    "Langage",
+    "Spécial Printemps",
+    "alphabet",
+    "capitales",
+    "correspondance des trois écritures",
+    "cursives",
+    "discrimination visuelle",
+    "langage",
+    "lettres",
+    "printemps",
+    "script",
+    "scriptes"
+   ],
+   "niveaux": [
+    "GS"
+   ],
+   "cycles": [
+    1
+   ],
+   "cycle_estime": false,
+   "matieres": [
+    "Français"
+   ],
+   "source": "desyeuxdansledos",
+   "site": "https://desyeuxdansledos.fr/",
+   "extrait": "Une fiche colorée et d’humeur printanière pour renforcer le travail sur les lettres pour les GS. Lettres capitales encore et toujours au recto et les 3 écritures au verso. Télécharger le PDF : Le printemps – Langage écrit GS",
+   "id": "9076137be6ebf8aa",
+   "trouve_le": "2026-12-15"
+  },
+  {
    "titre": "L’atelier des mots de l’Egypte pour apprendre à reconstituer des mots en s’amusant",
    "lien": "https://dessinemoiunehistoire.net/atelier-ecriture-des-mots-egypte/",
    "date": "2023-04-12",
@@ -42837,6 +44183,76 @@
    "trouve_le": "2026-11-29"
   },
   {
+   "titre": "Arbres de printemps en volume – GS/CP",
+   "lien": "https://desyeuxdansledos.fr/arbres-de-printemps-en-volume-gs-cp/",
+   "date": "2023-04-11",
+   "categories": [
+    "Arts C1",
+    "Arts C2",
+    "Spécial Printemps",
+    "arbres",
+    "arts plastiques",
+    "arts visuels",
+    "colle cléopâtre",
+    "fleur",
+    "nature",
+    "volume"
+   ],
+   "niveaux": [
+    "GS",
+    "CP"
+   ],
+   "cycles": [
+    1,
+    2
+   ],
+   "cycle_estime": false,
+   "matieres": [
+    "Arts"
+   ],
+   "source": "desyeuxdansledos",
+   "site": "https://desyeuxdansledos.fr/",
+   "extrait": "Voici quelques photos des étapes à suivre pour réaliser ces arbres en volume. tracer un tronc et un rond pour le feuillage sur les modèles visibles plus bas, on a fait un fond à l’encre claire découper des bandes de papier, ici vert clair mais sur les autres modèles visibles…",
+   "id": "824cdec6bc8de563",
+   "trouve_le": "2026-12-15"
+  },
+  {
+   "titre": "Les fleurs – Correspondance 3 écritures – GS",
+   "lien": "https://desyeuxdansledos.fr/les-fleurs-correspondance-3-ecritures-gs/",
+   "date": "2023-04-07",
+   "categories": [
+    "Langage",
+    "Spécial Printemps",
+    "capitales",
+    "correspondance des trois écritures",
+    "cursives",
+    "découvrir l'écrit",
+    "discrimination visuelle",
+    "fleur",
+    "labyrinthe",
+    "lettres",
+    "principe alphabétique",
+    "script",
+    "scriptes"
+   ],
+   "niveaux": [
+    "GS"
+   ],
+   "cycles": [
+    1
+   ],
+   "cycle_estime": false,
+   "matieres": [
+    "Français"
+   ],
+   "courte": true,
+   "source": "desyeuxdansledos",
+   "site": "https://desyeuxdansledos.fr/",
+   "extrait": "Parfois, on retrouve sur son ordinateur une petite fiche de rien du tout qu’on avait complètement oubliée. C’est le cas avec cette fiche de discrimination visuelle à destination des GS pour travailler la correspondance des lettres dans les 3 écritures. Sur le thème des fleurs !…",
+   "id": "ac2a8f426eeabc33",
+   "trouve_le": "2026-12-15"
+  },
+  {
    "titre": "fête des 100 jours à l’école",
    "lien": "https://maisquefaitlamaitresse.com/fete-des-100-jours-a-lecole/",
    "date": "2023-04-07",
@@ -42860,6 +44276,42 @@
    "extrait": "Et voici une petite activité pour fêter les 100 jours à l’école avec ma classe de ce1/ce2. Et pour avoir les explications en vidéo, rendez-vos sur mon profil Instagram :ici !",
    "id": "50c8ced115205b3f",
    "trouve_le": "2026-11-29"
+  },
+  {
+   "titre": "Portraits de clown – GS/CP/CE1",
+   "lien": "https://desyeuxdansledos.fr/clowns/",
+   "date": "2023-04-06",
+   "categories": [
+    "Arts C1",
+    "Arts C2",
+    "La maîtresse est aussi maman",
+    "arts plastiques",
+    "arts visuels",
+    "carnaval",
+    "cirque",
+    "clown",
+    "dessin",
+    "encre à dessiner"
+   ],
+   "niveaux": [
+    "GS",
+    "CP",
+    "CE1"
+   ],
+   "cycles": [
+    1,
+    2
+   ],
+   "cycle_estime": false,
+   "matieres": [
+    "Arts",
+    "Fêtes et projets"
+   ],
+   "source": "desyeuxdansledos",
+   "site": "https://desyeuxdansledos.fr/",
+   "extrait": "Sur Instagram on m’a demandé le déroulé des opérations pour cette œuvre réalisée avec ma fille de 5 ans lors d’un atelier artistique parent/enfant. Avec un certain délai, je m’exécute aujourd’hui. Mais sachez que c’est une artiste graphiste qui anime des ateliers d’éveil…",
+   "id": "5f321a932819b84b",
+   "trouve_le": "2026-12-15"
   },
   {
    "titre": "Plier du tissu, un atelier de vie pratique de la pédagogie Montessori",
@@ -42955,6 +44407,28 @@
    "trouve_le": "2026-11-29"
   },
   {
+   "titre": "Poisson d’avril à l’école",
+   "lien": "https://desyeuxdansledos.fr/poisson-davril-a-lecole/",
+   "date": "2023-03-31",
+   "categories": [
+    "Spécial Printemps",
+    "blague",
+    "lacets",
+    "poisson"
+   ],
+   "niveaux": [],
+   "cycles": [],
+   "cycle_estime": true,
+   "matieres": [
+    "Autre"
+   ],
+   "source": "desyeuxdansledos",
+   "site": "https://desyeuxdansledos.fr/",
+   "extrait": "Je ne sais pas vous, mais nous, en ce moment, dans notre école, on passe un temps infini à refaire des lacets de chaussures. Cela m’a donné envie de ressortir la petite blague déjà connue de la facturation des prestations complémentaires (lacets, mouchage, coiffure, etc.) à…",
+   "id": "ca52e2c7d16f79e5",
+   "trouve_le": "2026-12-15"
+  },
+  {
    "titre": "Espions de famille – Bande d’ados",
    "lien": "https://www.ecoledecrevette.fr/espions-de-famille-bande-dados/",
    "date": "2023-03-30",
@@ -43040,6 +44514,40 @@
    "extrait": "Il était une fois Affabulapolis Un livre écrit par Claire Rigaud et illustré par Marie Dortier. Publ…",
    "id": "23a8a26eb44b48bf",
    "trouve_le": "2026-11-29"
+  },
+  {
+   "titre": "Ballons – Correspondance 3 écritures – GS",
+   "lien": "https://desyeuxdansledos.fr/ballons-correspondance-des-lettres-dans-les-3-ecritures-gs/",
+   "date": "2023-03-26",
+   "categories": [
+    "Langage",
+    "alphabet",
+    "capitales",
+    "correspondance des trois écritures",
+    "cursives",
+    "découvrir l'écrit",
+    "discrimination visuelle",
+    "langage",
+    "lettres",
+    "principe alphabétique",
+    "script",
+    "scriptes"
+   ],
+   "niveaux": [
+    "GS"
+   ],
+   "cycles": [
+    1
+   ],
+   "cycle_estime": false,
+   "matieres": [
+    "Français"
+   ],
+   "source": "desyeuxdansledos",
+   "site": "https://desyeuxdansledos.fr/",
+   "extrait": "Un nouveau support sur fiches avec coloriage pour travailler la correspondance des lettres dans les trois écritures : capitales scriptes cursives Le principe étant d’apparier les ballons par 2, un de la ligne du haut avec un de la ligne du bas. En bas, toutes les lettres sont en…",
+   "id": "7ad9e2b338e3960e",
+   "trouve_le": "2026-12-15"
   },
   {
    "titre": "CE1 • Jeux / Mathématiques • DIDACTO résolution de problèmes",
@@ -43449,6 +44957,39 @@
    "trouve_le": "2026-11-29"
   },
   {
+   "titre": "Sandales – Correspondance 3 écritures – GS",
+   "lien": "https://desyeuxdansledos.fr/sandales-correspondance-lettres-capitales-et-lettres-cursives-gs/",
+   "date": "2023-03-10",
+   "categories": [
+    "Langage",
+    "Spécial Eté",
+    "alphabet",
+    "capitales",
+    "correspondance des trois écritures",
+    "cursives",
+    "découvrir l'écrit",
+    "discrimination visuelle",
+    "langage",
+    "lettres",
+    "principe alphabétique"
+   ],
+   "niveaux": [
+    "GS"
+   ],
+   "cycles": [
+    1
+   ],
+   "cycle_estime": false,
+   "matieres": [
+    "Français"
+   ],
+   "source": "desyeuxdansledos",
+   "site": "https://desyeuxdansledos.fr/",
+   "extrait": "Sur le même modèle que la fiche sur les paires de moufles à reconstituer, tiré de l’ouvrage Vers l’écriture GS aux Éditions Accès, voici 3 fiches pour reconstituer les paires de sandales en coloriant à l’identique les mêmes lettres en écriture capitale et en écriture cursive…",
+   "id": "aa8ef490d8b9f3f3",
+   "trouve_le": "2026-12-15"
+  },
+  {
    "titre": "La guerre de Cent ans",
    "lien": "https://laclassedesophie.fr/la-guerre-de-cent-ans/",
    "date": "2023-03-10",
@@ -43485,6 +45026,31 @@
    "extrait": "Cette semaine, nous t’emmenons dans la ville de Bordeaux ! Monte avec nous : c’est parti ! Vous trouverez ici le petit diaporama sur « travailler dans un espace urbain » Ainsi que les 2 fiches d’étude de documents qui s’y rattachent : Pour aller plus loin… En ville, certains…",
    "id": "989247e53bff010b",
    "trouve_le": "2026-11-29"
+  },
+  {
+   "titre": "Production d’écrits à partir d’images séquentielles – CP",
+   "lien": "https://desyeuxdansledos.fr/production-decrits-a-partir-dimages-sequentielles-cp/",
+   "date": "2023-03-07",
+   "categories": [
+    "Langage",
+    "images séquentielles",
+    "production d'écrits"
+   ],
+   "niveaux": [
+    "CP"
+   ],
+   "cycles": [
+    2
+   ],
+   "cycle_estime": false,
+   "matieres": [
+    "Français"
+   ],
+   "source": "desyeuxdansledos",
+   "site": "https://desyeuxdansledos.fr/",
+   "extrait": "Une fiche pour la production d’écrits au CP à partir d’images séquentielles. Il en existe déjà un grand nombre sur d’autres blogs. Rien de révolutionnaire donc mais une nouvelle série, assez moderne, issue d’un manuel allemand. Télécharger le PDF : Production d’écrits au CP …",
+   "id": "b2c4c55631784303",
+   "trouve_le": "2026-12-15"
   },
   {
    "titre": "Participe passé ou infinitif ?",
@@ -43553,6 +45119,41 @@
    "extrait": "Mon premier BB d’édition a 6 ans !!!! Grâce à des années de recherche, nous en savons maintenant beaucoup plus sur le cerveau qu’avant, et ces nouvelles connaissances commencent à nous éclairer sur la meilleure façon dont nous devrions apprendre. Cadeau …",
    "id": "0738c123cf87ad1a",
    "trouve_le": "2026-11-29"
+  },
+  {
+   "titre": "Cahier des nombres – GS",
+   "lien": "https://desyeuxdansledos.fr/cahier-des-nombres-gs/",
+   "date": "2023-02-26",
+   "categories": [
+    "Maths C1",
+    "Spécial Rentrée des classes",
+    "capitales",
+    "construction du nombre",
+    "cursives",
+    "langage",
+    "mathématiques",
+    "mhm",
+    "nombres",
+    "numération",
+    "scriptes"
+   ],
+   "niveaux": [
+    "GS"
+   ],
+   "cycles": [
+    1
+   ],
+   "cycle_estime": false,
+   "matieres": [
+    "Français",
+    "Mathématiques",
+    "Rituels et gestion de classe"
+   ],
+   "source": "desyeuxdansledos",
+   "site": "https://desyeuxdansledos.fr/",
+   "extrait": "Je vous présente aujourd’hui le résultat d’un travail de longue haleine : ma version du cahier des nombres pour les GS. Une partie des exercices est similaire au cahier des nombres proposé par la méthode MHM mais j’ai retiré certains exercices (le billard par exemple). J’ai…",
+   "id": "b5f944291e2a87f2",
+   "trouve_le": "2026-12-15"
   },
   {
    "titre": "Travailler le DRAS sur l’année",
@@ -43722,6 +45323,31 @@
    "extrait": "A l’occasion du 59ième Salon de l’agriculture vous aurez l’occasion de me rencontrer le mercredi 1er mars sur le stand INTERBEV à la porte de Versailles. Ce sera une grande première pour moi puisque je…",
    "id": "f85cfe84b2166d1d",
    "trouve_le": "2026-11-29"
+  },
+  {
+   "titre": "Chant – C’est le printemps – Jean René",
+   "lien": "https://desyeuxdansledos.fr/cest-le-printemps-jean-rene/",
+   "date": "2023-02-14",
+   "categories": [
+    "Chants",
+    "Spécial Printemps",
+    "chanson",
+    "chant",
+    "jean rené",
+    "oiseau",
+    "printemps"
+   ],
+   "niveaux": [],
+   "cycles": [],
+   "cycle_estime": true,
+   "matieres": [
+    "Musique"
+   ],
+   "source": "desyeuxdansledos",
+   "site": "https://desyeuxdansledos.fr/",
+   "extrait": "Elles sont rares les chansons que je propose deux années de suite. Mais celle-ci, ils me l’ont rechantée en janvier, en plein cœur de l’hiver et ont réclamé à pouvoir la refaire au printemps. Alors, je m’incline ! J’en ai profité pour faire une présentation maison en 2 feuilles…",
+   "id": "cc7aabf092a503f4",
+   "trouve_le": "2026-12-15"
   },
   {
    "titre": "Progression double niveau CE1 / CE2",
@@ -44299,6 +45925,42 @@
    "trouve_le": "2026-11-29"
   },
   {
+   "titre": "Lettres capitales, scriptes et cursives – Correspondance 3 écritures – GS",
+   "lien": "https://desyeuxdansledos.fr/lettres-capitales-scriptes-et-cursives-gs/",
+   "date": "2023-01-13",
+   "categories": [
+    "Langage",
+    "Spécial Rentrée des classes",
+    "alphabet",
+    "capitales",
+    "correspondance des trois écritures",
+    "cursives",
+    "découvrir l'écrit",
+    "discrimination visuelle",
+    "écriture",
+    "lettres",
+    "principe alphabétique",
+    "script",
+    "scriptes"
+   ],
+   "niveaux": [
+    "GS"
+   ],
+   "cycles": [
+    1
+   ],
+   "cycle_estime": false,
+   "matieres": [
+    "Français",
+    "Rituels et gestion de classe"
+   ],
+   "source": "desyeuxdansledos",
+   "site": "https://desyeuxdansledos.fr/",
+   "extrait": "Sur le groupe Facebook PE Maternelle, Julie a partagé ses fichiers sur le travail des lettres capitales, scriptes et cursives pour les GS. Je lui ai proposé de réunir tous ses fichiers et de les partager via des liens uniques ici qui lui éviteront d’envoyer plein de fichiers à…",
+   "id": "d7cb2f5f1b587d6f",
+   "trouve_le": "2026-12-15"
+  },
+  {
    "titre": "Des défis pour mieux apprendre",
    "lien": "https://taniere-de-kyban.fr/2023/des-defis-pour-mieux-apprendre",
    "date": "2023-01-11",
@@ -44444,6 +46106,36 @@
    "extrait": "Inspirée par une fiche de jeu que mon fils utilise dans sa classe pour réviser ses tables de multiplication et ses temps de conjugaison, j’ai adapté ce principe aux compétences de numération et de calcul de mes CP en y intégrant les personnages de notre méthode de mathématiques…",
    "id": "a1a32e6af6a8d2f5",
    "trouve_le": "2026-11-29"
+  },
+  {
+   "titre": "Les doubles – CP",
+   "lien": "https://desyeuxdansledos.fr/les-doubles-cp/",
+   "date": "2023-01-07",
+   "categories": [
+    "Maths C2",
+    "calcul",
+    "doubles",
+    "exercices",
+    "j'apprends les maths",
+    "mathématiques",
+    "nombres",
+    "numération"
+   ],
+   "niveaux": [
+    "CP"
+   ],
+   "cycles": [
+    2
+   ],
+   "cycle_estime": false,
+   "matieres": [
+    "Mathématiques"
+   ],
+   "source": "desyeuxdansledos",
+   "site": "https://desyeuxdansledos.fr/",
+   "extrait": "Voici une fiche d’exercices sur les doubles à destination des CP. Le fichier est en double pour permettre à ceux qui le veulent une impression en 2 par page (pour coller dans un petit cahier par exemple). Télécharger le PDF : CP Les doubles",
+   "id": "ef3233b052bc068f",
+   "trouve_le": "2026-12-15"
   },
   {
    "titre": "Goldilocks and the three bears cycle 2",
@@ -44780,6 +46472,39 @@
    "extrait": "Le livre audio Si tu veux écouter la version audio du Petit Prince, lu par Bernard Giraudeau (célèbre acteur, réalisateur et écrivain français) c’est par ici : A propos de l’œuvre L’auteur : Antoine de Saint-Exupéry",
    "id": "e965af90a7af034c",
    "trouve_le": "2026-11-29"
+  },
+  {
+   "titre": "Comptine chantée – Madame La Souris",
+   "lien": "https://desyeuxdansledos.fr/comptine-chantee-madame-la-souris/",
+   "date": "2022-12-18",
+   "categories": [
+    "Chants",
+    "Langage",
+    "chant",
+    "comptine",
+    "diction",
+    "phonologie",
+    "rat",
+    "rimes",
+    "souris"
+   ],
+   "niveaux": [
+    "GS"
+   ],
+   "cycles": [
+    1
+   ],
+   "cycle_estime": false,
+   "matieres": [
+    "Français",
+    "Musique"
+   ],
+   "courte": true,
+   "source": "desyeuxdansledos",
+   "site": "https://desyeuxdansledos.fr/",
+   "extrait": "Je vous partage la mise en page d’une petite comptine chantée que je prévois de faire sur la période 3 avec mes GS : « Madame La Souris ». Il existe plusieurs versions chantées sur Youtube pour ceux qui veulent. Télécharger le PDF (format 2 par page) : Madame La Souris",
+   "id": "dbf9e11635360eb1",
+   "trouve_le": "2026-12-15"
   },
   {
    "titre": "Le repérage dans le temps au cycle 2",
@@ -46563,6 +48288,46 @@
    "trouve_le": "2026-11-29"
   },
   {
+   "titre": "Carnet de mots saisonniers – Correspondance 3 écritures – GS",
+   "lien": "https://desyeuxdansledos.fr/carnet-de-mots-saisonniers-a-discriminer-dans-les-3-ecritures-gs/",
+   "date": "2022-09-22",
+   "categories": [
+    "Langage",
+    "Spécial Automne",
+    "Spécial Eté",
+    "Spécial Hiver",
+    "Spécial Printemps",
+    "Spécial Rentrée des classes",
+    "capitales",
+    "correspondance des trois écritures",
+    "cursives",
+    "découvrir l'écrit",
+    "discrimination visuelle",
+    "maternelle",
+    "prélecture",
+    "saisons",
+    "script",
+    "scriptes"
+   ],
+   "niveaux": [
+    "GS"
+   ],
+   "cycles": [
+    1
+   ],
+   "cycle_estime": false,
+   "matieres": [
+    "Français",
+    "Découvrir le monde",
+    "Rituels et gestion de classe"
+   ],
+   "source": "desyeuxdansledos",
+   "site": "https://desyeuxdansledos.fr/",
+   "extrait": "A l’approche de l’automne, je vous propose un fichier de discrimination visuelle de mots en relation avec le thème des saisons, d’une vingtaine de pages, avec des activités très simples pouvant être réalisées en complète autonomie par les élèves. Rien de bien compliqué. Un…",
+   "id": "b3bbfc82d0abdae9",
+   "trouve_le": "2026-12-15"
+  },
+  {
    "titre": "JEU concours: Trace ta route avec Max, 7ième édition",
    "lien": "https://monsieurmathieu.fr/2022/09/21/jeu-concours-trace-ta-route-avec-max-7ieme-edition/",
    "date": "2022-09-21",
@@ -46729,6 +48494,36 @@
    "trouve_le": "2026-11-29"
   },
   {
+   "titre": "De l’intérêt d’un cahier de dessin libre en maternelle",
+   "lien": "https://desyeuxdansledos.fr/de-linteret-dun-cahier-de-dessin-libre-en-maternelle/",
+   "date": "2022-09-07",
+   "categories": [
+    "Arts C1",
+    "Spécial Rentrée des classes",
+    "cahier",
+    "dessin",
+    "maternelle"
+   ],
+   "niveaux": [
+    "PS",
+    "MS",
+    "GS"
+   ],
+   "cycles": [
+    1
+   ],
+   "cycle_estime": false,
+   "matieres": [
+    "Arts",
+    "Rituels et gestion de classe"
+   ],
+   "source": "desyeuxdansledos",
+   "site": "https://desyeuxdansledos.fr/",
+   "extrait": "Avant d’être maman, j’avais déjà perçu tout l’intérêt de bannir les dessins sur feuilles volantes ou feuilles de brouillon de ma classe. Et l’an dernier, alors que ma fille était en MS, j’ai conforté mon avis sur la question lorsque ma fille, chaque soir, rapportait une grande…",
+   "id": "a741309bf0ece7a1",
+   "trouve_le": "2026-12-15"
+  },
+  {
    "titre": "Petite taupe ouvre-moi ta porte ! Exploitation pédagogique PS/MS/GS",
    "lien": "https://dessinemoiunehistoire.net/petite-taupe-ouvre-moi-ta-porte-exploitation-pedagogique/",
    "date": "2022-09-07",
@@ -46850,6 +48645,36 @@
    "extrait": "Cette année j’ai commencé l’année avec des portraits chinois artistiques.Mais impossible…",
    "id": "815f08267559bbd4",
    "trouve_le": "2026-11-29"
+  },
+  {
+   "titre": "Kit et Colle – Les maquettes éducatives pour les écoles",
+   "lien": "https://desyeuxdansledos.fr/kit-et-colle-les-maquettes-educatives-pour-les-ecoles/",
+   "date": "2022-09-05",
+   "categories": [
+    "Arts C1",
+    "Arts C2",
+    "La maîtresse est aussi maman",
+    "Partenariat",
+    "colle cléopâtre",
+    "ferme",
+    "maquette",
+    "tour eiffel"
+   ],
+   "niveaux": [
+    "GS"
+   ],
+   "cycles": [
+    1
+   ],
+   "cycle_estime": false,
+   "matieres": [
+    "Autre"
+   ],
+   "source": "desyeuxdansledos",
+   "site": "https://desyeuxdansledos.fr/",
+   "extrait": "Contactée il y a déjà quelques mois par la société Kit et Colle, j’ai pu tester avec ma fille le montage de 2 maquettes très différentes : la ferme et la Tour Eiffel. Les deux modèles sont réalisables à partir de la GS. Peut-être plutôt pour la deuxième moitié d’année car ce…",
+   "id": "e015b6e79fdeac21",
+   "trouve_le": "2026-12-15"
   },
   {
    "titre": "Le lexique du livre : leçon à manipuler",
@@ -46988,6 +48813,40 @@
    "extrait": "Cette année, je change de recueil et je change également de fonctionnement. Pour savoir comment j’avais mis en place l’apprentissage des poèmes dans ma classe les années précédentes, je vous invite à vous rendre sur les anciens articles. Vous y trouverez deux recueils, un de 80…",
    "id": "f7d43ff541e0f79f",
    "trouve_le": "2026-11-29"
+  },
+  {
+   "titre": "Tableau des présences pour la maternelle",
+   "lien": "https://desyeuxdansledos.fr/tableau-des-presences-pour-la-maternelle/",
+   "date": "2022-08-29",
+   "categories": [
+    "Spécial Rentrée des classes",
+    "absences",
+    "absents",
+    "accueil",
+    "appel",
+    "maison",
+    "maternelle",
+    "présents",
+    "rituels"
+   ],
+   "niveaux": [
+    "PS",
+    "MS",
+    "GS"
+   ],
+   "cycles": [
+    1
+   ],
+   "cycle_estime": false,
+   "matieres": [
+    "Rituels et gestion de classe"
+   ],
+   "courte": true,
+   "source": "desyeuxdansledos",
+   "site": "https://desyeuxdansledos.fr/",
+   "extrait": "Aujourd’hui, je vous propose mon tableau des présences que je vidéoprojette sur mon tableau blanc. Dans le fichier, il est dans les 2 versions : couleur et noir&blanc. Attention, effectif maxi de 24 élèves. Je n’ai pas de modifiable de ce fichier. Les étiquettes des élèves…",
+   "id": "11afd19517af1976",
+   "trouve_le": "2026-12-15"
   },
   {
    "titre": "Petits conseils aux professeurs des écoles débutants (en élémentaire)",
@@ -47134,6 +48993,42 @@
    "trouve_le": "2026-11-29"
   },
   {
+   "titre": "Rituels présences sur ordinateur PS/MS/GS",
+   "lien": "https://desyeuxdansledos.fr/rituels-presences-cycle-1-sur-ordinateur/",
+   "date": "2022-08-24",
+   "categories": [
+    "Langage",
+    "Outils",
+    "Spécial Rentrée des classes",
+    "absences",
+    "absents",
+    "informatique",
+    "maternelle",
+    "prénom",
+    "présents",
+    "rituels"
+   ],
+   "niveaux": [
+    "PS",
+    "MS",
+    "GS"
+   ],
+   "cycles": [
+    1
+   ],
+   "cycle_estime": false,
+   "matieres": [
+    "Français",
+    "Rituels et gestion de classe"
+   ],
+   "courte": true,
+   "source": "desyeuxdansledos",
+   "site": "https://desyeuxdansledos.fr/",
+   "extrait": "Mise à jour – Août 2022 Kesako ? Un tableau excel tout simple dans lequel l’élève doit écrire son prénom ou seulement son initiale (à vous de choisir) à l’aide du clavier d’ordinateur. Quand ensuite, il clique dans la case d’à côté, une image apparaît. Une ampoule si c’est…",
+   "id": "09a56e95e06fa8bd",
+   "trouve_le": "2026-12-15"
+  },
+  {
    "titre": "Est-ce que les enfants ont des droits ?",
    "lien": "https://lutinbazar.fr/est-ce-que-les-enfants-ont-des-droits/",
    "date": "2022-08-24",
@@ -47211,6 +49106,40 @@
    "extrait": "Les cinq règles de vie à donner dès la rentrée J’ai réalisé cette petite présentation des cinq règles de vie à donner dès la rentrée, sur Canva. Certains d’entre vous…",
    "id": "839889faa0b45d2a",
    "trouve_le": "2026-11-29"
+  },
+  {
+   "titre": "Ateliers autonomes GS – Fiches de suivi",
+   "lien": "https://desyeuxdansledos.fr/ateliers-autonomes-gs-fiches-de-suivi/",
+   "date": "2022-08-23",
+   "categories": [
+    "Langage",
+    "Maths C1",
+    "Spécial Rentrée des classes",
+    "aménagement des espaces",
+    "ateliers",
+    "découvrir l'écrit",
+    "espaces",
+    "maternelle",
+    "mathématiques"
+   ],
+   "niveaux": [
+    "GS"
+   ],
+   "cycles": [
+    1
+   ],
+   "cycle_estime": false,
+   "matieres": [
+    "Français",
+    "Mathématiques",
+    "Rituels et gestion de classe"
+   ],
+   "courte": true,
+   "source": "desyeuxdansledos",
+   "site": "https://desyeuxdansledos.fr/",
+   "extrait": "Voici les fiches de suivi pour les ateliers autonomes de langage écrit et mathématiques pour mes GS pour le début d’année. Elles sont très personnelles puisqu’elles correspondent aux jeux et ateliers que j’ai en classe. Je vous partage donc, en plus des PDF, les modifiables !…",
+   "id": "199dc55b80d777df",
+   "trouve_le": "2026-12-15"
   },
   {
    "titre": "Des portraits pour faire connaissance",
@@ -47432,6 +49361,41 @@
    "trouve_le": "2026-11-29"
   },
   {
+   "titre": "Les mois de l’année – Pages de garde MS/GS",
+   "lien": "https://desyeuxdansledos.fr/les-mois-de-lannee-pages-de-garde-ms-gs/",
+   "date": "2022-08-18",
+   "categories": [
+    "Arts C1",
+    "Spécial Rentrée des classes",
+    "année",
+    "cahier de vie",
+    "coloriages",
+    "découpage",
+    "graphisme",
+    "kraft",
+    "maternelle",
+    "mois",
+    "motricité fine"
+   ],
+   "niveaux": [
+    "MS",
+    "GS"
+   ],
+   "cycles": [
+    1
+   ],
+   "cycle_estime": false,
+   "matieres": [
+    "EPS",
+    "Rituels et gestion de classe"
+   ],
+   "source": "desyeuxdansledos",
+   "site": "https://desyeuxdansledos.fr/",
+   "extrait": "Dans ma classe, je relie le travail de façon très simple. J’agrafe tout ce qui a été fait en septembre derrière une page de garde intitulée « Septembre ». Efficace, rapide et sans prise de tête. Il m’arrive bien entendu de garder des choses de côté, pour faire un petit livret…",
+   "id": "79ea64f293b5cde2",
+   "trouve_le": "2026-12-15"
+  },
+  {
    "titre": "Construire un cadre serein dans sa classe : un live avec Etre Prof",
    "lien": "https://taniere-de-kyban.fr/2022/construire-un-cadre-serein-dans-sa-classe-un-live-avec-etre-prof",
    "date": "2022-08-18",
@@ -47547,6 +49511,39 @@
    "extrait": "Un petit document pour permettre à mes élèves de se présenter. Cette activité me permettra de mettre un niveau en autonome pendant que nous ferons al découverte du cahier du jour et la première séance d’écriture en petits groupes. Merci de respecter les droits d’auteur en ne…",
    "id": "9a14dd9223c7123b",
    "trouve_le": "2026-11-29"
+  },
+  {
+   "titre": "Emploi du temps et outils GS/CP pour l’année scolaire 2022 / 2023",
+   "lien": "https://desyeuxdansledos.fr/emploi-du-temps-et-outils-gs-cp-pour-lannee-scolaire-2022-2023/",
+   "date": "2022-08-14",
+   "categories": [
+    "EDT",
+    "Outils",
+    "Spécial Rentrée des classes",
+    "aménagement des espaces",
+    "ateliers",
+    "école",
+    "espaces",
+    "maternelle",
+    "programmations"
+   ],
+   "niveaux": [
+    "GS",
+    "CP"
+   ],
+   "cycles": [
+    1,
+    2
+   ],
+   "cycle_estime": false,
+   "matieres": [
+    "Rituels et gestion de classe"
+   ],
+   "source": "desyeuxdansledos",
+   "site": "https://desyeuxdansledos.fr/",
+   "extrait": "Voici mon emploi du temps pour l’année scolaire à venir. J’aurai 15 GS et 7 CP dont un CP qui sera en grande difficulté (petit niveau de début de MS actuellement) et un CP allophone (qui emménage en France en août) ainsi qu’une GS avec AESH à temps plein pour cause de gros…",
+   "id": "dd3cb2901e54d877",
+   "trouve_le": "2026-12-15"
   },
   {
    "titre": "La journée sans écran",
@@ -47680,6 +49677,38 @@
    "extrait": "Suite à mes lectures didactiques autour de la lecture, du vocabulaire et de l’orthographe, j’ai souhaité réalisé un jeu pour permettre à mes élèves de développer leur mémoire orthographique et aller ainsi au-delà de la simple discrimination visuelle très souvent proposée dans…",
    "id": "707db0de90ad42f5",
    "trouve_le": "2026-11-29"
+  },
+  {
+   "titre": "Programmation et progression – Langage oral et écrit GS",
+   "lien": "https://desyeuxdansledos.fr/programmation-et-progression-langage-oral-et-ecrit-gs/",
+   "date": "2022-08-10",
+   "categories": [
+    "Langage",
+    "Prog.",
+    "Spécial Rentrée des classes",
+    "alphabet",
+    "découvrir l'écrit",
+    "phonologie",
+    "production d'écrits",
+    "programmations",
+    "script"
+   ],
+   "niveaux": [
+    "GS"
+   ],
+   "cycles": [
+    1
+   ],
+   "cycle_estime": false,
+   "matieres": [
+    "Français",
+    "Rituels et gestion de classe"
+   ],
+   "source": "desyeuxdansledos",
+   "site": "https://desyeuxdansledos.fr/",
+   "extrait": "Préparation rentrée 2022 ! La dernière pour moi cette année. Ouf ! Un mix entre trois supers manuels pour trois apprentissages fondamentaux en GS : tout ce qui tourne autour du principe alphabétique, de la phonologie mais aussi de la production d’écrits. Progression langage oral…",
+   "id": "0d463a36f51f9730",
+   "trouve_le": "2026-12-15"
   },
   {
    "titre": "Roll ce1/ce2",
@@ -48113,6 +50142,43 @@
    "trouve_le": "2026-11-29"
   },
   {
+   "titre": "Programmation et progression – Mathématiques GS",
+   "lien": "https://desyeuxdansledos.fr/programmation-et-progression-mathematiques-gs/",
+   "date": "2022-07-26",
+   "categories": [
+    "Maths C1",
+    "Prog.",
+    "Spécial Rentrée des classes",
+    "formes",
+    "géométrie",
+    "longueur",
+    "masses",
+    "maternelle",
+    "mesure",
+    "mhm",
+    "numération",
+    "programmations",
+    "tableau à double entrée",
+    "vers les maths"
+   ],
+   "niveaux": [
+    "GS"
+   ],
+   "cycles": [
+    1
+   ],
+   "cycle_estime": false,
+   "matieres": [
+    "Mathématiques",
+    "Rituels et gestion de classe"
+   ],
+   "source": "desyeuxdansledos",
+   "site": "https://desyeuxdansledos.fr/",
+   "extrait": "Préparation rentrée 2022 ! Voici la suite des progressions / programmations avec les mathématiques. C’est la première fois que je publie dans cette matière parce qu’il y a quelques années, je suivais la progression de Vers les maths tout simplement. Et cette année, j’ai testé…",
+   "id": "5a883e633e22bc87",
+   "trouve_le": "2026-12-15"
+  },
+  {
    "titre": "Mon emploi du temps en CM1 pour 2022/2023",
    "lien": "https://taniere-de-kyban.fr/2022/mon-emploi-du-temps-en-cm1-pour-2022-2023",
    "date": "2022-07-26",
@@ -48327,6 +50393,42 @@
    "trouve_le": "2026-11-29"
   },
   {
+   "titre": "Programmation et progression – Littérature GS/CP",
+   "lien": "https://desyeuxdansledos.fr/programmation-et-progression-litterature-gs-cp/",
+   "date": "2022-07-21",
+   "categories": [
+    "Littérature jeunesse",
+    "Prog.",
+    "Spécial Rentrée des classes",
+    "albums",
+    "calimots",
+    "langage",
+    "lecture",
+    "lecture suivie",
+    "narramus",
+    "programmations",
+    "romans"
+   ],
+   "niveaux": [
+    "GS",
+    "CP"
+   ],
+   "cycles": [
+    1,
+    2
+   ],
+   "cycle_estime": false,
+   "matieres": [
+    "Français",
+    "Rituels et gestion de classe"
+   ],
+   "source": "desyeuxdansledos",
+   "site": "https://desyeuxdansledos.fr/",
+   "extrait": "Préparation 2022 ! Voici la progression littéraire pour l’année scolaire 2022/2023 pour ma classe de GS/CP. Plus compliquée pour moi à mettre en place car peu habituée aux CP mais j’ai essayé de trouver un équilibre entre les apprentissages communs et les apprentissages…",
+   "id": "8bd0c1c955f5329a",
+   "trouve_le": "2026-12-15"
+  },
+  {
    "titre": "Séquence de littérature : Les aventures de Tintin – Le secret de la Licorne",
    "lien": "https://laclassedesophie.fr/sequence-de-litterature-les-aventures-de-tintin-le-secret-de-la-licorne/",
    "date": "2022-07-21",
@@ -48368,6 +50470,53 @@
    "id": "1576dded66185d79",
    "trouve_le": "2026-11-29",
    "courte": true
+  },
+  {
+   "titre": "Programmation et progression – Explorer / Questionner le monde GS/CP",
+   "lien": "https://desyeuxdansledos.fr/programmation-et-progression-explorer-questionner-le-monde-gs-cp/",
+   "date": "2022-07-20",
+   "categories": [
+    "ELM",
+    "Prog.",
+    "QLM",
+    "Spécial Rentrée des classes",
+    "abeilles",
+    "alternance jour nuit",
+    "emc",
+    "explorer le monde",
+    "géographie",
+    "jours de la semaine",
+    "matière",
+    "mois",
+    "questionner le monde",
+    "repérage dans l'espace",
+    "saisons",
+    "sciences",
+    "sommeil",
+    "topologie",
+    "vivant"
+   ],
+   "niveaux": [
+    "GS",
+    "CP"
+   ],
+   "cycles": [
+    1,
+    2
+   ],
+   "cycle_estime": false,
+   "matieres": [
+    "Sciences",
+    "Découvrir le monde",
+    "Histoire-géographie",
+    "EMC",
+    "Rituels et gestion de classe"
+   ],
+   "source": "desyeuxdansledos",
+   "site": "https://desyeuxdansledos.fr/",
+   "extrait": "Préparation 2022 ! Vous trouverez ci-dessous ma programmation annuelle pour le domaine « Explorer le monde » en GS et « Questionner le monde » en CP à laquelle j’ai ajouté quelques thèmes plus spécifiques au « Vivre ensemble » et à l’ « EMC ». Comme le volume horaire est commun…",
+   "id": "a66b8c54e46dcd29",
+   "trouve_le": "2026-12-15"
   },
   {
    "titre": "Pack français CM1 – fichier de leçons & mini fichiers d’exercices – version 2022-2023",
@@ -49193,6 +51342,44 @@
    "courte": true
   },
   {
+   "titre": "Dans la cour de l’école – GS",
+   "lien": "https://desyeuxdansledos.fr/dans-la-cour-de-lecole-gs/",
+   "date": "2022-07-04",
+   "categories": [
+    "Langage",
+    "Littérature jeunesse",
+    "Spécial Rentrée des classes",
+    "albums",
+    "alphabet",
+    "cour",
+    "école",
+    "exploitation pédagogique",
+    "fille",
+    "garçon",
+    "numération",
+    "règles de vie",
+    "rentrée"
+   ],
+   "niveaux": [
+    "GS"
+   ],
+   "cycles": [
+    1
+   ],
+   "cycle_estime": false,
+   "matieres": [
+    "Français",
+    "Mathématiques",
+    "EMC",
+    "Rituels et gestion de classe"
+   ],
+   "source": "desyeuxdansledos",
+   "site": "https://desyeuxdansledos.fr/",
+   "extrait": "Comme annoncé en août l’année dernière, voici une mise à jour des fiches pour l’exploitation de l’album de rentrée Dans la cour de l’école de Christophe Loupy dans la nouvelle édition de 2021 (non stéréotypée). Les couleurs ont changé, le texte légèrement aussi. Toutes mes…",
+   "id": "da035ef1a658b60e",
+   "trouve_le": "2026-12-15"
+  },
+  {
    "titre": "Cléo+ est paru ! (et j’en suis l’autrice)",
    "lien": "https://www.charivarialecole.fr/archives/12610?utm_source=rss&utm_medium=rss&utm_campaign=cleo-est-paru-et-jen-suis-lautrice",
    "date": "2022-07-03",
@@ -49251,6 +51438,42 @@
    "extrait": "Dès que je mets les pieds chez un(e) collègue, je tombe sur un petit truc, même pas grand chose, qu’il met en place dans sa classe et qui fonctionne bien avec les élèves. Un fonctionnement particulier, un petit rituel, une manière de faire, de présenter… Si seulement certains…",
    "id": "3107b462d08fbc30",
    "trouve_le": "2026-11-29"
+  },
+  {
+   "titre": "Programmation et progression – Graphisme décoratif et écriture GS",
+   "lien": "https://desyeuxdansledos.fr/progression-annuelle-graphisme-decoratif-et-ecriture-gs/",
+   "date": "2022-06-27",
+   "categories": [
+    "Prog.",
+    "Spécial Rentrée des classes",
+    "boucles",
+    "créneaux",
+    "dessin",
+    "écriture",
+    "geste graphique",
+    "graphisme",
+    "maternelle",
+    "ponts",
+    "programmations",
+    "vagues"
+   ],
+   "niveaux": [
+    "GS"
+   ],
+   "cycles": [
+    1
+   ],
+   "cycle_estime": false,
+   "matieres": [
+    "Français",
+    "Arts",
+    "Rituels et gestion de classe"
+   ],
+   "source": "desyeuxdansledos",
+   "site": "https://desyeuxdansledos.fr/",
+   "extrait": "Préparation de la rentrée 2022 ! Voici un post assez long en contenu car il regroupe plusieurs choses, à commencer par mes progressions pour l’année scolaire prochaine en graphisme décoratif et écriture pour mes élèves de GS. Comme l’an dernier, ce sont des progressions très…",
+   "id": "15607dc591bad63c",
+   "trouve_le": "2026-12-15"
   },
   {
    "titre": "S’initier à la musique en classe et en douceur",
@@ -49769,6 +51992,35 @@
    "extrait": "La grande aventure du livre (dans les coulisses de l’édition) Un livre écrit par Stéphanie Ver…",
    "id": "b6431e3884be7f67",
    "trouve_le": "2026-11-29"
+  },
+  {
+   "titre": "Fête des mères – Carnet pour Maman",
+   "lien": "https://desyeuxdansledos.fr/fete-des-meres-carnet-pour-maman/",
+   "date": "2022-05-28",
+   "categories": [
+    "Spécial Fête des mères",
+    "Spécial Printemps",
+    "coeur",
+    "colle cléopâtre",
+    "fleur",
+    "maman"
+   ],
+   "niveaux": [
+    "MS",
+    "GS"
+   ],
+   "cycles": [
+    1
+   ],
+   "cycle_estime": false,
+   "matieres": [
+    "Fêtes et projets"
+   ],
+   "source": "desyeuxdansledos",
+   "site": "https://desyeuxdansledos.fr/",
+   "extrait": "Ci-dessus la vidéo de présentation du carnet réalisé par mes élèves de MS/GS pour la fête des mères de demain. Voici quelques précisions : Pour le carnet, on utilise 2 feuilles épaisses en format 24 X 32 que l’on peint à l’encre à dessiner et au gros sel, recto et verso. C’est…",
+   "id": "1ffcd2f8d0ff558b",
+   "trouve_le": "2026-12-15"
   },
   {
    "titre": "collection papeterie été 2022",
@@ -50396,6 +52648,42 @@
    "trouve_le": "2026-11-29"
   },
   {
+   "titre": "1er mai et muguet – Correspondance 3 écritures – MS/GS",
+   "lien": "https://desyeuxdansledos.fr/1er-mai-et-muguet-correspondance-lettres-capitales-scriptes-et-cursives-ms-gs/",
+   "date": "2022-04-28",
+   "categories": [
+    "Langage",
+    "Spécial Printemps",
+    "alphabet",
+    "capitales",
+    "colle cléopâtre",
+    "correspondance des trois écritures",
+    "cursives",
+    "découvrir l'écrit",
+    "discrimination visuelle",
+    "fleur",
+    "muguet",
+    "script",
+    "scriptes"
+   ],
+   "niveaux": [
+    "MS",
+    "GS"
+   ],
+   "cycles": [
+    1
+   ],
+   "cycle_estime": false,
+   "matieres": [
+    "Français"
+   ],
+   "source": "desyeuxdansledos",
+   "site": "https://desyeuxdansledos.fr/",
+   "extrait": "Pour une reprise en douceur après les vacances de Pâques, j’ai concocté cette fiche de travail en deux versions pour retravailler la correspondance des écritures capitales, scriptes et cursives. Travail très simple qui permet de se remettre dans le bain en douceur. Cependant…",
+   "id": "fe0707e22f557b20",
+   "trouve_le": "2026-12-15"
+  },
+  {
    "titre": "Perlin Pinpin",
    "lien": "https://lutinbazar.fr/perlin-pinpin/",
    "date": "2022-04-28",
@@ -50577,6 +52865,38 @@
    "extrait": "Après des semaines de travail, nous sommes fiers, Célia et moi de vous présenter notre Bookflix cycle 3 !!! Sur une idée de Célia, suite à note préparation du Podcast sur la littérature jeunesse que vous pouvez retrouver ICI, nous avons décidé de nous lancer dans une…",
    "id": "240b733c46d42319",
    "trouve_le": "2026-11-29"
+  },
+  {
+   "titre": "Comptines et chansons pour l’année – MS/GS",
+   "lien": "https://desyeuxdansledos.fr/comptines-et-chansons-pour-lannee-ms-gs/",
+   "date": "2022-04-21",
+   "categories": [
+    "Chants",
+    "Spécial Rentrée des classes",
+    "chanson",
+    "chant",
+    "comptine",
+    "maternelle",
+    "programmations"
+   ],
+   "niveaux": [
+    "MS",
+    "GS"
+   ],
+   "cycles": [
+    1
+   ],
+   "cycle_estime": false,
+   "matieres": [
+    "Musique",
+    "Rituels et gestion de classe"
+   ],
+   "courte": true,
+   "source": "desyeuxdansledos",
+   "site": "https://desyeuxdansledos.fr/",
+   "extrait": "Dans mes progressions/programmations publiées en août, il manquait celle très précise que j’ai décidé de faire cette année pour les comptines et chants. Elle n’était pas complète, elle ne l’est d’ailleurs toujours pas pour la période 5. Je vous la partage enfin ainsi que les…",
+   "id": "632b1bc1f1be2868",
+   "trouve_le": "2026-12-15"
   },
   {
    "titre": "Comment j’utilise mon écran interactif en classe",
@@ -50984,6 +53304,35 @@
    "extrait": "Aujourd’hui, on parle de l’application de notes que j’utilise au quotidien pour le travail mais aussi pour mes activités professionnelles et personnelles. Petit tour d’horizon en vidéo. N’hésitez pas à mettre un commentaire si vous avez des questions.",
    "id": "731903c2a9636491",
    "trouve_le": "2026-11-29"
+  },
+  {
+   "titre": "MHM Maternelle – Tableaux de numération à double entrée",
+   "lien": "https://desyeuxdansledos.fr/tableaux-de-numeration-a-double-entree-pour-la-maternelle/",
+   "date": "2022-03-30",
+   "categories": [
+    "Maths C1",
+    "cartes à jouer",
+    "mhm",
+    "numération",
+    "uno"
+   ],
+   "niveaux": [
+    "PS",
+    "MS",
+    "GS"
+   ],
+   "cycles": [
+    1
+   ],
+   "cycle_estime": false,
+   "matieres": [
+    "Mathématiques"
+   ],
+   "source": "desyeuxdansledos",
+   "site": "https://desyeuxdansledos.fr/",
+   "extrait": "Vous trouverez dans cet article trois tableaux différents pour travailler la numération avec les MS/GS et plus précisément la suite numérique version tableau à double entrée. Ces activités sont faciles à mettre en place mais diablement efficaces avec les élèves et permettent…",
+   "id": "811072a15ab98e2e",
+   "trouve_le": "2026-12-15"
   },
   {
    "titre": "Mon bullet agenda et planner de professeur des écoles 2023/2022",
@@ -51665,6 +54014,36 @@
    "id": "d8d6d53ba9ae2921",
    "trouve_le": "2026-11-29",
    "courte": true
+  },
+  {
+   "titre": "Fiches numération maternelle – Quantités jusqu’à 10 – MS/GS",
+   "lien": "https://desyeuxdansledos.fr/fiches-numeration-maternelle-quantites-jusqua-9-themes-galette-des-rois-et-hiver/",
+   "date": "2022-03-02",
+   "categories": [
+    "Maths C1",
+    "maternelle",
+    "mathématiques",
+    "nombres",
+    "numération",
+    "quantité"
+   ],
+   "niveaux": [
+    "PS",
+    "MS",
+    "GS"
+   ],
+   "cycles": [
+    1
+   ],
+   "cycle_estime": false,
+   "matieres": [
+    "Mathématiques"
+   ],
+   "source": "desyeuxdansledos",
+   "site": "https://desyeuxdansledos.fr/",
+   "extrait": "Voici plus d’une trentaine de fiches de numération à destination des élèves de MS/GS. Le principe : une étoile centrale avec un nombre en écriture chiffrée. Il s’agit de colorier dans les 4 cases autour le nombre d’objets/personnages demandés. J’en ai fait quelques séries allant…",
+   "id": "f5449db46e4f9b25",
+   "trouve_le": "2026-12-15"
   },
   {
    "titre": "« Au temps des dinosaures », une chanson de Nicolas Berton (Kikobert)",
@@ -52409,6 +54788,37 @@
    "trouve_le": "2026-11-29"
   },
   {
+   "titre": "Graphismes à la manière de David Ferreira",
+   "lien": "https://desyeuxdansledos.fr/graphismes-a-la-maniere-de-david-ferreira/",
+   "date": "2022-02-17",
+   "categories": [
+    "Arts C1",
+    "ananas",
+    "graphisme",
+    "hamburger",
+    "lignes verticales",
+    "peinture",
+    "poisson"
+   ],
+   "niveaux": [
+    "PS",
+    "MS",
+    "GS"
+   ],
+   "cycles": [
+    1
+   ],
+   "cycle_estime": false,
+   "matieres": [
+    "Arts"
+   ],
+   "source": "desyeuxdansledos",
+   "site": "https://desyeuxdansledos.fr/",
+   "extrait": "Découvert grâce à @mater_cha sur Instagram, l’artiste David Ferreira, une véritable mine d’or à exploiter pour le graphisme en maternelle. J’ai moi-même sauté sur l’occasion pour l’exploiter directement pour les lignes verticales, horizontales et brisées mais sur le site on…",
+   "id": "bb1206fadcc39253",
+   "trouve_le": "2026-12-15"
+  },
+  {
    "titre": "Semaine des maths 2022 – activités pour la classe",
    "lien": "https://laclassedemallory.net/2022/02/17/semaine-des-maths-2022-activites-pour-la-classe/",
    "date": "2022-02-17",
@@ -52690,6 +55100,37 @@
    "id": "5e22221eae48d877",
    "trouve_le": "2026-11-29",
    "courte": true
+  },
+  {
+   "titre": "Affichages sur les formes à la manière de Saperlipopette",
+   "lien": "https://desyeuxdansledos.fr/affichages-sur-les-formes-a-la-maniere-de-saperlipopette/",
+   "date": "2022-02-09",
+   "categories": [
+    "Maths C1",
+    "Maths C2",
+    "affichage",
+    "carré",
+    "cercle",
+    "disque",
+    "formes",
+    "géométrie",
+    "rectangle",
+    "rond",
+    "triangle"
+   ],
+   "niveaux": [],
+   "cycles": [],
+   "cycle_estime": true,
+   "matieres": [
+    "Mathématiques",
+    "Arts",
+    "Rituels et gestion de classe"
+   ],
+   "source": "desyeuxdansledos",
+   "site": "https://desyeuxdansledos.fr/",
+   "extrait": "Le blog des Saperlipopette a été fermé il y a quelques années mais moi je suis souvent à la recherche de leurs ressources qui étaient vraiment chouettes. J’ai activé la toile il y a quelques temps pour remettre la main sur leurs affichages sur les formes géométriques mais sans…",
+   "id": "2a8bbc3902268f75",
+   "trouve_le": "2026-12-15"
   },
   {
    "titre": "décomposer les chiffres de 4 à 10",
@@ -53009,7 +55450,7 @@
    "trouve_le": "2026-11-29"
   },
   {
-   "titre": "Rituel d’écoute musicale : l’hiver et la musique des pays nordiques",
+   "titre": "Rituel d’écoute musicale en maternelle : l’hiver et les pays nordiques",
    "lien": "https://dessinemoiunehistoire.net/rituel-musique-hiver-maternelle/",
    "date": "2022-01-29",
    "categories": [
@@ -53037,7 +55478,7 @@
    "courte": true,
    "source": "Dessine-moi une histoire",
    "site": "https://dessinemoiunehistoire.net/",
-   "extrait": "En début d'après-midi, j'ai pour habitude de proposer un petit rituel d'écoute musicale à mes élèves. Pour préparer ce moment de retour au calme, j'ai condensé ici quelques œuvres sur l'hiver et les pays nordiques. Le sujet étant très vaste j'ai axé l'écoute sur 4 thèmes…",
+   "extrait": "Un rituel d'écoute musicale pour l'hiver en maternelle : musique classique, paysages sonores, chants inuits et musique scandinave, en vidéos, avec des activités.",
    "id": "2554b46e57d75628",
    "trouve_le": "2026-11-29"
   },
@@ -53231,6 +55672,67 @@
    "extrait": "Pour visionner l’album vu en classe c’est ici : https://youtu.be/R7Rl9PrNiAg Pour sur la famille royale britannique, tu peux regarder l’arbre généalogique en vidéo : The family Regarde cette vidéo pour connaître le vocabulaire qui te servira à désigner les membre…",
    "id": "225f113424e4237c",
    "trouve_le": "2026-11-29"
+  },
+  {
+   "titre": "Le Prix de Incorruptibles 2021/2022 – Sélection Maternelle",
+   "lien": "https://desyeuxdansledos.fr/le-prix-de-incorruptibles-2021-2022-selection-maternelle/",
+   "date": "2022-01-16",
+   "categories": [
+    "Langage",
+    "Littérature jeunesse",
+    "Partenariat",
+    "incorruptibles",
+    "incos",
+    "prix littéraire"
+   ],
+   "niveaux": [
+    "PS",
+    "MS",
+    "GS"
+   ],
+   "cycles": [
+    1
+   ],
+   "cycle_estime": false,
+   "matieres": [
+    "Français"
+   ],
+   "source": "desyeuxdansledos",
+   "site": "https://desyeuxdansledos.fr/",
+   "extrait": "Voici le travail que je propose en accompagnement de la sélection maternelle du Prix des Incorruptibles pour cette année 2021/2022. Cette année, j’ai démarré les Incos seulement en janvier. Par conséquent, on est en plein dans le travail de correspondance des écritures en…",
+   "id": "e03638efe8d7abc4",
+   "trouve_le": "2026-12-15"
+  },
+  {
+   "titre": "MHM Maternelle – Les tableaux des nombres de 1 à 6 – MS",
+   "lien": "https://desyeuxdansledos.fr/les-tableaux-des-nombres-de-1-a-6-ms/",
+   "date": "2022-01-16",
+   "categories": [
+    "Maths C1",
+    "affichage",
+    "chiffres",
+    "maternelle",
+    "mhm",
+    "numération"
+   ],
+   "niveaux": [
+    "PS",
+    "MS",
+    "GS"
+   ],
+   "cycles": [
+    1
+   ],
+   "cycle_estime": false,
+   "matieres": [
+    "Mathématiques",
+    "Rituels et gestion de classe"
+   ],
+   "source": "desyeuxdansledos",
+   "site": "https://desyeuxdansledos.fr/",
+   "extrait": "Depuis le début de l’année, on a commencé les tableaux des nombres avec les MS et cette semaine nous avons terminé par le 6. J’utilise le mot « terminer » car je ne pense pas faire les tableaux suivants avec eux mais j’ai créé un fichier avec les nombres évidés qui va jusqu’à 9…",
+   "id": "c5a2c50287377e8f",
+   "trouve_le": "2026-12-15"
   },
   {
    "titre": "Qu’est-ce qui t’est arrivé ?",
@@ -53740,6 +56242,88 @@
    "trouve_le": "2026-11-29"
   },
   {
+   "titre": "Carte de vœux sapins – MS/GS",
+   "lien": "https://desyeuxdansledos.fr/carte-de-voeux-sapins-ms-gs/",
+   "date": "2021-12-30",
+   "categories": [
+    "Arts C1",
+    "Spécial Noël",
+    "Spécial Nouvel An",
+    "carte de voeux",
+    "colle cléopâtre",
+    "noël",
+    "sapin"
+   ],
+   "niveaux": [
+    "MS",
+    "GS"
+   ],
+   "cycles": [
+    1
+   ],
+   "cycle_estime": false,
+   "matieres": [
+    "Fêtes et projets"
+   ],
+   "source": "desyeuxdansledos",
+   "site": "https://desyeuxdansledos.fr/",
+   "extrait": "Avant les vacances, nous avons eu comme l’an passé à relever un défi de taille avec la production de plusieurs dizaines de cartes de Noël / carte de vœux pour les « Anciens » du village. L’an dernier, nous avions fait 100 cartes selon 4 modèles (j’avais des GS/CE1), cette année…",
+   "id": "f53b9d51476f4225",
+   "trouve_le": "2026-12-15"
+  },
+  {
+   "titre": "Chant – Chanson d’hiver – Les Ogres de Barback & Les Cowboys Fringants",
+   "lien": "https://desyeuxdansledos.fr/chanson-dhiver-les-ogres-de-barback-les-cowboys-fringants/",
+   "date": "2021-12-28",
+   "categories": [
+    "Chants",
+    "Spécial Hiver",
+    "chanson",
+    "chant",
+    "hiver",
+    "musique",
+    "neige",
+    "québec"
+   ],
+   "niveaux": [],
+   "cycles": [],
+   "cycle_estime": true,
+   "matieres": [
+    "Musique"
+   ],
+   "source": "desyeuxdansledos",
+   "site": "https://desyeuxdansledos.fr/",
+   "extrait": "Un petit duo France-Québec pour fêter la jolie saison hivernale qui débute. Un air simple et agréable à fredonner pour cette nouvelle période. Je vous ai fait la petite mise en page en deux par page pour les paroles : Chanson d’hiver Et j’ai intégré cette pépite à mes chants et…",
+   "id": "d4faaa5a0be0d274",
+   "trouve_le": "2026-12-15"
+  },
+  {
+   "titre": "Suivez-moi efficacement !",
+   "lien": "https://desyeuxdansledos.fr/suivez-moi-efficacement/",
+   "date": "2021-12-27",
+   "categories": [
+    "Divers",
+    "bloglovin",
+    "desyeuxdansledos",
+    "facebook",
+    "Instagram",
+    "mail",
+    "pinterest",
+    "twitter"
+   ],
+   "niveaux": [],
+   "cycles": [],
+   "cycle_estime": true,
+   "matieres": [
+    "Autre"
+   ],
+   "source": "desyeuxdansledos",
+   "site": "https://desyeuxdansledos.fr/",
+   "extrait": "Article du 27.12.21 – Màj 24.08.2026 Beaucoup d’options pour me suivre parmi lesquelles Instagram. Ici sur votre droite, un aperçu de mon compte Instagram. Comme vous le voyez, le compte va au-delà de ce que l’on trouve sur ce blog. Il est plus lié à mon quotidien d’enseignante…",
+   "id": "7b60490bc5cd7dfe",
+   "trouve_le": "2026-12-15"
+  },
+  {
    "titre": "Les longueurs",
    "lien": "https://www.edumoov.com/documents_sequences/view/348847",
    "date": "2021-12-27",
@@ -53806,92 +56390,6 @@
    "site": "https://www.laclassedesophie.fr/",
    "extrait": "Bonjour jeune lecteur ou jeune lectrice ! Si tu es ici c’est que tu as commencé la lecture de notre nouvelle œuvre ! Si tu as besoin d’écouter le chapitre 1 du livre Alice au Pays des Merveilles de Lewis Carroll, c’est par ici : Pour les autres chapitres, c’est par là …",
    "id": "e2fa4845834f167f",
-   "trouve_le": "2026-11-29"
-  },
-  {
-   "titre": "Atelier autonome pour apprendre à lacer",
-   "lien": "https://dessinemoiunehistoire.net/atelier-autonome-couture-formes-a-lacer-montessori/",
-   "date": "2021-12-15",
-   "categories": [
-    "Motricité fine en maternelle"
-   ],
-   "niveaux": [
-    "PS",
-    "MS",
-    "GS"
-   ],
-   "cycles": [
-    1
-   ],
-   "cycle_estime": false,
-   "matieres": [
-    "EPS"
-   ],
-   "source": "Dessine-moi une histoire",
-   "site": "https://dessinemoiunehistoire.net/",
-   "extrait": "Voici un atelier autonome d'inspiration Montessori très simple à mettre en place et qui reste très économique, l'atelier couture. Que ce soit à l'aide de cartes, de formes à lacer ou bien de toile à canevas pour les plus grands, cet atelier a beaucoup de succès auprès des…",
-   "id": "ed3eb94216bf62e8",
-   "trouve_le": "2026-11-29",
-   "courte": true
-  },
-  {
-   "titre": "Dessins – Thème de Noël",
-   "lien": "https://www.mysticlolly.fr/dessins-theme-de-noel/",
-   "date": "2021-12-12",
-   "categories": [
-    "Dessins et illustrations - Divers",
-    "Mes dessins",
-    "dessins",
-    "illustrations",
-    "Noël"
-   ],
-   "niveaux": [],
-   "cycles": [],
-   "cycle_estime": true,
-   "matieres": [
-    "Arts",
-    "Fêtes et projets"
-   ],
-   "source": "Le blog de Mysticlolly",
-   "site": "https://www.mysticlolly.fr/",
-   "extrait": "Bonsoir tout le monde ! Edit du 12/12/2021 : Encore du nouveau sur le thème de Noël : le bonhomme de neige ! Voici un article regroupant l’ensemble des dessins que j’ai réalisés pour illustrer le thème de Noël ! En plus du Père Noël, du lutin, du sucre d’orge et du cadeau, je…",
-   "id": "775e5acc562c94be",
-   "trouve_le": "2026-11-29"
-  },
-  {
-   "titre": "TRICEMBER, pour un Noël éco-responsable",
-   "lien": "https://monsieurmathieu.fr/2021/12/11/tricember-pour-un-noel-eco-responsable/",
-   "date": "2021-12-11",
-   "categories": [
-    "ARTS VISUELS histoire de l'art",
-    "Partenariat",
-    "bricolage de Noël",
-    "bricolage kids",
-    "club citéo",
-    "DIY",
-    "do it yourself",
-    "faire soi même",
-    "monsieur mathieu",
-    "noël responsable",
-    "recycler",
-    "réduire les déchets",
-    "réutiliser",
-    "tricember"
-   ],
-   "niveaux": [],
-   "cycles": [
-    2
-   ],
-   "cycle_estime": true,
-   "matieres": [
-    "Mathématiques",
-    "Arts",
-    "Fêtes et projets"
-   ],
-   "source": "Monsieur Mathieu",
-   "site": "https://monsieurmathieu.fr/",
-   "extrait": "#Tricember : un Noël écoresponsable avec Club Citeo ! À l’approche du réveillon, l’heure est aux préparatifs de ce grand moment de retrouvailles et d’enchantement pour petits et grands. Mais les fêtes de fin d’année ne sont…",
-   "id": "451481a4943e91b2",
    "trouve_le": "2026-11-29"
   }
  ],
@@ -53969,6 +56467,17 @@
     3
    ],
    "ajoute_le": "2026-12-07"
+  },
+  {
+   "nom": "desyeuxdansledos",
+   "site": "https://desyeuxdansledos.fr/",
+   "flux": "https://desyeuxdansledos.fr/feed/",
+   "cycles": [
+    1,
+    2,
+    3
+   ],
+   "ajoute_le": "2026-12-15"
   }
  ],
  "historique": {
@@ -54025,7 +56534,8 @@
   "Edumoov (fiches partagées par des enseignants)": "2026-11-30",
   "Edumoov (fiches partagées par des enseignants) | https://www.edumoov.com/fiches-de-preparation-sequences/cycle2/Cycle-II/2": "2026-11-30",
   "Edumoov (fiches partagées par des enseignants) | https://www.edumoov.com/fiches-de-preparation-sequences/cycle3/Cycle-III/76": "2026-11-30",
-  "calcul@TICE": "2026-12-07"
+  "calcul@TICE": "2026-12-07",
+  "desyeuxdansledos": "2026-12-15"
  },
  "rejetes": {
   "ekladata.com": {
@@ -54591,6 +57101,102 @@
   "cliscachart.eklablog.com": {
    "le": "2026-12-07",
    "raison": "aucun flux RSS trouvé"
+  },
+  "sanju.eklablog.com": {
+   "le": "2026-12-15",
+   "raison": "aucun flux RSS trouvé"
+  },
+  "lavieenclasse.eklablog.com": {
+   "le": "2026-12-15",
+   "raison": "aucun flux RSS trouvé"
+  },
+  "pagead2.googlesyndication.com": {
+   "le": "2026-12-15",
+   "raison": "aucun flux RSS trouvé"
+  },
+  "pixees.fr": {
+   "le": "2026-12-15",
+   "raison": "pas d'article depuis un an"
+  },
+  "titline.fr": {
+   "le": "2026-12-15",
+   "raison": "peu d'articles pédagogiques pour l'école"
+  },
+  "coeurdartishow.centerblog.net": {
+   "le": "2026-12-15",
+   "raison": "aucun flux RSS trouvé"
+  },
+  "collection-pontdesarts.fr": {
+   "le": "2026-12-15",
+   "raison": "aucun flux RSS trouvé"
+  },
+  "connect.over-blog.com": {
+   "le": "2026-12-15",
+   "raison": "aucun flux RSS trouvé"
+  },
+  "cookiedatabase.org": {
+   "le": "2026-12-15",
+   "raison": "aucun flux RSS trouvé"
+  },
+  "coraliecaramel.eklablog.com": {
+   "le": "2026-12-15",
+   "raison": "aucun flux RSS trouvé"
+  },
+  "cpcel.eklablog.com": {
+   "le": "2026-12-15",
+   "raison": "aucun flux RSS trouvé"
+  },
+  "creatingkeepsakes.com": {
+   "le": "2026-12-15",
+   "raison": "aucun flux RSS trouvé"
+  },
+  "danslarmoiredelamaitresse.eklablog.com": {
+   "le": "2026-12-15",
+   "raison": "aucun flux RSS trouvé"
+  },
+  "decouvrirletimbre.com": {
+   "le": "2026-12-15",
+   "raison": "aucun flux RSS trouvé"
+  },
+  "doc.edumoov.com": {
+   "le": "2026-12-15",
+   "raison": "aucun flux RSS trouvé"
+  },
+  "ebla-editions.fr": {
+   "le": "2026-12-15",
+   "raison": "aucun flux RSS trouvé"
+  },
+  "editions-jungle.com": {
+   "le": "2026-12-15",
+   "raison": "peu d'articles pédagogiques pour l'école"
+  },
+  "educajou.forge.apps.education.fr": {
+   "le": "2026-12-15",
+   "raison": "aucun flux RSS trouvé"
+  },
+  "elfe-fruits-legumes.fr": {
+   "le": "2026-12-15",
+   "raison": "aucun flux RSS trouvé"
+  },
+  "enchantonslecole.fr": {
+   "le": "2026-12-15",
+   "raison": "aucun flux RSS trouvé"
+  },
+  "enclassepascale.eklablog.com": {
+   "le": "2026-12-15",
+   "raison": "aucun flux RSS trouvé"
+  },
+  "enseignants.magnard.fr": {
+   "le": "2026-12-15",
+   "raison": "aucun flux RSS trouvé"
+  },
+  "ernest-et-les-petits-malins.eklablog.com": {
+   "le": "2026-12-15",
+   "raison": "aucun flux RSS trouvé"
+  },
+  "etiquettes.edumoov.com": {
+   "le": "2026-12-15",
+   "raison": "aucun flux RSS trouvé"
   }
  },
  "recherche_directe": [
@@ -54615,12 +57221,12 @@
    "site": "https://dessinemoiunehistoire.net/"
   },
   {
-   "nom": "L'école de Crevette",
-   "site": "https://ecoledecrevette.fr/"
+   "nom": "desyeuxdansledos",
+   "site": "https://desyeuxdansledos.fr/"
   },
   {
-   "nom": "L'école maternelle en Moselle (DSDEN 57)",
-   "site": "https://sites.ac-nancy-metz.fr/maternelle57/"
+   "nom": "L'école de Crevette",
+   "site": "https://ecoledecrevette.fr/"
   },
   {
    "nom": "La classe de Mallory",
@@ -54635,16 +57241,8 @@
    "site": "https://taniere-de-kyban.fr/"
   },
   {
-   "nom": "laclassededefine.fr",
-   "site": "https://laclassededefine.fr/"
-  },
-  {
    "nom": "Lala aime sa classe",
    "site": "https://lalaaimesaclasse.fr/"
-  },
-  {
-   "nom": "Le blog de Mysticlolly",
-   "site": "https://www.mysticlolly.fr/"
   },
   {
    "nom": "Le cartable de Séverine",
